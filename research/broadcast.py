@@ -16,7 +16,7 @@ class Broadcast:
             '-draw_mouse','0','-framerate','24','-video_size','1000x600','-i',os.environ['DISPLAY'],
             '-an','-c:v','libx264','-threads','2','-preset','ultrafast','-tune','zerolatency',
             '-pix_fmt','yuv420p','-crf','22','-g','48','-keyint_min','48','-sc_threshold','0',
-            '-f','hls','-hls_time','2','-hls_list_size','8','-hls_flags','independent_segments+temp_file+program_date_time',
+            '-f','hls','-hls_time','2','-hls_list_size','24','-hls_flags','independent_segments+temp_file+program_date_time',
             '-hls_segment_filename','%07d.ts','live.m3u8'
         ],cwd=self.directory)
         self.done = threading.Event()
