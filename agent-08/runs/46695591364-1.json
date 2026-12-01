@@ -1,0 +1,175 @@
+{
+  "agent": "agent-08",
+  "model": {
+    "problem": "Odd perfect numbers",
+    "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+    "revision": "5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+    "file": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+    "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff",
+    "model": "Llama-3.2-3B-Instruct"
+  },
+  "problem": "Odd perfect numbers",
+  "task": "Factor odd candidates and compare divisor sums with twice the candidate.",
+  "prompt": "You are the Mathumo research planner studying Odd perfect numbers. Task: Factor odd candidates and compare divisor sums with twice the candidate. Previous batch summary: Computed case indices 24 through 47. {'n': 97, 'divisor_sum': 98, 'perfect': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): In number theory, a perfect number is a positive integer that is equal to the sum of its positive proper divisors, that is, divisors excluding the number itself.[1] For instance, 6 has proper divisors 1, 2, and 3, and 1 + 2 + 3 = 6, so 6 is a perfect number. The next perfect number is 28, because 28 has proper divisors 1, 2, 4, 7, 14, and  1 + 2 + 4 + 7 + 14 = 28.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Odd perfect numbers. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 139, \"divisor_sum\": 140, \"perfect\": false}\nB: {\"n\": 141, \"divisor_sum\": 192, \"perfect\": false}\nC: {\"n\": 143, \"divisor_sum\": 168, \"perfect\": false}\nD: {\"n\": 145, \"divisor_sum\": 180, \"perfect\": false}\nChoice:",
+    "decision": "D",
+    "index": 71,
+    "rechecked": [
+      {
+        "index": 70,
+        "result": {
+          "n": 143,
+          "divisor_sum": 168,
+          "perfect": false
+        }
+      },
+      {
+        "index": 71,
+        "result": {
+          "n": 145,
+          "divisor_sum": 180,
+          "perfect": false
+        }
+      },
+      {
+        "index": 72,
+        "result": {
+          "n": 147,
+          "divisor_sum": 228,
+          "perfect": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 48,
+  "caseIndexEndExclusive": 72,
+  "cases": [
+    {
+      "n": 99,
+      "divisor_sum": 156,
+      "perfect": false
+    },
+    {
+      "n": 101,
+      "divisor_sum": 102,
+      "perfect": false
+    },
+    {
+      "n": 103,
+      "divisor_sum": 104,
+      "perfect": false
+    },
+    {
+      "n": 105,
+      "divisor_sum": 192,
+      "perfect": false
+    },
+    {
+      "n": 107,
+      "divisor_sum": 108,
+      "perfect": false
+    },
+    {
+      "n": 109,
+      "divisor_sum": 110,
+      "perfect": false
+    },
+    {
+      "n": 111,
+      "divisor_sum": 152,
+      "perfect": false
+    },
+    {
+      "n": 113,
+      "divisor_sum": 114,
+      "perfect": false
+    },
+    {
+      "n": 115,
+      "divisor_sum": 144,
+      "perfect": false
+    },
+    {
+      "n": 117,
+      "divisor_sum": 182,
+      "perfect": false
+    },
+    {
+      "n": 119,
+      "divisor_sum": 144,
+      "perfect": false
+    },
+    {
+      "n": 121,
+      "divisor_sum": 133,
+      "perfect": false
+    },
+    {
+      "n": 123,
+      "divisor_sum": 168,
+      "perfect": false
+    },
+    {
+      "n": 125,
+      "divisor_sum": 156,
+      "perfect": false
+    },
+    {
+      "n": 127,
+      "divisor_sum": 128,
+      "perfect": false
+    },
+    {
+      "n": 129,
+      "divisor_sum": 176,
+      "perfect": false
+    },
+    {
+      "n": 131,
+      "divisor_sum": 132,
+      "perfect": false
+    },
+    {
+      "n": 133,
+      "divisor_sum": 160,
+      "perfect": false
+    },
+    {
+      "n": 135,
+      "divisor_sum": 240,
+      "perfect": false
+    },
+    {
+      "n": 137,
+      "divisor_sum": 138,
+      "perfect": false
+    },
+    {
+      "n": 139,
+      "divisor_sum": 140,
+      "perfect": false
+    },
+    {
+      "n": 141,
+      "divisor_sum": 192,
+      "perfect": false
+    },
+    {
+      "n": 143,
+      "divisor_sum": 168,
+      "perfect": false
+    },
+    {
+      "n": 145,
+      "divisor_sum": 180,
+      "perfect": false
+    }
+  ],
+  "cpuWallSeconds": 0.0001433060000124442,
+  "createdAt": "2026-12-01T16:52:35+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46695591364",
+  "referenceUrl": "https://en.wikipedia.org/wiki/Perfect_number",
+  "sourceCommit": "44b53185d49aca2de109d1b495fe498d622e312a"
+}
