@@ -1,0 +1,323 @@
+{
+  "events": [
+    {
+      "at": "2026-12-01T18:44:21.734122+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Goldbach's conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T18:44:22.312078+00:00",
+      "kind": "search",
+      "text": "Goldbach's conjecture Goldbach Conjecture prime-pair witnessForEachOf",
+      "url": "https://html.duckduckgo.com/html/?q=Goldbach%27s+conjecture+Goldbach+Conjecture+prime-pair+witnessForEachOf"
+    },
+    {
+      "at": "2026-12-01T18:44:24.825337+00:00",
+      "kind": "search",
+      "text": "Goldbach's conjecture Goldbach Conjecture prime-pair witnessForEachOf",
+      "url": "https://arxiv.org/search/?query=Goldbach%27s+conjecture+Goldbach+Conjecture+prime-pair+witnessForEachOf&searchtype=all"
+    },
+    {
+      "at": "2026-12-01T18:44:26.621440+00:00",
+      "kind": "search",
+      "text": "Goldbach's conjecture",
+      "url": "https://arxiv.org/search/?query=Goldbach%27s+conjecture&searchtype=all"
+    },
+    {
+      "at": "2026-12-01T18:44:28.517292+00:00",
+      "kind": "open",
+      "text": "Landau's problems through ratios of $L$-functions",
+      "url": "https://arxiv.org/abs/2611.18825"
+    },
+    {
+      "at": "2026-12-01T18:44:28.750162+00:00",
+      "kind": "read",
+      "text": "Landau's problems through ratios of $L$-functions",
+      "url": "https://arxiv.org/abs/2611.18825"
+    },
+    {
+      "at": "2026-12-01T18:44:28.750201+00:00",
+      "kind": "search",
+      "text": "Goldbach's conjecture",
+      "url": "https://en.wikipedia.org/w/index.php?title=Special%3ASearch&search=Goldbach%27s+conjecture&fulltext=1"
+    },
+    {
+      "at": "2026-12-01T18:44:29.702236+00:00",
+      "kind": "open",
+      "text": "Goldbach's conjecture",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture"
+    },
+    {
+      "at": "2026-12-01T18:44:30.202177+00:00",
+      "kind": "read",
+      "text": "Goldbach's conjecture",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture"
+    },
+    {
+      "at": "2026-12-01T18:44:30.260708+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T18:44:31.123149+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 240 through 263.",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T18:44:31.698476+00:00",
+      "kind": "check",
+      "text": "Repeated case 263 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Goldbach's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Find a prime-pair witness for each even integer.",
+      "The model selected case 263 for closer inspection. Its recorded output was {\"n\": 530, \"prime_pair\": [7, 523]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-02",
+  "model": {
+    "problem": "Goldbach's conjecture",
+    "repo": "bartowski/SmolLM2-360M-Instruct-GGUF",
+    "revision": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+    "file": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+    "sha256": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2",
+    "model": "SmolLM2-360M-Instruct"
+  },
+  "problem": "Goldbach's conjecture",
+  "task": "Find a prime-pair witness for each even integer.",
+  "prompt": "You are the Mathumo research planner studying Goldbach's conjecture. Task: Find a prime-pair witness for each even integer. Previous batch summary: Computed case indices 216 through 239. {'n': 480, 'prime_pair': [13, 467]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Very recently, Lee announced a proof of the Twin Prime Conjecture assuming the Ratios Conjecture for the Riemann zeta function. We obtain conditional asymptotic formulas with power-saving errors for each of Landau's four prime problems. In the function field setting, using Sawin's estimates for factorization functions On 7 June 1742, the Prussian mathematician Christian Goldbach wrote a letter to Leonhard Euler (letter XLIII),[2] in which he proposed the following conjecture:",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Goldbach's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 524, \"prime_pair\": [3, 521]}\nB: {\"n\": 526, \"prime_pair\": [3, 523]}\nC: {\"n\": 528, \"prime_pair\": [5, 523]}\nD: {\"n\": 530, \"prime_pair\": [7, 523]}\nChoice:",
+    "decision": "D",
+    "index": 263,
+    "rechecked": [
+      {
+        "index": 262,
+        "result": {
+          "n": 528,
+          "prime_pair": [
+            5,
+            523
+          ]
+        }
+      },
+      {
+        "index": 263,
+        "result": {
+          "n": 530,
+          "prime_pair": [
+            7,
+            523
+          ]
+        }
+      },
+      {
+        "index": 264,
+        "result": {
+          "n": 532,
+          "prime_pair": [
+            11,
+            521
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 240,
+  "caseIndexEndExclusive": 264,
+  "cases": [
+    {
+      "n": 484,
+      "prime_pair": [
+        5,
+        479
+      ]
+    },
+    {
+      "n": 486,
+      "prime_pair": [
+        7,
+        479
+      ]
+    },
+    {
+      "n": 488,
+      "prime_pair": [
+        31,
+        457
+      ]
+    },
+    {
+      "n": 490,
+      "prime_pair": [
+        3,
+        487
+      ]
+    },
+    {
+      "n": 492,
+      "prime_pair": [
+        5,
+        487
+      ]
+    },
+    {
+      "n": 494,
+      "prime_pair": [
+        3,
+        491
+      ]
+    },
+    {
+      "n": 496,
+      "prime_pair": [
+        5,
+        491
+      ]
+    },
+    {
+      "n": 498,
+      "prime_pair": [
+        7,
+        491
+      ]
+    },
+    {
+      "n": 500,
+      "prime_pair": [
+        13,
+        487
+      ]
+    },
+    {
+      "n": 502,
+      "prime_pair": [
+        3,
+        499
+      ]
+    },
+    {
+      "n": 504,
+      "prime_pair": [
+        5,
+        499
+      ]
+    },
+    {
+      "n": 506,
+      "prime_pair": [
+        3,
+        503
+      ]
+    },
+    {
+      "n": 508,
+      "prime_pair": [
+        5,
+        503
+      ]
+    },
+    {
+      "n": 510,
+      "prime_pair": [
+        7,
+        503
+      ]
+    },
+    {
+      "n": 512,
+      "prime_pair": [
+        3,
+        509
+      ]
+    },
+    {
+      "n": 514,
+      "prime_pair": [
+        5,
+        509
+      ]
+    },
+    {
+      "n": 516,
+      "prime_pair": [
+        7,
+        509
+      ]
+    },
+    {
+      "n": 518,
+      "prime_pair": [
+        19,
+        499
+      ]
+    },
+    {
+      "n": 520,
+      "prime_pair": [
+        11,
+        509
+      ]
+    },
+    {
+      "n": 522,
+      "prime_pair": [
+        13,
+        509
+      ]
+    },
+    {
+      "n": 524,
+      "prime_pair": [
+        3,
+        521
+      ]
+    },
+    {
+      "n": 526,
+      "prime_pair": [
+        3,
+        523
+      ]
+    },
+    {
+      "n": 528,
+      "prime_pair": [
+        5,
+        523
+      ]
+    },
+    {
+      "n": 530,
+      "prime_pair": [
+        7,
+        523
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.00013787399961984192,
+  "createdAt": "2026-12-01T18:44:31+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46714640422",
+  "references": [
+    {
+      "title": "Landau's problems through ratios of $L$-functions",
+      "url": "https://arxiv.org/abs/2611.18825",
+      "excerpt": "Very recently, Lee announced a proof of the Twin Prime Conjecture assuming the Ratios Conjecture for the Riemann zeta function. We obtain conditional asymptotic formulas with power-saving errors for each of Landau's four prime problems. In the function field setting, using Sawin's estimates for factorization functions in squarefree progressions and a discriminant cohomology argument, we obtain unconditional Goldbach "
+    },
+    {
+      "title": "History",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture#History",
+      "excerpt": "On 7 June 1742, the Prussian mathematician Christian Goldbach wrote a letter to Leonhard Euler (letter XLIII),[2] in which he proposed the following conjecture:"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture",
+  "sourceCommit": "0739d983160c51d95da6408f60239f27608105d9"
+}
