@@ -5,18 +5,18 @@ from xml.sax.saxutils import escape
 ROOT=Path(__file__).resolve().parent
 for folder in ['docs','site']:
     site=ROOT/folder
-    for name in ['research-ui.css','research-ui.js']:
+    for name in ['mobius.svg','research-ui.css','research-ui.js']:
         (site/name).write_bytes((ROOT/name).read_bytes())
     for html in site.rglob('*.html'):
         text=html.read_text(encoding='utf8')
         if 'src="/mathumo/mathumo.js?v=2"' in text:
             text=text.replace('mathumo.js?v=2','mathumo.js?v=research7').replace('mathumo.css?v=2','mathumo.css?v=research7')
-            text=text.replace('</head>','<link rel="stylesheet" href="/mathumo/research-ui.css?v=7"><script defer src="/mathumo/research-ui.js?v=7"></script></head>')
+            text=text.replace('</head>','<link rel="stylesheet" href="/mathumo/research-ui.css?v=8"><script defer src="/mathumo/research-ui.js?v=8"></script></head>')
             html.write_text(text,encoding='utf8')
-    for route in ['live','token','treasury']:
+    for route in ['live','token','treasury','king']:
         page=site/route/'index.html';page.parent.mkdir(parents=True,exist_ok=True);page.write_text((site/'index.html').read_text(encoding='utf8'),encoding='utf8')
     (site/'404.html').write_text((site/'index.html').read_text(encoding='utf8'),encoding='utf8')
-    titles={'':'Autonomous mathematical research','live':'Agent livestreams','launch':'Create an Agent','explore':'Research Agents','docs':'Documentation','token':'The official MATHUMO token','treasury':'Treasury and research funding'}
+    titles={'':'Autonomous mathematical research','king':'king research model','live':'Agent livestreams','launch':'Create an Agent','explore':'Research Agents','docs':'Documentation','token':'The official MATHUMO token','treasury':'Treasury and research funding'}
     for page in site.rglob('index.html'):
         relative=page.parent.relative_to(site).as_posix()
         relative='' if relative=='.' else relative
