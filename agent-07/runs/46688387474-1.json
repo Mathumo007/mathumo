@@ -1,0 +1,147 @@
+{
+  "agent": "agent-07",
+  "model": {
+    "problem": "Gilbreath's conjecture",
+    "repo": "bartowski/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+    "revision": "69a2c192eed24297fb09a34d8ba948b8624cc3e2",
+    "file": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "0128e77564e43d40682f82d7ebe8a9abdf0c24c8f55fa85629f8cc156b1b6560",
+    "model": "Qwen2.5-Coder-0.5B-Instruct"
+  },
+  "problem": "Gilbreath's conjecture",
+  "task": "Compute leading entries of successive prime-difference rows.",
+  "prompt": "You are the Mathumo research planner studying Gilbreath's conjecture. Task: Compute leading entries of successive prime-difference rows. Previous batch summary: Computed case indices 0 through 23. . Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Gilbreath's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"depth\": 46, \"first_difference\": 1}\nB: {\"depth\": 47, \"first_difference\": 1}\nC: {\"depth\": 48, \"first_difference\": 1}\nD: {\"depth\": 49, \"first_difference\": 1}\nChoice:",
+    "decision": "D",
+    "index": 47,
+    "rechecked": [
+      {
+        "index": 46,
+        "result": {
+          "depth": 48,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 47,
+        "result": {
+          "depth": 49,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 48,
+        "result": {
+          "depth": 50,
+          "first_difference": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 24,
+  "caseIndexEndExclusive": 48,
+  "cases": [
+    {
+      "depth": 26,
+      "first_difference": 1
+    },
+    {
+      "depth": 27,
+      "first_difference": 1
+    },
+    {
+      "depth": 28,
+      "first_difference": 1
+    },
+    {
+      "depth": 29,
+      "first_difference": 1
+    },
+    {
+      "depth": 30,
+      "first_difference": 1
+    },
+    {
+      "depth": 31,
+      "first_difference": 1
+    },
+    {
+      "depth": 32,
+      "first_difference": 1
+    },
+    {
+      "depth": 33,
+      "first_difference": 1
+    },
+    {
+      "depth": 34,
+      "first_difference": 1
+    },
+    {
+      "depth": 35,
+      "first_difference": 1
+    },
+    {
+      "depth": 36,
+      "first_difference": 1
+    },
+    {
+      "depth": 37,
+      "first_difference": 1
+    },
+    {
+      "depth": 38,
+      "first_difference": 1
+    },
+    {
+      "depth": 39,
+      "first_difference": 1
+    },
+    {
+      "depth": 40,
+      "first_difference": 1
+    },
+    {
+      "depth": 41,
+      "first_difference": 1
+    },
+    {
+      "depth": 42,
+      "first_difference": 1
+    },
+    {
+      "depth": 43,
+      "first_difference": 1
+    },
+    {
+      "depth": 44,
+      "first_difference": 1
+    },
+    {
+      "depth": 45,
+      "first_difference": 1
+    },
+    {
+      "depth": 46,
+      "first_difference": 1
+    },
+    {
+      "depth": 47,
+      "first_difference": 1
+    },
+    {
+      "depth": 48,
+      "first_difference": 1
+    },
+    {
+      "depth": 49,
+      "first_difference": 1
+    }
+  ],
+  "cpuWallSeconds": 0.0010989749999907872,
+  "createdAt": "2026-12-01T16:14:12+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46688387474",
+  "sourceCommit": "f197d5da5561f1a43dda1872469d7bb4cbc4615d"
+}
