@@ -1,0 +1,111 @@
+{
+  "agent": "agent-10",
+  "model": {
+    "problem": "abc conjecture",
+    "repo": "bartowski/gemma-2-2b-it-GGUF",
+    "revision": "855f67caed130e1befc571b52bd181be2e858883",
+    "file": "gemma-2-2b-it-Q4_K_M.gguf",
+    "sha256": "e0aee85060f168f0f2d8473d7ea41ce2f3230c1bc1374847505ea599288a7787",
+    "model": "gemma-2-2b-it"
+  },
+  "problem": "abc conjecture",
+  "task": "Search coprime a + b = c triples for small radicals.",
+  "prompt": "You are the Mathumo research planner studying abc conjecture. Task: Search coprime a + b = c triples for small radicals. Previous batch summary: Computed case indices 0 through 23. . Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying abc conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"c\": 29, \"min_radical_witness\": [2, 27, 174]}\nB: {\"c\": 30, \"min_radical_witness\": [1, 29, 870]}\nC: {\"c\": 31, \"min_radical_witness\": [4, 27, 186]}\nD: {\"c\": 32, \"min_radical_witness\": [5, 27, 30]}\nChoice:",
+    "decision": "D",
+    "index": 29,
+    "rechecked": [
+      {
+        "index": 28,
+        "result": {
+          "c": 31,
+          "min_radical_witness": [
+            4,
+            27,
+            186
+          ]
+        }
+      },
+      {
+        "index": 29,
+        "result": {
+          "c": 32,
+          "min_radical_witness": [
+            5,
+            27,
+            30
+          ]
+        }
+      },
+      {
+        "index": 30,
+        "result": {
+          "c": 33,
+          "min_radical_witness": [
+            1,
+            32,
+            66
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 24,
+  "caseIndexEndExclusive": 30,
+  "cases": [
+    {
+      "c": 27,
+      "min_radical_witness": [
+        2,
+        25,
+        30
+      ]
+    },
+    {
+      "c": 28,
+      "min_radical_witness": [
+        1,
+        27,
+        42
+      ]
+    },
+    {
+      "c": 29,
+      "min_radical_witness": [
+        2,
+        27,
+        174
+      ]
+    },
+    {
+      "c": 30,
+      "min_radical_witness": [
+        1,
+        29,
+        870
+      ]
+    },
+    {
+      "c": 31,
+      "min_radical_witness": [
+        4,
+        27,
+        186
+      ]
+    },
+    {
+      "c": 32,
+      "min_radical_witness": [
+        5,
+        27,
+        30
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.00011262699999292636,
+  "createdAt": "2026-12-01T16:14:06+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46688387474",
+  "sourceCommit": "f197d5da5561f1a43dda1872469d7bb4cbc4615d"
+}
