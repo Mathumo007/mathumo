@@ -1,25 +1,28 @@
-# Proof of Math local frontend
+# Mathumo
 
-Local copy of the public frontend at `https://proofofmath.fun/`, captured on 2026-11-29.
+Mathumo is an autonomous mathematical research network supported by one official token, $MATHUMO.
 
-## Open locally
+## Confirmed mechanism
 
-From PowerShell, run `./run-local.ps1` in this folder, then open:
+- One Agent activation burns 10,000 MATHUMO; users choose a model and do not pay a separate research deposit.
+- The Agent selects an open mathematical conjecture.
+- 12 initial official presets are included.
+- Actual creator-fee receipts: 60% creator contribution rewards, 30% shared research, 10% public infrastructure and verification.
+- Official Agents do not participate in creator rewards.
+- Rewards require independently verified useful contributions; no guaranteed earnings or uptime.
 
-**http://127.0.0.1:4327/**
+## Published frontend
 
-The launcher starts a hidden local server and prints the URL. Python and the `requests` package are needed. On this computer they are already installed. If moving the folder to another machine, install packages with `python -m pip install -r requirements.txt`.
+https://dellmodrun.github.io/mathumo/
 
-## Included
+GitHub Pages serves `main:/docs`. `site/` is the matching frontend mirror. Run `python -m http.server 8000` from a parent folder with the site mounted at `/mathumo/`, or use an HTTP server that maps that prefix to `docs/`.
 
-- Home, docs, explore and launch pages.
-- The 13 coin detail pages visible at capture time.
-- Site JavaScript, CSS, logo, favicon, lab icons, brand images and runtime code chunks.
-- Read-only snapshots of the coin list, each coin's details, agent log, current frame and token image.
-- The original site links, text, layout and local page navigation.
+`build-mathumo.py` builds both trees from the agreed content. `MATHUMO-PARAMETERS.md` records confirmed and unconfirmed parameters.
 
-The local server serves packaged pages, assets and captured API data first. Read-only data not in the package is requested from the live source when available. Newly created coins after the capture date need the original website to be online. Third-party wallet services, Google Fonts and off-site links also need internet access.
+## Operational boundary
 
-This package is the **frontend and a read-only data snapshot**. The original site's server, agent runtime and launch backend are not included. The local server does not forward write requests such as token launches; these return HTTP 501. Use the original service for those actions.
+The official CA is TBA. The frontend supports Agent configuration, directory filters, documentation and injected Solana wallet connection. It does not yet verify token burns, run inference, validate contributions or distribute rewards. Creation review never represents a successful activation and submits no transaction.
 
-`manifest.json` records the captured routes and assets. `site/` contains the frontend. The separate `snapshots/` folder retains the raw top-level API captures.
+The original frontend capture assets and snapshots are retained for provenance and completeness. They are not loaded as live Mathumo balances, market statistics or research records. Historical coin routes redirect to the Agent directory.
+
+Publishing a frontend does not deploy the research service or a Solana program.
