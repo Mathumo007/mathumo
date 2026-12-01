@@ -20,6 +20,10 @@ METRICS = [
     ('Witness time as a fraction of one period',lambda c: c['witness'][0]/c['witness'][1] if c['witness'] else 0),
     ('Occurrences in Pascal rows',lambda c:len(c['positions']))]
 
+SCHOLAR_HOSTS = {'arxiv.org','en.wikipedia.org','mathworld.wolfram.com','encyclopediaofmath.org',
+                 'mathoverflow.net','math.stackexchange.com','terrytao.wordpress.com',
+                 'projecteuclid.org','link.springer.com','www.ams.org','oeis.org','annals.math.princeton.edu'}
+
 class Workbench:
     def __init__(self,number,agent,spec,task,run_id):
         self.number=number
@@ -54,7 +58,7 @@ class Workbench:
         def allowed(route):
             from urllib.parse import urlsplit
             host=urlsplit(route.request.url).hostname or ''
-            if route.request.resource_type=='script' or not (host in ('arxiv.org','en.wikipedia.org') or host.endswith('.wikimedia.org')):
+            if route.request.resource_type=='script' or not (host in SCHOLAR_HOSTS or host=='html.duckduckgo.com' or host.endswith('.wikimedia.org')):
                 route.abort()
             else:route.continue_()
         self.page.route('https://**/*',allowed)
@@ -79,14 +83,17 @@ class Workbench:
 
     def discover(self,problem,task):
         import re
-        from urllib.parse import urlencode,urlsplit
+        from urllib.parse import urlencode,urlsplit,parse_qs,urljoin
         grammar='root ::= word (" " word){0,3}\nword ::= [a-zA-Z] [a-zA-Z-]{1,15}'
         self.event('plan','Choose literature search terms for '+problem)
         keywords=self.infer('Suggest up to four English search keywords for a mathematics paper about '+problem+'. Task: '+task+' Keywords:',grammar,20)
         query=problem+' '+keywords if re.fullmatch(r'[a-zA-Z -]{2,65}',keywords) else problem
-        attempts=[('arXiv',query),('arXiv',problem),('Wikipedia',problem)]
+        attempts=[('Web',query),('arXiv',query),('arXiv',problem),('Wikipedia',problem)]
         for provider,terms in attempts:
-            if provider=='arXiv':
+            if provider=='Web':
+                url='https://html.duckduckgo.com/html/?'+urlencode(dict(q=terms))
+                selector='.result'
+            elif provider=='arXiv':
                 url='https://arxiv.org/search/?'+urlencode(dict(query=terms,searchtype='all'))
                 selector='li.arxiv-result'
             else:
@@ -99,32 +106,48 @@ class Workbench:
                 if not response or not response.ok:continue
                 rows=self.page.locator(selector)
                 candidates=[]
-                for i in range(min(rows.count(),5)):
+                for i in range(min(rows.count(),12)):
                     row=rows.nth(i)
-                    link=row.locator('a[href*="/abs/"]' if provider=='arXiv' else '.mw-search-result-heading a').first
+                    link=row.locator({'Web':'a.result__a','arXiv':'a[href*="/abs/"]','Wikipedia':'.mw-search-result-heading a'}[provider]).first
                     if not link.count():continue
                     title=(row.locator('.title').inner_text() if provider=='arXiv' else link.inner_text()).strip()
-                    candidates.append((title,link))
+                    destination=link.evaluate('a=>a.href')
+                    if provider=='Web':
+                        parts=urlsplit(destination)
+                        if parts.hostname in ('duckduckgo.com','html.duckduckgo.com'):
+                            destination=parse_qs(parts.query).get('uddg',[''])[0]
+                    parsed=urlsplit(destination)
+                    if parsed.scheme!='https' or parsed.hostname not in SCHOLAR_HOSTS:continue
+                    candidates.append((title,link,destination))
+                    if len(candidates)==5:break
                 if not candidates:continue
                 letters='ABCDE'[:len(candidates)]
                 menu='\n'.join(k+' '+c[0][:160] for k,c in zip(letters,candidates))
                 decision=self.infer('Choose the most relevant result for '+task+' Return the letter.\n'+menu,'root ::= '+' | '.join('"'+k+'"' for k in letters),2)
                 if decision not in list(letters):continue
-                title,link=candidates[letters.index(decision)]
-                dest=link.evaluate('a=>a.href')
-                if urlsplit(dest).hostname not in ('arxiv.org','en.wikipedia.org'):continue
+                title,link,dest=candidates[letters.index(decision)]
                 self.event('open',title,dest)
                 link.scroll_into_view_if_needed()
-                link.evaluate("a=>a.removeAttribute('target')")
-                link.click(timeout=10000)
+                if provider=='Web':
+                    self.page.goto(dest,wait_until='domcontentloaded',timeout=12000)
+                else:
+                    link.evaluate("a=>a.removeAttribute('target')")
+                    link.click(timeout=10000)
                 self.page.wait_for_load_state('domcontentloaded',timeout=12000)
-                if provider=='arXiv':
-                    abstract=self.page.locator('blockquote.abstract').first
+                if provider!='Wikipedia':
+                    if self.page.locator('blockquote.abstract').count():
+                        abstract=self.page.locator('blockquote.abstract').first
+                    else:
+                        paragraphs=self.page.locator('article p, main p, .mw-parser-output p, #content p')
+                        texts=paragraphs.all_text_contents()
+                        ix=next((i for i,t in enumerate(texts) if len(t.strip())>=100),None)
+                        if ix is None:continue
+                        abstract=paragraphs.nth(ix)
                     abstract.scroll_into_view_if_needed(timeout=6500)
                     excerpt=abstract.inner_text().strip()
                     abstract.evaluate("e=>{const r=new Range();r.selectNodeContents(e);getSelection().removeAllRanges();getSelection().addRange(r)}")
                     self.references.append(dict(title=title,url=self.page.url,excerpt=excerpt[:420]))
-                    self.frame('Reading paper abstract')
+                    self.frame('Reading '+title[:64])
                     self.save_reading_frame()
                 else:
                     excerpt=self.read_page('Reading search result')
