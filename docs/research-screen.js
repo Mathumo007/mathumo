@@ -52,7 +52,7 @@
         if(playing)stopReplay();
         lastVideoActivity=Date.now();attached=true;imageSurface.hidden=false;
         if(window.Hls && Hls.isSupported()){
-          decoder=new Hls({liveSyncDurationCount:4,liveMaxLatencyDurationCount:7,maxBufferLength:18,xhrSetup(xhr,address){if(address.includes('/live.m3u8'))xhr.open('GET',address+'?at='+Date.now(),true)}});
+          decoder=new Hls({liveSyncDurationCount:4,liveMaxLatencyDurationCount:7,maxBufferLength:18,xhrSetup(xhr,address){if(address.includes('/live.m3u8'))xhr.open('GET',address.split('?')[0]+'?at='+Date.now(),true)}});
           decoder.on(Hls.Events.ERROR,(_,data)=>{if(data.fatal)detach();});
           decoder.loadSource(playlist);decoder.attachMedia(stream);
         }else if(stream.canPlayType('application/vnd.apple.mpegurl')){stream.src=playlist;}
