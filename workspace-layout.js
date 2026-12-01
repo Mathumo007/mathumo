@@ -114,7 +114,12 @@
       if(reading)reading.style.display=id==='notebook'?'':'none';
       receipt.style.display=id==='session'?'':'none';
     }
-    addEventListener('hashchange',activate);activate();
+    tabs.addEventListener('click',event=>{
+      const link=event.target.closest('a');
+      if(!link||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+      event.preventDefault();history.pushState(null,'',link.hash);activate();
+    });
+    addEventListener('hashchange',activate);addEventListener('popstate',activate);activate();
     const events=new Map();
     function add(e){
       if(!e.text)return;
