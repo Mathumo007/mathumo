@@ -26,7 +26,3 @@ The official CA is TBA. The frontend supports Agent configuration, directory fil
 The original frontend capture assets and snapshots are retained for provenance and completeness. They are not loaded as live Mathumo balances, market statistics or research records. Historical coin routes redirect to the Agent directory.
 
 Publishing a frontend does not deploy the research service or a Solana program.
-
-## Terminal presentation and runtime streams
-
-The Cellumo-inspired terminal layout uses Mathumo orange accents. `build-mathumo.py` also applies `terminal-theme.css` and `terminal-theme.js` to both frontend trees. Home and Agent profiles reserve view-only runtime video surfaces; twelve homepage tabs select the Agent. They show no live state until a real video plays. A future runtime adapter can call `window.MathumoStreams.attach(agentId, httpsUrlOrMediaStream)`; no source, credentials or backend is invented by this interface.
