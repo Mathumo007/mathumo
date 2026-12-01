@@ -1,0 +1,195 @@
+{
+  "events": [
+    {
+      "at": "2026-12-01T17:55:24.024693+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Twin prime conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T17:55:24.739495+00:00",
+      "kind": "search",
+      "text": "Twin prime conjecture prime numbers twin primesconcurrent",
+      "url": "https://html.duckduckgo.com/html/?q=Twin+prime+conjecture+prime+numbers+twin+primesconcurrent"
+    },
+    {
+      "at": "2026-12-01T17:55:27.346983+00:00",
+      "kind": "open",
+      "text": "Twin prime - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Twin_prime"
+    },
+    {
+      "at": "2026-12-01T17:55:29.382330+00:00",
+      "kind": "read",
+      "text": "Twin prime - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Twin_prime"
+    },
+    {
+      "at": "2026-12-01T17:55:46.625788+00:00",
+      "kind": "check",
+      "text": "Repeated case 123 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Twin prime conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Scan consecutive odd starting points for twin-prime pairs.",
+      "The model selected case 123 for closer inspection. Its recorded output was {\"start\": 249, \"twin\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-03",
+  "model": {
+    "problem": "Twin prime conjecture",
+    "repo": "bartowski/Llama-3.2-1B-Instruct-GGUF",
+    "revision": "067b946cf014b7c697f3654f621d577a3e3afd1c",
+    "file": "Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+    "sha256": "6f85a640a97cf2bf5b8e764087b1e83da0fdb51d7c9fab7d0fece9385611df83",
+    "model": "Llama-3.2-1B-Instruct"
+  },
+  "problem": "Twin prime conjecture",
+  "task": "Scan consecutive odd starting points for twin-prime pairs.",
+  "prompt": "You are the Mathumo research planner studying Twin prime conjecture. Task: Scan consecutive odd starting points for twin-prime pairs. Previous batch summary: Computed case indices 78 through 101. {'start': 201, 'twin': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): A twin prime is a prime number that is either 2 less or 2 more than another prime number—for example, either member of the twin prime pair (17, 19) or (41, 43). In other words, a twin prime is a prime that has a prime gap of two. Sometimes the term twin prime is used for a pair of twin primes; an alternative name for this is prime twin or prime pair.[1][2][3]",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Twin prime conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"start\": 247, \"twin\": false}\nB: {\"start\": 249, \"twin\": false}\nC: {\"start\": 251, \"twin\": false}\nD: {\"start\": 253, \"twin\": false}\nChoice:",
+    "decision": "B",
+    "index": 123,
+    "rechecked": [
+      {
+        "index": 122,
+        "result": {
+          "start": 247,
+          "twin": false
+        }
+      },
+      {
+        "index": 123,
+        "result": {
+          "start": 249,
+          "twin": false
+        }
+      },
+      {
+        "index": 124,
+        "result": {
+          "start": 251,
+          "twin": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 102,
+  "caseIndexEndExclusive": 126,
+  "cases": [
+    {
+      "start": 207,
+      "twin": false
+    },
+    {
+      "start": 209,
+      "twin": false
+    },
+    {
+      "start": 211,
+      "twin": false
+    },
+    {
+      "start": 213,
+      "twin": false
+    },
+    {
+      "start": 215,
+      "twin": false
+    },
+    {
+      "start": 217,
+      "twin": false
+    },
+    {
+      "start": 219,
+      "twin": false
+    },
+    {
+      "start": 221,
+      "twin": false
+    },
+    {
+      "start": 223,
+      "twin": false
+    },
+    {
+      "start": 225,
+      "twin": false
+    },
+    {
+      "start": 227,
+      "twin": true
+    },
+    {
+      "start": 229,
+      "twin": false
+    },
+    {
+      "start": 231,
+      "twin": false
+    },
+    {
+      "start": 233,
+      "twin": false
+    },
+    {
+      "start": 235,
+      "twin": false
+    },
+    {
+      "start": 237,
+      "twin": false
+    },
+    {
+      "start": 239,
+      "twin": true
+    },
+    {
+      "start": 241,
+      "twin": false
+    },
+    {
+      "start": 243,
+      "twin": false
+    },
+    {
+      "start": 245,
+      "twin": false
+    },
+    {
+      "start": 247,
+      "twin": false
+    },
+    {
+      "start": 249,
+      "twin": false
+    },
+    {
+      "start": 251,
+      "twin": false
+    },
+    {
+      "start": 253,
+      "twin": false
+    }
+  ],
+  "cpuWallSeconds": 0.00012436000000093372,
+  "createdAt": "2026-12-01T17:55:46+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46707759697",
+  "references": [
+    {
+      "title": "Twin prime - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Twin_prime",
+      "excerpt": "A twin prime is a prime number that is either 2 less or 2 more than another prime number—for example, either member of the twin prime pair (17, 19) or (41, 43). In other words, a twin prime is a prime that has a prime gap of two. Sometimes the term twin prime is used for a pair of twin primes; an alternative name for this is prime twin or prime pair.[1][2][3]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Twin_prime",
+  "sourceCommit": "b81b247996f570225608cbdfd5e91d5708bb2340"
+}
