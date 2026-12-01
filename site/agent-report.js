@@ -1,4 +1,4 @@
-﻿/* A public, read-only research report. Each record belongs to one Agent. */
+/* A public, read-only research report. Each record belongs to one Agent. */
 (() => {
   const grid = document.querySelector('.detailgrid');
   if (!grid) return;
@@ -37,9 +37,9 @@
       ['Last reported state',report.state ?? 'Awaiting first session'],
       ['Research target',report.conjecture ?? 'Awaiting assignment'],
       ['Reasoning model',report.model ?? 'Unassigned'],
-      ['Current task',report.task], ['Page under study',report.pageTitle],
-      ['Last research step',report.lastStepAt], ['Steps recorded',report.steps],
-      ['Browser hours',report.browserHours]
+      ['Current experiment',report.task], ['Cases computed',report.cursor],
+      ['Last research step',report.lastStepAt], ['Completed batches',report.steps],
+      ['Schedule','Every six hours']
     ]);
     notebook.innerHTML = '<h2>Research notebook</h2>' +
       entries(report.notes,'The first research note will appear here after publication.');
@@ -50,23 +50,15 @@
       ['Research funding','Shared 30% allocation'],['Funding received (USD)',report.fundedUsd],
       ['Compute spent (USD)',report.spentUsd],['Available balance (USD)',report.balanceUsd]]);
   }
-  let previous;
-  async function refresh() {
-    try {
-      const response = await fetch(ROOT + 'research-reports.json',{cache:'no-store'});
-      if (!response.ok) throw Error('Report unavailable');
-      const reports = await response.json();
-      if (!Object.hasOwn(reports,agentId)) throw Error('Missing Agent record');
-      const report = reports[agentId] ?? {};
-      const signature = JSON.stringify(report);
-      if (signature !== previous) { render(report); previous = signature; }
-      receipt.textContent = report.updatedAt ? 'Report updated: ' + report.updatedAt : 'No session report published yet.';
-    } catch {
-      receipt.textContent = 'Report refresh unavailable. Check again shortly.';
-    } finally {
-      setTimeout(refresh,15000);
-    }
-  }
-  render({});
-  refresh();
+  const cfg=DATA.agents.find(a=>a.id===agentId);
+  render({conjecture:cfg.problem,model:cfg.model,state:'Loading journal'});
+  document.addEventListener('mathumo-report',event=>{
+    const report=event.detail;
+    if(report.agent!==agentId)return;
+    render(report);
+    receipt.replaceChildren(document.createTextNode('Report updated '+report.updatedAt+' '));
+    const link=document.createElement('a');
+    link.href='https://github.com/dellmodrun/mathumo/tree/research-data/'+agentId+'/runs';
+    link.textContent='Execution archive';receipt.append(link);
+  });
 })();

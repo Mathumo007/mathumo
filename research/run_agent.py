@@ -27,7 +27,7 @@ def state(label):
     write(path,record);publish()
 def model_choice():
     prompt=(f"You are the Mathumo research planner studying {spec['problem']}. "
-        f"Task: {TASKS[number-1]} Previous batch summary: {record.get('summary','No previous batch')}. "
+        f"Task: {TASKS[number-1]} Previous batch summary: {str(record.get('summary','No previous batch'))+' '+str(record.get('lastFocus',{}).get('observed',''))}. "
         "Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. "
         "Return only A or B.")
     data=dict(prompt=prompt+'\nChoice:',grammar='root ::= "A" | "B"',n_predict=2,temperature=0,seed=42)
@@ -36,6 +36,21 @@ def model_choice():
     choice=body['content'].strip()
     if choice not in ('A','B'):raise ValueError('Unusable inference result')
     return choice,prompt
+def choose_followup(cases):
+    # The model sees actual outputs, selects a concrete witness and requests a local replication.
+    menu=cases[-min(4,len(cases)):]
+    letters='ABCD'[:len(menu)]
+    prompt=(f"You are studying {spec['problem']}. Choose the most informative observed witness "
+            "for a neighbouring-case check. Return its letter.\n"+
+            '\n'.join(f'{label}: {json.dumps(case)}' for label,case in zip(letters,menu))+'\nChoice:')
+    grammar='root ::= '+' | '.join('"'+letter+'"' for letter in letters)
+    req=Request('http://127.0.0.1:8889/completion',data=json.dumps(dict(
+        prompt=prompt,grammar=grammar,n_predict=2,temperature=0,seed=17)).encode(),headers={'Content-Type':'application/json'})
+    with urlopen(req,timeout=120) as res: letter=json.load(res)['content'].strip()
+    if letter not in list(letters):raise ValueError('Invalid witness selection')
+    index=len(cases)-len(menu)+letters.index(letter)
+    return index,prompt,letter
+
 parser=argparse.ArgumentParser()
 parser.add_argument('number',type=int);parser.add_argument('phase',choices=['prepare','run','fail'])
 args=parser.parse_args();number=args.number;agent=f'agent-{number:02}';spec=read(ROOT/'models.json')[number-1]
@@ -58,16 +73,24 @@ else:
     state('Computing cases')
     t=time.perf_counter();cases=[sample(number,i) for i in range(start,end)]
     elapsed=time.perf_counter()-t
+    focus,prompt2,letter=choose_followup(cases)
+    focal=start+focus
+    nearby=[dict(index=k,result=sample(number,k)) for k in range(max(0,focal-1),focal+2)]
+    assert next(item['result'] for item in nearby if item['index']==focal)==cases[focus]
+    observation=json.dumps(cases[focus],ensure_ascii=False)
+    followup=dict(prompt=prompt2,decision=letter,index=focal,rechecked=nearby)
     evidence=journal/agent/'runs'/(run_id+'.json')
     report=dict(agent=agent,model=spec,problem=spec['problem'],task=record['task'],prompt=prompt,
-        choice=choice,caseIndexStart=start,caseIndexEndExclusive=end,cases=cases,
+        choice=choice,followup=followup,caseIndexStart=start,caseIndexEndExclusive=end,cases=cases,
         cpuWallSeconds=elapsed,createdAt=now(),runUrl=run_url,sourceCommit=os.environ['GITHUB_SHA'])
     write(evidence,report)
     url='https://github.com/'+os.environ['GITHUB_REPOSITORY']+'/blob/research-data/'+evidence.relative_to(journal).as_posix()
     record.update(cursor=end,steps=record['steps']+1,lastStepAt=now(),
         summary=f'Computed case indices {start} through {end-1}.',
         lastCases=cases[-5:],evidence=url)
+    record['lastFocus']=dict(index=focal,observed=cases[focus],neighbours=nearby)
     record['notes']=(record['notes']+[dict(text=f"{spec['model']} selected {'range scan' if choice=='A' else 'close inspection'}: {end-start} cases. "+record['task'],source=url)])[-12:]
     items=cases if choice=='B' else cases[-2:]
     record['findings']=[dict(text=json.dumps(case,ensure_ascii=False),source=url) for case in items]
+    record['notes'].append(dict(text=f'After observing the outputs, the model chose case {focal} for a local recheck: {observation}',source=url))
     state('Batch complete')

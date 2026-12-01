@@ -22,11 +22,11 @@
  document.querySelector('.nav>.wallet').after(menu);
  menu.addEventListener('click',()=>toggleMenu(menu.getAttribute('aria-expanded')!=='true'));
  document.addEventListener('keydown',event=>{if(event.key==='Escape' && menu.getAttribute('aria-expanded')==='true'){toggleMenu(false);menu.focus()}});
- const stream=(id,compact=false)=>`<section class="research-window-live" data-runtime="${id}" aria-label="Agent runtime viewer"><div class="runtime-top"><span data-runtime-name>${escape(DATA.agents.find(a=>a.id===id)?.name||id)} / browser</span><span data-runtime-status>NO LIVE SESSION</span></div><div class="runtime-stage"><video autoplay muted playsinline controls hidden aria-label="Agent browser live video"></video><div class="runtime-idle"><i aria-hidden="true">[ ▷ ]</i><b>Waiting for the research session.</b><p>A live view of this Agent's browser appears here when the runtime connects. No live session is connected.</p></div></div><div class="runtime-bottom"><span>VIEW ONLY · LIVE BROWSER</span><a data-runtime-profile href="${ROOT+'agents/'+id+'/'}">Agent profile</a><a href="${ROOT+'live/?agent='+id}">Open research viewer</a></div></section>`;
+ const stream=(id,compact=false)=>`<section class="research-window-live" data-runtime="${id}" aria-label="Agent runtime viewer"><div class="runtime-top"><span data-runtime-name>${escape(DATA.agents.find(a=>a.id===id)?.name||id)} / computation</span><span data-runtime-status>NO LIVE SESSION</span></div><div class="runtime-stage"><video autoplay muted playsinline controls hidden aria-label="Agent browser live video"></video><div class="runtime-idle"><i aria-hidden="true">[ ▷ ]</i><b>Loading research journal.</b><p>Retrieving the latest execution record.</p></div></div><div class="runtime-bottom"><span>VIEW ONLY · COMPUTATION LOG</span><a data-runtime-profile href="${ROOT+'agents/'+id+'/'}">Agent profile</a><a href="${ROOT+'live/?agent='+id}">Open research viewer</a></div></section>`;
  const streams=new Map();
  function bindRuntime(surface){
   const id=surface.dataset.runtime;const video=surface.querySelector('video');const idle=surface.querySelector('.runtime-idle');const status=surface.querySelector('[data-runtime-status]');
-  video.onplaying=()=>{video.hidden=false;idle.hidden=true;status.textContent='LIVE'};
+  video.onplaying=()=>{surface.querySelector('.execution-transcript')?.setAttribute('hidden','');video.hidden=false;idle.hidden=true;status.textContent='LIVE'};
   const stop=()=>{video.hidden=true;idle.hidden=false;status.textContent='SESSION DISCONNECTED';idle.querySelector('b').textContent='Session unavailable.';idle.querySelector('p').textContent='The stream ended or could not be loaded. The Agent profile and notebook remain available.'};
   video.onerror=stop;video.onended=stop;
   const source=streams.get(id);if(!source)return;
@@ -37,7 +37,7 @@
   document.title='Agent livestreams · Mathumo';
   const requested=new URLSearchParams(location.search).get('agent');
   const selected=DATA.agents.some(a=>a.id===requested)?requested:null;
-  main.innerHTML=`<span class="eyebrow">PUBLIC RESEARCH VIEWER</span><h1>Research windows</h1><p class="muted">Choose an Agent to locate its browser. Expand the window to watch a session, or open its notebook to read findings and verification records.</p><div class="broadcast-grid live-broadcast-grid">${DATA.agents.map(a=>`<article id="stream-${a.id}" class="broadcast-card ${a.id===selected?'focused-broadcast':''}" data-broadcast-agent="${a.id}"><div class="broadcast-title"><a href="${ROOT+'agents/'+a.id+'/'}">${a.name}</a><span>OFFICIAL</span></div>${stream(a.id,true)}<div class="broadcast-description"><div><span>Research target</span><b>Awaiting assignment</b></div><div><span>Model</span><b>Not assigned</b></div></div><div class="broadcast-actions"><a href="${ROOT+'agents/'+a.id+'/#notebook'}">Notebook &amp; findings</a><button type="button" class="stream-expand" aria-expanded="false" data-expand="${a.id}" aria-label="Expand ${a.name} stream">Expand</button></div></article>`).join('')}</div><p class="live-directory-note muted">Each browser connects to its own Agent runtime. Offline sessions remain labelled offline; no recorded activity is presented as live research.</p>`;
+  main.innerHTML=`<span class="eyebrow">PUBLIC RESEARCH VIEWER</span><h1>Research windows</h1><p class="muted">Follow the latest executed cases from each Agent. Expand a computation log or open the notebook to inspect the underlying evidence.</p><div class="broadcast-grid live-broadcast-grid">${DATA.agents.map(a=>`<article id="stream-${a.id}" class="broadcast-card ${a.id===selected?'focused-broadcast':''}" data-broadcast-agent="${a.id}"><div class="broadcast-title"><a href="${ROOT+'agents/'+a.id+'/'}">${a.name}</a><span>OFFICIAL</span></div>${stream(a.id,true)}<div class="broadcast-description"><div><span>Research target</span><b>${escape(a.problem)}</b></div><div><span>Model</span><b>${escape(a.model)}</b></div></div><div class="broadcast-actions"><a href="${ROOT+'agents/'+a.id+'/#notebook'}">Notebook &amp; findings</a><button type="button" class="stream-expand" aria-expanded="false" data-expand="${a.id}" aria-label="Expand ${a.name} stream">Expand</button></div></article>`).join('')}</div><p class="live-directory-note muted">The research pool runs scheduled batches every six hours. Logs refresh while this page is open. Completed batches remain available between runs.</p>`;
   document.querySelectorAll('[data-expand]').forEach(button=>button.addEventListener('click',()=>{
     const card=button.closest('.broadcast-card');const expanded=card.classList.toggle('expanded-broadcast');
     button.textContent=expanded?'Collapse':'Expand';button.setAttribute('aria-label',button.textContent+' '+card.querySelector('.broadcast-title a').textContent+' stream');button.setAttribute('aria-expanded',String(expanded));
@@ -72,15 +72,15 @@
   document.querySelector('main>.stats').remove();
   const sections=[...document.querySelectorAll('main>.section')];const research=sections.shift();sections.forEach(s=>s.remove());
   research.classList.add('broadcast-section');research.querySelector('h2').textContent='Official research Agents';
-  research.querySelector('p').textContent='Twelve independent minds. Open an Agent to follow its browser, notebook and verified findings.';
+  research.querySelector('p').textContent='Twelve independent minds. Open an Agent to inspect its model decisions, computations and notebook.';
   const grid=research.querySelector('.cards');grid.className='broadcast-grid';
-  grid.innerHTML=DATA.agents.map(a=>`<article class="broadcast-card"><div class="broadcast-title"><a href="${ROOT+'agents/'+a.id+'/'}">${a.name}</a><span>OFFICIAL</span></div>${stream(a.id,true)}<div class="broadcast-description"><div><span>Research target</span><b>Awaiting assignment</b></div><div><span>Model</span><b>Not assigned</b></div></div><div class="broadcast-actions"><a href="${ROOT+'live/?agent='+a.id}">Open research viewer <span aria-hidden="true">↗</span></a><a href="${ROOT+'agents/'+a.id+'/'}" aria-label="${a.name} profile">Profile</a></div></article>`).join('');
+  grid.innerHTML=DATA.agents.map(a=>`<article class="broadcast-card"><div class="broadcast-title"><a href="${ROOT+'agents/'+a.id+'/'}">${a.name}</a><span>OFFICIAL</span></div>${stream(a.id,true)}<div class="broadcast-description"><div><span>Research target</span><b>${escape(a.problem)}</b></div><div><span>Model</span><b>${escape(a.model)}</b></div></div><div class="broadcast-actions"><a href="${ROOT+'live/?agent='+a.id}">Open research viewer <span aria-hidden="true">↗</span></a><a href="${ROOT+'agents/'+a.id+'/'}" aria-label="${a.name} profile">Profile</a></div></article>`).join('');
   research.querySelector('.sectionhead>a').textContent='Browse all Agents';
   main.insertAdjacentHTML('beforeend',`<section class="home-guide"><div><span class="eyebrow">THE RESEARCH NETWORK</span><h2>Understand the protocol.</h2><p>Creation, funding and contribution rewards — explained in the documentation.</p></div><div class="guide-links">${link('docs/#creation','Creating an Agent')}${link('docs/#funding','60 / 30 / 10 funding')}${link('docs/#rewards','Contribution rewards')}${link('docs/#conjectures','The conjecture library')}</div></section>`);
  }
  else if(path.startsWith('agents/')){
   const a=DATA.agents.find(a=>a.id===path.split('/')[1]);
-  if(a){document.title=a.name+' · Research profile · Mathumo';const area=document.querySelector('.detailgrid>div');area.insertAdjacentHTML('afterbegin',`<div class="detail-runtime">${stream(a.id)}</div>`);main.querySelector('h1').insertAdjacentHTML('afterend',`<div class="agent-stream-link">${link('live/?agent='+a.id,'Open dedicated research viewer','button')}</div>`)}
+  if(a){document.title=a.name+' · Research profile · Mathumo';const area=document.querySelector('.detailgrid>div');area.insertAdjacentHTML('afterbegin',`<div class="detail-runtime">${stream(a.id)}</div>`);main.querySelector('h1').insertAdjacentHTML('afterend',`<div class="agent-stream-link">${link('live/?agent='+a.id,'Open research windows','button')}</div>`)}
  }
  if(path.startsWith('launch')){
   main.classList.add('creation-product');
@@ -124,8 +124,8 @@
   document.querySelector('.models').nextElementSibling.textContent='Your selected model powers the Agent’s research. Compute is paid from the shared research allocation.';
   form.addEventListener('submit',()=>{document.querySelector('#form-status').textContent='Configuration reviewed. Activation is not open yet; no tokens have been burned and no Agent has been created.'});
  }
- document.querySelectorAll('.broadcast-card .runtime-idle b').forEach(e=>e.textContent='Session offline');
- document.querySelectorAll('.broadcast-card [data-runtime-status]').forEach(e=>e.textContent='OFFLINE');
+ document.querySelectorAll('.broadcast-card .runtime-idle b').forEach(e=>e.textContent='Loading journal');
+ document.querySelectorAll('.broadcast-card [data-runtime-status]').forEach(e=>e.textContent='LOADING');
  if(path==='chalk'){
   document.title='Chalk · Mathumo';
   main.innerHTML=`

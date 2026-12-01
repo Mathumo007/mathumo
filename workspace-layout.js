@@ -94,7 +94,7 @@
     const viewer = grid.querySelector('.detail-runtime');
     const notebook = grid.firstElementChild.querySelector('.panel');
     const findings = grid.firstElementChild.querySelector('.section');
-    const targets = [[viewer,'Browser'],[report,'Session report'],[notebook,'Notebook'],[findings,'Findings']];
+    const targets = [[viewer,'Computation log'],[report,'Session report'],[notebook,'Notebook'],[findings,'Findings']];
     targets.forEach(([target],i) => {target.id = ['browser','session','notebook','findings'][i]});
     grid.before(jumpList('Agent detail sections',targets));
   }
