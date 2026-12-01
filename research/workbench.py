@@ -2,6 +2,7 @@
 import json
 import os
 import tempfile
+import time
 from pathlib import Path
 import subprocess
 from datetime import datetime, timezone
@@ -83,7 +84,16 @@ class Workbench:
         tree=self.git('mktree',body=''.join(f'100644 blob {oid}\t{name}\n' for name,oid in entries).encode()).stdout.strip().decode()
         commit=self.git('commit-tree',tree,'-m','Current browser capture').stdout.strip().decode()
         # This dedicated, parentless branch holds only the latest capture. The append-only research journal is separate.
-        self.git('push','--quiet','--force','origin',commit+':refs/heads/'+self.branch)
+        for attempt in range(6):
+            result = self.git('push', '--quiet', '--force', 'origin',
+                              commit + ':refs/heads/' + self.branch, check=False)
+            if result.returncode == 0:
+                return
+            if attempt < 5:
+                time.sleep(2 ** attempt + self.number / 3)
+        if key == 'replay':
+            raise RuntimeError('Could not publish the completed browser recording')
+        print('Skipped frame after repeated transport errors', flush=True)
     def frame(self,phase,live=True):
         self.phase=phase
         self.upload('screen',self.page.screenshot(type='jpeg',quality=72,timeout=8000),live)
