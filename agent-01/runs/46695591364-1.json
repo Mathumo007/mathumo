@@ -1,0 +1,85 @@
+{
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 48 through 53. {'n': 55, 'steps': 112, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): .mw-parser-output .unsolved{margin:0.5em 0 1em;border:1px solid var(--border-color-base,#a2a9b1);padding:0.35em 0.35em 0.35em 2.2em;background-color:var(--background-color-neutral-subtle,#f8f9fa);background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/2/26/Question%2C_Web_Fundamentals.svg\");background-position:top 50%left 0.35em;background-size:1.5em;background-repeat:no-repeat}@media(min-width:640px){.mw-parser-output .unsolved{clear:right;float:right;max-width:",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 58, \"steps\": 19, \"terminal\": 1}\nB: {\"n\": 59, \"steps\": 32, \"terminal\": 1}\nC: {\"n\": 60, \"steps\": 19, \"terminal\": 1}\nD: {\"n\": 61, \"steps\": 19, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 59,
+    "rechecked": [
+      {
+        "index": 58,
+        "result": {
+          "n": 60,
+          "steps": 19,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 59,
+        "result": {
+          "n": 61,
+          "steps": 19,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 60,
+        "result": {
+          "n": 62,
+          "steps": 107,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 54,
+  "caseIndexEndExclusive": 60,
+  "cases": [
+    {
+      "n": 56,
+      "steps": 19,
+      "terminal": 1
+    },
+    {
+      "n": 57,
+      "steps": 32,
+      "terminal": 1
+    },
+    {
+      "n": 58,
+      "steps": 19,
+      "terminal": 1
+    },
+    {
+      "n": 59,
+      "steps": 32,
+      "terminal": 1
+    },
+    {
+      "n": 60,
+      "steps": 19,
+      "terminal": 1
+    },
+    {
+      "n": 61,
+      "steps": 19,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 6.706500001030236e-05,
+  "createdAt": "2026-12-01T16:49:15+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46695591364",
+  "referenceUrl": "https://en.wikipedia.org/wiki/Collatz_conjecture",
+  "sourceCommit": "44b53185d49aca2de109d1b495fe498d622e312a"
+}
