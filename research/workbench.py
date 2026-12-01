@@ -45,6 +45,7 @@ class Workbench:
         self.video=self.page.video
         from broadcast import Broadcast
         self.broadcast=Broadcast(self)
+        self.events=[]
         self.references=[]
         self.reading_frame=None
         self.agent=agent
@@ -53,28 +54,90 @@ class Workbench:
         def allowed(route):
             from urllib.parse import urlsplit
             host=urlsplit(route.request.url).hostname or ''
-            if route.request.resource_type=='script' or not (host=='en.wikipedia.org' or host.endswith('.wikimedia.org')):
+            if route.request.resource_type=='script' or not (host in ('arxiv.org','en.wikipedia.org') or host.endswith('.wikimedia.org')):
                 route.abort()
             else:route.continue_()
         self.page.route('https://**/*',allowed)
         self.reference=''
         try:
-            response=self.page.goto(self.source,wait_until='domcontentloaded',timeout=8500)
-            if response and response.ok:
-                lead=self.read_page('Reading conjecture')
-                if lead:
-                    self.reference=lead
-                related = ['Parity_(mathematics)','Prime_number','Prime_gap','Prime-counting_function','Prime_gap','Semiprime','Prime_number','Divisor_function','Pythagorean_triple','Radical_of_an_integer','Diophantine_approximation','Pascal%27s_triangle'][number-1]
-                second='https://en.wikipedia.org/wiki/'+related
-                if self.page.goto(second,wait_until='domcontentloaded',timeout=11000).ok:
-                    excerpt=self.read_page('Checking mathematical background')
-                    self.reference=(self.reference+' '+excerpt).strip()
+            self.discover(spec['problem'],task)
         except Exception as error:print('Reference page unavailable:',type(error).__name__,flush=True)
         self.page.goto(Path(__file__).with_name('workbench.html').resolve().as_uri())
         self.page.evaluate('init',dict(identity=agent.upper()+' / Mathumo',problem=spec['problem'],
             task=task,model=spec['model'],source='Reference: '+self.source if self.reference else 'Source: Mathumo conjecture library'))
         self.start=0;self.cases=[]
         self.display('Planning experiment','Reading the experiment task and choosing the next range.')
+    def event(self,kind,text,url=None):
+        self.events.append(dict(at=datetime.now(timezone.utc).isoformat(),kind=kind,text=text,url=url))
+
+    def infer(self,prompt,grammar,tokens):
+        from urllib.request import Request,urlopen
+        body=dict(prompt=prompt,grammar=grammar,n_predict=tokens,temperature=0)
+        req=Request('http://127.0.0.1:8889/completion',data=json.dumps(body).encode(),headers={'Content-Type':'application/json'})
+        with urlopen(req,timeout=45) as response:
+            return json.load(response)['content'].strip()
+
+    def discover(self,problem,task):
+        import re
+        from urllib.parse import urlencode,urlsplit
+        grammar='root ::= word (" " word){0,3}\nword ::= [a-zA-Z] [a-zA-Z-]{1,15}'
+        self.event('plan','Choose literature search terms for '+problem)
+        keywords=self.infer('Suggest up to four English search keywords for a mathematics paper about '+problem+'. Task: '+task+' Keywords:',grammar,20)
+        query=problem+' '+keywords if re.fullmatch(r'[a-zA-Z -]{2,65}',keywords) else problem
+        attempts=[('arXiv',query),('arXiv',problem),('Wikipedia',problem)]
+        for provider,terms in attempts:
+            if provider=='arXiv':
+                url='https://arxiv.org/search/?'+urlencode(dict(query=terms,searchtype='all'))
+                selector='li.arxiv-result'
+            else:
+                url='https://en.wikipedia.org/w/index.php?'+urlencode(dict(title='Special:Search',search=terms,fulltext='1'))
+                selector='.mw-search-result'
+            self.event('search',terms,url)
+            try:
+                response=self.page.goto(url,wait_until='domcontentloaded',timeout=16000)
+                self.frame('Searching '+provider+' for '+terms[:53])
+                if not response or not response.ok:continue
+                rows=self.page.locator(selector)
+                candidates=[]
+                for i in range(min(rows.count(),5)):
+                    row=rows.nth(i)
+                    link=row.locator('a[href*="/abs/"]' if provider=='arXiv' else '.mw-search-result-heading a').first
+                    if not link.count():continue
+                    title=(row.locator('.title').inner_text() if provider=='arXiv' else link.inner_text()).strip()
+                    candidates.append((title,link))
+                if not candidates:continue
+                letters='ABCDE'[:len(candidates)]
+                menu='\n'.join(k+' '+c[0][:160] for k,c in zip(letters,candidates))
+                decision=self.infer('Choose the most relevant result for '+task+' Return the letter.\n'+menu,'root ::= '+' | '.join('"'+k+'"' for k in letters),2)
+                if decision not in list(letters):continue
+                title,link=candidates[letters.index(decision)]
+                dest=link.evaluate('a=>a.href')
+                if urlsplit(dest).hostname not in ('arxiv.org','en.wikipedia.org'):continue
+                self.event('open',title,dest)
+                link.scroll_into_view_if_needed()
+                link.evaluate("a=>a.removeAttribute('target')")
+                link.click(timeout=10000)
+                self.page.wait_for_load_state('domcontentloaded',timeout=12000)
+                if provider=='arXiv':
+                    abstract=self.page.locator('blockquote.abstract').first
+                    abstract.scroll_into_view_if_needed(timeout=6500)
+                    excerpt=abstract.inner_text().strip()
+                    abstract.evaluate("e=>{const r=new Range();r.selectNodeContents(e);getSelection().removeAllRanges();getSelection().addRange(r)}")
+                    self.references.append(dict(title=title,url=self.page.url,excerpt=excerpt[:420]))
+                    self.frame('Reading paper abstract')
+                    self.save_reading_frame()
+                else:
+                    excerpt=self.read_page('Reading search result')
+                if excerpt:
+                    self.reference=excerpt[:450];self.source=self.page.url
+                    self.event('read',title,self.source)
+                    return
+            except Exception as exc:
+                self.event('retry',provider+' search interrupted ('+type(exc).__name__+')')
+        self.event('fallback','Search produced no usable source. Open the conjecture reference.',self.source)
+        response=self.page.goto(self.source,wait_until='domcontentloaded',timeout=12000)
+        if response and response.ok:self.reference=self.read_page('Reading fallback reference')
+
     def read_page(self,phase):
         paragraphs=self.page.locator('.mw-parser-output p')
         headings=self.page.locator('.mw-parser-output h2[id], .mw-parser-output h3[id]')

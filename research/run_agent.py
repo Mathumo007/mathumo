@@ -95,7 +95,12 @@ else:
         observation=json.dumps(cases[focus],ensure_ascii=False)
         followup=dict(prompt=prompt2,decision=letter,index=focal,rechecked=nearby)
         evidence=journal/agent/'runs'/(run_id+'.json')
-        report=dict(agent=agent,model=spec,problem=spec['problem'],task=record['task'],prompt=prompt,
+        screen.event('check',f'Repeated case {focal} and checked its immediate neighbours.')
+        writing=dict(title=spec['problem']+' / experiment note',body=[
+            f'This session tested {len(cases)} inputs for the following task: '+record['task'],
+            f'The model selected case {focal} for closer inspection. Its recorded output was '+observation+'.',
+            'Recomputing the selected case returned the same result. The check covers these inputs only.'])
+        report=dict(events=screen.events,writing=writing,agent=agent,model=spec,problem=spec['problem'],task=record['task'],prompt=prompt,
             choice=choice,followup=followup,caseIndexStart=start,caseIndexEndExclusive=end,cases=cases,
             cpuWallSeconds=elapsed,createdAt=now(),runUrl=run_url,references=screen.references,referenceUrl=screen.source if screen.reference else None,sourceCommit=os.environ['GITHUB_SHA'])
         write(evidence,report)
