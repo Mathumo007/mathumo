@@ -5,13 +5,13 @@ from xml.sax.saxutils import escape
 ROOT=Path(__file__).resolve().parent
 for folder in ['docs','site']:
     site=ROOT/folder
-    for name in ['research-ui.css','research-ui.js','agent-report.js','research-reports.json','product-theme.css','mathumo-emblem.svg','hero-field.js','research-contours.webp','workspace-layout.js']:
+    for name in ['official-ca.js','research-ui.css','research-ui.js','agent-report.js','research-reports.json','product-theme.css','mathumo-emblem.svg','hero-field.js','research-contours.webp','workspace-layout.js']:
         (site/name).write_bytes((ROOT/name).read_bytes())
     for html in site.rglob('*.html'):
         text=html.read_text(encoding='utf8')
         if 'src="/mathumo/mathumo.js?v=2"' in text:
-            text=text.replace('mathumo.js?v=2','mathumo.js?v=research11').replace('mathumo.css?v=2','mathumo.css?v=research7')
-            text=text.replace('</head>','<link rel="stylesheet" href="/mathumo/research-ui.css?v=10"><link rel="stylesheet" href="/mathumo/product-theme.css?v=6"><script defer src="/mathumo/research-ui.js?v=14"></script></head>')
+            text=text.replace('mathumo.js?v=2','mathumo.js?v=research12').replace('mathumo.css?v=2','mathumo.css?v=research7')
+            text=text.replace('</head>','<link rel="stylesheet" href="/mathumo/research-ui.css?v=10"><link rel="stylesheet" href="/mathumo/product-theme.css?v=7"><script defer src="/mathumo/research-ui.js?v=15"></script></head>')
             html.write_text(text,encoding='utf8')
     for route in ['live','token','treasury','chalk']:
         page=site/route/'index.html';page.parent.mkdir(parents=True,exist_ok=True);page.write_text((site/'index.html').read_text(encoding='utf8'),encoding='utf8')
@@ -25,6 +25,8 @@ for folder in ['docs','site']:
         text=page.read_text(encoding='utf8')
         if relative.startswith('agents/'):
             text=text.replace('</head>','<script defer src="/mathumo/agent-report.js?v=1"></script></head>')
+        if relative in ('','token','docs'):
+            text=text.replace('</head>','<script defer src="/mathumo/official-ca.js?v=1"></script></head>')
         if not relative:
             text=text.replace('</head>','<script defer src="/mathumo/hero-field.js?v=2"></script></head>')
         if relative:
