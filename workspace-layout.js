@@ -1,4 +1,4 @@
-﻿/* Page-specific workspaces, applied after the shared navigation and report renderers. */
+/* Page-specific workspaces, applied after the shared navigation and report renderers. */
 (() => {
   const section = path.split('/')[0];
   if (!section) return;
@@ -17,6 +17,29 @@
   }
 
   if (section === 'launch') {
+    // Keep configuration choices during same-tab navigation. Consent is per review.
+    const form = main.querySelector('#create-form');
+    const name = form.querySelector('#agent-name');
+    const draftKey = 'mathumo:agent-draft:1';
+    let draft;
+    try { draft = JSON.parse(sessionStorage.getItem(draftKey)); } catch {}
+    if (draft && typeof draft === 'object') {
+      if (typeof draft.name === 'string') {
+        name.value = draft.name.slice(0,32);
+        name.dispatchEvent(new Event('input'));
+      }
+      const model = [...form.querySelectorAll('button[data-model-id]')].find(el=>el.dataset.modelId===draft.model);
+      model?.click();
+      const problem = [...form.querySelectorAll('[data-problem-index]')].find(el=>el.querySelector('b').textContent===draft.problem);
+      problem?.querySelector('input').click();
+    }
+    function saveDraft() {
+      const model=form.querySelector('button[data-model-id][aria-pressed="true"]');
+      const problem=form.querySelector('[name=research-problem]:checked');
+      try { sessionStorage.setItem(draftKey,JSON.stringify({name:name.value,model:model?.dataset.modelId,problem:problem?.closest('label').querySelector('b').textContent})); } catch {}
+    }
+    form.addEventListener('input',saveDraft);
+    form.addEventListener('click',e=>{if(e.target.closest('button[data-model-id]'))saveDraft()});
     const steps = [...main.querySelectorAll('.form-step')];
     const targets = steps.map((step, index) => {
       step.id = 'step-' + (index + 1);

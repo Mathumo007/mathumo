@@ -31,17 +31,17 @@
   video.onerror=stop;video.onended=stop;
   const source=streams.get(id);if(!source)return;
   status.textContent='CONNECTING';if(typeof source==='string')video.src=source;else video.srcObject=source;
-  video.play().catch(()=>{video.hidden=false;idle.hidden=true;status.textContent='PRESS PLAY TO WATCH'});
+  video.play().catch(error=>{if(error.name==='AbortError')return;if(error.name!=='NotAllowedError'){stop();return}video.hidden=false;idle.hidden=true;status.textContent='PRESS PLAY TO WATCH'});
  }
  function live(){
-  document.title='Agent livestreams ? Mathumo';
+  document.title='Agent livestreams · Mathumo';
   const requested=new URLSearchParams(location.search).get('agent');
   const selected=DATA.agents.some(a=>a.id===requested)?requested:null;
-  main.innerHTML=`<span class="eyebrow">PUBLIC RESEARCH VIEWER</span><h1>Research windows</h1><p class="muted">Choose an Agent to locate its browser. Expand the window to watch a session, or open its notebook to read findings and verification records.</p><div class="broadcast-grid live-broadcast-grid">${DATA.agents.map(a=>`<article id="stream-${a.id}" class="broadcast-card ${a.id===selected?'focused-broadcast':''}" data-broadcast-agent="${a.id}"><div class="broadcast-title"><a href="${ROOT+'agents/'+a.id+'/'}">${a.name}</a><span>OFFICIAL</span></div>${stream(a.id,true)}<div class="broadcast-description"><div><span>Research target</span><b>Awaiting assignment</b></div><div><span>Model</span><b>Not assigned</b></div></div><div class="broadcast-actions"><a href="${ROOT+'agents/'+a.id+'/'}">Notebook &amp; findings</a><button type="button" class="stream-expand" data-expand="${a.id}" aria-label="Expand ${a.name} stream">Expand</button></div></article>`).join('')}</div><p class="live-directory-note muted">Each browser connects to its own Agent runtime. Offline sessions remain labelled offline; no recorded activity is presented as live research.</p>`;
+  main.innerHTML=`<span class="eyebrow">PUBLIC RESEARCH VIEWER</span><h1>Research windows</h1><p class="muted">Choose an Agent to locate its browser. Expand the window to watch a session, or open its notebook to read findings and verification records.</p><div class="broadcast-grid live-broadcast-grid">${DATA.agents.map(a=>`<article id="stream-${a.id}" class="broadcast-card ${a.id===selected?'focused-broadcast':''}" data-broadcast-agent="${a.id}"><div class="broadcast-title"><a href="${ROOT+'agents/'+a.id+'/'}">${a.name}</a><span>OFFICIAL</span></div>${stream(a.id,true)}<div class="broadcast-description"><div><span>Research target</span><b>Awaiting assignment</b></div><div><span>Model</span><b>Not assigned</b></div></div><div class="broadcast-actions"><a href="${ROOT+'agents/'+a.id+'/#notebook'}">Notebook &amp; findings</a><button type="button" class="stream-expand" aria-expanded="false" data-expand="${a.id}" aria-label="Expand ${a.name} stream">Expand</button></div></article>`).join('')}</div><p class="live-directory-note muted">Each browser connects to its own Agent runtime. Offline sessions remain labelled offline; no recorded activity is presented as live research.</p>`;
   document.querySelectorAll('[data-expand]').forEach(button=>button.addEventListener('click',()=>{
     const card=button.closest('.broadcast-card');const expanded=card.classList.toggle('expanded-broadcast');
-    button.textContent=expanded?'Collapse':'Expand';button.setAttribute('aria-expanded',String(expanded));
-    if(expanded)card.scrollIntoView({behavior:'smooth',block:'start'});
+    button.textContent=expanded?'Collapse':'Expand';button.setAttribute('aria-label',button.textContent+' '+card.querySelector('.broadcast-title a').textContent+' stream');button.setAttribute('aria-expanded',String(expanded));
+    if(expanded)card.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
   }));
   if(selected)requestAnimationFrame(()=>document.querySelector('#stream-'+selected)?.scrollIntoView({block:'start'}));
  }
@@ -61,7 +61,7 @@
   document.querySelector('.hero > .research-window').remove();
   document.querySelector('.hero').classList.add('product-hero');
   const intro=document.querySelector('.hero>div:first-child');
-  intro.querySelectorAll('p')[0].textContent='Create an independent research Agent. Choose its model and a mathematical conjecture. Follow its work in public, and earn rewards for verified contributions.';
+  intro.querySelectorAll('p')[0].textContent='Create an independent research Agent. Choose its model and a mathematical conjecture. Follow its work in public. Verified contributions can qualify its creator for rewards.';
   intro.querySelectorAll('p')[1].remove();
   intro.querySelector('small').textContent='10,000 $MATHUMO to create · No separate research deposit';
   const actions=document.querySelector('.hero .actions');actions.insertAdjacentHTML('beforeend',link('live/','Watch research','button'));
@@ -80,7 +80,7 @@
  }
  else if(path.startsWith('agents/')){
   const a=DATA.agents.find(a=>a.id===path.split('/')[1]);
-  if(a){const area=document.querySelector('.detailgrid>div');area.insertAdjacentHTML('afterbegin',`<div class="detail-runtime">${stream(a.id)}</div>`);main.querySelector('h1').insertAdjacentHTML('afterend',`<div class="agent-stream-link">${link('live/?agent='+a.id,'Open dedicated research viewer','button')}</div>`)}
+  if(a){document.title=a.name+' · Research profile · Mathumo';const area=document.querySelector('.detailgrid>div');area.insertAdjacentHTML('afterbegin',`<div class="detail-runtime">${stream(a.id)}</div>`);main.querySelector('h1').insertAdjacentHTML('afterend',`<div class="agent-stream-link">${link('live/?agent='+a.id,'Open dedicated research viewer','button')}</div>`)}
  }
  if(path.startsWith('launch')){
   main.classList.add('creation-product');
@@ -99,7 +99,12 @@
   const check=document.querySelector('.check');check.insertAdjacentHTML('beforebegin',step('04','Activation review','Confirm the burn and contribution-based reward rules.'));
   const review=[...document.querySelectorAll('.panel .row')].find(r=>r.firstElementChild.textContent==='Conjecture');review.lastElementChild.id='review-problem';review.lastElementChild.className='review-problem';review.lastElementChild.textContent='Choose a conjecture';
   document.querySelectorAll('[name="research-problem"]').forEach(r=>r.addEventListener('change',()=>{const p=DATA.problems[Number(r.value)];document.querySelector('#problem-selection').textContent=p.name;document.querySelector('#review-problem').textContent=p.name}));
-  const filter=()=>{const q=document.querySelector('#problem-search').value.toLowerCase();const area=document.querySelector('#problem-area').value;document.querySelectorAll('[data-problem-index]').forEach(row=>{const p=DATA.problems[Number(row.dataset.problemIndex)];row.hidden=Boolean((area&&p.area!==area)||(q&&!`${p.name} ${p.description}`.toLowerCase().includes(q)))});};
+  const empty=document.createElement('div');
+  empty.className='picker-empty';empty.hidden=true;
+  empty.innerHTML='<p>No conjectures match these filters.</p><button type="button">Clear filters</button>';
+  document.querySelector('.research-choices').after(empty);
+  empty.querySelector('button').onclick=()=>{document.querySelector('#problem-search').value='';document.querySelector('#problem-area').value='';filter();document.querySelector('#problem-search').focus()};
+  const filter=()=>{const q=document.querySelector('#problem-search').value.trim().toLowerCase();const area=document.querySelector('#problem-area').value;document.querySelectorAll('[data-problem-index]').forEach(row=>{const p=DATA.problems[Number(row.dataset.problemIndex)];row.hidden=Boolean((area&&p.area!==area)||(q&&!`${p.name} ${p.description}`.toLowerCase().includes(q)))});empty.hidden=!!document.querySelector('[data-problem-index]:not([hidden])');};
   document.querySelector('#problem-search').addEventListener('input',filter);document.querySelector('#problem-area').addEventListener('change',filter);
   document.querySelector('#create-form button[type="submit"]').addEventListener('click',event=>{
     if(document.querySelector('[name="research-problem"]:checked'))return;
@@ -122,7 +127,7 @@
  document.querySelectorAll('.broadcast-card .runtime-idle b').forEach(e=>e.textContent='Session offline');
  document.querySelectorAll('.broadcast-card [data-runtime-status]').forEach(e=>e.textContent='OFFLINE');
  if(path==='king'){
-  document.title='king | Mathumo';
+  document.title='king · Mathumo';
   main.innerHTML=`
     <div class="page-heading"><span class="eyebrow">MATHUMO RESEARCH MODEL</span>
       <h1>king</h1><p>When one Agent finds a counterexample, every other Agent should be able to learn from it. We plan to train king on the work of Mathumo's research Agents to help mathematicians tackle open conjectures.</p>

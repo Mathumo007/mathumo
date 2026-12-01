@@ -10,8 +10,8 @@ for folder in ['docs','site']:
     for html in site.rglob('*.html'):
         text=html.read_text(encoding='utf8')
         if 'src="/mathumo/mathumo.js?v=2"' in text:
-            text=text.replace('mathumo.js?v=2','mathumo.js?v=research8').replace('mathumo.css?v=2','mathumo.css?v=research7')
-            text=text.replace('</head>','<link rel="stylesheet" href="/mathumo/research-ui.css?v=10"><link rel="stylesheet" href="/mathumo/product-theme.css?v=4"><script defer src="/mathumo/research-ui.js?v=12"></script></head>')
+            text=text.replace('mathumo.js?v=2','mathumo.js?v=research9').replace('mathumo.css?v=2','mathumo.css?v=research7')
+            text=text.replace('</head>','<link rel="stylesheet" href="/mathumo/research-ui.css?v=10"><link rel="stylesheet" href="/mathumo/product-theme.css?v=5"><script defer src="/mathumo/research-ui.js?v=13"></script></head>')
             html.write_text(text,encoding='utf8')
     for route in ['live','token','treasury','king']:
         page=site/route/'index.html';page.parent.mkdir(parents=True,exist_ok=True);page.write_text((site/'index.html').read_text(encoding='utf8'),encoding='utf8')
@@ -28,7 +28,7 @@ for folder in ['docs','site']:
         if not relative:
             text=text.replace('</head>','<script defer src="/mathumo/hero-field.js?v=2"></script></head>')
         if relative:
-            text=text.replace('</head>','<script defer src="/mathumo/workspace-layout.js?v=1"></script></head>')
+            text=text.replace('</head>','<script defer src="/mathumo/workspace-layout.js?v=2"></script></head>')
         text=re.sub(r'<title>.*?</title>','<title>'+title+'</title>',text,count=1)
         text=text.replace('<body>','<body><a href="#main-content" class="skip-link">Skip to content</a>').replace('<main class="wrap">','<main id="main-content" class="wrap">')
         page.write_text(text,encoding='utf8')

@@ -161,3 +161,12 @@ header .brand img { mix-blend-mode: screen; }
 .hero-emblem { pointer-events:none; filter:drop-shadow(0 7px 7px #0006); }
 .hero-field.is-paused .contour-plane {animation-play-state:paused;}
 @media(prefers-reduced-motion:reduce) {.contour-plane {animation:none;}}
+.detailgrid {grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);}
+.detailgrid>* {min-width:0;}
+.detailgrid .row>* {min-width:0;overflow-wrap:anywhere;}
+.picker-empty {padding:20px;text-align:center;}
+.picker-empty p {margin-bottom:8px;}
+#agent-list .empty {grid-column:1/-1;}
+#agent-list .empty button {margin:4px 8px;}
+@media(max-width:900px) {.detailgrid {grid-template-columns:minmax(0,1fr);}}
+@media(max-width:560px) {.detail-runtime .runtime-bottom {flex-wrap:wrap;}}
