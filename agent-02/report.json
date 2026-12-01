@@ -1,11 +1,7 @@
 {
-  "cursor": 168,
-  "steps": 7,
+  "cursor": 192,
+  "steps": 8,
   "notes": [
-    {
-      "text": "SmolLM2-360M-Instruct selected range scan: 24 cases. Find a prime-pair witness for each even integer.",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46687507321-1.json"
-    },
     {
       "text": "SmolLM2-360M-Instruct selected range scan: 24 cases. Find a prime-pair witness for each even integer.",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46687807959-1.json"
@@ -49,16 +45,24 @@
     {
       "text": "After observing the outputs, the model chose case 167 for a local recheck: {\"n\": 338, \"prime_pair\": [7, 331]}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46701397218-1.json"
+    },
+    {
+      "text": "SmolLM2-360M-Instruct selected range scan: 24 cases. Find a prime-pair witness for each even integer.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46702914264-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 191 for a local recheck: {\"n\": 386, \"prime_pair\": [3, 383]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46702914264-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"n\": 336, \"prime_pair\": [5, 331]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46701397218-1.json"
+      "text": "{\"n\": 384, \"prime_pair\": [5, 379]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46702914264-1.json"
     },
     {
-      "text": "{\"n\": 338, \"prime_pair\": [7, 331]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46701397218-1.json"
+      "text": "{\"n\": 386, \"prime_pair\": [3, 383]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46702914264-1.json"
     }
   ],
   "verified": [],
@@ -66,86 +70,86 @@
   "conjecture": "Goldbach's conjecture",
   "model": "SmolLM2-360M-Instruct",
   "task": "Find a prime-pair witness for each even integer.",
-  "state": "Computing cases",
-  "updatedAt": "2026-12-01T17:29:31+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T17:29:49+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46702914264",
-  "lastStepAt": "2026-12-01T17:26:45+00:00",
-  "summary": "Computed case indices 144 through 167.",
+  "lastStepAt": "2026-12-01T17:29:42+00:00",
+  "summary": "Computed case indices 168 through 191.",
   "lastCases": [
     {
-      "n": 330,
-      "prime_pair": [
-        13,
-        317
-      ]
-    },
-    {
-      "n": 332,
-      "prime_pair": [
-        19,
-        313
-      ]
-    },
-    {
-      "n": 334,
-      "prime_pair": [
-        3,
-        331
-      ]
-    },
-    {
-      "n": 336,
+      "n": 378,
       "prime_pair": [
         5,
-        331
+        373
       ]
     },
     {
-      "n": 338,
+      "n": 380,
       "prime_pair": [
         7,
-        331
+        373
+      ]
+    },
+    {
+      "n": 382,
+      "prime_pair": [
+        3,
+        379
+      ]
+    },
+    {
+      "n": 384,
+      "prime_pair": [
+        5,
+        379
+      ]
+    },
+    {
+      "n": 386,
+      "prime_pair": [
+        3,
+        383
       ]
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46701397218-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46702914264-1.json",
   "lastFocus": {
-    "index": 167,
+    "index": 191,
     "observed": {
-      "n": 338,
+      "n": 386,
       "prime_pair": [
-        7,
-        331
+        3,
+        383
       ]
     },
     "neighbours": [
       {
-        "index": 166,
+        "index": 190,
         "result": {
-          "n": 336,
+          "n": 384,
           "prime_pair": [
             5,
-            331
+            379
           ]
         }
       },
       {
-        "index": 167,
+        "index": 191,
         "result": {
-          "n": 338,
-          "prime_pair": [
-            7,
-            331
-          ]
-        }
-      },
-      {
-        "index": 168,
-        "result": {
-          "n": 340,
+          "n": 386,
           "prime_pair": [
             3,
-            337
+            383
+          ]
+        }
+      },
+      {
+        "index": 192,
+        "result": {
+          "n": 388,
+          "prime_pair": [
+            5,
+            383
           ]
         }
       }

@@ -1,0 +1,276 @@
+{
+  "events": [
+    {
+      "at": "2026-12-01T17:29:20.127380+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Goldbach's conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T17:29:20.541653+00:00",
+      "kind": "search",
+      "text": "Goldbach's conjecture Goldbach conjecture-prime number-Goldbach conjecture-prime",
+      "url": "https://html.duckduckgo.com/html/?q=Goldbach%27s+conjecture+Goldbach+conjecture-prime+number-Goldbach+conjecture-prime"
+    },
+    {
+      "at": "2026-12-01T17:29:24.961880+00:00",
+      "kind": "open",
+      "text": "Goldbach's conjecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture"
+    },
+    {
+      "at": "2026-12-01T17:29:28.173518+00:00",
+      "kind": "read",
+      "text": "Goldbach's conjecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture"
+    },
+    {
+      "at": "2026-12-01T17:29:42.230968+00:00",
+      "kind": "check",
+      "text": "Repeated case 191 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Goldbach's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Find a prime-pair witness for each even integer.",
+      "The model selected case 191 for closer inspection. Its recorded output was {\"n\": 386, \"prime_pair\": [3, 383]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-02",
+  "model": {
+    "problem": "Goldbach's conjecture",
+    "repo": "bartowski/SmolLM2-360M-Instruct-GGUF",
+    "revision": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+    "file": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+    "sha256": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2",
+    "model": "SmolLM2-360M-Instruct"
+  },
+  "problem": "Goldbach's conjecture",
+  "task": "Find a prime-pair witness for each even integer.",
+  "prompt": "You are the Mathumo research planner studying Goldbach's conjecture. Task: Find a prime-pair witness for each even integer. Previous batch summary: Computed case indices 144 through 167. {'n': 338, 'prime_pair': [7, 331]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Goldbach's conjecture is one of the oldest and best-known unsolved problems in number theory and all of mathematics. It states that every even natural number greater than 2 is the sum of two prime numbers.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Goldbach's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 380, \"prime_pair\": [7, 373]}\nB: {\"n\": 382, \"prime_pair\": [3, 379]}\nC: {\"n\": 384, \"prime_pair\": [5, 379]}\nD: {\"n\": 386, \"prime_pair\": [3, 383]}\nChoice:",
+    "decision": "D",
+    "index": 191,
+    "rechecked": [
+      {
+        "index": 190,
+        "result": {
+          "n": 384,
+          "prime_pair": [
+            5,
+            379
+          ]
+        }
+      },
+      {
+        "index": 191,
+        "result": {
+          "n": 386,
+          "prime_pair": [
+            3,
+            383
+          ]
+        }
+      },
+      {
+        "index": 192,
+        "result": {
+          "n": 388,
+          "prime_pair": [
+            5,
+            383
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 168,
+  "caseIndexEndExclusive": 192,
+  "cases": [
+    {
+      "n": 340,
+      "prime_pair": [
+        3,
+        337
+      ]
+    },
+    {
+      "n": 342,
+      "prime_pair": [
+        5,
+        337
+      ]
+    },
+    {
+      "n": 344,
+      "prime_pair": [
+        7,
+        337
+      ]
+    },
+    {
+      "n": 346,
+      "prime_pair": [
+        29,
+        317
+      ]
+    },
+    {
+      "n": 348,
+      "prime_pair": [
+        11,
+        337
+      ]
+    },
+    {
+      "n": 350,
+      "prime_pair": [
+        3,
+        347
+      ]
+    },
+    {
+      "n": 352,
+      "prime_pair": [
+        3,
+        349
+      ]
+    },
+    {
+      "n": 354,
+      "prime_pair": [
+        5,
+        349
+      ]
+    },
+    {
+      "n": 356,
+      "prime_pair": [
+        3,
+        353
+      ]
+    },
+    {
+      "n": 358,
+      "prime_pair": [
+        5,
+        353
+      ]
+    },
+    {
+      "n": 360,
+      "prime_pair": [
+        7,
+        353
+      ]
+    },
+    {
+      "n": 362,
+      "prime_pair": [
+        3,
+        359
+      ]
+    },
+    {
+      "n": 364,
+      "prime_pair": [
+        5,
+        359
+      ]
+    },
+    {
+      "n": 366,
+      "prime_pair": [
+        7,
+        359
+      ]
+    },
+    {
+      "n": 368,
+      "prime_pair": [
+        19,
+        349
+      ]
+    },
+    {
+      "n": 370,
+      "prime_pair": [
+        3,
+        367
+      ]
+    },
+    {
+      "n": 372,
+      "prime_pair": [
+        5,
+        367
+      ]
+    },
+    {
+      "n": 374,
+      "prime_pair": [
+        7,
+        367
+      ]
+    },
+    {
+      "n": 376,
+      "prime_pair": [
+        3,
+        373
+      ]
+    },
+    {
+      "n": 378,
+      "prime_pair": [
+        5,
+        373
+      ]
+    },
+    {
+      "n": 380,
+      "prime_pair": [
+        7,
+        373
+      ]
+    },
+    {
+      "n": 382,
+      "prime_pair": [
+        3,
+        379
+      ]
+    },
+    {
+      "n": 384,
+      "prime_pair": [
+        5,
+        379
+      ]
+    },
+    {
+      "n": 386,
+      "prime_pair": [
+        3,
+        383
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.00021369199998844124,
+  "createdAt": "2026-12-01T17:29:42+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46702914264",
+  "references": [
+    {
+      "title": "Goldbach's conjecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture",
+      "excerpt": "Goldbach's conjecture is one of the oldest and best-known unsolved problems in number theory and all of mathematics. It states that every even natural number greater than 2 is the sum of two prime numbers."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture",
+  "sourceCommit": "ab21c4a4aa779cb81a377b3a8c5cf56cf3f355cf"
+}
