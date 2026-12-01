@@ -24,9 +24,11 @@
     stream.autoplay=true;stream.muted=true;stream.playsInline=true;stream.hidden=true;
     stream.setAttribute('aria-label','Live research browser');
     if(imageSurface.tagName==='A')imageSurface.append(stream);else imageSurface.after(stream);
-    let decoder,attached=false,checking=false,latestVideo=false;
+    let decoder,attached=false,checking=false,lastVideoActivity=0;
+    stream.ontimeupdate=()=>{lastVideoActivity=Date.now();};
+    stream.onended=()=>{if(attached)detach();};
     function detach(){
-      latestVideo=false;attached=false;
+      attached=false;
       if(decoder){decoder.destroy();decoder=null;}
       stream.pause();stream.removeAttribute('src');stream.load();stream.hidden=true;
       if(!playing){img.hidden=false;imageSurface.hidden=false;}
@@ -40,11 +42,15 @@
       try{
         const playlist=url+'/live.m3u8';
         const response=await fetch(playlist,{method:'HEAD',cache:'no-store',signal:AbortSignal.timeout(5000)});
-        if(response.headers.get('X-Video')!=='live'){if(attached)detach();return;}
+        if(!response.ok)return;
+        if(response.headers.get('X-Video')!=='live'){
+          if(attached && (stream.ended || (stream.readyState<3 && Date.now()-lastVideoActivity>15000)))detach();
+          return;
+        }
         if(!inView||document.hidden)return;
         if(attached)return;
         if(playing)stopReplay();
-        latestVideo=true;attached=true;imageSurface.hidden=false;
+        lastVideoActivity=Date.now();attached=true;imageSurface.hidden=false;
         if(window.Hls && Hls.isSupported()){
           decoder=new Hls({liveSyncDurationCount:4,liveMaxLatencyDurationCount:7,maxBufferLength:18,xhrSetup(xhr,address){if(address.includes('/live.m3u8'))xhr.open('GET',address+'?at='+Date.now(),true)}});
           decoder.on(Hls.Events.ERROR,(_,data)=>{if(data.fatal)detach();});
