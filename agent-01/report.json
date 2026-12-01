@@ -1,6 +1,6 @@
 {
-  "cursor": 48,
-  "steps": 2,
+  "cursor": 54,
+  "steps": 3,
   "notes": [
     {
       "text": "Qwen2.5-0.5B-Instruct selected range scan: 24 cases. Count Collatz steps and record terminal values.",
@@ -13,16 +13,40 @@
     {
       "text": "After observing the outputs, the model chose case 45 for a local recheck: {\"n\": 47, \"steps\": 104, \"terminal\": 1}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46688387474-1.json"
+    },
+    {
+      "text": "Qwen2.5-0.5B-Instruct selected close inspection: 6 cases. Count Collatz steps and record terminal values.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46694286372-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 53 for a local recheck: {\"n\": 55, \"steps\": 112, \"terminal\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46694286372-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"n\": 48, \"steps\": 11, \"terminal\": 1}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46688387474-1.json"
+      "text": "{\"n\": 50, \"steps\": 24, \"terminal\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46694286372-1.json"
     },
     {
-      "text": "{\"n\": 49, \"steps\": 24, \"terminal\": 1}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46688387474-1.json"
+      "text": "{\"n\": 51, \"steps\": 24, \"terminal\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46694286372-1.json"
+    },
+    {
+      "text": "{\"n\": 52, \"steps\": 11, \"terminal\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46694286372-1.json"
+    },
+    {
+      "text": "{\"n\": 53, \"steps\": 11, \"terminal\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46694286372-1.json"
+    },
+    {
+      "text": "{\"n\": 54, \"steps\": 112, \"terminal\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46694286372-1.json"
+    },
+    {
+      "text": "{\"n\": 55, \"steps\": 112, \"terminal\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46694286372-1.json"
     }
   ],
   "verified": [],
@@ -30,68 +54,68 @@
   "conjecture": "Collatz conjecture",
   "model": "Qwen2.5-0.5B-Instruct",
   "task": "Count Collatz steps and record terminal values.",
-  "state": "Computing cases",
-  "updatedAt": "2026-12-01T16:42:24+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T16:42:43+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46694286372",
-  "lastStepAt": "2026-12-01T16:12:55+00:00",
-  "summary": "Computed case indices 24 through 47.",
+  "lastStepAt": "2026-12-01T16:42:38+00:00",
+  "summary": "Computed case indices 48 through 53.",
   "lastCases": [
     {
-      "n": 45,
-      "steps": 16,
+      "n": 51,
+      "steps": 24,
       "terminal": 1
     },
     {
-      "n": 46,
-      "steps": 16,
-      "terminal": 1
-    },
-    {
-      "n": 47,
-      "steps": 104,
-      "terminal": 1
-    },
-    {
-      "n": 48,
+      "n": 52,
       "steps": 11,
       "terminal": 1
     },
     {
-      "n": 49,
-      "steps": 24,
+      "n": 53,
+      "steps": 11,
+      "terminal": 1
+    },
+    {
+      "n": 54,
+      "steps": 112,
+      "terminal": 1
+    },
+    {
+      "n": 55,
+      "steps": 112,
       "terminal": 1
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46688387474-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46694286372-1.json",
   "lastFocus": {
-    "index": 45,
+    "index": 53,
     "observed": {
-      "n": 47,
-      "steps": 104,
+      "n": 55,
+      "steps": 112,
       "terminal": 1
     },
     "neighbours": [
       {
-        "index": 44,
+        "index": 52,
         "result": {
-          "n": 46,
-          "steps": 16,
+          "n": 54,
+          "steps": 112,
           "terminal": 1
         }
       },
       {
-        "index": 45,
+        "index": 53,
         "result": {
-          "n": 47,
-          "steps": 104,
+          "n": 55,
+          "steps": 112,
           "terminal": 1
         }
       },
       {
-        "index": 46,
+        "index": 54,
         "result": {
-          "n": 48,
-          "steps": 11,
+          "n": 56,
+          "steps": 19,
           "terminal": 1
         }
       }
