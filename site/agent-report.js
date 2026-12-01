@@ -100,7 +100,7 @@
       const heading=document.createElement('h2');heading.textContent='Sources read this session';reading.append(heading);
       for(const item of sources){
         const entry=document.createElement('article'),link=document.createElement('a'),quote=document.createElement('p');
-        link.href=item.url;link.target='_blank';link.rel='noopener';link.textContent=item.title+' ?';
+        link.href=item.url;link.target='_blank';link.rel='noopener';link.textContent=item.title+' \u2197';
         quote.textContent=item.excerpt;entry.append(link,quote);reading.append(entry);
       }
     }catch{if(evidenceURL===key)evidenceURL='';}
