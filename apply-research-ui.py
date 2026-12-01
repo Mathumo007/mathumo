@@ -5,7 +5,7 @@ from xml.sax.saxutils import escape
 ROOT=Path(__file__).resolve().parent
 for folder in ['docs','site']:
     site=ROOT/folder
-    for name in ['research-screen.js','research-feed.js','official-ca.js','research-ui.css','research-ui.js','agent-report.js','research-reports.json','product-theme.css','mathumo-emblem.svg','hero-field.js','research-contours.webp','workspace-layout.js']:
+    for name in ['hls.light.min.js','research-screen.js','research-feed.js','official-ca.js','research-ui.css','research-ui.js','agent-report.js','research-reports.json','product-theme.css','mathumo-emblem.svg','hero-field.js','research-contours.webp','workspace-layout.js']:
         (site/name).write_bytes((ROOT/name).read_bytes())
     for html in site.rglob('*.html'):
         text=html.read_text(encoding='utf8')
@@ -32,7 +32,7 @@ for folder in ['docs','site']:
         if relative:
             text=text.replace('</head>','<script defer src="/mathumo/workspace-layout.js?v=4"></script></head>')
         if relative in ('','live') or relative.startswith('agents/'):
-            text=text.replace('</head>','<script defer src="/mathumo/research-feed.js?v=2"></script><script defer src="/mathumo/research-screen.js?v=1"></script></head>')
+            text=text.replace('</head>','<script defer src="/mathumo/research-feed.js?v=2"></script><script defer src="/mathumo/hls.light.min.js"></script><script defer src="/mathumo/research-screen.js?v=2"></script></head>')
         text=re.sub(r'<title>.*?</title>','<title>'+title+'</title>',text,count=1)
         text=text.replace('<body>','<body><a href="#main-content" class="skip-link">Skip to content</a>').replace('<main class="wrap">','<main id="main-content" class="wrap">')
         page.write_text(text,encoding='utf8')

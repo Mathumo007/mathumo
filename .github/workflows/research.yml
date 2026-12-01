@@ -37,6 +37,7 @@ jobs:
       - name: Install browser capture
         run: |
           python3 -m venv /tmp/mathumo-browser
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y ffmpeg; }
           /tmp/mathumo-browser/bin/pip install -q playwright==1.56.0
           /tmp/mathumo-browser/bin/python -m playwright install ffmpeg
           echo "/tmp/mathumo-browser/bin" >> "$GITHUB_PATH"
@@ -63,6 +64,6 @@ jobs:
             if ! kill -0 "$pid" 2>/dev/null; then tail -30 /tmp/inference.log; exit 1; fi
             sleep 1
           done
-          python3 research/run_agent.py "$NUMBER" run
+          xvfb-run -a -s "-screen 0 1000x600x24 -ac -nolisten tcp" python3 research/run_agent.py "$NUMBER" run
       - if: failure()
         run: python3 research/run_agent.py "$NUMBER" fail

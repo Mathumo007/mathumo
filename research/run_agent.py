@@ -96,7 +96,7 @@ else:
         evidence=journal/agent/'runs'/(run_id+'.json')
         report=dict(agent=agent,model=spec,problem=spec['problem'],task=record['task'],prompt=prompt,
             choice=choice,followup=followup,caseIndexStart=start,caseIndexEndExclusive=end,cases=cases,
-            cpuWallSeconds=elapsed,createdAt=now(),runUrl=run_url,referenceUrl=screen.source if screen.reference else None,sourceCommit=os.environ['GITHUB_SHA'])
+            cpuWallSeconds=elapsed,createdAt=now(),runUrl=run_url,references=screen.references,referenceUrl=screen.source if screen.reference else None,sourceCommit=os.environ['GITHUB_SHA'])
         write(evidence,report)
         url='https://github.com/'+os.environ['GITHUB_REPOSITORY']+'/blob/research-data/'+evidence.relative_to(journal).as_posix()
         record.update(cursor=end,steps=record['steps']+1,lastStepAt=now(),

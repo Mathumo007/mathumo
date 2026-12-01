@@ -20,6 +20,39 @@
     button.type='button';button.textContent='Watch recording';button.hidden=true;
     controls.append(phase,button);panel.append(caption,imageSurface,replay,controls);stage.append(panel);
     let inView=false,pending=false,timer,stamp='',objectURL='',run='',recording='',lastReplayCheck=0,playing=false;
+    const stream=document.createElement('video');
+    stream.autoplay=true;stream.muted=true;stream.playsInline=true;stream.hidden=true;
+    stream.setAttribute('aria-label','Live research browser');
+    if(imageSurface.tagName==='A')imageSurface.append(stream);else imageSurface.after(stream);
+    let decoder,attached=false,checking=false,latestVideo=false;
+    function detach(){
+      latestVideo=false;attached=false;
+      if(decoder){decoder.destroy();decoder=null;}
+      stream.pause();stream.removeAttribute('src');stream.load();stream.hidden=true;
+      if(!playing){img.hidden=false;imageSurface.hidden=false;}
+    }
+    stream.onplaying=()=>{if(!attached)return;stream.hidden=false;img.hidden=true;panel.hidden=false;
+      surface.classList.add('has-research-screen');state.textContent='Live browser';state.classList.add('on-air');button.hidden=true;};
+    async function liveVideo(){
+      if(checking||!inView||document.hidden)return;
+      checking=true;
+      try{
+        const playlist=url+'/live.m3u8';
+        const response=await fetch(playlist,{method:'HEAD',cache:'no-store',signal:AbortSignal.timeout(5000)});
+        if(response.headers.get('X-Video')!=='live'){if(attached)detach();return;}
+        if(!inView||document.hidden)return;
+        if(attached)return;
+        if(playing)stopReplay();
+        latestVideo=true;attached=true;imageSurface.hidden=false;
+        if(window.Hls && Hls.isSupported()){
+          decoder=new Hls({liveSyncDurationCount:2,liveMaxLatencyDurationCount:5,maxBufferLength:14});
+          decoder.on(Hls.Events.ERROR,(_,data)=>{if(data.fatal)detach();});
+          decoder.loadSource(playlist);decoder.attachMedia(stream);
+        }else if(stream.canPlayType('application/vnd.apple.mpegurl')){stream.src=playlist;}
+        else{detach();return;}
+        stream.play().catch(()=>{stream.controls=true;stream.hidden=false;});
+      }catch{}finally{checking=false;}
+    }
     function stopReplay(){
       playing=false;replay.pause();replay.removeAttribute('src');replay.load();
       replay.hidden=true;imageSurface.hidden=false;button.textContent='Watch recording';
@@ -32,7 +65,7 @@
     replay.onerror=()=>{if(playing){stopReplay();phase.textContent='Recording unavailable';}};
     async function poll(){
       clearTimeout(timer);if(!inView||document.hidden||pending)return;pending=true;
-      let interval=5000;
+      let interval=3500;void liveVideo();
       try {
         const head=await fetch(url+'/screen',{method:'HEAD',cache:'no-store',signal:AbortSignal.timeout(5500)});
         if(!head.ok)return;
@@ -50,9 +83,9 @@
           panel.hidden=false;surface.classList.add('has-research-screen');
         }
         const live=headers.get('X-Live')==='1' && Date.now()-Date.parse(stamp)<18000;
-        state.textContent=live?'Live screen':'Last captured frame';state.classList.toggle('on-air',live);
-        interval=live?950:6000;
-        if(!playing && (Date.now()-lastReplayCheck>20000 || (!live && recording!==run))){
+        state.textContent=attached&&!stream.paused?'Live browser':live?'Recent research frame':'Last captured frame';state.classList.toggle('on-air',attached&&!stream.paused);
+        interval=live?1400:3500;
+        if(!attached && !playing && (Date.now()-lastReplayCheck>20000 || (!live && recording!==run))){
           lastReplayCheck=Date.now();
           const res=await fetch(url+'/replay',{method:'HEAD',cache:'no-store',signal:AbortSignal.timeout(5000)});
           if(res.ok){recording=res.headers.get('X-Run');button.hidden=false;button.textContent=recording===run?'Watch recording':'Previous recording';}
@@ -60,7 +93,7 @@
       }catch{if(stamp){state.textContent='Last captured frame';state.classList.remove('on-air');}}
       finally{pending=false;if(inView&&!document.hidden)timer=setTimeout(poll,interval);}
     }
-    new IntersectionObserver(([entry])=>{inView=entry.isIntersecting;if(inView)poll();else clearTimeout(timer);},{rootMargin:'180px'}).observe(surface);
-    document.addEventListener('visibilitychange',()=>{if(document.hidden)clearTimeout(timer);else poll();});
+    new IntersectionObserver(([entry])=>{inView=entry.isIntersecting;if(inView)poll();else{clearTimeout(timer);if(attached)detach();}},{rootMargin:'180px'}).observe(surface);
+    document.addEventListener('visibilitychange',()=>{if(document.hidden){clearTimeout(timer);if(attached)detach();}else poll();});
   }
 })();

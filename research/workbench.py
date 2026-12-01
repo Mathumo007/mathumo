@@ -38,11 +38,14 @@ class Workbench:
         self.phase='Opening workbook'
         self.tmp=tempfile.TemporaryDirectory()
         self.pw=sync_playwright().start()
-        self.browser=self.pw.chromium.launch(channel='chrome',headless=True)
+        self.browser=self.pw.chromium.launch(channel='chrome',headless=False,args=['--kiosk','--window-position=0,0','--window-size=1000,600','--no-first-run','--disable-session-crashed-bubble'])
         self.context=self.browser.new_context(viewport={'width':1000,'height':600},
             record_video_dir=self.tmp.name,record_video_size={'width':1000,'height':600},reduced_motion='reduce')
         self.page=self.context.new_page()
         self.video=self.page.video
+        from broadcast import Broadcast
+        self.broadcast=Broadcast(self)
+        self.references=[]
         self.source='https://en.wikipedia.org/wiki/'+PAGES[number-1]
         # Open only an explicitly configured public reference; block scripts and third-party requests.
         def allowed(route):
@@ -56,15 +59,53 @@ class Workbench:
         try:
             response=self.page.goto(self.source,wait_until='domcontentloaded',timeout=8500)
             if response and response.ok:
-                paragraphs=self.page.locator('.mw-parser-output p').all_text_contents()
-                self.reference=next((p.strip()[:480] for p in paragraphs if len(p.strip())>90),'')
-                if self.reference:self.frame('Reading reference')
+                lead=self.read_page('Reading conjecture')
+                if lead:
+                    self.reference=lead
+                related = ['Parity_(mathematics)','Prime_number','Prime_gap','Prime-counting_function','Prime_gap','Semiprime','Prime_number','Divisor_function','Pythagorean_triple','Radical_of_an_integer','Diophantine_approximation','Pascal%27s_triangle'][number-1]
+                second='https://en.wikipedia.org/wiki/'+related
+                if self.page.goto(second,wait_until='domcontentloaded',timeout=11000).ok:
+                    excerpt=self.read_page('Checking mathematical background')
+                    self.reference=(self.reference+' '+excerpt).strip()
         except Exception as error:print('Reference page unavailable:',type(error).__name__,flush=True)
         self.page.goto(Path(__file__).with_name('workbench.html').resolve().as_uri())
         self.page.evaluate('init',dict(identity=agent.upper()+' / Mathumo',problem=spec['problem'],
             task=task,model=spec['model'],source='Reference: '+self.source if self.reference else 'Source: Mathumo conjecture library'))
         self.start=0;self.cases=[]
         self.display('Planning experiment','Reading the experiment task and choosing the next range.')
+    def read_page(self,phase):
+        paragraphs=self.page.locator('.mw-parser-output p')
+        headings=self.page.locator('.mw-parser-output h2[id], .mw-parser-output h3[id]')
+        options=[(i,title.strip()) for i,title in enumerate(headings.all_text_contents()) if title.strip().lower() not in ('see also','notes','references','external links','contents','further reading')][:4]
+        if len(options)>1:
+            from urllib.request import Request,urlopen
+            letters='ABCD'[:len(options)]
+            menu=' '.join(letter+': '+option[1] for letter,option in zip(letters,options))
+            prompt='Choose a section for investigating '+self.page.title()+'. '+menu+' Return one letter.'
+            payload=dict(prompt=prompt,grammar='root ::= '+' | '.join('"'+c+'"' for c in letters),n_predict=2,temperature=0)
+            self.frame('Choosing a reference section')
+            with urlopen(Request('http://127.0.0.1:8889/completion',data=json.dumps(payload).encode(),headers={'Content-Type':'application/json'}),timeout=90) as res:
+                decision=json.load(res)['content'].strip()
+            if decision in list(letters):
+                i,title=options[letters.index(decision)]
+                heading=headings.nth(i)
+                heading.evaluate("e=>e.scrollIntoView({behavior:'smooth',block:'start'})")
+                selected=heading.locator('xpath=following::p[string-length(normalize-space())>90][1]')
+                if selected.count():
+                    selected.evaluate("e=>{const r=new Range();r.selectNodeContents(e);getSelection().removeAllRanges();getSelection().addRange(r)}")
+                    excerpt=selected.inner_text().strip()[:420]
+                    from urllib.parse import quote
+                    self.references.append(dict(title=title,url=self.page.url+'#'+quote(heading.get_attribute('id')),excerpt=excerpt))
+                    self.frame('Reading '+title[:60])
+                    return excerpt[:350]
+        candidates=[(i,t.strip()) for i,t in enumerate(paragraphs.all_text_contents()) if len(t.strip())>90]
+        if not candidates:return ''
+        self.frame(phase)
+        i,excerpt=candidates[min(1,len(candidates)-1)]
+        paragraphs.nth(i).evaluate("e=>{e.scrollIntoView({behavior:'smooth',block:'center'});const r=new Range();r.selectNodeContents(e);getSelection().removeAllRanges();getSelection().addRange(r)}")
+        self.references.append(dict(title=self.page.title(),url=self.page.url,excerpt=excerpt[:420]))
+        self.frame(phase)
+        return excerpt[:350]
     def git(self,*args,body=None,check=True):
         return subprocess.run(['git','-C',self.repo,'-c','user.name=Mathumo screen recorder',
             '-c','user.email=research@users.noreply.github.com',*args],input=body,stdout=subprocess.PIPE,check=check)
@@ -109,6 +150,7 @@ class Workbench:
     def close(self,complete):
         try:
             if complete:self.frame('Batch complete',False)
+            self.broadcast.close()
             self.context.close()
             if complete:self.upload('replay',Path(self.video.path()).read_bytes(),False)
         finally:
