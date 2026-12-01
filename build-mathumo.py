@@ -107,3 +107,5 @@ Exact model versions and provider credentials, per-Agent caps, scheduling, rewar
 The published pages are a frontend reflecting the agreed mechanism. They do not deploy a token, submit a burn, run inference or distribute rewards. Wallet connection uses a detected injected provider. The CA stays TBA and the burn action stays disabled until the correct mint and backend are configured. Legacy captures are retained in the repository for completeness but are not read as Mathumo activity.
 ''',encoding='utf8')
 print('Built Mathumo frontend: 12 presets, complete docs, creation form and legacy route redirects.')
+import runpy
+runpy.run_path(str(ROOT/'apply-terminal-theme.py'),run_name='__main__')
