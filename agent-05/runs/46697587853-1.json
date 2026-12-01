@@ -1,0 +1,165 @@
+{
+  "agent": "agent-05",
+  "model": {
+    "problem": "Andrica's conjecture",
+    "repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+    "revision": "1f03464768bfcc0319fc50da8ff5fb20b6417ba2",
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "model": "SmolLM2-1.7B-Instruct"
+  },
+  "problem": "Andrica's conjecture",
+  "task": "Check consecutive prime gaps using exact integer arithmetic.",
+  "prompt": "You are the Mathumo research planner studying Andrica's conjecture. Task: Check consecutive prime gaps using exact integer arithmetic. Previous batch summary: Computed case indices 72 through 95. {'n': 95, 'prime': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Imran Ghory has used data on the largest prime gaps to confirm the conjecture for \n𝑛\n up to 1.3002×1016.[2] Using a more recent table of maximal gaps, the confirmation value can be extended exhaustively to 2×1019 > 264. The first, smallest, and only odd prime gap is the gap of size 1 between 2, the only even prime number, and 3, the first odd prime. All other prime gaps are even. There is only one pair of consecutive gaps having length 2: the gaps \n𝑔\n2\n and \n𝑔\n3\n between the primes 3, 5, and 7.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Andrica's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 118, \"prime\": false}\nB: {\"n\": 119, \"prime\": false}\nC: {\"n\": 120, \"prime\": false}\nD: {\"n\": 121, \"prime\": false}\nChoice:",
+    "decision": "B",
+    "index": 117,
+    "rechecked": [
+      {
+        "index": 116,
+        "result": {
+          "n": 118,
+          "prime": false
+        }
+      },
+      {
+        "index": 117,
+        "result": {
+          "n": 119,
+          "prime": false
+        }
+      },
+      {
+        "index": 118,
+        "result": {
+          "n": 120,
+          "prime": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 96,
+  "caseIndexEndExclusive": 120,
+  "cases": [
+    {
+      "n": 98,
+      "prime": false
+    },
+    {
+      "n": 99,
+      "prime": false
+    },
+    {
+      "n": 100,
+      "prime": false
+    },
+    {
+      "p": 101,
+      "q": 103,
+      "gap_test": true
+    },
+    {
+      "n": 102,
+      "prime": false
+    },
+    {
+      "p": 103,
+      "q": 107,
+      "gap_test": true
+    },
+    {
+      "n": 104,
+      "prime": false
+    },
+    {
+      "n": 105,
+      "prime": false
+    },
+    {
+      "n": 106,
+      "prime": false
+    },
+    {
+      "p": 107,
+      "q": 109,
+      "gap_test": true
+    },
+    {
+      "n": 108,
+      "prime": false
+    },
+    {
+      "p": 109,
+      "q": 113,
+      "gap_test": true
+    },
+    {
+      "n": 110,
+      "prime": false
+    },
+    {
+      "n": 111,
+      "prime": false
+    },
+    {
+      "n": 112,
+      "prime": false
+    },
+    {
+      "p": 113,
+      "q": 127,
+      "gap_test": true
+    },
+    {
+      "n": 114,
+      "prime": false
+    },
+    {
+      "n": 115,
+      "prime": false
+    },
+    {
+      "n": 116,
+      "prime": false
+    },
+    {
+      "n": 117,
+      "prime": false
+    },
+    {
+      "n": 118,
+      "prime": false
+    },
+    {
+      "n": 119,
+      "prime": false
+    },
+    {
+      "n": 120,
+      "prime": false
+    },
+    {
+      "n": 121,
+      "prime": false
+    }
+  ],
+  "cpuWallSeconds": 0.00011129499999640302,
+  "createdAt": "2026-12-01T17:04:38+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46697587853",
+  "references": [
+    {
+      "title": "Empirical evidence",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture#Empirical_evidence",
+      "excerpt": "Imran Ghory has used data on the largest prime gaps to confirm the conjecture for \n𝑛\n up to 1.3002×1016.[2] Using a more recent table of maximal gaps, the confirmation value can be extended exhaustively to 2×1019 > 264."
+    },
+    {
+      "title": "Simple observations",
+      "url": "https://en.wikipedia.org/wiki/Prime_gap#Simple_observations",
+      "excerpt": "The first, smallest, and only odd prime gap is the gap of size 1 between 2, the only even prime number, and 3, the first odd prime. All other prime gaps are even. There is only one pair of consecutive gaps having length 2: the gaps \n𝑔\n2\n and \n𝑔\n3\n between the primes 3, 5, and 7."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture",
+  "sourceCommit": "694c6dfd43528142f244b3fad81b6f466246b9e3"
+}
