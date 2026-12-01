@@ -1,0 +1,201 @@
+{
+  "events": [
+    {
+      "at": "2026-12-01T17:54:55.241536+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Andrica's conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T17:54:56.284002+00:00",
+      "kind": "search",
+      "text": "Andrica's conjecture Andrica conjectureprime gapconsecutive primegapexactar-",
+      "url": "https://html.duckduckgo.com/html/?q=Andrica%27s+conjecture+Andrica+conjectureprime+gapconsecutive+primegapexactar-"
+    },
+    {
+      "at": "2026-12-01T17:54:59.580976+00:00",
+      "kind": "open",
+      "text": "Andrica's conjecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture"
+    },
+    {
+      "at": "2026-12-01T17:55:01.325059+00:00",
+      "kind": "read",
+      "text": "Andrica's conjecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture"
+    },
+    {
+      "at": "2026-12-01T17:55:21.034622+00:00",
+      "kind": "check",
+      "text": "Repeated case 165 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Andrica's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Check consecutive prime gaps using exact integer arithmetic.",
+      "The model selected case 165 for closer inspection. Its recorded output was {\"p\": 167, \"q\": 173, \"gap_test\": true}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-05",
+  "model": {
+    "problem": "Andrica's conjecture",
+    "repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+    "revision": "1f03464768bfcc0319fc50da8ff5fb20b6417ba2",
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "model": "SmolLM2-1.7B-Instruct"
+  },
+  "problem": "Andrica's conjecture",
+  "task": "Check consecutive prime gaps using exact integer arithmetic.",
+  "prompt": "You are the Mathumo research planner studying Andrica's conjecture. Task: Check consecutive prime gaps using exact integer arithmetic. Previous batch summary: Computed case indices 120 through 143. {'n': 143, 'prime': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Andrica's conjecture (named after Romanian mathematician Dorin Andrica [es]) is a conjecture regarding the gaps between prime numbers.[1]",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Andrica's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 166, \"prime\": false}\nB: {\"p\": 167, \"q\": 173, \"gap_test\": true}\nC: {\"n\": 168, \"prime\": false}\nD: {\"n\": 169, \"prime\": false}\nChoice:",
+    "decision": "B",
+    "index": 165,
+    "rechecked": [
+      {
+        "index": 164,
+        "result": {
+          "n": 166,
+          "prime": false
+        }
+      },
+      {
+        "index": 165,
+        "result": {
+          "p": 167,
+          "q": 173,
+          "gap_test": true
+        }
+      },
+      {
+        "index": 166,
+        "result": {
+          "n": 168,
+          "prime": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 144,
+  "caseIndexEndExclusive": 168,
+  "cases": [
+    {
+      "n": 146,
+      "prime": false
+    },
+    {
+      "n": 147,
+      "prime": false
+    },
+    {
+      "n": 148,
+      "prime": false
+    },
+    {
+      "p": 149,
+      "q": 151,
+      "gap_test": true
+    },
+    {
+      "n": 150,
+      "prime": false
+    },
+    {
+      "p": 151,
+      "q": 157,
+      "gap_test": true
+    },
+    {
+      "n": 152,
+      "prime": false
+    },
+    {
+      "n": 153,
+      "prime": false
+    },
+    {
+      "n": 154,
+      "prime": false
+    },
+    {
+      "n": 155,
+      "prime": false
+    },
+    {
+      "n": 156,
+      "prime": false
+    },
+    {
+      "p": 157,
+      "q": 163,
+      "gap_test": true
+    },
+    {
+      "n": 158,
+      "prime": false
+    },
+    {
+      "n": 159,
+      "prime": false
+    },
+    {
+      "n": 160,
+      "prime": false
+    },
+    {
+      "n": 161,
+      "prime": false
+    },
+    {
+      "n": 162,
+      "prime": false
+    },
+    {
+      "p": 163,
+      "q": 167,
+      "gap_test": true
+    },
+    {
+      "n": 164,
+      "prime": false
+    },
+    {
+      "n": 165,
+      "prime": false
+    },
+    {
+      "n": 166,
+      "prime": false
+    },
+    {
+      "p": 167,
+      "q": 173,
+      "gap_test": true
+    },
+    {
+      "n": 168,
+      "prime": false
+    },
+    {
+      "n": 169,
+      "prime": false
+    }
+  ],
+  "cpuWallSeconds": 0.00011444099999380342,
+  "createdAt": "2026-12-01T17:55:21+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46707759697",
+  "references": [
+    {
+      "title": "Andrica's conjecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture",
+      "excerpt": "Andrica's conjecture (named after Romanian mathematician Dorin Andrica [es]) is a conjecture regarding the gaps between prime numbers.[1]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture",
+  "sourceCommit": "b81b247996f570225608cbdfd5e91d5708bb2340"
+}
