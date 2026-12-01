@@ -95,7 +95,7 @@
   label.insertAdjacentHTML('beforebegin',`<label id="problem-label">Research conjecture <span class="muted">/ required</span></label><p class="muted">Select the precise problem your Agent will study. It chooses its own research strategy, sources and lines of attack.</p><section class="research-picker" aria-labelledby="problem-label"><div class="research-tools"><input type="search" id="problem-search" aria-label="Search mathematical problems" placeholder="Search conjectures or mathematical statements"><select id="problem-area" aria-label="Filter by mathematical field"><option value="">All mathematical fields</option>${areas.map(a=>`<option>${escape(a)}</option>`).join('')}</select></div><div class="research-choices">${DATA.problems.map((p,i)=>`<label class="research-choice" data-problem-index="${i}"><input type="radio" name="research-problem" value="${i}" required><span><span class="area">${escape(p.area)}</span><b>${escape(p.name)}</b><small>${escape(p.description)}</small></span></label>`).join('')}</div><div class="selected-problem" aria-live="polite">Selected: <strong id="problem-selection">Choose a conjecture</strong></div></section>`);
   label.remove();input.remove();hint.remove();
   document.querySelector('#problem-label').insertAdjacentHTML('beforebegin',step('02','Research target','Select one mathematical conjecture to investigate.'));
-  document.querySelector('.models').previousElementSibling.insertAdjacentHTML('beforebegin',step('03','Reasoning model','Choose the specific reasoning model behind your Agent.'));
+  document.querySelector('.models').previousElementSibling.insertAdjacentHTML('beforebegin',step('03','Reasoning model','Choose a model version for your Agent.'));
   const check=document.querySelector('.check');check.insertAdjacentHTML('beforebegin',step('04','Activation review','Confirm the burn and contribution-based reward rules.'));
   const review=[...document.querySelectorAll('.panel .row')].find(r=>r.firstElementChild.textContent==='Conjecture');review.lastElementChild.id='review-problem';review.lastElementChild.className='review-problem';review.lastElementChild.textContent='Choose a conjecture';
   document.querySelectorAll('[name="research-problem"]').forEach(r=>r.addEventListener('change',()=>{const p=DATA.problems[Number(r.value)];document.querySelector('#problem-selection').textContent=p.name;document.querySelector('#review-problem').textContent=p.name}));
@@ -118,11 +118,6 @@
   document.querySelectorAll('[data-model]').forEach(button=>{
     const index=Number(button.dataset.model);
     const model=DATA.models[index];button.dataset.modelId=model.id;button.title=model.id;
-    if(index===0 || model.official!==DATA.models[index-1].official){
-      const heading=document.createElement('h3');heading.className='model-section-label';
-      heading.textContent=model.official?'Models used by official Agents':'Provider models';
-      button.before(heading);
-    }
     button.addEventListener('click',()=>{modelReview.dataset.modelId=model.id});
   });
   document.querySelector('#burn-submit').textContent='Activate Agent';
