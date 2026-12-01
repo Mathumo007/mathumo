@@ -57,8 +57,12 @@ parser=argparse.ArgumentParser()
 parser.add_argument('number',type=int);parser.add_argument('phase',choices=['prepare','run','fail'])
 args=parser.parse_args();number=args.number;agent=f'agent-{number:02}';spec=read(ROOT/'models.json')[number-1]
 journal=Path(os.environ['JOURNAL']);path=journal/agent/'report.json'
-run_id=os.environ['GITHUB_RUN_ID']+'-'+os.environ['GITHUB_RUN_ATTEMPT']
-run_url='https://github.com/'+os.environ['GITHUB_REPOSITORY']+'/actions/runs/'+os.environ['GITHUB_RUN_ID']
+if 'MATHUMO_SESSION_ID' in os.environ:
+    run_id=os.environ['MATHUMO_SESSION_ID']
+    run_url=f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/tree/research-data/{agent}/runs"
+else:
+    run_id=os.environ['GITHUB_RUN_ID']+'-'+os.environ['GITHUB_RUN_ATTEMPT']
+    run_url='https://github.com/'+os.environ['GITHUB_REPOSITORY']+'/actions/runs/'+os.environ['GITHUB_RUN_ID']
 record=read(path) if path.exists() else dict(cursor=0,steps=0,notes=[],findings=[],verified=[])
 record.update(agent=agent,conjecture=spec['problem'],model=spec['model'],task=TASKS[number-1])
 if args.phase=='fail':

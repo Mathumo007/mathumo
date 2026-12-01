@@ -42,7 +42,7 @@ class Workbench:
         self.phase='Opening workbook'
         self.tmp=tempfile.TemporaryDirectory()
         self.pw=sync_playwright().start()
-        self.browser=self.pw.chromium.launch(channel='chrome',headless=False,args=['--kiosk','--window-position=0,0','--window-size=1000,600','--no-first-run','--disable-session-crashed-bubble'])
+        self.browser=self.pw.chromium.launch(channel=os.environ.get('MATHUMO_BROWSER','chrome'),headless=False,args=['--kiosk','--window-position=0,0','--window-size=1000,600','--no-first-run','--disable-session-crashed-bubble'])
         self.context=self.browser.new_context(viewport={'width':1000,'height':600},
             record_video_dir=self.tmp.name,record_video_size={'width':1000,'height':600},reduced_motion='reduce')
         self.page=self.context.new_page()
