@@ -32,7 +32,7 @@
       if(!playing){img.hidden=false;imageSurface.hidden=false;}
     }
     stream.onwaiting=()=>{if(attached){state.textContent='Buffering live browser';state.classList.remove('on-air');}};
-    stream.onplaying=()=>{if(!attached)return;stream.hidden=false;img.hidden=true;panel.hidden=false;
+    stream.onplaying=()=>{if(!attached)return;readingShot.hidden=true;stream.hidden=false;img.hidden=true;panel.hidden=false;
       surface.classList.add('has-research-screen');state.textContent='Live browser';state.classList.add('on-air');button.hidden=true;};
     async function liveVideo(){
       if(checking||!inView||document.hidden)return;
@@ -54,13 +54,35 @@
         stream.play().catch(()=>{stream.controls=true;stream.hidden=false;});
       }catch{}finally{checking=false;}
     }
+    const readingShot=new Image();readingShot.alt='Reference page opened by this Agent';
+    readingShot.hidden=true;
+    if(imageSurface.tagName==='A')imageSurface.append(readingShot);else imageSurface.after(readingShot);
+    let lastReading,loadedReading='',readingRequest='';
+    document.addEventListener('mathumo-report',({detail})=>{
+      if(detail.agent!==surface.dataset.runtime||!detail.lastReading)return;
+      lastReading=detail.lastReading;
+      if(readingRequest===lastReading.run)return;
+      readingRequest=lastReading.run;
+      readingShot.onload=()=>{loadedReading=readingRequest;};
+      readingShot.onerror=()=>{readingRequest='';loadedReading='';};
+      readingShot.src='https://raw.githubusercontent.com/dellmodrun/mathumo/research-data/'+encodeURIComponent(detail.agent)+'/last-reading.jpg?run='+encodeURIComponent(readingRequest);
+    });
+    function readingPreview(show){
+      readingShot.hidden=!show;
+      if(!playing){img.hidden=show||(attached&&!stream.hidden);}
+      if(show){
+        state.textContent='Last research visit';state.classList.remove('on-air');
+        phase.textContent=lastReading.title;
+        time.textContent=new Date(lastReading.captured).toLocaleString();
+      }
+    }
     function stopReplay(){
       playing=false;replay.pause();replay.removeAttribute('src');replay.load();
       replay.hidden=true;imageSurface.hidden=false;button.textContent='Watch recording';
     }
     button.onclick=()=>{
       if(playing){stopReplay();return;}
-      playing=true;imageSurface.hidden=true;replay.hidden=false;replay.src=url+'/replay?run='+encodeURIComponent(recording);
+      playing=true;readingShot.hidden=true;imageSurface.hidden=true;replay.hidden=false;replay.src=url+'/replay?run='+encodeURIComponent(recording);
       button.textContent='Back to screen';replay.play().catch(()=>{});
     };
     replay.onerror=()=>{if(playing){stopReplay();phase.textContent='Recording unavailable';}};
@@ -85,6 +107,8 @@
         }
         const live=headers.get('X-Live')==='1' && Date.now()-Date.parse(stamp)<18000;
         state.textContent=attached?(stream.readyState>=3?'Live browser':'Buffering live browser'):live?'Recent research frame':'Last captured frame';state.classList.toggle('on-air',attached&&stream.readyState>=3&&!stream.paused);
+        readingPreview(!live&&!attached&&!playing&&!!loadedReading&&loadedReading===run);
+        if(!playing&&!attached&&!live)button.textContent='Watch recording';
         interval=live?1400:3500;
         if(!attached && !playing && (Date.now()-lastReplayCheck>20000 || (!live && recording!==run))){
           lastReplayCheck=Date.now();

@@ -46,6 +46,8 @@ class Workbench:
         from broadcast import Broadcast
         self.broadcast=Broadcast(self)
         self.references=[]
+        self.reading_frame=None
+        self.agent=agent
         self.source='https://en.wikipedia.org/wiki/'+PAGES[number-1]
         # Open only an explicitly configured public reference; block scripts and third-party requests.
         def allowed(route):
@@ -97,6 +99,7 @@ class Workbench:
                     from urllib.parse import quote
                     self.references.append(dict(title=title,url=self.page.url+'#'+quote(heading.get_attribute('id')),excerpt=excerpt))
                     self.frame('Reading '+title[:60])
+                    self.save_reading_frame()
                     return excerpt[:350]
         candidates=[(i,t.strip()) for i,t in enumerate(paragraphs.all_text_contents()) if len(t.strip())>90]
         if not candidates:return ''
@@ -105,7 +108,12 @@ class Workbench:
         paragraphs.nth(i).evaluate("e=>{e.scrollIntoView({behavior:'smooth',block:'center'});const r=new Range();r.selectNodeContents(e);getSelection().removeAllRanges();getSelection().addRange(r)}")
         self.references.append(dict(title=self.page.title(),url=self.page.url,excerpt=excerpt[:420]))
         self.frame(phase)
+        self.save_reading_frame()
         return excerpt[:350]
+    def save_reading_frame(self):
+        picture=Path(self.repo)/self.agent/"last-reading.jpg"
+        self.page.screenshot(path=str(picture),type="jpeg",quality=78)
+        self.reading_frame=dict(title=self.references[-1]["title"],run=self.run_id,captured=datetime.now(timezone.utc).isoformat())
     def git(self,*args,body=None,check=True):
         return subprocess.run(['git','-C',self.repo,'-c','user.name=Mathumo screen recorder',
             '-c','user.email=research@users.noreply.github.com',*args],input=body,stdout=subprocess.PIPE,check=check)

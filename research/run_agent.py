@@ -73,6 +73,7 @@ else:
     screen=Workbench(number,agent,spec,TASKS[number-1],run_id)
     complete=False
     try:
+        if screen.reading_frame:record['lastReading']=screen.reading_frame
         state('Selecting experiment')
         choice,prompt=model_choice()
         end=min(limit,start+(24 if choice=='A' else 6))
