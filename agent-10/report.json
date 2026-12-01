@@ -1,6 +1,6 @@
 {
-  "cursor": 42,
-  "steps": 4,
+  "cursor": 48,
+  "steps": 5,
   "notes": [
     {
       "text": "gemma-2-2b-it selected range scan: 24 cases. Search coprime a + b = c triples for small radicals.",
@@ -29,32 +29,40 @@
     {
       "text": "After observing the outputs, the model chose case 41 for a local recheck: {\"c\": 44, \"min_radical_witness\": [1, 43, 946]}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-10/runs/46695591364-1.json"
+    },
+    {
+      "text": "gemma-2-2b-it selected close inspection: 6 cases. Search coprime a + b = c triples for small radicals.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-10/runs/46697587853-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 47 for a local recheck: {\"c\": 50, \"min_radical_witness\": [1, 49, 70]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-10/runs/46697587853-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"c\": 39, \"min_radical_witness\": [7, 32, 546]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-10/runs/46695591364-1.json"
+      "text": "{\"c\": 45, \"min_radical_witness\": [1, 44, 330]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-10/runs/46697587853-1.json"
     },
     {
-      "text": "{\"c\": 40, \"min_radical_witness\": [1, 39, 390]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-10/runs/46695591364-1.json"
+      "text": "{\"c\": 46, \"min_radical_witness\": [1, 45, 690]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-10/runs/46697587853-1.json"
     },
     {
-      "text": "{\"c\": 41, \"min_radical_witness\": [9, 32, 246]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-10/runs/46695591364-1.json"
+      "text": "{\"c\": 47, \"min_radical_witness\": [2, 45, 1410]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-10/runs/46697587853-1.json"
     },
     {
-      "text": "{\"c\": 42, \"min_radical_witness\": [1, 41, 1722]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-10/runs/46695591364-1.json"
+      "text": "{\"c\": 48, \"min_radical_witness\": [1, 47, 282]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-10/runs/46697587853-1.json"
     },
     {
-      "text": "{\"c\": 43, \"min_radical_witness\": [16, 27, 258]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-10/runs/46695591364-1.json"
+      "text": "{\"c\": 49, \"min_radical_witness\": [1, 48, 42]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-10/runs/46697587853-1.json"
     },
     {
-      "text": "{\"c\": 44, \"min_radical_witness\": [1, 43, 946]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-10/runs/46695591364-1.json"
+      "text": "{\"c\": 50, \"min_radical_witness\": [1, 49, 70]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-10/runs/46697587853-1.json"
     }
   ],
   "verified": [],
@@ -62,95 +70,95 @@
   "conjecture": "abc conjecture",
   "model": "gemma-2-2b-it",
   "task": "Search coprime a + b = c triples for small radicals.",
-  "state": "Computing cases",
-  "updatedAt": "2026-12-01T17:17:17+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T17:17:43+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46697587853",
-  "lastStepAt": "2026-12-01T16:53:50+00:00",
-  "summary": "Computed case indices 36 through 41.",
+  "lastStepAt": "2026-12-01T17:17:36+00:00",
+  "summary": "Computed case indices 42 through 47.",
   "lastCases": [
     {
-      "c": 40,
+      "c": 46,
       "min_radical_witness": [
         1,
-        39,
-        390
+        45,
+        690
       ]
     },
     {
-      "c": 41,
+      "c": 47,
       "min_radical_witness": [
-        9,
-        32,
-        246
+        2,
+        45,
+        1410
       ]
     },
     {
-      "c": 42,
-      "min_radical_witness": [
-        1,
-        41,
-        1722
-      ]
-    },
-    {
-      "c": 43,
-      "min_radical_witness": [
-        16,
-        27,
-        258
-      ]
-    },
-    {
-      "c": 44,
+      "c": 48,
       "min_radical_witness": [
         1,
-        43,
-        946
+        47,
+        282
+      ]
+    },
+    {
+      "c": 49,
+      "min_radical_witness": [
+        1,
+        48,
+        42
+      ]
+    },
+    {
+      "c": 50,
+      "min_radical_witness": [
+        1,
+        49,
+        70
       ]
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-10/runs/46695591364-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-10/runs/46697587853-1.json",
   "lastFocus": {
-    "index": 41,
+    "index": 47,
     "observed": {
-      "c": 44,
+      "c": 50,
       "min_radical_witness": [
         1,
-        43,
-        946
+        49,
+        70
       ]
     },
     "neighbours": [
       {
-        "index": 40,
+        "index": 46,
         "result": {
-          "c": 43,
+          "c": 49,
           "min_radical_witness": [
-            16,
-            27,
-            258
+            1,
+            48,
+            42
           ]
         }
       },
       {
-        "index": 41,
+        "index": 47,
         "result": {
-          "c": 44,
+          "c": 50,
           "min_radical_witness": [
             1,
-            43,
-            946
+            49,
+            70
           ]
         }
       },
       {
-        "index": 42,
+        "index": 48,
         "result": {
-          "c": 45,
+          "c": 51,
           "min_radical_witness": [
             1,
-            44,
-            330
+            50,
+            510
           ]
         }
       }
