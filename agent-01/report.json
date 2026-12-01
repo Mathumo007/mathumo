@@ -1,15 +1,7 @@
 {
-  "cursor": 102,
-  "steps": 8,
+  "cursor": 108,
+  "steps": 9,
   "notes": [
-    {
-      "text": "After observing the outputs, the model chose case 45 for a local recheck: {\"n\": 47, \"steps\": 104, \"terminal\": 1}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46688387474-1.json"
-    },
-    {
-      "text": "Qwen2.5-0.5B-Instruct selected close inspection: 6 cases. Count Collatz steps and record terminal values.",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46694286372-1.json"
-    },
     {
       "text": "After observing the outputs, the model chose case 53 for a local recheck: {\"n\": 55, \"steps\": 112, \"terminal\": 1}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46694286372-1.json"
@@ -53,16 +45,40 @@
     {
       "text": "After observing the outputs, the model chose case 99 for a local recheck: {\"n\": 101, \"steps\": 25, \"terminal\": 1}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46710736989-1.json"
+    },
+    {
+      "text": "Qwen2.5-0.5B-Instruct selected close inspection: 6 cases. Count Collatz steps and record terminal values.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46714640422-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 107 for a local recheck: {\"n\": 109, \"steps\": 113, \"terminal\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46714640422-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"n\": 102, \"steps\": 25, \"terminal\": 1}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46710736989-1.json"
+      "text": "{\"n\": 104, \"steps\": 12, \"terminal\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46714640422-1.json"
     },
     {
-      "text": "{\"n\": 103, \"steps\": 87, \"terminal\": 1}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46710736989-1.json"
+      "text": "{\"n\": 105, \"steps\": 38, \"terminal\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46714640422-1.json"
+    },
+    {
+      "text": "{\"n\": 106, \"steps\": 12, \"terminal\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46714640422-1.json"
+    },
+    {
+      "text": "{\"n\": 107, \"steps\": 100, \"terminal\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46714640422-1.json"
+    },
+    {
+      "text": "{\"n\": 108, \"steps\": 113, \"terminal\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46714640422-1.json"
+    },
+    {
+      "text": "{\"n\": 109, \"steps\": 113, \"terminal\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46714640422-1.json"
     }
   ],
   "verified": [],
@@ -70,76 +86,76 @@
   "conjecture": "Collatz conjecture",
   "model": "Qwen2.5-0.5B-Instruct",
   "task": "Count Collatz steps and record terminal values.",
-  "state": "Preparing model",
-  "updatedAt": "2026-12-01T18:28:10+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T18:29:36+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46714640422",
-  "lastStepAt": "2026-12-01T18:10:40+00:00",
-  "summary": "Computed case indices 78 through 101.",
+  "lastStepAt": "2026-12-01T18:29:36+00:00",
+  "summary": "Computed case indices 102 through 107.",
   "lastCases": [
     {
-      "n": 99,
-      "steps": 25,
+      "n": 105,
+      "steps": 38,
       "terminal": 1
     },
     {
-      "n": 100,
-      "steps": 25,
+      "n": 106,
+      "steps": 12,
       "terminal": 1
     },
     {
-      "n": 101,
-      "steps": 25,
+      "n": 107,
+      "steps": 100,
       "terminal": 1
     },
     {
-      "n": 102,
-      "steps": 25,
+      "n": 108,
+      "steps": 113,
       "terminal": 1
     },
     {
-      "n": 103,
-      "steps": 87,
+      "n": 109,
+      "steps": 113,
       "terminal": 1
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46710736989-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46714640422-1.json",
   "lastFocus": {
-    "index": 99,
+    "index": 107,
     "observed": {
-      "n": 101,
-      "steps": 25,
+      "n": 109,
+      "steps": 113,
       "terminal": 1
     },
     "neighbours": [
       {
-        "index": 98,
+        "index": 106,
         "result": {
-          "n": 100,
-          "steps": 25,
+          "n": 108,
+          "steps": 113,
           "terminal": 1
         }
       },
       {
-        "index": 99,
+        "index": 107,
         "result": {
-          "n": 101,
-          "steps": 25,
+          "n": 109,
+          "steps": 113,
           "terminal": 1
         }
       },
       {
-        "index": 100,
+        "index": 108,
         "result": {
-          "n": 102,
-          "steps": 25,
+          "n": 110,
+          "steps": 113,
           "terminal": 1
         }
       }
     ]
   },
   "lastReading": {
-    "title": "Loop Termination and Generalized Collatz Sequences",
-    "run": "46710736989-1",
-    "captured": "2026-12-01T18:10:38.793187+00:00"
+    "title": "A Divisor-Sum Analogue of the Collatz Map",
+    "run": "46714640422-1",
+    "captured": "2026-12-01T18:29:33.610702+00:00"
   }
 }
