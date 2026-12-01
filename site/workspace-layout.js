@@ -144,7 +144,11 @@
       add({at:d.createdAt,kind:'check',text:'Completed cases '+d.caseIndexStart+' through '+(d.caseIndexEndExclusive-1)+'.'});paint();
       writing.replaceChildren(node('h2','','Session write-up'),node('h3','',d.writing?.title||d.problem));
       const paragraphs=d.writing?.body||[d.task,'Tested '+d.cases.length+' inputs. Case '+d.followup.index+' was selected for a neighbouring-case check.'];
-      for(const text of paragraphs)writing.append(node('p','',text));
+      for(const text of paragraphs){
+        const line=text.includes('Its recorded output was ')&&d.observationText
+          ? 'The model selected case '+d.followup.index+' for closer inspection. '+d.observationText : text;
+        writing.append(node('p','',line));
+      }
       const source=node('a','','Open execution record');source.href=d.runUrl;source.target='_blank';source.rel='noopener';writing.append(source);
       meter.textContent=Number.isFinite(d.cpuWallSeconds)?'Measured case computation: '+d.cpuWallSeconds.toPrecision(3)+' seconds. Inference and browser time are excluded.':'';
     });
