@@ -1,0 +1,132 @@
+{
+  "events": [
+    {
+      "at": "2026-12-01T17:28:10.580792+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Collatz conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T17:28:11.177276+00:00",
+      "kind": "search",
+      "text": "Collatz conjecture Collatz conjecture mathematics paper",
+      "url": "https://html.duckduckgo.com/html/?q=Collatz+conjecture+Collatz+conjecture+mathematics+paper"
+    },
+    {
+      "at": "2026-12-01T17:28:15.835589+00:00",
+      "kind": "open",
+      "text": "Collatz Conjecture -- from Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/CollatzConjecture.html"
+    },
+    {
+      "at": "2026-12-01T17:28:18.108791+00:00",
+      "kind": "read",
+      "text": "Collatz Conjecture -- from Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/CollatzConjecture.html"
+    },
+    {
+      "at": "2026-12-01T17:28:37.112045+00:00",
+      "kind": "check",
+      "text": "Repeated case 69 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 69 for closer inspection. Its recorded output was {\"n\": 71, \"steps\": 102, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 60 through 65. {'n': 67, 'steps': 27, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): The Collatz conjecture is a problem traditionally attributed to L. Collatz. Its exact date of origin is unclear, although Collatz traced its development to investigations of iterations of arithmetic functions begun during his student years from 1928 to 1933 (Lagarias 1985; Wirsching 1998, p. 11; Collatz 2010, pp. 241-245). It is also called the  mapping,  problem, Hasse's algorithm, Kakutani's problem, Syracuse algorithm, Syracuse problem, Thwait",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 70, \"steps\": 14, \"terminal\": 1}\nB: {\"n\": 71, \"steps\": 102, \"terminal\": 1}\nC: {\"n\": 72, \"steps\": 22, \"terminal\": 1}\nD: {\"n\": 73, \"steps\": 115, \"terminal\": 1}\nChoice:",
+    "decision": "B",
+    "index": 69,
+    "rechecked": [
+      {
+        "index": 68,
+        "result": {
+          "n": 70,
+          "steps": 14,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 69,
+        "result": {
+          "n": 71,
+          "steps": 102,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 70,
+        "result": {
+          "n": 72,
+          "steps": 22,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 66,
+  "caseIndexEndExclusive": 72,
+  "cases": [
+    {
+      "n": 68,
+      "steps": 14,
+      "terminal": 1
+    },
+    {
+      "n": 69,
+      "steps": 14,
+      "terminal": 1
+    },
+    {
+      "n": 70,
+      "steps": 14,
+      "terminal": 1
+    },
+    {
+      "n": 71,
+      "steps": 102,
+      "terminal": 1
+    },
+    {
+      "n": 72,
+      "steps": 22,
+      "terminal": 1
+    },
+    {
+      "n": 73,
+      "steps": 115,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 9.295399999587062e-05,
+  "createdAt": "2026-12-01T17:28:37+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46702914264",
+  "references": [
+    {
+      "title": "Collatz Conjecture -- from Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/CollatzConjecture.html",
+      "excerpt": "The Collatz conjecture is a problem traditionally attributed to L. Collatz. Its exact date of origin is unclear, although Collatz traced its development to investigations of iterations of arithmetic functions begun during his student years from 1928 to 1933 (Lagarias 1985; Wirsching 1998, p. 11; Collatz 2010, pp. 241-245). It is also called the  mapping,  problem, Hasse's algorithm, Kakutani's problem, Syracuse algor"
+    }
+  ],
+  "referenceUrl": "https://mathworld.wolfram.com/CollatzConjecture.html",
+  "sourceCommit": "ab21c4a4aa779cb81a377b3a8c5cf56cf3f355cf"
+}
