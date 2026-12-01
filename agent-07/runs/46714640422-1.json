@@ -1,0 +1,236 @@
+{
+  "events": [
+    {
+      "at": "2026-12-01T18:35:55.222266+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Gilbreath's conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T18:35:55.777341+00:00",
+      "kind": "search",
+      "text": "Gilbreath's conjecture gilbreath conjecture prime differencerowsup",
+      "url": "https://html.duckduckgo.com/html/?q=Gilbreath%27s+conjecture+gilbreath+conjecture+prime+differencerowsup"
+    },
+    {
+      "at": "2026-12-01T18:35:56.988893+00:00",
+      "kind": "open",
+      "text": "Gilbreath's Conjecture - from Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/GilbreathsConjecture.html"
+    },
+    {
+      "at": "2026-12-01T18:35:57.335372+00:00",
+      "kind": "read",
+      "text": "Gilbreath's Conjecture - from Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/GilbreathsConjecture.html"
+    },
+    {
+      "at": "2026-12-01T18:35:57.335407+00:00",
+      "kind": "search",
+      "text": "Gilbreath's conjecture gilbreath conjecture prime differencerowsup",
+      "url": "https://arxiv.org/search/?query=Gilbreath%27s+conjecture+gilbreath+conjecture+prime+differencerowsup&searchtype=all"
+    },
+    {
+      "at": "2026-12-01T18:35:57.653496+00:00",
+      "kind": "search",
+      "text": "Gilbreath's conjecture",
+      "url": "https://arxiv.org/search/?query=Gilbreath%27s+conjecture&searchtype=all"
+    },
+    {
+      "at": "2026-12-01T18:35:58.415240+00:00",
+      "kind": "open",
+      "text": "Gilbreath's conjecture: a Cramér random model and a deterministic analysis",
+      "url": "https://arxiv.org/abs/2607.08712"
+    },
+    {
+      "at": "2026-12-01T18:35:58.635503+00:00",
+      "kind": "read",
+      "text": "Gilbreath's conjecture: a Cramér random model and a deterministic analysis",
+      "url": "https://arxiv.org/abs/2607.08712"
+    },
+    {
+      "at": "2026-12-01T18:35:58.687249+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T18:35:59.568015+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 156 through 179.",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T18:36:00.149155+00:00",
+      "kind": "check",
+      "text": "Repeated case 179 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Gilbreath's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Compute leading entries of successive prime-difference rows.",
+      "The model selected case 179 for closer inspection. Its recorded output was {\"depth\": 181, \"first_difference\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-07",
+  "model": {
+    "problem": "Gilbreath's conjecture",
+    "repo": "bartowski/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+    "revision": "69a2c192eed24297fb09a34d8ba948b8624cc3e2",
+    "file": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "0128e77564e43d40682f82d7ebe8a9abdf0c24c8f55fa85629f8cc156b1b6560",
+    "model": "Qwen2.5-Coder-0.5B-Instruct"
+  },
+  "problem": "Gilbreath's conjecture",
+  "task": "Compute leading entries of successive prime-difference rows.",
+  "prompt": "You are the Mathumo research planner studying Gilbreath's conjecture. Task: Compute leading entries of successive prime-difference rows. Previous batch summary: Computed case indices 132 through 155. {'depth': 157, 'first_difference': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Gilbreath's conjecture states that  for all  in the following array of differences (Guy 1994). Let the difference of successive primes be defined by , and  by Gilbreath's conjecture asserts that if one starts with the sequence of primes and takes successive absolute differences to create a triangular array, then the left diagonal of this array consists entirely of ones after the first row. In this paper, we show that the analogue of this conjecture for a Cramér random model",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Gilbreath's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"depth\": 178, \"first_difference\": 1}\nB: {\"depth\": 179, \"first_difference\": 1}\nC: {\"depth\": 180, \"first_difference\": 1}\nD: {\"depth\": 181, \"first_difference\": 1}\nChoice:",
+    "decision": "D",
+    "index": 179,
+    "rechecked": [
+      {
+        "index": 178,
+        "result": {
+          "depth": 180,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 179,
+        "result": {
+          "depth": 181,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 180,
+        "result": {
+          "depth": 182,
+          "first_difference": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 156,
+  "caseIndexEndExclusive": 180,
+  "cases": [
+    {
+      "depth": 158,
+      "first_difference": 1
+    },
+    {
+      "depth": 159,
+      "first_difference": 1
+    },
+    {
+      "depth": 160,
+      "first_difference": 1
+    },
+    {
+      "depth": 161,
+      "first_difference": 1
+    },
+    {
+      "depth": 162,
+      "first_difference": 1
+    },
+    {
+      "depth": 163,
+      "first_difference": 1
+    },
+    {
+      "depth": 164,
+      "first_difference": 1
+    },
+    {
+      "depth": 165,
+      "first_difference": 1
+    },
+    {
+      "depth": 166,
+      "first_difference": 1
+    },
+    {
+      "depth": 167,
+      "first_difference": 1
+    },
+    {
+      "depth": 168,
+      "first_difference": 1
+    },
+    {
+      "depth": 169,
+      "first_difference": 1
+    },
+    {
+      "depth": 170,
+      "first_difference": 1
+    },
+    {
+      "depth": 171,
+      "first_difference": 1
+    },
+    {
+      "depth": 172,
+      "first_difference": 1
+    },
+    {
+      "depth": 173,
+      "first_difference": 1
+    },
+    {
+      "depth": 174,
+      "first_difference": 1
+    },
+    {
+      "depth": 175,
+      "first_difference": 1
+    },
+    {
+      "depth": 176,
+      "first_difference": 1
+    },
+    {
+      "depth": 177,
+      "first_difference": 1
+    },
+    {
+      "depth": 178,
+      "first_difference": 1
+    },
+    {
+      "depth": 179,
+      "first_difference": 1
+    },
+    {
+      "depth": 180,
+      "first_difference": 1
+    },
+    {
+      "depth": 181,
+      "first_difference": 1
+    }
+  ],
+  "cpuWallSeconds": 0.018653772999925877,
+  "createdAt": "2026-12-01T18:36:00+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46714640422",
+  "references": [
+    {
+      "title": "Gilbreath's Conjecture - from Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/GilbreathsConjecture.html",
+      "excerpt": "Gilbreath's conjecture states that  for all  in the following array of differences (Guy 1994). Let the difference of successive primes be defined by , and  by"
+    },
+    {
+      "title": "Gilbreath's conjecture: a Cramér random model and a deterministic analysis",
+      "url": "https://arxiv.org/abs/2607.08712",
+      "excerpt": "Gilbreath's conjecture asserts that if one starts with the sequence of primes and takes successive absolute differences to create a triangular array, then the left diagonal of this array consists entirely of ones after the first row. In this paper, we show that the analogue of this conjecture for a Cramér random model holds, in which the (normalized) prime gaps are replaced by independent random variables with geomet"
+    }
+  ],
+  "referenceUrl": "https://arxiv.org/abs/2607.08712",
+  "sourceCommit": "0739d983160c51d95da6408f60239f27608105d9"
+}
