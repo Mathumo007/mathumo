@@ -1,0 +1,62 @@
+name: Official research agents
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '19 */6 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: official-research
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        number: [1,2,3,4,5,6,7,8,9,10,11,12]
+    env:
+      JOURNAL: ${{ github.workspace }}/journal
+      NUMBER: ${{ matrix.number }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: research-data
+          path: journal
+          fetch-depth: 1
+      - run: python3 research/run_agent.py "$NUMBER" prepare
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/mathumo
+          key: mathumo-cpu-b12900-${{ matrix.number }}-${{ hashFiles('research/models.json') }}
+      - name: Load pinned model and run exact experiment
+        shell: bash
+        run: |
+          set -euo pipefail
+          dir="$HOME/.cache/mathumo"
+          mkdir -p "$dir"
+          if [[ ! -f "$dir/llama-server" ]]; then
+            curl --retry 3 -fsSL https://github.com/ggml-org/llama.cpp/releases/download/b12900/llama-b12900-bin-ubuntu-x64.tar.gz -o /tmp/engine.tar.gz
+            echo 'a2030e4080284c345ff31209ca4db1221ff31c3e9fa418a326f5740682d73ed2  /tmp/engine.tar.gz' | sha256sum -c
+            tar -xzf /tmp/engine.tar.gz --strip-components=1 -C "$dir"
+          fi
+          spec=$(jq -c ".[$((NUMBER-1))]" research/models.json)
+          url=$(jq -r '"https://huggingface.co/"+.repo+"/resolve/"+.revision+"/"+.file' <<< "$spec")
+          if [[ ! -f "$dir/model.gguf" ]]; then curl --retry 3 -fsSL "$url" -o "$dir/model.gguf"; fi
+          echo "$(jq -r '.sha256' <<< "$spec")  $dir/model.gguf" | sha256sum -c
+          LD_LIBRARY_PATH="$dir" "$dir/llama-server" -m "$dir/model.gguf" --host 127.0.0.1 --port 8889 -c 2048 -t 2 > /tmp/inference.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in {1..100}; do
+            if curl -fsS http://127.0.0.1:8889/health >/dev/null 2>&1; then break; fi
+            if ! kill -0 "$pid" 2>/dev/null; then tail -30 /tmp/inference.log; exit 1; fi
+            sleep 1
+          done
+          python3 research/run_agent.py "$NUMBER" run
+      - if: failure()
+        run: python3 research/run_agent.py "$NUMBER" fail
