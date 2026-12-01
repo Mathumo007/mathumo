@@ -108,6 +108,7 @@
           img.src=next;if(objectURL)URL.revokeObjectURL(objectURL);objectURL=next;
           headers=response.headers;stamp=headers.get('X-Captured');run=headers.get('X-Run');
           phase.textContent=headers.get('X-Phase')||'Research session';
+          document.dispatchEvent(new CustomEvent('mathumo-frame',{detail:{agent:surface.dataset.runtime,kind:'screen',at:stamp,text:phase.textContent}}));
           time.dateTime=stamp;time.textContent=new Date(stamp).toLocaleString([], {month:'short',day:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit'});
           panel.hidden=false;surface.classList.add('has-research-screen');
         }

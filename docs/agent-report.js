@@ -94,6 +94,7 @@
       if(!r.ok)throw Error();
       const data=await r.json();
       if(evidenceURL!==key)return;
+      document.dispatchEvent(new CustomEvent('mathumo-evidence',{detail:data}));
       const sources=(data.references||[]).filter(item=>{try{return new URL(item.url).protocol==='https:'}catch{return false}});
       reading.replaceChildren();reading.hidden=!sources.length;
       if(!sources.length)return;

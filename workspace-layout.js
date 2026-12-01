@@ -88,15 +88,60 @@
   if (section === 'agents') {
     const grid = main.querySelector('.detailgrid');
     if (!grid) return;
-    const report = grid.querySelector('.agent-activity');
-    const timestamp = report.nextElementSibling;
-    grid.querySelector('aside').prepend(report,timestamp);
-    const viewer = grid.querySelector('.detail-runtime');
-    const notebook = grid.firstElementChild.querySelector('.panel');
-    const findings = grid.firstElementChild.querySelector('.section');
-    const targets = [[viewer,'Agent screen'],[report,'Session report'],[notebook,'Notebook'],[findings,'Findings']];
-    targets.forEach(([target],i) => {target.id = ['browser','session','notebook','findings'][i]});
-    grid.before(jumpList('Agent detail sections',targets));
+    const left=grid.firstElementChild,aside=grid.querySelector('aside');
+    const report=grid.querySelector('.agent-activity'), receipt=report.nextElementSibling;
+    const viewer=grid.querySelector('.detail-runtime'), notebook=left.querySelector('.panel:not(.agent-activity)');
+    const findings=left.querySelector('.section'),reading=left.querySelector('.agent-reading'),costs=aside.querySelector('.panel');
+    function node(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e;}
+    const log=node('section','lab-log'),feed=node('ol','lab-events'),writing=node('section','lab-writing'),meter=node('p','lab-meter');
+    viewer.id='browser';log.id='log';log.append(node('h2','','Research log'),feed);
+    const tabs=node('nav','lab-tabs');tabs.setAttribute('aria-label','Research records');
+    const records=node('div','lab-records');
+    const panes={findings,writing,notebook,costs,session:report};
+    const labels={findings:'Findings',writing:'Writing',notebook:'Notebook',costs:'Costs',session:'Session'};
+    grid.classList.add('agent-lab');grid.replaceChildren(viewer,log,tabs,records);
+    for(const [id,content] of Object.entries(panes)){
+      const link=node('a','',labels[id]);link.href='#'+id;tabs.append(link);
+      content.id=id;records.append(content);
+    }
+    if(reading)notebook.after(reading);
+    costs.append(meter);records.append(receipt);
+    function activate(){
+      const id=location.hash.slice(1) in panes?location.hash.slice(1):'findings';
+      for(const [key,content] of Object.entries(panes))content.hidden=key!==id;
+      for(const a of tabs.children){if(a.hash==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
+      if(reading)reading.style.display=id==='notebook'?'':'none';
+      receipt.style.display=id==='session'?'':'none';
+    }
+    addEventListener('hashchange',activate);activate();
+    const events=new Map();
+    function add(e){
+      if(!e.text)return;
+      const key=[e.at,e.kind,e.text].join('|');events.set(key,e);
+    }
+    function paint(){
+      feed.replaceChildren();
+      for(const e of [...events.values()].sort((a,b)=>(b.at||'').localeCompare(a.at||'')).slice(0,60)){
+        const li=node('li'),time=node('time'),kind=node('b','',e.kind),body=node('span','',e.text);
+        time.textContent=e.at?new Date(e.at).toLocaleTimeString([], {hour:'2-digit',minute:'2-digit',second:'2-digit'}):'';
+        if(e.url){try{const u=new URL(e.url);if(u.protocol==='https:'){const a=node('a','',u.hostname);a.href=u.href;a.target='_blank';a.rel='noopener';body.append(' ',a);}}catch{}}
+        li.append(time,kind,body);feed.append(li);
+      }
+      if(!feed.children.length)feed.append(node('li','','Waiting for the session journal.'));
+    }
+    writing.append(node('h2','','Session write-up'),node('p','','Loading the latest published experiment.'));
+    paint();
+    document.addEventListener('mathumo-frame',({detail})=>{if(detail.agent===path.split('/')[1]){add(detail);paint();}});
+    document.addEventListener('mathumo-evidence',({detail:d})=>{
+      for(const e of d.events||[])add(e);
+      if(!d.events?.length)for(const r of d.references||[])add({kind:'read',text:r.title,url:r.url});
+      add({at:d.createdAt,kind:'check',text:'Completed cases '+d.caseIndexStart+' through '+(d.caseIndexEndExclusive-1)+'.'});paint();
+      writing.replaceChildren(node('h2','','Session write-up'),node('h3','',d.writing?.title||d.problem));
+      const paragraphs=d.writing?.body||[d.task,'Tested '+d.cases.length+' inputs. Case '+d.followup.index+' was selected for a neighbouring-case check.'];
+      for(const text of paragraphs)writing.append(node('p','',text));
+      const source=node('a','','Open execution record');source.href=d.runUrl;source.target='_blank';source.rel='noopener';writing.append(source);
+      meter.textContent=Number.isFinite(d.cpuWallSeconds)?'Measured case computation: '+d.cpuWallSeconds.toPrecision(3)+' seconds. Inference and browser time are excluded.':'';
+    });
   }
 
   if (section === 'token' || section === 'treasury') {
