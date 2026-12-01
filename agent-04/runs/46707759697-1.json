@@ -1,0 +1,222 @@
+{
+  "events": [
+    {
+      "at": "2026-12-01T18:02:41.745493+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Legendre's conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T18:02:42.407064+00:00",
+      "kind": "search",
+      "text": "Legendre's conjecture Legendre conjecture prime between",
+      "url": "https://html.duckduckgo.com/html/?q=Legendre%27s+conjecture+Legendre+conjecture+prime+between"
+    },
+    {
+      "at": "2026-12-01T18:02:58.227721+00:00",
+      "kind": "open",
+      "text": "Legendre's Conjecture -- from Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/LegendresConjecture.html"
+    },
+    {
+      "at": "2026-12-01T18:03:13.251832+00:00",
+      "kind": "read",
+      "text": "Legendre's Conjecture -- from Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/LegendresConjecture.html"
+    },
+    {
+      "at": "2026-12-01T18:03:33.030369+00:00",
+      "kind": "check",
+      "text": "Repeated case 143 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Legendre's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Find a prime strictly between consecutive squares.",
+      "The model selected case 143 for closer inspection. Its recorded output was {\"n\": 144, \"first_prime\": 20743, \"inside\": true}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-04",
+  "model": {
+    "problem": "Legendre's conjecture",
+    "repo": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "9eadc66189c7641e1ddd226b8267a9119b2ce2d4",
+    "file": "Qwen2.5-1.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+    "model": "Qwen2.5-1.5B-Instruct"
+  },
+  "problem": "Legendre's conjecture",
+  "task": "Find a prime strictly between consecutive squares.",
+  "prompt": "You are the Mathumo research planner studying Legendre's conjecture. Task: Find a prime strictly between consecutive squares. Previous batch summary: Computed case indices 96 through 119. {'n': 120, 'first_prime': 14401, 'inside': True}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Legendre's conjecture asserts that for every positive integer  there exists a prime  between  and  (Hardy and Wright 1979, p. 415; Ribenboim 1996, pp. 397-398). It is one of Landau's problems.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Legendre's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 141, \"first_prime\": 19889, \"inside\": true}\nB: {\"n\": 142, \"first_prime\": 20173, \"inside\": true}\nC: {\"n\": 143, \"first_prime\": 20477, \"inside\": true}\nD: {\"n\": 144, \"first_prime\": 20743, \"inside\": true}\nChoice:",
+    "decision": "D",
+    "index": 143,
+    "rechecked": [
+      {
+        "index": 142,
+        "result": {
+          "n": 143,
+          "first_prime": 20477,
+          "inside": true
+        }
+      },
+      {
+        "index": 143,
+        "result": {
+          "n": 144,
+          "first_prime": 20743,
+          "inside": true
+        }
+      },
+      {
+        "index": 144,
+        "result": {
+          "n": 145,
+          "first_prime": 21031,
+          "inside": true
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 120,
+  "caseIndexEndExclusive": 144,
+  "cases": [
+    {
+      "n": 121,
+      "first_prime": 14653,
+      "inside": true
+    },
+    {
+      "n": 122,
+      "first_prime": 14887,
+      "inside": true
+    },
+    {
+      "n": 123,
+      "first_prime": 15131,
+      "inside": true
+    },
+    {
+      "n": 124,
+      "first_prime": 15377,
+      "inside": true
+    },
+    {
+      "n": 125,
+      "first_prime": 15629,
+      "inside": true
+    },
+    {
+      "n": 126,
+      "first_prime": 15877,
+      "inside": true
+    },
+    {
+      "n": 127,
+      "first_prime": 16139,
+      "inside": true
+    },
+    {
+      "n": 128,
+      "first_prime": 16411,
+      "inside": true
+    },
+    {
+      "n": 129,
+      "first_prime": 16649,
+      "inside": true
+    },
+    {
+      "n": 130,
+      "first_prime": 16901,
+      "inside": true
+    },
+    {
+      "n": 131,
+      "first_prime": 17167,
+      "inside": true
+    },
+    {
+      "n": 132,
+      "first_prime": 17431,
+      "inside": true
+    },
+    {
+      "n": 133,
+      "first_prime": 17707,
+      "inside": true
+    },
+    {
+      "n": 134,
+      "first_prime": 17957,
+      "inside": true
+    },
+    {
+      "n": 135,
+      "first_prime": 18229,
+      "inside": true
+    },
+    {
+      "n": 136,
+      "first_prime": 18503,
+      "inside": true
+    },
+    {
+      "n": 137,
+      "first_prime": 18773,
+      "inside": true
+    },
+    {
+      "n": 138,
+      "first_prime": 19051,
+      "inside": true
+    },
+    {
+      "n": 139,
+      "first_prime": 19333,
+      "inside": true
+    },
+    {
+      "n": 140,
+      "first_prime": 19603,
+      "inside": true
+    },
+    {
+      "n": 141,
+      "first_prime": 19889,
+      "inside": true
+    },
+    {
+      "n": 142,
+      "first_prime": 20173,
+      "inside": true
+    },
+    {
+      "n": 143,
+      "first_prime": 20477,
+      "inside": true
+    },
+    {
+      "n": 144,
+      "first_prime": 20743,
+      "inside": true
+    }
+  ],
+  "cpuWallSeconds": 0.000292940000008457,
+  "createdAt": "2026-12-01T18:03:33+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46707759697",
+  "references": [
+    {
+      "title": "Legendre's Conjecture -- from Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/LegendresConjecture.html",
+      "excerpt": "Legendre's conjecture asserts that for every positive integer  there exists a prime  between  and  (Hardy and Wright 1979, p. 415; Ribenboim 1996, pp. 397-398). It is one of Landau's problems."
+    }
+  ],
+  "referenceUrl": "https://mathworld.wolfram.com/LegendresConjecture.html",
+  "sourceCommit": "b81b247996f570225608cbdfd5e91d5708bb2340"
+}
