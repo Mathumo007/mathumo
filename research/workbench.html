@@ -1,0 +1,19 @@
+﻿<!doctype html><html lang="en"><meta charset="utf-8"><title>Mathumo research notebook</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#16161a;color:#efeff1;font:17px/1.45 Arial,sans-serif}header,main,footer{padding:14px 32px}header{display:flex;justify-content:space-between;border-bottom:1px solid #36363c;color:#bdbdc6;font:14px monospace}.phase{color:#ffae7e}h1{font-size:34px;letter-spacing:-1.5px;margin:0 0 5px}p{margin:0 0 12px;color:#c2c2cc}.sheet{display:grid;grid-template-columns:3fr 2fr;gap:16px}.pane{min-width:0;border:1px solid #414148;border-radius:10px;padding:15px;background:#202024}.label{color:#ffae7e;font:13px monospace;margin:0 0 10px}.chart{width:100%;height:175px}pre{font:15px/1.55 monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;color:#e1e1e6}button{background:#303038;color:white;padding:7px 12px;border:1px solid #555561;border-radius:5px;margin:6px 5px 0 0}button[aria-pressed=true]{background:#e1a47c;color:#191819}footer{color:#acacb6;font:14px monospace}#observation{font:16px/1.45 monospace;margin-top:9px;color:#eee}#model{color:#eee}
+</style><header><b id="identity"></b><span id="model"></span></header><main><p class="label" id="phase"></p><h1 id="problem"></h1><p id="task"></p><div class="sheet"><section class="pane"><div class="label" id="measure"></div><svg class="chart" viewBox="0 0 470 170" aria-label="Measured values by input case"><g stroke="#383841"><path d="M35 25H460 M35 75H460 M35 125H460"/></g><g id="bars"></g></svg><div id="keys"></div></section><section class="pane"><div class="label">Selected observation</div><pre id="details"></pre></section></div><p id="observation"></p></main><footer id="source"></footer>
+<script>
+const el=id=>document.getElementById(id);
+function init(data){for(const key of ['identity','model','problem','task','source'])el(key).textContent=data[key];}
+function show(data){
+  el('phase').textContent=data.phase;el('observation').textContent=data.message;el('measure').textContent=data.measure;
+  const rows=data.cases,values=data.values,max=Math.max(1,...values.map(Math.abs)), width=420/Math.max(rows.length,1);
+  const bars=el('bars');bars.replaceChildren();
+  values.forEach((v,i)=>{const bar=document.createElementNS('http://www.w3.org/2000/svg','rect');bar.setAttribute('x',35+i*width);bar.setAttribute('y',138-109*v/max);bar.setAttribute('width',Math.max(2,width*.72));bar.setAttribute('height',Math.max(2,109*v/max));bar.setAttribute('fill',data.focus===i?'#ffad79':'#a8aabc');bars.append(bar)});
+  if(values.length){for(const [x,y,text] of [[2,31,max],[12,142,0],[35,162,'case '+data.start],[370,162,'case '+(data.start+rows.length-1)]]){
+    const label=document.createElementNS('http://www.w3.org/2000/svg','text');label.setAttribute('x',x);label.setAttribute('y',y);label.setAttribute('fill','#bfc0c8');label.setAttribute('font-size',12);label.textContent=text;bars.append(label);}}
+  const details=i=>el('details').textContent=rows[i]?Object.entries(rows[i]).map(([k,v])=>k.replaceAll('_',' ')+'\n'+JSON.stringify(v)).join('\n\n'):'Waiting for computed cases';
+  details(data.focus??rows.length-1);
+  el('keys').replaceChildren();if(data.selectable)rows.slice(-4).forEach((row,j,last)=>{const i=rows.length-last.length+j;const b=document.createElement('button');b.textContent='Case '+(data.start+i);b.dataset.index=i;b.onclick=()=>{details(i);for(const item of el('keys').children)item.setAttribute('aria-pressed',String(item===b));};el('keys').append(b);});
+}
+</script></html>

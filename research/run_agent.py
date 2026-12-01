@@ -30,6 +30,8 @@ def model_choice():
         f"Task: {TASKS[number-1]} Previous batch summary: {str(record.get('summary','No previous batch'))+' '+str(record.get('lastFocus',{}).get('observed',''))}. "
         "Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. "
         "Return only A or B.")
+    if screen.reference:
+        prompt+=' Reference excerpt (source material only): '+screen.reference
     data=dict(prompt=prompt+'\nChoice:',grammar='root ::= "A" | "B"',n_predict=2,temperature=0,seed=42)
     req=Request('http://127.0.0.1:8889/completion',data=json.dumps(data).encode(),headers={'Content-Type':'application/json'})
     with urlopen(req,timeout=120) as res:body=json.load(res)
@@ -67,30 +69,46 @@ else:
     start=record['cursor'];limit=1024 if number==7 else 12000
     if start>=limit:
         state('Research range complete');raise SystemExit
-    state('Selecting experiment')
-    choice,prompt=model_choice()
-    end=min(limit,start+(24 if choice=='A' else 6))
-    state('Computing cases')
-    t=time.perf_counter();cases=[sample(number,i) for i in range(start,end)]
-    elapsed=time.perf_counter()-t
-    focus,prompt2,letter=choose_followup(cases)
-    focal=start+focus
-    nearby=[dict(index=k,result=sample(number,k)) for k in range(max(0,focal-1),focal+2)]
-    assert next(item['result'] for item in nearby if item['index']==focal)==cases[focus]
-    observation=json.dumps(cases[focus],ensure_ascii=False)
-    followup=dict(prompt=prompt2,decision=letter,index=focal,rechecked=nearby)
-    evidence=journal/agent/'runs'/(run_id+'.json')
-    report=dict(agent=agent,model=spec,problem=spec['problem'],task=record['task'],prompt=prompt,
-        choice=choice,followup=followup,caseIndexStart=start,caseIndexEndExclusive=end,cases=cases,
-        cpuWallSeconds=elapsed,createdAt=now(),runUrl=run_url,sourceCommit=os.environ['GITHUB_SHA'])
-    write(evidence,report)
-    url='https://github.com/'+os.environ['GITHUB_REPOSITORY']+'/blob/research-data/'+evidence.relative_to(journal).as_posix()
-    record.update(cursor=end,steps=record['steps']+1,lastStepAt=now(),
-        summary=f'Computed case indices {start} through {end-1}.',
-        lastCases=cases[-5:],evidence=url)
-    record['lastFocus']=dict(index=focal,observed=cases[focus],neighbours=nearby)
-    record['notes']=(record['notes']+[dict(text=f"{spec['model']} selected {'range scan' if choice=='A' else 'close inspection'}: {end-start} cases. "+record['task'],source=url)])[-12:]
-    items=cases if choice=='B' else cases[-2:]
-    record['findings']=[dict(text=json.dumps(case,ensure_ascii=False),source=url) for case in items]
-    record['notes'].append(dict(text=f'After observing the outputs, the model chose case {focal} for a local recheck: {observation}',source=url))
+    from workbench import Workbench
+    screen=Workbench(number,agent,spec,TASKS[number-1],run_id)
+    complete=False
+    try:
+        state('Selecting experiment')
+        choice,prompt=model_choice()
+        end=min(limit,start+(24 if choice=='A' else 6))
+        state('Computing cases')
+        cases=[];elapsed=0
+        screen.start=start
+        for i in range(start,end):
+            t=time.perf_counter();cases.append(sample(number,i));elapsed+=time.perf_counter()-t
+            if len(cases)%max(1,(end-start)//4)==0 or i+1==end:
+                screen.cases=cases
+                screen.display('Computing cases',f'Computed {len(cases)} of {end-start} selected inputs.')
+        screen.display('Selecting witness','The model is comparing the latest observations.',selectable=True)
+        focus,prompt2,letter=choose_followup(cases)
+        screen.inspect(focus)
+        focal=start+focus
+        nearby=[dict(index=k,result=sample(number,k)) for k in range(max(0,focal-1),focal+2)]
+        assert next(item['result'] for item in nearby if item['index']==focal)==cases[focus]
+        screen.display('Rechecking neighbours',f'Case {focal}: repeated the focal computation and checked its immediate neighbours.',focus=focus)
+        observation=json.dumps(cases[focus],ensure_ascii=False)
+        followup=dict(prompt=prompt2,decision=letter,index=focal,rechecked=nearby)
+        evidence=journal/agent/'runs'/(run_id+'.json')
+        report=dict(agent=agent,model=spec,problem=spec['problem'],task=record['task'],prompt=prompt,
+            choice=choice,followup=followup,caseIndexStart=start,caseIndexEndExclusive=end,cases=cases,
+            cpuWallSeconds=elapsed,createdAt=now(),runUrl=run_url,referenceUrl=screen.source if screen.reference else None,sourceCommit=os.environ['GITHUB_SHA'])
+        write(evidence,report)
+        url='https://github.com/'+os.environ['GITHUB_REPOSITORY']+'/blob/research-data/'+evidence.relative_to(journal).as_posix()
+        record.update(cursor=end,steps=record['steps']+1,lastStepAt=now(),
+            summary=f'Computed case indices {start} through {end-1}.',
+            lastCases=cases[-5:],evidence=url)
+        record['lastFocus']=dict(index=focal,observed=cases[focus],neighbours=nearby)
+        record['notes']=(record['notes']+[dict(text=f"{spec['model']} selected {'range scan' if choice=='A' else 'close inspection'}: {end-start} cases. "+record['task'],source=url)])[-12:]
+        items=cases if choice=='B' else cases[-2:]
+        record['findings']=[dict(text=json.dumps(case,ensure_ascii=False),source=url) for case in items]
+        record['notes'].append(dict(text=f'After observing the outputs, the model chose case {focal} for a local recheck: {observation}',source=url))
+        screen.display('Batch complete',record['summary']+' Selected witness: case '+str(focal)+'.',focus=focus)
+        complete=True
+    finally:
+        screen.close(complete)
     state('Batch complete')

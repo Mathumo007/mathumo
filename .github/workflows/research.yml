@@ -34,7 +34,15 @@ jobs:
         with:
           path: ~/.cache/mathumo
           key: mathumo-cpu-b12900-${{ matrix.number }}-${{ hashFiles('research/models.json') }}
+      - name: Install browser capture
+        run: |
+          python3 -m venv /tmp/mathumo-browser
+          /tmp/mathumo-browser/bin/pip install -q playwright==1.56.0
+          /tmp/mathumo-browser/bin/python -m playwright install ffmpeg
+          echo "/tmp/mathumo-browser/bin" >> "$GITHUB_PATH"
       - name: Load pinned model and run exact experiment
+        env:
+          MATHUMO_SCREEN_WRITE: ${{ secrets.MATHUMO_SCREEN_WRITE }}
         shell: bash
         run: |
           set -euo pipefail
