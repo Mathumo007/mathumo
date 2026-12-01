@@ -1,0 +1,257 @@
+{
+  "events": [
+    {
+      "at": "2026-12-01T18:33:21.325443+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Perfect cuboid",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T18:33:22.375346+00:00",
+      "kind": "search",
+      "text": "Perfect cuboid Perfect cuboid search integer",
+      "url": "https://html.duckduckgo.com/html/?q=Perfect+cuboid+Perfect+cuboid+search+integer"
+    },
+    {
+      "at": "2026-12-01T18:33:24.243245+00:00",
+      "kind": "open",
+      "text": "There is no Perfect Cuboid - arXiv.org",
+      "url": "https://arxiv.org/html/2206.06160v3"
+    },
+    {
+      "at": "2026-12-01T18:33:24.706481+00:00",
+      "kind": "read",
+      "text": "There is no Perfect Cuboid - arXiv.org",
+      "url": "https://arxiv.org/html/2206.06160v3"
+    },
+    {
+      "at": "2026-12-01T18:33:24.706506+00:00",
+      "kind": "search",
+      "text": "Perfect cuboid Perfect cuboid search integer",
+      "url": "https://arxiv.org/search/?query=Perfect+cuboid+Perfect+cuboid+search+integer&searchtype=all"
+    },
+    {
+      "at": "2026-12-01T18:33:26.996632+00:00",
+      "kind": "open",
+      "text": "Classifying Diophantine parallelepipeds",
+      "url": "https://arxiv.org/abs/1812.01107"
+    },
+    {
+      "at": "2026-12-01T18:33:27.407799+00:00",
+      "kind": "read",
+      "text": "Classifying Diophantine parallelepipeds",
+      "url": "https://arxiv.org/abs/1812.01107"
+    },
+    {
+      "at": "2026-12-01T18:33:27.491924+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T18:33:31.735271+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 192 through 215.",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T18:33:34.577665+00:00",
+      "kind": "check",
+      "text": "Repeated case 214 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Perfect cuboid / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Search integer cuboids by largest edge and test all four diagonals.",
+      "The model selected case 214 for closer inspection. Its recorded output was {\"largest_edge\": 215, \"euler_bricks\": 0, \"perfect_cuboids\": []}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-09",
+  "model": {
+    "problem": "Perfect cuboid",
+    "repo": "bartowski/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "revision": "1af47f78b1f9b0c242fabe43f7a365d5a67f3207",
+    "file": "Qwen2.5-Coder-1.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "f530705d447660a4336c329981af164b471b60b974b1d808d57e8ec9fe23b239",
+    "model": "Qwen2.5-Coder-1.5B-Instruct"
+  },
+  "problem": "Perfect cuboid",
+  "task": "Search integer cuboids by largest edge and test all four diagonals.",
+  "prompt": "You are the Mathumo research planner studying Perfect cuboid. Task: Search integer cuboids by largest edge and test all four diagonals. Previous batch summary: Computed case indices 168 through 191. {'largest_edge': 191, 'euler_bricks': 0, 'perfect_cuboids': []}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): A perfect cuboid is formed when an Euler brick whose edges and face diagonals are all integers also has an integer internal diagonal. It is known that if a perfect cuboid exists the internal diagonal is odd. No perfect cuboid has been found. This simple proof shows that the internal diagonal of an Euler brick cannot be By examining the 3 surface angles which exist at any of the 8 vertices of a Diophantine parallelepiped, and classifying them by the appearance of a right angle, it is discovered that 5 unique classes of Diophantine parallelepipeds exist. It is proposed to name these classes: acute (triclinic), obtuse (triclinic), 1-ort",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Perfect cuboid. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"largest_edge\": 213, \"euler_bricks\": 0, \"perfect_cuboids\": []}\nB: {\"largest_edge\": 214, \"euler_bricks\": 0, \"perfect_cuboids\": []}\nC: {\"largest_edge\": 215, \"euler_bricks\": 0, \"perfect_cuboids\": []}\nD: {\"largest_edge\": 216, \"euler_bricks\": 0, \"perfect_cuboids\": []}\nChoice:",
+    "decision": "C",
+    "index": 214,
+    "rechecked": [
+      {
+        "index": 213,
+        "result": {
+          "largest_edge": 214,
+          "euler_bricks": 0,
+          "perfect_cuboids": []
+        }
+      },
+      {
+        "index": 214,
+        "result": {
+          "largest_edge": 215,
+          "euler_bricks": 0,
+          "perfect_cuboids": []
+        }
+      },
+      {
+        "index": 215,
+        "result": {
+          "largest_edge": 216,
+          "euler_bricks": 0,
+          "perfect_cuboids": []
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 192,
+  "caseIndexEndExclusive": 216,
+  "cases": [
+    {
+      "largest_edge": 193,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 194,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 195,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 196,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 197,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 198,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 199,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 200,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 201,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 202,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 203,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 204,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 205,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 206,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 207,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 208,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 209,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 210,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 211,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 212,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 213,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 214,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 215,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 216,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    }
+  ],
+  "cpuWallSeconds": 0.0010118829998759793,
+  "createdAt": "2026-12-01T18:33:34+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46714640422",
+  "references": [
+    {
+      "title": "There is no Perfect Cuboid - arXiv.org",
+      "url": "https://arxiv.org/html/2206.06160v3",
+      "excerpt": "A perfect cuboid is formed when an Euler brick whose edges and face diagonals are all integers also has an integer internal diagonal. It is known that if a perfect cuboid exists the internal diagonal is odd. No perfect cuboid has been found. This simple proof shows that the internal diagonal of an Euler brick cannot be an odd integer."
+    },
+    {
+      "title": "Classifying Diophantine parallelepipeds",
+      "url": "https://arxiv.org/abs/1812.01107",
+      "excerpt": "By examining the 3 surface angles which exist at any of the 8 vertices of a Diophantine parallelepiped, and classifying them by the appearance of a right angle, it is discovered that 5 unique classes of Diophantine parallelepipeds exist. It is proposed to name these classes: acute (triclinic), obtuse (triclinic), 1-ortho (biclinic), 2-ortho (monoclinic), and rectangular, according to the count of rights angles which "
+    }
+  ],
+  "referenceUrl": "https://arxiv.org/abs/1812.01107",
+  "sourceCommit": "0739d983160c51d95da6408f60239f27608105d9"
+}
