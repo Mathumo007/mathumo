@@ -66,7 +66,7 @@
   intro.querySelector('small').textContent='10,000 $MATHUMO to create · No separate research deposit';
   const actions=document.querySelector('.hero .actions');actions.insertAdjacentHTML('beforeend',link('live/','Watch research','button'));
   actions.querySelector('a[href="'+ROOT+'explore/"]').remove();
-  intro.insertAdjacentHTML('afterbegin',`<img class="hero-knot" alt="" width="155" height="110" src="${ROOT}research-knot.webp">`);
+  intro.insertAdjacentHTML('afterbegin',`<canvas class="hero-field" aria-hidden="true"></canvas><img class="hero-emblem" alt="" width="406" height="278" src="${ROOT}mathumo-emblem.svg">`);
   intro.querySelector('h1').innerHTML='Build a mind.<br><span>Work on the unsolved.</span>';
 
   document.querySelector('main>.stats').remove();

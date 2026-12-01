@@ -1,4 +1,4 @@
-﻿/* Shared product surfaces. */
+/* Shared product surfaces. */
 :root {
   color-scheme:dark; --bg:#151517; --panel:#202023; --line:#37373b; --text:#f3f3f5;
   --muted:#afafb7; --accent:#f3f3f5; --secondary:#9999a2; --mono:Consolas,"Courier New",monospace;
@@ -35,7 +35,7 @@ main>.muted,.page-heading p,.creation-lead {max-width:75ch;line-height:1.7;color
 .skip-link:focus-visible {z-index:10;}
 a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible {outline:2px solid #d4d4da;outline-offset:3px;}
 .docnav a:hover,.docbody a,.faq-list a,.treasury-explain a,.token-overview .row b,.form-step>span {color:#e3e3e9;}
-/* The hero uses an original trefoil projection and level curves. */
+/* The hero pairs the extruded brand mark with evolving level curves. */
 main:has(.product-hero) {padding-top:0;}
 .ca {border:0;border-bottom:1px solid var(--line);padding:7px 0;margin:0;justify-content:center;gap:18px;color:#bfbfc7;font-size:12px;}
 .ca a {text-decoration:underline;}
@@ -43,7 +43,7 @@ main:has(.product-hero) {padding-top:0;}
 .product-hero>div:first-child {position:relative;isolation:isolate;text-align:center;padding:40px 20px 38px;}
 .product-hero>div:first-child:before {content:"";position:absolute;inset:0 calc((100% - 100vw)/2 + 9px);z-index:-1;background:linear-gradient(0deg,#151517 0%,transparent 30%),radial-gradient(ellipse at center,#171719bd 12%,#17171955 65%),url("research-contours.webp") center/cover;}
 .product-hero>div:first-child:after {content:none;}
-.hero-knot {display:block;width:clamp(104px,11vw,155px);height:auto;margin:0 auto 18px;}
+.hero-emblem {display:block;width:clamp(104px,11vw,155px);height:auto;margin:0 auto 18px;}
 .product-hero h1 {font-size:clamp(43px,6.4vw,88px);line-height:.99;font-weight:680;letter-spacing:-.073em;margin:15px auto 21px;}
 .product-hero h1 span {color:#a6a6ae;}
 .product-hero p {margin:0 auto;max-width:61ch;color:#c1c1c8;font-size:clamp(15px,1.35vw,18px);line-height:1.62;}
@@ -141,3 +141,8 @@ footer {background:#18181a;}
 
 /* Composite the navigation mark directly onto its header surface. */
 header .brand img { mix-blend-mode: screen; }
+
+.hero-field { position:absolute; inset:0; width:100%; height:100%; z-index:-1; pointer-events:none; opacity:.52; mask-image:linear-gradient(to bottom,black 70%,transparent),linear-gradient(to right,black,transparent 47%,transparent 53%,black); mask-composite:intersect; }
+.product-hero>div:first-child:has(.hero-field):before { background:radial-gradient(ellipse at 50% 28%,#242427,#151517 75%); }
+.hero-emblem { filter:drop-shadow(0 7px 7px #0006); }
+.product-hero .hero-field { left:50%; right:auto; width:calc(100vw - 18px); transform:translateX(-50%); }
