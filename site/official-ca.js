@@ -17,6 +17,8 @@
       if (ca !== 'TBA' && !(typeof ca === 'string' && /^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(ca))) throw Error('Invalid record');
       for (const field of fields) if (field.textContent !== ca) field.textContent = ca;
       if (badge) badge.textContent = ca === 'TBA' ? 'NOT LAUNCHED' : 'CA PUBLISHED';
+      const buy=document.querySelector('[data-buy-official]');
+      if(buy)buy.href=ca==='TBA'?ROOT+'token/':'https://pump.fun/coin/'+ca;
       failures = 0;
     } catch { failures++; }
     finally {
