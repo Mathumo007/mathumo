@@ -1,20 +1,28 @@
 {
-  "cursor": 24,
-  "steps": 1,
+  "cursor": 48,
+  "steps": 2,
   "notes": [
     {
       "text": "Qwen2.5-1.5B-Instruct selected range scan: 24 cases. Find a prime strictly between consecutive squares.",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46687807959-1.json"
+    },
+    {
+      "text": "Qwen2.5-1.5B-Instruct selected range scan: 24 cases. Find a prime strictly between consecutive squares.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46688387474-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 47 for a local recheck: {\"n\": 48, \"first_prime\": 2309, \"inside\": true}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46688387474-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"n\": 23, \"first_prime\": 541, \"inside\": true}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46687807959-1.json"
+      "text": "{\"n\": 47, \"first_prime\": 2213, \"inside\": true}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46688387474-1.json"
     },
     {
-      "text": "{\"n\": 24, \"first_prime\": 577, \"inside\": true}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46687807959-1.json"
+      "text": "{\"n\": 48, \"first_prime\": 2309, \"inside\": true}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46688387474-1.json"
     }
   ],
   "verified": [],
@@ -22,37 +30,71 @@
   "conjecture": "Legendre's conjecture",
   "model": "Qwen2.5-1.5B-Instruct",
   "task": "Find a prime strictly between consecutive squares.",
-  "state": "Computing cases",
-  "updatedAt": "2026-12-01T16:13:13+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T16:13:23+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46688387474",
-  "lastStepAt": "2026-12-01T16:10:41+00:00",
-  "summary": "Computed case indices 0 through 23.",
+  "lastStepAt": "2026-12-01T16:13:23+00:00",
+  "summary": "Computed case indices 24 through 47.",
   "lastCases": [
     {
-      "n": 20,
-      "first_prime": 401,
+      "n": 44,
+      "first_prime": 1949,
       "inside": true
     },
     {
-      "n": 21,
-      "first_prime": 443,
+      "n": 45,
+      "first_prime": 2027,
       "inside": true
     },
     {
-      "n": 22,
-      "first_prime": 487,
+      "n": 46,
+      "first_prime": 2129,
       "inside": true
     },
     {
-      "n": 23,
-      "first_prime": 541,
+      "n": 47,
+      "first_prime": 2213,
       "inside": true
     },
     {
-      "n": 24,
-      "first_prime": 577,
+      "n": 48,
+      "first_prime": 2309,
       "inside": true
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46687807959-1.json"
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46688387474-1.json",
+  "lastFocus": {
+    "index": 47,
+    "observed": {
+      "n": 48,
+      "first_prime": 2309,
+      "inside": true
+    },
+    "neighbours": [
+      {
+        "index": 46,
+        "result": {
+          "n": 47,
+          "first_prime": 2213,
+          "inside": true
+        }
+      },
+      {
+        "index": 47,
+        "result": {
+          "n": 48,
+          "first_prime": 2309,
+          "inside": true
+        }
+      },
+      {
+        "index": 48,
+        "result": {
+          "n": 49,
+          "first_prime": 2411,
+          "inside": true
+        }
+      }
+    ]
+  }
 }
