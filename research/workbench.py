@@ -30,24 +30,14 @@ class Workbench:
         self.number=number
         self.branch='screen-'+agent
         self.repo=os.environ['JOURNAL']
-        self.replay=None
-        self.replay_meta=None
-        previous=self.git('fetch','--quiet','--depth=1','origin','refs/heads/'+self.branch,check=False)
-        if previous.returncode==0:
-            blob=self.git('rev-parse','FETCH_HEAD:replay.webm',check=False)
-            if blob.returncode==0:
-                self.replay=blob.stdout.strip().decode()
-                self.replay_meta=json.loads(self.git('show','FETCH_HEAD:meta.json').stdout).get('replay')
-        self.jpeg=None
         self.run_id=run_id
         self.phase='Opening workbook'
         self.tmp=tempfile.TemporaryDirectory()
         self.pw=sync_playwright().start()
         self.browser=self.pw.chromium.launch(channel=os.environ.get('MATHUMO_BROWSER','chrome'),headless=False,args=['--kiosk','--window-position=0,0','--window-size=1000,600','--no-first-run','--disable-session-crashed-bubble'])
         self.context=self.browser.new_context(viewport={'width':1000,'height':600},
-            record_video_dir=self.tmp.name,record_video_size={'width':1000,'height':600},reduced_motion='reduce')
+            reduced_motion='reduce')
         self.page=self.context.new_page()
-        self.video=self.page.video
         from broadcast import Broadcast
         self.broadcast=Broadcast(self)
         self.preview_pool=ThreadPoolExecutor(max_workers=1)
@@ -65,12 +55,18 @@ class Workbench:
                 route.abort()
             else:route.continue_()
         self.page.route('https://**/*',allowed)
+    def research_topic(self,spec,task,run_id):
+        self.run_id=run_id
         self.reference=''
+        self.source='https://en.wikipedia.org/wiki/'+PAGES[self.number-1]
+        self.events=[]
+        self.references=[]
+        self.reading_frame=None
         try:
             self.discover(spec['problem'],task)
         except Exception as error:print('Reference page unavailable:',type(error).__name__,flush=True)
         self.page.goto(Path(__file__).with_name('workbench.html').resolve().as_uri())
-        self.page.evaluate('init',dict(identity=agent.upper()+' / Mathumo',problem=spec['problem'],
+        self.page.evaluate('init',dict(identity=self.agent.upper()+' / Mathumo',problem=spec['problem'],
             task=task,model=spec['model'],source='Reference: '+self.source if self.reference else 'Source: Mathumo conjecture library'))
         self.start=0;self.cases=[]
         self.display('Planning experiment','Reading the experiment task and choosing the next range.')
@@ -214,15 +210,10 @@ class Workbench:
         return self.git('hash-object','-w','--stdin',body=data).stdout.strip().decode()
     def upload(self,key,data,live,phase=None,captured=None):
         captured=captured or datetime.now(timezone.utc).isoformat(timespec='milliseconds')
-        if key=='screen':
-            self.jpeg=self.blob(data)
-            self.frame_meta={'run':self.run_id,'phase':phase or self.phase,'captured':captured,'live':live}
-        else:
-            self.replay=self.blob(data)
-            self.replay_meta={'run':self.run_id,'phase':'Batch complete','captured':captured,'live':False}
-        meta=self.blob(json.dumps({'screen':self.frame_meta,'replay':self.replay_meta}).encode())
-        entries=[('screen.jpg',self.jpeg),('meta.json',meta)]
-        if self.replay:entries.append(('replay.webm',self.replay))
+        jpeg=self.blob(data)
+        frame_meta={'run':self.run_id,'phase':phase or self.phase,'captured':captured,'live':live}
+        meta=self.blob(json.dumps({'screen':frame_meta}).encode())
+        entries=[('screen.jpg',jpeg),('meta.json',meta)]
         tree=self.git('mktree',body=''.join(f'100644 blob {oid}\t{name}\n' for name,oid in entries).encode()).stdout.strip().decode()
         commit=self.git('commit-tree',tree,'-m','Current browser capture').stdout.strip().decode()
         # This dedicated, parentless branch holds only the latest capture. The append-only research journal is separate.
@@ -260,7 +251,6 @@ class Workbench:
             if complete:self.frame('Batch complete',False)
             if self.preview_job:self.preview_job.result()
             self.context.close()
-            if complete:self.upload('replay',Path(self.video.path()).read_bytes(),False)
         finally:
             self.preview_pool.shutdown(wait=True)
             self.browser.close();self.pw.stop();self.tmp.cleanup()

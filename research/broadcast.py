@@ -53,6 +53,10 @@ class Broadcast:
                                 published = listing
                                 break
                             time.sleep(attempt+1)
+                        if published==listing:
+                            for old in set(blobs)-set(chunks):
+                                (self.directory/old).unlink(missing_ok=True)
+                                del blobs[old]
                 if ended:
                     break
                 self.done.wait(.35)

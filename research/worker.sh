@@ -36,7 +36,7 @@ while true; do
   fi
   export MATHUMO_SESSION_ID="$(date +%s%N)-1"
   python run_agent.py "$number" prepare
-  if ! xvfb-run -a -s '-screen 0 1000x600x24 -ac -nolisten tcp' python run_agent.py "$number" run; then
+  if ! xvfb-run -a -s '-screen 0 1000x600x24 -ac -nolisten tcp' python run_agent.py "$number" continuous; then
     python run_agent.py "$number" fail
     exit 1
   fi
