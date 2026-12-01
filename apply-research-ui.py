@@ -11,12 +11,12 @@ for folder in ['docs','site']:
         text=html.read_text(encoding='utf8')
         if 'src="/mathumo/mathumo.js?v=2"' in text:
             text=text.replace('mathumo.js?v=2','mathumo.js?v=research11').replace('mathumo.css?v=2','mathumo.css?v=research7')
-            text=text.replace('</head>','<link rel="stylesheet" href="/mathumo/research-ui.css?v=10"><link rel="stylesheet" href="/mathumo/product-theme.css?v=5"><script defer src="/mathumo/research-ui.js?v=13"></script></head>')
+            text=text.replace('</head>','<link rel="stylesheet" href="/mathumo/research-ui.css?v=10"><link rel="stylesheet" href="/mathumo/product-theme.css?v=6"><script defer src="/mathumo/research-ui.js?v=14"></script></head>')
             html.write_text(text,encoding='utf8')
-    for route in ['live','token','treasury','king']:
+    for route in ['live','token','treasury','chalk']:
         page=site/route/'index.html';page.parent.mkdir(parents=True,exist_ok=True);page.write_text((site/'index.html').read_text(encoding='utf8'),encoding='utf8')
     (site/'404.html').write_text((site/'index.html').read_text(encoding='utf8'),encoding='utf8')
-    titles={'':'Autonomous mathematical research','king':'king research model','live':'Agent livestreams','launch':'Create an Agent','explore':'Research Agents','docs':'Documentation','token':'The official MATHUMO token','treasury':'Treasury and research funding'}
+    titles={'':'Autonomous mathematical research','chalk':'Chalk research model','live':'Agent livestreams','launch':'Create an Agent','explore':'Research Agents','docs':'Documentation','token':'The official MATHUMO token','treasury':'Treasury and research funding'}
     for page in site.rglob('index.html'):
         relative=page.parent.relative_to(site).as_posix()
         relative='' if relative=='.' else relative
@@ -32,6 +32,9 @@ for folder in ['docs','site']:
         text=re.sub(r'<title>.*?</title>','<title>'+title+'</title>',text,count=1)
         text=text.replace('<body>','<body><a href="#main-content" class="skip-link">Skip to content</a>').replace('<main class="wrap">','<main id="main-content" class="wrap">')
         page.write_text(text,encoding='utf8')
+    old_model=site/'king'/'index.html'
+    old_model.parent.mkdir(parents=True,exist_ok=True)
+    old_model.write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Mathumo Chalk</title><link rel="canonical" href="https://dellmodrun.github.io/mathumo/chalk/"><script>location.replace("/mathumo/chalk/"+location.search+location.hash)</script><meta http-equiv="refresh" content="0;url=/mathumo/chalk/"></head><body><a href="/mathumo/chalk/">Mathumo Chalk</a></body></html>',encoding='utf8')
     paths=list(titles)+[f'agents/agent-{i:02}' for i in range(1,13)]
     (site/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+escape('https://dellmodrun.github.io/mathumo/'+p+('/' if p else ''))+'</loc></url>' for p in paths)+'</urlset>',encoding='utf8')
     (site/'robots.txt').write_text('User-agent: *\nAllow: /mathumo/\nSitemap: https://dellmodrun.github.io/mathumo/sitemap.xml\n',encoding='utf8')

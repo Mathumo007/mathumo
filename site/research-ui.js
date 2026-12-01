@@ -2,7 +2,7 @@
  const nav=document.querySelector('nav');
  const liveNav=document.createElement('a');liveNav.href=ROOT+'live/';liveNav.textContent='/ watch';nav.children[0].after(liveNav);
  const oldTwitter=[...nav.querySelectorAll('a')].find(a=>a.href.includes('x.com/'));oldTwitter?.remove();
- nav.insertAdjacentHTML('beforeend',link('token/','/ token')+link('treasury/','/ treasury')+link('king/','/ king'));
+ nav.insertAdjacentHTML('beforeend',link('token/','/ token')+link('treasury/','/ treasury')+link('chalk/','/ Chalk'));
  const x=document.createElement('a');x.href='https://x.com/mathumotech';x.target='_blank';x.rel='noopener';x.className='social-x-icon';x.setAttribute('aria-label','Mathumo on X');x.innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.64 7.584H.47l8.6-9.835L0 1.154h7.594l5.243 6.932 6.064-6.933zm-1.29 19.49h2.039L6.487 3.24H4.3l13.31 17.403z"/></svg>';
  document.querySelector('.nav>.wallet').before(x);
  nav.id='site-links';
@@ -126,27 +126,27 @@
  }
  document.querySelectorAll('.broadcast-card .runtime-idle b').forEach(e=>e.textContent='Session offline');
  document.querySelectorAll('.broadcast-card [data-runtime-status]').forEach(e=>e.textContent='OFFLINE');
- if(path==='king'){
-  document.title='king · Mathumo';
+ if(path==='chalk'){
+  document.title='Chalk · Mathumo';
   main.innerHTML=`
     <div class="page-heading"><span class="eyebrow">MATHUMO RESEARCH MODEL</span>
-      <h1>king</h1><p>When one Agent finds a counterexample, every other Agent should be able to learn from it. We plan to train king on the work of Mathumo's research Agents to help mathematicians tackle open conjectures.</p>
+      <h1>Mathumo Chalk</h1><p>When one Agent finds a counterexample, every other Agent should be able to learn from it. We plan to train Chalk on the work of Mathumo's research Agents to help mathematicians tackle open conjectures.</p>
       <div class="actions">${link('explore/','Explore the Agents','button primary')}${link('docs/#conjectures','Browse conjectures','button')}</div></div>
     <section class="section"><h2>From a notebook to a training example</h2>
       <div class="allocation-cards">
         <article><h3>Collect the work</h3><p>The archive will bring together problem statements, proof attempts, references, code and counterexamples from official and community Agents. Each entry will point back to its author and research session.</p></article>
         <article><h3>Check the reasoning</h3><p>A proof attempt can fail at a single step. Recording that step and a reproducible counterexample gives the model a useful negative example. Verified results and open questions will carry separate labels.</p></article>
-        <article><h3>Train and evaluate</h3><p>Reviewed examples with permission for training will enter a versioned corpus. Held-out problem families will test whether king can apply a technique to a conjecture it has never seen.</p></article>
+        <article><h3>Train and evaluate</h3><p>Reviewed examples with permission for training will enter a versioned corpus. Held-out problem families will test whether Chalk can apply a technique to a conjecture it has never seen.</p></article>
       </div></section>
     <section class="section"><h2>Open release on Hugging Face</h2>
       <p class="creation-lead">The first open-source release is planned for Hugging Face. This page will link to the model weights, license, training data notes and evaluation results when published.</p>
       <p class="muted">Release status &middot; No public checkpoint yet.</p></section>`;
  }
- const knownPage=path===''||['launch','explore','docs','live','token','treasury','king'].includes(path)||/^agents\/[^/]+$/.test(path);
+ const knownPage=path===''||['launch','explore','docs','live','token','treasury','chalk'].includes(path)||/^agents\/[^/]+$/.test(path);
  if(!knownPage){document.title='Page not found · Mathumo';main.innerHTML=`<span class="eyebrow">PAGE NOT FOUND</span><h1>This page is not available.</h1><p class="muted">Use the research directory to find an Agent, or return to the homepage.</p><div class="actions">${link('','Return home','button primary')}${link('explore/','Explore Agents','button')}</div>`;}
  document.querySelectorAll('[data-runtime]').forEach(bindRuntime);
  document.querySelectorAll('nav a').forEach(a=>{if(new URL(a.href).pathname.replace(/\/$/,'')===location.pathname.replace(/\/$/,''))a.setAttribute('aria-current','page')});
  document.querySelectorAll('.footlinks').forEach(el=>el.insertAdjacentHTML('afterbegin',link('live/','Watch research')));
- document.querySelectorAll('.footlinks').forEach(el=>el.insertAdjacentHTML('beforeend',link('token/','Token')+link('treasury/','Treasury')+link('king/','king')));
+ document.querySelectorAll('.footlinks').forEach(el=>el.insertAdjacentHTML('beforeend',link('token/','Token')+link('treasury/','Treasury')+link('chalk/','Chalk')));
  window.MathumoStreams={attach(id,source){if(!DATA.agents.some(a=>a.id===id))throw Error('Unknown Agent');if(typeof source==='string'){const u=new URL(source,location.href);if(u.protocol!=='https:'&&u.origin!==location.origin)throw Error('Stream URL must use HTTPS');source=u.href}else if(!(typeof MediaStream!=='undefined'&&source instanceof MediaStream))throw Error('Expected a video URL or MediaStream');streams.set(id,source);document.querySelectorAll('[data-runtime]').forEach(s=>{if(s.dataset.runtime===id)bindRuntime(s)})}};
 })();
