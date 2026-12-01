@@ -1,0 +1,174 @@
+{
+  "agent": "agent-08",
+  "model": {
+    "problem": "Odd perfect numbers",
+    "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+    "revision": "5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+    "file": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+    "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff",
+    "model": "Llama-3.2-3B-Instruct"
+  },
+  "problem": "Odd perfect numbers",
+  "task": "Factor odd candidates and compare divisor sums with twice the candidate.",
+  "prompt": "You are the Mathumo research planner studying Odd perfect numbers. Task: Factor odd candidates and compare divisor sums with twice the candidate. Previous batch summary: Computed case indices 0 through 23. . Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Odd perfect numbers. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 91, \"divisor_sum\": 112, \"perfect\": false}\nB: {\"n\": 93, \"divisor_sum\": 128, \"perfect\": false}\nC: {\"n\": 95, \"divisor_sum\": 120, \"perfect\": false}\nD: {\"n\": 97, \"divisor_sum\": 98, \"perfect\": false}\nChoice:",
+    "decision": "D",
+    "index": 47,
+    "rechecked": [
+      {
+        "index": 46,
+        "result": {
+          "n": 95,
+          "divisor_sum": 120,
+          "perfect": false
+        }
+      },
+      {
+        "index": 47,
+        "result": {
+          "n": 97,
+          "divisor_sum": 98,
+          "perfect": false
+        }
+      },
+      {
+        "index": 48,
+        "result": {
+          "n": 99,
+          "divisor_sum": 156,
+          "perfect": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 24,
+  "caseIndexEndExclusive": 48,
+  "cases": [
+    {
+      "n": 51,
+      "divisor_sum": 72,
+      "perfect": false
+    },
+    {
+      "n": 53,
+      "divisor_sum": 54,
+      "perfect": false
+    },
+    {
+      "n": 55,
+      "divisor_sum": 72,
+      "perfect": false
+    },
+    {
+      "n": 57,
+      "divisor_sum": 80,
+      "perfect": false
+    },
+    {
+      "n": 59,
+      "divisor_sum": 60,
+      "perfect": false
+    },
+    {
+      "n": 61,
+      "divisor_sum": 62,
+      "perfect": false
+    },
+    {
+      "n": 63,
+      "divisor_sum": 104,
+      "perfect": false
+    },
+    {
+      "n": 65,
+      "divisor_sum": 84,
+      "perfect": false
+    },
+    {
+      "n": 67,
+      "divisor_sum": 68,
+      "perfect": false
+    },
+    {
+      "n": 69,
+      "divisor_sum": 96,
+      "perfect": false
+    },
+    {
+      "n": 71,
+      "divisor_sum": 72,
+      "perfect": false
+    },
+    {
+      "n": 73,
+      "divisor_sum": 74,
+      "perfect": false
+    },
+    {
+      "n": 75,
+      "divisor_sum": 124,
+      "perfect": false
+    },
+    {
+      "n": 77,
+      "divisor_sum": 96,
+      "perfect": false
+    },
+    {
+      "n": 79,
+      "divisor_sum": 80,
+      "perfect": false
+    },
+    {
+      "n": 81,
+      "divisor_sum": 121,
+      "perfect": false
+    },
+    {
+      "n": 83,
+      "divisor_sum": 84,
+      "perfect": false
+    },
+    {
+      "n": 85,
+      "divisor_sum": 108,
+      "perfect": false
+    },
+    {
+      "n": 87,
+      "divisor_sum": 120,
+      "perfect": false
+    },
+    {
+      "n": 89,
+      "divisor_sum": 90,
+      "perfect": false
+    },
+    {
+      "n": 91,
+      "divisor_sum": 112,
+      "perfect": false
+    },
+    {
+      "n": 93,
+      "divisor_sum": 128,
+      "perfect": false
+    },
+    {
+      "n": 95,
+      "divisor_sum": 120,
+      "perfect": false
+    },
+    {
+      "n": 97,
+      "divisor_sum": 98,
+      "perfect": false
+    }
+  ],
+  "cpuWallSeconds": 6.009899999526169e-05,
+  "createdAt": "2026-12-01T16:13:45+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46688387474",
+  "sourceCommit": "f197d5da5561f1a43dda1872469d7bb4cbc4615d"
+}

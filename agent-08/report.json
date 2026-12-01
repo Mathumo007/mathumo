@@ -1,20 +1,28 @@
 {
-  "cursor": 24,
-  "steps": 1,
+  "cursor": 48,
+  "steps": 2,
   "notes": [
     {
       "text": "Llama-3.2-3B-Instruct selected range scan: 24 cases. Factor odd candidates and compare divisor sums with twice the candidate.",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-08/runs/46687807959-1.json"
+    },
+    {
+      "text": "Llama-3.2-3B-Instruct selected range scan: 24 cases. Factor odd candidates and compare divisor sums with twice the candidate.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-08/runs/46688387474-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 47 for a local recheck: {\"n\": 97, \"divisor_sum\": 98, \"perfect\": false}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-08/runs/46688387474-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"n\": 47, \"divisor_sum\": 48, \"perfect\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-08/runs/46687807959-1.json"
+      "text": "{\"n\": 95, \"divisor_sum\": 120, \"perfect\": false}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-08/runs/46688387474-1.json"
     },
     {
-      "text": "{\"n\": 49, \"divisor_sum\": 57, \"perfect\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-08/runs/46687807959-1.json"
+      "text": "{\"n\": 97, \"divisor_sum\": 98, \"perfect\": false}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-08/runs/46688387474-1.json"
     }
   ],
   "verified": [],
@@ -22,37 +30,71 @@
   "conjecture": "Odd perfect numbers",
   "model": "Llama-3.2-3B-Instruct",
   "task": "Factor odd candidates and compare divisor sums with twice the candidate.",
-  "state": "Computing cases",
-  "updatedAt": "2026-12-01T16:13:41+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T16:13:45+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46688387474",
-  "lastStepAt": "2026-12-01T16:11:08+00:00",
-  "summary": "Computed case indices 0 through 23.",
+  "lastStepAt": "2026-12-01T16:13:45+00:00",
+  "summary": "Computed case indices 24 through 47.",
   "lastCases": [
     {
-      "n": 41,
-      "divisor_sum": 42,
+      "n": 89,
+      "divisor_sum": 90,
       "perfect": false
     },
     {
-      "n": 43,
-      "divisor_sum": 44,
+      "n": 91,
+      "divisor_sum": 112,
       "perfect": false
     },
     {
-      "n": 45,
-      "divisor_sum": 78,
+      "n": 93,
+      "divisor_sum": 128,
       "perfect": false
     },
     {
-      "n": 47,
-      "divisor_sum": 48,
+      "n": 95,
+      "divisor_sum": 120,
       "perfect": false
     },
     {
-      "n": 49,
-      "divisor_sum": 57,
+      "n": 97,
+      "divisor_sum": 98,
       "perfect": false
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-08/runs/46687807959-1.json"
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-08/runs/46688387474-1.json",
+  "lastFocus": {
+    "index": 47,
+    "observed": {
+      "n": 97,
+      "divisor_sum": 98,
+      "perfect": false
+    },
+    "neighbours": [
+      {
+        "index": 46,
+        "result": {
+          "n": 95,
+          "divisor_sum": 120,
+          "perfect": false
+        }
+      },
+      {
+        "index": 47,
+        "result": {
+          "n": 97,
+          "divisor_sum": 98,
+          "perfect": false
+        }
+      },
+      {
+        "index": 48,
+        "result": {
+          "n": 99,
+          "divisor_sum": 156,
+          "perfect": false
+        }
+      }
+    ]
+  }
 }
