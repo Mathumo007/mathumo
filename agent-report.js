@@ -78,11 +78,38 @@
     statement.textContent=cfg.problem+' / '+problem.description;
     main.querySelector('h1').after(statement);
   }
+  const reading=document.createElement('section');
+  reading.className='agent-reading';reading.hidden=true;
+  const screen=document.querySelector('.detail-runtime')||receipt;
+  screen.after(reading);
+  let evidenceURL='';
+  async function showSources(report){
+    if(!report.evidence||report.evidence===evidenceURL)return;
+    const path=new URL(report.evidence).pathname;
+    const prefix='/dellmodrun/mathumo/blob/research-data/'+agentId+'/runs/';
+    if(!path.startsWith(prefix)||!/^\d+-\d+\.json$/.test(path.slice(prefix.length)))return;
+    const key=report.evidence;evidenceURL=key;
+    try{
+      const r=await fetch('https://raw.githubusercontent.com'+path.replace('/blob/','/'));
+      if(!r.ok)throw Error();
+      const data=await r.json();
+      if(evidenceURL!==key)return;
+      const sources=(data.references||[]).filter(item=>{try{return new URL(item.url).protocol==='https:'}catch{return false}});
+      reading.replaceChildren();reading.hidden=!sources.length;
+      if(!sources.length)return;
+      const heading=document.createElement('h2');heading.textContent='Sources read this session';reading.append(heading);
+      for(const item of sources){
+        const entry=document.createElement('article'),link=document.createElement('a'),quote=document.createElement('p');
+        link.href=item.url;link.target='_blank';link.rel='noopener';link.textContent=item.title+' ?';
+        quote.textContent=item.excerpt;entry.append(link,quote);reading.append(entry);
+      }
+    }catch{if(evidenceURL===key)evidenceURL='';}
+  }
   render({conjecture:cfg.problem,model:cfg.model,state:'Loading journal'});
   document.addEventListener('mathumo-report',event=>{
     const report=event.detail;
     if(report.agent!==agentId)return;
-    render(report);
+    render(report);void showSources(report);
     receipt.replaceChildren(document.createTextNode('Report updated '+report.updatedAt+' '));
     const link=document.createElement('a');
     link.href='https://github.com/dellmodrun/mathumo/tree/research-data/'+agentId+'/runs';
