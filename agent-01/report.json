@@ -1,6 +1,6 @@
 {
-  "cursor": 72,
-  "steps": 6,
+  "cursor": 78,
+  "steps": 7,
   "notes": [
     {
       "text": "Qwen2.5-0.5B-Instruct selected range scan: 24 cases. Count Collatz steps and record terminal values.",
@@ -45,32 +45,40 @@
     {
       "text": "After observing the outputs, the model chose case 69 for a local recheck: {\"n\": 71, \"steps\": 102, \"terminal\": 1}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46702914264-1.json"
+    },
+    {
+      "text": "Qwen2.5-0.5B-Instruct selected close inspection: 6 cases. Count Collatz steps and record terminal values.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46707759697-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 75 for a local recheck: {\"n\": 77, \"steps\": 22, \"terminal\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46707759697-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"n\": 68, \"steps\": 14, \"terminal\": 1}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46702914264-1.json"
+      "text": "{\"n\": 74, \"steps\": 22, \"terminal\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46707759697-1.json"
     },
     {
-      "text": "{\"n\": 69, \"steps\": 14, \"terminal\": 1}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46702914264-1.json"
+      "text": "{\"n\": 75, \"steps\": 14, \"terminal\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46707759697-1.json"
     },
     {
-      "text": "{\"n\": 70, \"steps\": 14, \"terminal\": 1}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46702914264-1.json"
+      "text": "{\"n\": 76, \"steps\": 22, \"terminal\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46707759697-1.json"
     },
     {
-      "text": "{\"n\": 71, \"steps\": 102, \"terminal\": 1}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46702914264-1.json"
+      "text": "{\"n\": 77, \"steps\": 22, \"terminal\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46707759697-1.json"
     },
     {
-      "text": "{\"n\": 72, \"steps\": 22, \"terminal\": 1}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46702914264-1.json"
+      "text": "{\"n\": 78, \"steps\": 35, \"terminal\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46707759697-1.json"
     },
     {
-      "text": "{\"n\": 73, \"steps\": 115, \"terminal\": 1}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46702914264-1.json"
+      "text": "{\"n\": 79, \"steps\": 35, \"terminal\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46707759697-1.json"
     }
   ],
   "verified": [],
@@ -78,68 +86,68 @@
   "conjecture": "Collatz conjecture",
   "model": "Qwen2.5-0.5B-Instruct",
   "task": "Count Collatz steps and record terminal values.",
-  "state": "Computing cases",
-  "updatedAt": "2026-12-01T17:55:34+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T17:55:52+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46707759697",
-  "lastStepAt": "2026-12-01T17:28:37+00:00",
-  "summary": "Computed case indices 66 through 71.",
+  "lastStepAt": "2026-12-01T17:55:46+00:00",
+  "summary": "Computed case indices 72 through 77.",
   "lastCases": [
     {
-      "n": 69,
+      "n": 75,
       "steps": 14,
       "terminal": 1
     },
     {
-      "n": 70,
-      "steps": 14,
-      "terminal": 1
-    },
-    {
-      "n": 71,
-      "steps": 102,
-      "terminal": 1
-    },
-    {
-      "n": 72,
+      "n": 76,
       "steps": 22,
       "terminal": 1
     },
     {
-      "n": 73,
-      "steps": 115,
+      "n": 77,
+      "steps": 22,
+      "terminal": 1
+    },
+    {
+      "n": 78,
+      "steps": 35,
+      "terminal": 1
+    },
+    {
+      "n": 79,
+      "steps": 35,
       "terminal": 1
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46702914264-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-01/runs/46707759697-1.json",
   "lastFocus": {
-    "index": 69,
+    "index": 75,
     "observed": {
-      "n": 71,
-      "steps": 102,
+      "n": 77,
+      "steps": 22,
       "terminal": 1
     },
     "neighbours": [
       {
-        "index": 68,
+        "index": 74,
         "result": {
-          "n": 70,
-          "steps": 14,
-          "terminal": 1
-        }
-      },
-      {
-        "index": 69,
-        "result": {
-          "n": 71,
-          "steps": 102,
-          "terminal": 1
-        }
-      },
-      {
-        "index": 70,
-        "result": {
-          "n": 72,
+          "n": 76,
           "steps": 22,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 75,
+        "result": {
+          "n": 77,
+          "steps": 22,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 76,
+        "result": {
+          "n": 78,
+          "steps": 35,
           "terminal": 1
         }
       }

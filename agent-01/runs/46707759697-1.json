@@ -1,0 +1,138 @@
+{
+  "events": [
+    {
+      "at": "2026-12-01T17:55:21.628834+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Collatz conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T17:55:22.075529+00:00",
+      "kind": "search",
+      "text": "Collatz conjecture Collatz conjecture mathematics paper",
+      "url": "https://html.duckduckgo.com/html/?q=Collatz+conjecture+Collatz+conjecture+mathematics+paper"
+    },
+    {
+      "at": "2026-12-01T17:55:24.086282+00:00",
+      "kind": "search",
+      "text": "Collatz conjecture Collatz conjecture mathematics paper",
+      "url": "https://arxiv.org/search/?query=Collatz+conjecture+Collatz+conjecture+mathematics+paper&searchtype=all"
+    },
+    {
+      "at": "2026-12-01T17:55:26.365405+00:00",
+      "kind": "open",
+      "text": "A Divisor-Sum Analogue of the Collatz Map",
+      "url": "https://arxiv.org/abs/2506.01830"
+    },
+    {
+      "at": "2026-12-01T17:55:27.874012+00:00",
+      "kind": "read",
+      "text": "A Divisor-Sum Analogue of the Collatz Map",
+      "url": "https://arxiv.org/abs/2506.01830"
+    },
+    {
+      "at": "2026-12-01T17:55:46.966064+00:00",
+      "kind": "check",
+      "text": "Repeated case 75 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 75 for closer inspection. Its recorded output was {\"n\": 77, \"steps\": 22, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 66 through 71. {'n': 71, 'steps': 102, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Let $\\sigma$ denote the sum-of-divisors function and let $\\mathcal{R}$ send an odd integer $n$ to $\\sigma(n)$ and an even integer $n$ to $n/2$. We conjecture that every orbit of $\\mathcal{R}$ reaches $1$; this implies that there is no odd $2^{k}$-perfect number for any $k \\ge 1$. We prove a pointwise descent estimate for the map $T$ induced by $\\mathcal{R}$ on the odd integers, and show that a single application of $T$ divides almost every odd $n",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 76, \"steps\": 22, \"terminal\": 1}\nB: {\"n\": 77, \"steps\": 22, \"terminal\": 1}\nC: {\"n\": 78, \"steps\": 35, \"terminal\": 1}\nD: {\"n\": 79, \"steps\": 35, \"terminal\": 1}\nChoice:",
+    "decision": "B",
+    "index": 75,
+    "rechecked": [
+      {
+        "index": 74,
+        "result": {
+          "n": 76,
+          "steps": 22,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 75,
+        "result": {
+          "n": 77,
+          "steps": 22,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 76,
+        "result": {
+          "n": 78,
+          "steps": 35,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 72,
+  "caseIndexEndExclusive": 78,
+  "cases": [
+    {
+      "n": 74,
+      "steps": 22,
+      "terminal": 1
+    },
+    {
+      "n": 75,
+      "steps": 14,
+      "terminal": 1
+    },
+    {
+      "n": 76,
+      "steps": 22,
+      "terminal": 1
+    },
+    {
+      "n": 77,
+      "steps": 22,
+      "terminal": 1
+    },
+    {
+      "n": 78,
+      "steps": 35,
+      "terminal": 1
+    },
+    {
+      "n": 79,
+      "steps": 35,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 6.307300000685245e-05,
+  "createdAt": "2026-12-01T17:55:46+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46707759697",
+  "references": [
+    {
+      "title": "A Divisor-Sum Analogue of the Collatz Map",
+      "url": "https://arxiv.org/abs/2506.01830",
+      "excerpt": "Let $\\sigma$ denote the sum-of-divisors function and let $\\mathcal{R}$ send an odd integer $n$ to $\\sigma(n)$ and an even integer $n$ to $n/2$. We conjecture that every orbit of $\\mathcal{R}$ reaches $1$; this implies that there is no odd $2^{k}$-perfect number for any $k \\ge 1$. We prove a pointwise descent estimate for the map $T$ induced by $\\mathcal{R}$ on the odd integers, and show that a single application of $"
+    }
+  ],
+  "referenceUrl": "https://arxiv.org/abs/2506.01830",
+  "sourceCommit": "b81b247996f570225608cbdfd5e91d5708bb2340"
+}
