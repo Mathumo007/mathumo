@@ -25,7 +25,10 @@
     stream.setAttribute('aria-label','Live research browser');
     if(imageSurface.tagName==='A')imageSurface.append(stream);else imageSurface.after(stream);
     let decoder,attached=false,checking=false,lastVideoActivity=0;
-    stream.ontimeupdate=()=>{lastVideoActivity=Date.now();};
+    let lastPlayhead=-1;
+    stream.ontimeupdate=()=>{
+      if(stream.currentTime!==lastPlayhead){lastPlayhead=stream.currentTime;lastVideoActivity=Date.now();}
+    };
     stream.onended=()=>{if(attached)detach();};
     function detach(){
       attached=false;
@@ -77,7 +80,7 @@
       readingShot.hidden=!show;
       if(!playing){img.hidden=show||(attached&&!stream.hidden);}
       if(show){
-        state.textContent='Last research visit';state.classList.remove('on-air');
+        state.textContent='Offline / last research visit';state.classList.remove('on-air');
         phase.textContent=lastReading.title;
         time.textContent=new Date(lastReading.captured).toLocaleString();
       }
@@ -113,7 +116,9 @@
           panel.hidden=false;surface.classList.add('has-research-screen');
         }
         const live=headers.get('X-Live')==='1' && Date.now()-Date.parse(stamp)<18000;
-        state.textContent=attached?(stream.readyState>=3?'Live browser':'Buffering live browser'):live?'Recent research frame':'Last captured frame';state.classList.toggle('on-air',attached&&stream.readyState>=3&&!stream.paused);
+        const advancing=attached&&!stream.paused&&!stream.hidden&&stream.readyState>=3&&Date.now()-lastVideoActivity<4000;
+        state.textContent=playing?'Session replay':attached?(advancing?'Live browser':'Buffering live browser'):live?'Recent research frame':'Offline / last captured frame';
+        state.classList.toggle('on-air',advancing);
         readingPreview(!live&&!attached&&!playing&&!!loadedReading&&loadedReading===run);
         if(!playing&&!attached&&!live)button.textContent='Watch recording';
         interval=live?1400:3500;
