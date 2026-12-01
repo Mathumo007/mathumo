@@ -81,10 +81,10 @@ else:
     complete=False
     try:
         if screen.reading_frame:record['lastReading']=screen.reading_frame
-        state('Selecting experiment')
+        screen.event('plan','Choose the experiment using the collected references.')
         choice,prompt=model_choice()
         end=min(limit,start+(24 if choice=='A' else 6))
-        state('Computing cases')
+        screen.event('compute',f'Compute inputs {start} through {end-1}.')
         cases=[];elapsed=0
         screen.start=start
         for i in range(start,end):

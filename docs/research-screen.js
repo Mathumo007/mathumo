@@ -119,6 +119,10 @@
         const advancing=attached&&!stream.paused&&!stream.hidden&&stream.readyState>=3&&Date.now()-lastVideoActivity<4000;
         state.textContent=playing?'Session replay':attached?(advancing?'Live browser':'Buffering live browser'):live?'Recent research frame':'Offline / last captured frame';
         state.classList.toggle('on-air',advancing);
+        if(advancing && live){
+          const status=surface.querySelector('[data-runtime-status]');
+          if(status)status.textContent=headers.get('X-Phase')||'Research session';
+        }
         readingPreview(!live&&!attached&&!playing&&!!loadedReading&&loadedReading===run);
         if(!playing&&!attached&&!live)button.textContent='Watch recording';
         interval=live?1400:3500;
