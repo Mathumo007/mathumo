@@ -1,6 +1,6 @@
 {
-  "cursor": 96,
-  "steps": 4,
+  "cursor": 120,
+  "steps": 5,
   "notes": [
     {
       "text": "TinyLlama-1.1B-Chat-v1.0 selected range scan: 24 cases. Count occurrences of specific values in Pascal rows.",
@@ -29,16 +29,24 @@
     {
       "text": "After observing the outputs, the model chose case 93 for a local recheck: {\"value\": 96, \"positions\": [[96, 1], [96, 95]]}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46697587853-1.json"
+    },
+    {
+      "text": "TinyLlama-1.1B-Chat-v1.0 selected range scan: 24 cases. Count occurrences of specific values in Pascal rows.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46707759697-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 117 for a local recheck: {\"value\": 120, \"positions\": [[10, 3], [10, 7], [16, 2], [16, 14], [120, 1], [120, 119]]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46707759697-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"value\": 97, \"positions\": [[97, 1], [97, 96]]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46697587853-1.json"
+      "text": "{\"value\": 121, \"positions\": [[121, 1], [121, 120]]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46707759697-1.json"
     },
     {
-      "text": "{\"value\": 98, \"positions\": [[98, 1], [98, 97]]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46697587853-1.json"
+      "text": "{\"value\": 122, \"positions\": [[122, 1], [122, 121]]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46707759697-1.json"
     }
   ],
   "verified": [],
@@ -46,139 +54,187 @@
   "conjecture": "Singmaster's conjecture",
   "model": "TinyLlama-1.1B-Chat-v1.0",
   "task": "Count occurrences of specific values in Pascal rows.",
-  "state": "Computing cases",
-  "updatedAt": "2026-12-01T18:03:37+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T18:04:28+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46707759697",
-  "lastStepAt": "2026-12-01T17:19:25+00:00",
-  "summary": "Computed case indices 72 through 95.",
+  "lastStepAt": "2026-12-01T18:04:16+00:00",
+  "summary": "Computed case indices 96 through 119.",
   "lastCases": [
     {
-      "value": 94,
+      "value": 118,
       "positions": [
         [
-          94,
+          118,
           1
         ],
         [
-          94,
-          93
+          118,
+          117
         ]
       ]
     },
     {
-      "value": 95,
+      "value": 119,
       "positions": [
         [
-          95,
+          119,
           1
         ],
         [
-          95,
-          94
+          119,
+          118
         ]
       ]
     },
     {
-      "value": 96,
+      "value": 120,
       "positions": [
         [
-          96,
+          10,
+          3
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          16,
+          14
+        ],
+        [
+          120,
           1
         ],
         [
-          96,
-          95
+          120,
+          119
         ]
       ]
     },
     {
-      "value": 97,
+      "value": 121,
       "positions": [
         [
-          97,
+          121,
           1
         ],
         [
-          97,
-          96
+          121,
+          120
         ]
       ]
     },
     {
-      "value": 98,
+      "value": 122,
       "positions": [
         [
-          98,
+          122,
           1
         ],
         [
-          98,
-          97
+          122,
+          121
         ]
       ]
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46697587853-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46707759697-1.json",
   "lastFocus": {
-    "index": 93,
+    "index": 117,
     "observed": {
-      "value": 96,
+      "value": 120,
       "positions": [
         [
-          96,
+          10,
+          3
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          16,
+          14
+        ],
+        [
+          120,
           1
         ],
         [
-          96,
-          95
+          120,
+          119
         ]
       ]
     },
     "neighbours": [
       {
-        "index": 92,
+        "index": 116,
         "result": {
-          "value": 95,
+          "value": 119,
           "positions": [
             [
-              95,
+              119,
               1
             ],
             [
-              95,
-              94
+              119,
+              118
             ]
           ]
         }
       },
       {
-        "index": 93,
+        "index": 117,
         "result": {
-          "value": 96,
+          "value": 120,
           "positions": [
             [
-              96,
+              10,
+              3
+            ],
+            [
+              10,
+              7
+            ],
+            [
+              16,
+              2
+            ],
+            [
+              16,
+              14
+            ],
+            [
+              120,
               1
             ],
             [
-              96,
-              95
+              120,
+              119
             ]
           ]
         }
       },
       {
-        "index": 94,
+        "index": 118,
         "result": {
-          "value": 97,
+          "value": 121,
           "positions": [
             [
-              97,
+              121,
               1
             ],
             [
-              97,
-              96
+              121,
+              120
             ]
           ]
         }
