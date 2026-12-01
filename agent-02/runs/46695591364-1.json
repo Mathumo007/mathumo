@@ -1,0 +1,229 @@
+{
+  "agent": "agent-02",
+  "model": {
+    "problem": "Goldbach's conjecture",
+    "repo": "bartowski/SmolLM2-360M-Instruct-GGUF",
+    "revision": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+    "file": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+    "sha256": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2",
+    "model": "SmolLM2-360M-Instruct"
+  },
+  "problem": "Goldbach's conjecture",
+  "task": "Find a prime-pair witness for each even integer.",
+  "prompt": "You are the Mathumo research planner studying Goldbach's conjecture. Task: Find a prime-pair witness for each even integer. Previous batch summary: Computed case indices 72 through 95. {'n': 194, 'prime_pair': [3, 191]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Goldbach's conjecture is one of the oldest and best-known unsolved problems in number theory and all of mathematics. It states that every even natural number greater than 2 is the sum of two prime numbers.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Goldbach's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 236, \"prime_pair\": [3, 233]}\nB: {\"n\": 238, \"prime_pair\": [5, 233]}\nC: {\"n\": 240, \"prime_pair\": [7, 233]}\nD: {\"n\": 242, \"prime_pair\": [3, 239]}\nChoice:",
+    "decision": "C",
+    "index": 118,
+    "rechecked": [
+      {
+        "index": 117,
+        "result": {
+          "n": 238,
+          "prime_pair": [
+            5,
+            233
+          ]
+        }
+      },
+      {
+        "index": 118,
+        "result": {
+          "n": 240,
+          "prime_pair": [
+            7,
+            233
+          ]
+        }
+      },
+      {
+        "index": 119,
+        "result": {
+          "n": 242,
+          "prime_pair": [
+            3,
+            239
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 96,
+  "caseIndexEndExclusive": 120,
+  "cases": [
+    {
+      "n": 196,
+      "prime_pair": [
+        3,
+        193
+      ]
+    },
+    {
+      "n": 198,
+      "prime_pair": [
+        5,
+        193
+      ]
+    },
+    {
+      "n": 200,
+      "prime_pair": [
+        3,
+        197
+      ]
+    },
+    {
+      "n": 202,
+      "prime_pair": [
+        3,
+        199
+      ]
+    },
+    {
+      "n": 204,
+      "prime_pair": [
+        5,
+        199
+      ]
+    },
+    {
+      "n": 206,
+      "prime_pair": [
+        7,
+        199
+      ]
+    },
+    {
+      "n": 208,
+      "prime_pair": [
+        11,
+        197
+      ]
+    },
+    {
+      "n": 210,
+      "prime_pair": [
+        11,
+        199
+      ]
+    },
+    {
+      "n": 212,
+      "prime_pair": [
+        13,
+        199
+      ]
+    },
+    {
+      "n": 214,
+      "prime_pair": [
+        3,
+        211
+      ]
+    },
+    {
+      "n": 216,
+      "prime_pair": [
+        5,
+        211
+      ]
+    },
+    {
+      "n": 218,
+      "prime_pair": [
+        7,
+        211
+      ]
+    },
+    {
+      "n": 220,
+      "prime_pair": [
+        23,
+        197
+      ]
+    },
+    {
+      "n": 222,
+      "prime_pair": [
+        11,
+        211
+      ]
+    },
+    {
+      "n": 224,
+      "prime_pair": [
+        13,
+        211
+      ]
+    },
+    {
+      "n": 226,
+      "prime_pair": [
+        3,
+        223
+      ]
+    },
+    {
+      "n": 228,
+      "prime_pair": [
+        5,
+        223
+      ]
+    },
+    {
+      "n": 230,
+      "prime_pair": [
+        3,
+        227
+      ]
+    },
+    {
+      "n": 232,
+      "prime_pair": [
+        3,
+        229
+      ]
+    },
+    {
+      "n": 234,
+      "prime_pair": [
+        5,
+        229
+      ]
+    },
+    {
+      "n": 236,
+      "prime_pair": [
+        3,
+        233
+      ]
+    },
+    {
+      "n": 238,
+      "prime_pair": [
+        5,
+        233
+      ]
+    },
+    {
+      "n": 240,
+      "prime_pair": [
+        7,
+        233
+      ]
+    },
+    {
+      "n": 242,
+      "prime_pair": [
+        3,
+        239
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.00015585300000964253,
+  "createdAt": "2026-12-01T16:48:49+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46695591364",
+  "referenceUrl": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture",
+  "sourceCommit": "44b53185d49aca2de109d1b495fe498d622e312a"
+}
