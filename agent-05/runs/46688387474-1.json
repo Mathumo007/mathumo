@@ -1,0 +1,154 @@
+{
+  "agent": "agent-05",
+  "model": {
+    "problem": "Andrica's conjecture",
+    "repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+    "revision": "1f03464768bfcc0319fc50da8ff5fb20b6417ba2",
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "model": "SmolLM2-1.7B-Instruct"
+  },
+  "problem": "Andrica's conjecture",
+  "task": "Check consecutive prime gaps using exact integer arithmetic.",
+  "prompt": "You are the Mathumo research planner studying Andrica's conjecture. Task: Check consecutive prime gaps using exact integer arithmetic. Previous batch summary: Computed case indices 0 through 23. . Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Andrica's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 46, \"prime\": false}\nB: {\"p\": 47, \"q\": 53, \"gap_test\": true}\nC: {\"n\": 48, \"prime\": false}\nD: {\"n\": 49, \"prime\": false}\nChoice:",
+    "decision": "B",
+    "index": 45,
+    "rechecked": [
+      {
+        "index": 44,
+        "result": {
+          "n": 46,
+          "prime": false
+        }
+      },
+      {
+        "index": 45,
+        "result": {
+          "p": 47,
+          "q": 53,
+          "gap_test": true
+        }
+      },
+      {
+        "index": 46,
+        "result": {
+          "n": 48,
+          "prime": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 24,
+  "caseIndexEndExclusive": 48,
+  "cases": [
+    {
+      "n": 26,
+      "prime": false
+    },
+    {
+      "n": 27,
+      "prime": false
+    },
+    {
+      "n": 28,
+      "prime": false
+    },
+    {
+      "p": 29,
+      "q": 31,
+      "gap_test": true
+    },
+    {
+      "n": 30,
+      "prime": false
+    },
+    {
+      "p": 31,
+      "q": 37,
+      "gap_test": true
+    },
+    {
+      "n": 32,
+      "prime": false
+    },
+    {
+      "n": 33,
+      "prime": false
+    },
+    {
+      "n": 34,
+      "prime": false
+    },
+    {
+      "n": 35,
+      "prime": false
+    },
+    {
+      "n": 36,
+      "prime": false
+    },
+    {
+      "p": 37,
+      "q": 41,
+      "gap_test": true
+    },
+    {
+      "n": 38,
+      "prime": false
+    },
+    {
+      "n": 39,
+      "prime": false
+    },
+    {
+      "n": 40,
+      "prime": false
+    },
+    {
+      "p": 41,
+      "q": 43,
+      "gap_test": true
+    },
+    {
+      "n": 42,
+      "prime": false
+    },
+    {
+      "p": 43,
+      "q": 47,
+      "gap_test": true
+    },
+    {
+      "n": 44,
+      "prime": false
+    },
+    {
+      "n": 45,
+      "prime": false
+    },
+    {
+      "n": 46,
+      "prime": false
+    },
+    {
+      "p": 47,
+      "q": 53,
+      "gap_test": true
+    },
+    {
+      "n": 48,
+      "prime": false
+    },
+    {
+      "n": 49,
+      "prime": false
+    }
+  ],
+  "cpuWallSeconds": 6.44109999967668e-05,
+  "createdAt": "2026-12-01T16:13:22+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46688387474",
+  "sourceCommit": "f197d5da5561f1a43dda1872469d7bb4cbc4615d"
+}

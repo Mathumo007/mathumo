@@ -1,20 +1,28 @@
 {
-  "cursor": 24,
-  "steps": 1,
+  "cursor": 48,
+  "steps": 2,
   "notes": [
     {
       "text": "SmolLM2-1.7B-Instruct selected range scan: 24 cases. Check consecutive prime gaps using exact integer arithmetic.",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46687807959-1.json"
+    },
+    {
+      "text": "SmolLM2-1.7B-Instruct selected range scan: 24 cases. Check consecutive prime gaps using exact integer arithmetic.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46688387474-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 45 for a local recheck: {\"p\": 47, \"q\": 53, \"gap_test\": true}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46688387474-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"n\": 24, \"prime\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46687807959-1.json"
+      "text": "{\"n\": 48, \"prime\": false}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46688387474-1.json"
     },
     {
-      "text": "{\"n\": 25, \"prime\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46687807959-1.json"
+      "text": "{\"n\": 49, \"prime\": false}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46688387474-1.json"
     }
   ],
   "verified": [],
@@ -22,33 +30,65 @@
   "conjecture": "Andrica's conjecture",
   "model": "SmolLM2-1.7B-Instruct",
   "task": "Check consecutive prime gaps using exact integer arithmetic.",
-  "state": "Computing cases",
-  "updatedAt": "2026-12-01T16:13:18+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T16:13:22+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46688387474",
-  "lastStepAt": "2026-12-01T16:10:23+00:00",
-  "summary": "Computed case indices 0 through 23.",
+  "lastStepAt": "2026-12-01T16:13:22+00:00",
+  "summary": "Computed case indices 24 through 47.",
   "lastCases": [
     {
-      "n": 21,
+      "n": 45,
       "prime": false
     },
     {
-      "n": 22,
+      "n": 46,
       "prime": false
     },
     {
-      "p": 23,
-      "q": 29,
+      "p": 47,
+      "q": 53,
       "gap_test": true
     },
     {
-      "n": 24,
+      "n": 48,
       "prime": false
     },
     {
-      "n": 25,
+      "n": 49,
       "prime": false
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46687807959-1.json"
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46688387474-1.json",
+  "lastFocus": {
+    "index": 45,
+    "observed": {
+      "p": 47,
+      "q": 53,
+      "gap_test": true
+    },
+    "neighbours": [
+      {
+        "index": 44,
+        "result": {
+          "n": 46,
+          "prime": false
+        }
+      },
+      {
+        "index": 45,
+        "result": {
+          "p": 47,
+          "q": 53,
+          "gap_test": true
+        }
+      },
+      {
+        "index": 46,
+        "result": {
+          "n": 48,
+          "prime": false
+        }
+      }
+    ]
+  }
 }
