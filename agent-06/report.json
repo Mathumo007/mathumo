@@ -1,6 +1,6 @@
 {
-  "cursor": 72,
-  "steps": 3,
+  "cursor": 96,
+  "steps": 4,
   "notes": [
     {
       "text": "SmolLM2-135M-Instruct selected range scan: 24 cases. Represent odd integers as p + 2q with p and q prime.",
@@ -21,16 +21,24 @@
     {
       "text": "After observing the outputs, the model chose case 68 for a local recheck: {\"n\": 143, \"p\": 139, \"q\": 2}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-06/runs/46695591364-1.json"
+    },
+    {
+      "text": "SmolLM2-135M-Instruct selected range scan: 24 cases. Represent odd integers as p + 2q with p and q prime.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-06/runs/46697587853-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 92 for a local recheck: {\"n\": 191, \"p\": 181, \"q\": 5}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-06/runs/46697587853-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"n\": 147, \"p\": 137, \"q\": 5}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-06/runs/46695591364-1.json"
+      "text": "{\"n\": 195, \"p\": 191, \"q\": 2}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-06/runs/46697587853-1.json"
     },
     {
-      "text": "{\"n\": 149, \"p\": 139, \"q\": 5}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-06/runs/46695591364-1.json"
+      "text": "{\"n\": 197, \"p\": 193, \"q\": 2}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-06/runs/46697587853-1.json"
     }
   ],
   "verified": [],
@@ -38,69 +46,69 @@
   "conjecture": "Lemoine's conjecture",
   "model": "SmolLM2-135M-Instruct",
   "task": "Represent odd integers as p + 2q with p and q prime.",
-  "state": "Computing cases",
-  "updatedAt": "2026-12-01T17:06:05+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T17:07:03+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46697587853",
-  "lastStepAt": "2026-12-01T16:51:19+00:00",
-  "summary": "Computed case indices 48 through 71.",
+  "lastStepAt": "2026-12-01T17:06:46+00:00",
+  "summary": "Computed case indices 72 through 95.",
   "lastCases": [
     {
-      "n": 141,
-      "p": 137,
-      "q": 2
-    },
-    {
-      "n": 143,
-      "p": 139,
-      "q": 2
-    },
-    {
-      "n": 145,
-      "p": 139,
-      "q": 3
-    },
-    {
-      "n": 147,
-      "p": 137,
+      "n": 189,
+      "p": 179,
       "q": 5
     },
     {
-      "n": 149,
-      "p": 139,
+      "n": 191,
+      "p": 181,
       "q": 5
+    },
+    {
+      "n": 193,
+      "p": 179,
+      "q": 7
+    },
+    {
+      "n": 195,
+      "p": 191,
+      "q": 2
+    },
+    {
+      "n": 197,
+      "p": 193,
+      "q": 2
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-06/runs/46695591364-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-06/runs/46697587853-1.json",
   "lastFocus": {
-    "index": 68,
+    "index": 92,
     "observed": {
-      "n": 143,
-      "p": 139,
-      "q": 2
+      "n": 191,
+      "p": 181,
+      "q": 5
     },
     "neighbours": [
       {
-        "index": 67,
+        "index": 91,
         "result": {
-          "n": 141,
-          "p": 137,
-          "q": 2
+          "n": 189,
+          "p": 179,
+          "q": 5
         }
       },
       {
-        "index": 68,
+        "index": 92,
         "result": {
-          "n": 143,
-          "p": 139,
-          "q": 2
+          "n": 191,
+          "p": 181,
+          "q": 5
         }
       },
       {
-        "index": 69,
+        "index": 93,
         "result": {
-          "n": 145,
-          "p": 139,
-          "q": 3
+          "n": 193,
+          "p": 179,
+          "q": 7
         }
       }
     ]

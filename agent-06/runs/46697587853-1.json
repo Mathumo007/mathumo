@@ -1,0 +1,187 @@
+{
+  "agent": "agent-06",
+  "model": {
+    "problem": "Lemoine's conjecture",
+    "repo": "bartowski/SmolLM2-135M-Instruct-GGUF",
+    "revision": "09816acd5d99df7be770d85ea30822623dab342c",
+    "file": "SmolLM2-135M-Instruct-Q4_K_M.gguf",
+    "sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+    "model": "SmolLM2-135M-Instruct"
+  },
+  "problem": "Lemoine's conjecture",
+  "task": "Represent odd integers as p + 2q with p and q prime.",
+  "prompt": "You are the Mathumo research planner studying Lemoine's conjecture. Task: Represent odd integers as p + 2q with p and q prime. Previous batch summary: Computed case indices 48 through 71. {'n': 143, 'p': 139, 'q': 2}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Algebraically, the conjecture states that \n2\n𝑛\n+\n1\n=\n𝑝\n+\n2\n𝑞\n always has a solution in primes \n𝑝\n and \n𝑞\n (not necessarily distinct) for \n𝑛\n>\n2\n. The Lemoine conjecture implies Goldbach's weak conjecture. 4, 6, 9, 10, 14, 15, 21, 22, 25, 26, 33, 34, 35, 38, 39, 46, 49, 51, 55, 57, 58, 62, 65, 69, 74, 77, 82, 85, 86, 87, 91, 93, 94, and 95 (sequence A001358 in the OEIS)",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Lemoine's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 191, \"p\": 181, \"q\": 5}\nB: {\"n\": 193, \"p\": 179, \"q\": 7}\nC: {\"n\": 195, \"p\": 191, \"q\": 2}\nD: {\"n\": 197, \"p\": 193, \"q\": 2}\nChoice:",
+    "decision": "A",
+    "index": 92,
+    "rechecked": [
+      {
+        "index": 91,
+        "result": {
+          "n": 189,
+          "p": 179,
+          "q": 5
+        }
+      },
+      {
+        "index": 92,
+        "result": {
+          "n": 191,
+          "p": 181,
+          "q": 5
+        }
+      },
+      {
+        "index": 93,
+        "result": {
+          "n": 193,
+          "p": 179,
+          "q": 7
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 72,
+  "caseIndexEndExclusive": 96,
+  "cases": [
+    {
+      "n": 151,
+      "p": 137,
+      "q": 7
+    },
+    {
+      "n": 153,
+      "p": 149,
+      "q": 2
+    },
+    {
+      "n": 155,
+      "p": 151,
+      "q": 2
+    },
+    {
+      "n": 157,
+      "p": 151,
+      "q": 3
+    },
+    {
+      "n": 159,
+      "p": 149,
+      "q": 5
+    },
+    {
+      "n": 161,
+      "p": 157,
+      "q": 2
+    },
+    {
+      "n": 163,
+      "p": 157,
+      "q": 3
+    },
+    {
+      "n": 165,
+      "p": 151,
+      "q": 7
+    },
+    {
+      "n": 167,
+      "p": 163,
+      "q": 2
+    },
+    {
+      "n": 169,
+      "p": 163,
+      "q": 3
+    },
+    {
+      "n": 171,
+      "p": 167,
+      "q": 2
+    },
+    {
+      "n": 173,
+      "p": 167,
+      "q": 3
+    },
+    {
+      "n": 175,
+      "p": 149,
+      "q": 13
+    },
+    {
+      "n": 177,
+      "p": 173,
+      "q": 2
+    },
+    {
+      "n": 179,
+      "p": 173,
+      "q": 3
+    },
+    {
+      "n": 181,
+      "p": 167,
+      "q": 7
+    },
+    {
+      "n": 183,
+      "p": 179,
+      "q": 2
+    },
+    {
+      "n": 185,
+      "p": 181,
+      "q": 2
+    },
+    {
+      "n": 187,
+      "p": 181,
+      "q": 3
+    },
+    {
+      "n": 189,
+      "p": 179,
+      "q": 5
+    },
+    {
+      "n": 191,
+      "p": 181,
+      "q": 5
+    },
+    {
+      "n": 193,
+      "p": 179,
+      "q": 7
+    },
+    {
+      "n": 195,
+      "p": 191,
+      "q": 2
+    },
+    {
+      "n": 197,
+      "p": 193,
+      "q": 2
+    }
+  ],
+  "cpuWallSeconds": 0.00014483100002848914,
+  "createdAt": "2026-12-01T17:06:46+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46697587853",
+  "references": [
+    {
+      "title": "Formal definition",
+      "url": "https://en.wikipedia.org/wiki/Lemoine%27s_conjecture#Formal_definition",
+      "excerpt": "Algebraically, the conjecture states that \n2\n𝑛\n+\n1\n=\n𝑝\n+\n2\n𝑞\n always has a solution in primes \n𝑝\n and \n𝑞\n (not necessarily distinct) for \n𝑛\n>\n2\n. The Lemoine conjecture implies Goldbach's weak conjecture."
+    },
+    {
+      "title": "Examples and variations",
+      "url": "https://en.wikipedia.org/wiki/Semiprime#Examples_and_variations",
+      "excerpt": "4, 6, 9, 10, 14, 15, 21, 22, 25, 26, 33, 34, 35, 38, 39, 46, 49, 51, 55, 57, 58, 62, 65, 69, 74, 77, 82, 85, 86, 87, 91, 93, 94, and 95 (sequence A001358 in the OEIS)"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Lemoine%27s_conjecture",
+  "sourceCommit": "694c6dfd43528142f244b3fad81b6f466246b9e3"
+}
