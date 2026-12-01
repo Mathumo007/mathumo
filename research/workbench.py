@@ -1,5 +1,4 @@
 """Capture the browser actually used by a research batch. Never capture the runner desktop."""
-import io
 import json
 import os
 import tempfile
@@ -57,7 +56,7 @@ class Workbench:
         self.display('Planning experiment','Reading the experiment task and choosing the next range.')
     def upload(self,key,data,live):
         headers={'Content-Type':'image/jpeg' if key=='screen' else 'video/webm',
-            'Authorization':'Bearer '+os.environ['MATHUMO_SCREEN_WRITE'],'X-Phase':self.phase,
+            'Authorization':'Bearer '+os.environ['MATHUMO_SCREEN_WRITE'].lstrip(chr(0xfeff)).strip(),'X-Phase':self.phase,
             'X-Run':self.run_id,'X-Live':'1' if live else '0'}
         for attempt in range(2):
             try:
