@@ -1,4 +1,4 @@
-const cors={'Access-Control-Allow-Origin':'*','Access-Control-Expose-Headers':'X-Captured,X-Phase,X-Run,X-Live,Content-Range','Cache-Control':'no-store'};
+const cors={'Access-Control-Allow-Origin':'*','Access-Control-Expose-Headers':'X-Captured,X-Phase,X-Run,X-Live,X-Video,Content-Range','Cache-Control':'no-store'};
 const git='https://github.com/dellmodrun/mathumo.git/info/refs?service=git-upload-pack';
 const raw='https://raw.githubusercontent.com/dellmodrun/mathumo/';
 let refs=null,validUntil=0;
@@ -7,15 +7,30 @@ async function heads(){
  const res=await fetch(git,{headers:{'User-Agent':'git/2.45.0','Cache-Control':'no-cache'},cf:{cacheTtl:0}});
  if(!res.ok)throw new Error('Directory unavailable');
  const result=new Map();
- for(const m of (await res.text()).matchAll(/([0-9a-f]{40}) refs\/heads\/screen-(agent-\d{2})/g))result.set(m[2],m[1]);
+ for(const m of (await res.text()).matchAll(/([0-9a-f]{40}) refs\/heads\/((?:screen|video)-agent-\d{2})/g))result.set(m[2],m[1]);
  refs=result;validUntil=Date.now()+900;return result;
 }
 export default {async fetch(req){
- const match=new URL(req.url).pathname.match(/^\/(agent-(?:0[1-9]|1[0-2]))\/(screen|replay)$/);
+ const path=new URL(req.url).pathname;
+ const match=path.match(/^\/(agent-(?:0[1-9]|1[0-2]))\/(screen|replay|live\.m3u8|chunk\/([0-9a-f]{40})\/(\d{7}\.ts))$/);
  if(!match)return new Response(null,{status:404,headers:cors});
  if(!['GET','HEAD'].includes(req.method))return new Response(null,{status:405,headers:cors});
  try{
-  const [,id,kind]=match,revision=(await heads()).get(id);
+  const [,id,kind,chunkSHA,chunkFile]=match;
+  if(chunkSHA){
+   const response=await fetch(raw+chunkSHA+'/'+chunkFile,{cf:{cacheEverything:true,cacheTtl:3600}});
+   return new Response(req.method==='HEAD'?null:response.body,{status:response.status,headers:{...cors,'Content-Type':'video/mp2t','Cache-Control':'public,max-age=3600,immutable'}});
+  }
+  const video=kind==='live.m3u8';
+  const revision=(await heads()).get((video?'video-':'screen-')+id);
+  if(video && revision){
+   const upstream=await fetch(raw+revision+'/live.m3u8',{cf:{cacheEverything:true,cacheTtl:3600}});
+   if(!upstream.ok)return new Response(null,{status:503,headers:cors});
+   const playlist=await upstream.text();
+   const times=[...playlist.matchAll(/#EXT-X-PROGRAM-DATE-TIME:([^\r\n]+)/g)];
+   const live=!playlist.includes('#EXT-X-ENDLIST') && times.length && Date.now()-Date.parse(times.at(-1)[1])<25000;
+   return new Response(req.method==='HEAD'?null:playlist.replace(/^(\d{7}\.ts)$/gm,(_,name)=> 'chunk/'+revision+'/'+name),{headers:{...cors,'Content-Type':'application/vnd.apple.mpegurl','X-Video':live?'live':'ended'}});
+  }
   if(!revision)return new Response(null,{status:404,headers:cors});
   const root=raw+revision+'/';
   const meta=await fetch(root+'meta.json',{cf:{cacheEverything:true,cacheTtl:3600}});
