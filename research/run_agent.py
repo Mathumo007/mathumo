@@ -18,9 +18,12 @@ def publish():
     if git('diff','--cached','--quiet',check=False).returncode==0:return
     git('-c','user.name=Mathumo research','-c','user.email=research@users.noreply.github.com','commit','-qm',agent+' '+record['state'])
     for retry in range(12):
-        git('pull','--rebase','origin','research-data')
-        if git('push','origin','HEAD:research-data',check=False).returncode==0:return
-        time.sleep(random.uniform(.5,2.5))
+        pulled=git('pull','--rebase','origin','research-data',check=False)
+        if pulled.returncode==0:
+            if git('push','origin','HEAD:research-data',check=False).returncode==0:return
+        else:
+            git('rebase','--abort',check=False)
+        time.sleep(random.uniform(1,min(15,3+retry*2)))
     raise RuntimeError('Journal push conflict')
 def state(label):
     record.update(state=label,updatedAt=now(),runUrl=run_url)
