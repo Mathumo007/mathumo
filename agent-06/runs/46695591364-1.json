@@ -1,0 +1,175 @@
+{
+  "agent": "agent-06",
+  "model": {
+    "problem": "Lemoine's conjecture",
+    "repo": "bartowski/SmolLM2-135M-Instruct-GGUF",
+    "revision": "09816acd5d99df7be770d85ea30822623dab342c",
+    "file": "SmolLM2-135M-Instruct-Q4_K_M.gguf",
+    "sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+    "model": "SmolLM2-135M-Instruct"
+  },
+  "problem": "Lemoine's conjecture",
+  "task": "Represent odd integers as p + 2q with p and q prime.",
+  "prompt": "You are the Mathumo research planner studying Lemoine's conjecture. Task: Represent odd integers as p + 2q with p and q prime. Previous batch summary: Computed case indices 24 through 47. {'n': 95, 'p': 89, 'q': 3}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): In number theory, Lemoine's conjecture, also sometimes known as Levy's conjecture, states that all odd integers greater than 5 can be represented as the sum of an odd prime number and an even semiprime.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Lemoine's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 143, \"p\": 139, \"q\": 2}\nB: {\"n\": 145, \"p\": 139, \"q\": 3}\nC: {\"n\": 147, \"p\": 137, \"q\": 5}\nD: {\"n\": 149, \"p\": 139, \"q\": 5}\nChoice:",
+    "decision": "A",
+    "index": 68,
+    "rechecked": [
+      {
+        "index": 67,
+        "result": {
+          "n": 141,
+          "p": 137,
+          "q": 2
+        }
+      },
+      {
+        "index": 68,
+        "result": {
+          "n": 143,
+          "p": 139,
+          "q": 2
+        }
+      },
+      {
+        "index": 69,
+        "result": {
+          "n": 145,
+          "p": 139,
+          "q": 3
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 48,
+  "caseIndexEndExclusive": 72,
+  "cases": [
+    {
+      "n": 103,
+      "p": 97,
+      "q": 3
+    },
+    {
+      "n": 105,
+      "p": 101,
+      "q": 2
+    },
+    {
+      "n": 107,
+      "p": 103,
+      "q": 2
+    },
+    {
+      "n": 109,
+      "p": 103,
+      "q": 3
+    },
+    {
+      "n": 111,
+      "p": 107,
+      "q": 2
+    },
+    {
+      "n": 113,
+      "p": 109,
+      "q": 2
+    },
+    {
+      "n": 115,
+      "p": 109,
+      "q": 3
+    },
+    {
+      "n": 117,
+      "p": 113,
+      "q": 2
+    },
+    {
+      "n": 119,
+      "p": 113,
+      "q": 3
+    },
+    {
+      "n": 121,
+      "p": 107,
+      "q": 7
+    },
+    {
+      "n": 123,
+      "p": 113,
+      "q": 5
+    },
+    {
+      "n": 125,
+      "p": 103,
+      "q": 11
+    },
+    {
+      "n": 127,
+      "p": 113,
+      "q": 7
+    },
+    {
+      "n": 129,
+      "p": 107,
+      "q": 11
+    },
+    {
+      "n": 131,
+      "p": 127,
+      "q": 2
+    },
+    {
+      "n": 133,
+      "p": 127,
+      "q": 3
+    },
+    {
+      "n": 135,
+      "p": 131,
+      "q": 2
+    },
+    {
+      "n": 137,
+      "p": 131,
+      "q": 3
+    },
+    {
+      "n": 139,
+      "p": 113,
+      "q": 13
+    },
+    {
+      "n": 141,
+      "p": 137,
+      "q": 2
+    },
+    {
+      "n": 143,
+      "p": 139,
+      "q": 2
+    },
+    {
+      "n": 145,
+      "p": 139,
+      "q": 3
+    },
+    {
+      "n": 147,
+      "p": 137,
+      "q": 5
+    },
+    {
+      "n": 149,
+      "p": 139,
+      "q": 5
+    }
+  ],
+  "cpuWallSeconds": 0.00015563099998416874,
+  "createdAt": "2026-12-01T16:51:19+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46695591364",
+  "referenceUrl": "https://en.wikipedia.org/wiki/Lemoine%27s_conjecture",
+  "sourceCommit": "44b53185d49aca2de109d1b495fe498d622e312a"
+}
