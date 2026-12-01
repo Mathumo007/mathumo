@@ -1,0 +1,112 @@
+{
+  "agent": "agent-10",
+  "model": {
+    "problem": "abc conjecture",
+    "repo": "bartowski/gemma-2-2b-it-GGUF",
+    "revision": "855f67caed130e1befc571b52bd181be2e858883",
+    "file": "gemma-2-2b-it-Q4_K_M.gguf",
+    "sha256": "e0aee85060f168f0f2d8473d7ea41ce2f3230c1bc1374847505ea599288a7787",
+    "model": "gemma-2-2b-it"
+  },
+  "problem": "abc conjecture",
+  "task": "Search coprime a + b = c triples for small radicals.",
+  "prompt": "You are the Mathumo research planner studying abc conjecture. Task: Search coprime a + b = c triples for small radicals. Previous batch summary: Computed case indices 30 through 35. {'c': 38, 'min_radical_witness': [11, 27, 1254]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): The abc conjecture (also known as the Oesterlé–Masser conjecture) is a conjecture in number theory that arose out of a discussion of Joseph Oesterlé and David Masser in 1985.[1][2] It is stated in terms of three positive integers a,b and c (hence the name) that are relatively prime and satisfy a+b=c.  The conjecture essentially states that the product of the distinct prime factors of abc cannot often be much smaller than c.  A number of famous conjectures and theorems in numb",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying abc conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"c\": 41, \"min_radical_witness\": [9, 32, 246]}\nB: {\"c\": 42, \"min_radical_witness\": [1, 41, 1722]}\nC: {\"c\": 43, \"min_radical_witness\": [16, 27, 258]}\nD: {\"c\": 44, \"min_radical_witness\": [1, 43, 946]}\nChoice:",
+    "decision": "D",
+    "index": 41,
+    "rechecked": [
+      {
+        "index": 40,
+        "result": {
+          "c": 43,
+          "min_radical_witness": [
+            16,
+            27,
+            258
+          ]
+        }
+      },
+      {
+        "index": 41,
+        "result": {
+          "c": 44,
+          "min_radical_witness": [
+            1,
+            43,
+            946
+          ]
+        }
+      },
+      {
+        "index": 42,
+        "result": {
+          "c": 45,
+          "min_radical_witness": [
+            1,
+            44,
+            330
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 36,
+  "caseIndexEndExclusive": 42,
+  "cases": [
+    {
+      "c": 39,
+      "min_radical_witness": [
+        7,
+        32,
+        546
+      ]
+    },
+    {
+      "c": 40,
+      "min_radical_witness": [
+        1,
+        39,
+        390
+      ]
+    },
+    {
+      "c": 41,
+      "min_radical_witness": [
+        9,
+        32,
+        246
+      ]
+    },
+    {
+      "c": 42,
+      "min_radical_witness": [
+        1,
+        41,
+        1722
+      ]
+    },
+    {
+      "c": 43,
+      "min_radical_witness": [
+        16,
+        27,
+        258
+      ]
+    },
+    {
+      "c": 44,
+      "min_radical_witness": [
+        1,
+        43,
+        946
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.000249617000008584,
+  "createdAt": "2026-12-01T16:53:50+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46695591364",
+  "referenceUrl": "https://en.wikipedia.org/wiki/Abc_conjecture",
+  "sourceCommit": "44b53185d49aca2de109d1b495fe498d622e312a"
+}
