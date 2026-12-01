@@ -1,6 +1,6 @@
 {
-  "cursor": 78,
-  "steps": 4,
+  "cursor": 102,
+  "steps": 5,
   "notes": [
     {
       "text": "Llama-3.2-1B-Instruct selected range scan: 24 cases. Scan consecutive odd starting points for twin-prime pairs.",
@@ -29,16 +29,24 @@
     {
       "text": "After observing the outputs, the model chose case 75 for a local recheck: {\"start\": 153, \"twin\": false}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46697587853-1.json"
+    },
+    {
+      "text": "Llama-3.2-1B-Instruct selected range scan: 24 cases. Scan consecutive odd starting points for twin-prime pairs.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46702914264-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 99 for a local recheck: {\"start\": 201, \"twin\": false}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46702914264-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"start\": 155, \"twin\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46697587853-1.json"
+      "text": "{\"start\": 203, \"twin\": false}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46702914264-1.json"
     },
     {
-      "text": "{\"start\": 157, \"twin\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46697587853-1.json"
+      "text": "{\"start\": 205, \"twin\": false}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46702914264-1.json"
     }
   ],
   "verified": [],
@@ -46,59 +54,59 @@
   "conjecture": "Twin prime conjecture",
   "model": "Llama-3.2-1B-Instruct",
   "task": "Scan consecutive odd starting points for twin-prime pairs.",
-  "state": "Computing cases",
-  "updatedAt": "2026-12-01T17:29:55+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T17:30:14+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46702914264",
-  "lastStepAt": "2026-12-01T17:11:13+00:00",
-  "summary": "Computed case indices 54 through 77.",
+  "lastStepAt": "2026-12-01T17:30:08+00:00",
+  "summary": "Computed case indices 78 through 101.",
   "lastCases": [
     {
-      "start": 149,
+      "start": 197,
       "twin": true
     },
     {
-      "start": 151,
+      "start": 199,
       "twin": false
     },
     {
-      "start": 153,
+      "start": 201,
       "twin": false
     },
     {
-      "start": 155,
+      "start": 203,
       "twin": false
     },
     {
-      "start": 157,
+      "start": 205,
       "twin": false
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46697587853-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46702914264-1.json",
   "lastFocus": {
-    "index": 75,
+    "index": 99,
     "observed": {
-      "start": 153,
+      "start": 201,
       "twin": false
     },
     "neighbours": [
       {
-        "index": 74,
+        "index": 98,
         "result": {
-          "start": 151,
+          "start": 199,
           "twin": false
         }
       },
       {
-        "index": 75,
+        "index": 99,
         "result": {
-          "start": 153,
+          "start": 201,
           "twin": false
         }
       },
       {
-        "index": 76,
+        "index": 100,
         "result": {
-          "start": 155,
+          "start": 203,
           "twin": false
         }
       }
