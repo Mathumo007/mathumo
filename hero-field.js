@@ -1,54 +1,88 @@
-﻿/* Marching squares on an evolving scalar field, drawn only while the hero is visible. */
-(() => {
-  const canvas = document.querySelector('.hero-field');
-  if (!canvas) return;
-  const ctx = canvas.getContext('2d');
-  if (!ctx) return;
-  const motion = matchMedia('(prefers-reduced-motion: reduce)');
-  const edges = [[],[3,0],[0,1],[3,1],[1,2],[3,2,0,1],[0,2],[3,2],
-                 [2,3],[0,2],[0,3,1,2],[1,2],[1,3],[0,1],[3,0],[]];
-  let frame, visible = false, phase = 0, last = 0;
-  function draw() {
-    const w = canvas.clientWidth, h = canvas.clientHeight;
-    if (!w || !h) return;
-    const scale = Math.min(devicePixelRatio || 1, 1.5);
-    if (canvas.width !== Math.round(w*scale) || canvas.height !== Math.round(h*scale)) {
-      canvas.width = Math.round(w*scale); canvas.height = Math.round(h*scale);
+﻿(() => {
+  const field = document.querySelector('.hero-field');
+  const image = document.querySelector('img.hero-emblem');
+  if (!field || !image) return;
+  const hero = field.parentElement;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  let visible = false;
+  let frame = 0;
+  let last = 0;
+  let targetX = 0, targetY = 0, x = 0, y = 0;
+  let faces = [], silver, emblem;
+  const clamp = n => Math.max(-1, Math.min(1, n));
+
+  // Rotate the same extruded vertices used to draw the no-script image.
+  function paint() {
+    if (!emblem) return;
+    const yaw = x * .42, pitch = -y * .30;
+    const cy = Math.cos(yaw), sy = Math.sin(yaw);
+    const cp = Math.cos(pitch), sp = Math.sin(pitch);
+    for (const face of faces) {
+      face.element.setAttribute('points', face.vertices.map(([vx,vy,vz]) => {
+        const rx = vx*cy + vz*sy, rz = vz*cy - vx*sy;
+        const ry = vy*cp - rz*sp, depth = vy*sp + rz*cp;
+        const perspective = 900/(900-depth);
+        return (203+rx*perspective).toFixed(2)+','+(121+ry*perspective).toFixed(2);
+      }).join(' '));
     }
-    ctx.setTransform(scale,0,0,scale,0,0);ctx.clearRect(0,0,w,h);
-    const step = w < 600 ? 17 : 24;
-    const cols = Math.ceil(w/step)+1, rows = Math.ceil(h/step)+1;
-    const values = new Float32Array(cols*rows);
-    for (let j=0;j<rows;j++) for (let i=0;i<cols;i++) {
-      const x=(i*step-w/2)/230,y=j*step/180;
-      values[j*cols+i]=Math.cos(x*1.7+.75*Math.sin(1.6*y+phase))+
-        .56*Math.cos(2.4*y+.8*x-phase*.7)+.25*Math.sin(3*x-1.3*y+phase*.5);
+    silver.setAttribute('gradientTransform','rotate('+(x*22+y*8)+' .5 .5)');
+    emblem.style.transform='translate3d('+(x*11)+'px,'+(y*7)+'px,0)';
+  }
+  function tick(now) {
+    const dt = Math.min((now-last)/1000,.08);
+    last=now;
+    const ease = 1-Math.exp(-dt*11);
+    x+=(targetX-x)*ease; y+=(targetY-y)*ease;
+    if (Math.abs(x-targetX)+Math.abs(y-targetY)<.001) {
+      x=targetX;y=targetY;frame=0;paint();return;
     }
-    ctx.lineWidth=.85;ctx.strokeStyle='#62626d';ctx.beginPath();
-    for(let j=0;j<rows-1;j++)for(let i=0;i<cols-1;i++){
-      const k=j*cols+i,v=[values[k],values[k+1],values[k+cols+1],values[k+cols]];
-      const lo=Math.ceil(Math.min(...v)*9),hi=Math.floor(Math.max(...v)*9);
-      for(let n=lo;n<=hi;n++){
-        const t=n/9, mask=(v[0]>t?1:0)|(v[1]>t?2:0)|(v[2]>t?4:0)|(v[3]>t?8:0);
-        edges[mask].forEach((edge,idx)=>{
-          const f=(t-v[edge])/(v[(edge+1)%4]-v[edge]);
-          const px=i+(edge===0?f:edge===1?1:edge===2?1-f:0);
-          const py=j+(edge===0?0:edge===1?f:edge===2?1:1-f);
-          if(idx%2) ctx.lineTo(px*step,py*step); else ctx.moveTo(px*step,py*step);
-        });
-      }
+    paint();
+    frame=requestAnimationFrame(tick);
+  }
+  function wake() {
+    if (frame || !emblem || !visible || document.hidden || reduce.matches) return;
+    last=performance.now();frame=requestAnimationFrame(tick);
+  }
+  function reset() { targetX=0;targetY=0;wake(); }
+  function sync() {
+    const paused = !visible || document.hidden || reduce.matches;
+    field.classList.toggle('is-paused',paused);
+    if (paused) {
+      cancelAnimationFrame(frame);frame=0;x=y=targetX=targetY=0;paint();
+    } else wake();
+  }
+  window.addEventListener('pointermove',e=>{
+    if (e.pointerType==='touch' || !visible || reduce.matches) return;
+    const bounds=hero.getBoundingClientRect();
+    if(e.clientY>bounds.bottom) {reset();return;}
+    targetX=clamp((e.clientX-innerWidth/2)/(innerWidth*.43));
+    targetY=clamp((e.clientY-bounds.top-bounds.height*.38)/(bounds.height*.5));
+    wake();
+  },{passive:true});
+  document.documentElement.addEventListener('pointerleave',reset);
+  window.addEventListener('blur',reset);
+  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync();}).observe(hero);
+  reduce.addEventListener('change',sync);
+  document.addEventListener('visibilitychange',sync);
+
+  async function loadModel() {
+    const response = await fetch(image.src);
+    if (!response.ok) return;
+    const svg = new DOMParser().parseFromString(await response.text(),'image/svg+xml').documentElement;
+    if (svg.localName!=='svg') return;
+    const polygons = [...svg.querySelectorAll('polygon')];
+    const front = new Set();
+    const key = point => point.x+','+point.y;
+    for (const polygon of polygons.filter(p=>p.getAttribute('fill').startsWith('url('))) {
+      for (const point of polygon.points) front.add(key(point));
     }
-    ctx.stroke();
+    faces = polygons.map(element=>({element,vertices:[...element.points].map(point=>
+      [point.x-203,point.y-121,front.has(key(point))?0:-28])}));
+    silver=svg.querySelector('#silver');
+    if (!silver || !front.size) return;
+    svg.classList.add('hero-emblem');svg.setAttribute('aria-hidden','true');
+    svg.setAttribute('focusable','false');
+    image.replaceWith(svg);emblem=svg;paint();wake();
   }
-  function animate(now){
-    if(now-last>=50){phase+=Math.min((now-last)/1000,.1)*.32;last=now;draw();}
-    frame=requestAnimationFrame(animate);
-  }
-  function sync(){
-    cancelAnimationFrame(frame);draw();last=performance.now();
-    if(visible && !motion.matches && !document.hidden) frame=requestAnimationFrame(animate);
-  }
-  new ResizeObserver(draw).observe(canvas);
-  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(canvas);
-  motion.addEventListener('change',sync);document.addEventListener('visibilitychange',sync);
+  loadModel().catch(()=>{ /* The original emblem remains visible if the geometry cannot load. */ });
 })();

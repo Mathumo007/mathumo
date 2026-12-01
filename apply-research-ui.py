@@ -11,7 +11,7 @@ for folder in ['docs','site']:
         text=html.read_text(encoding='utf8')
         if 'src="/mathumo/mathumo.js?v=2"' in text:
             text=text.replace('mathumo.js?v=2','mathumo.js?v=research8').replace('mathumo.css?v=2','mathumo.css?v=research7')
-            text=text.replace('</head>','<link rel="stylesheet" href="/mathumo/research-ui.css?v=10"><link rel="stylesheet" href="/mathumo/product-theme.css?v=3"><script defer src="/mathumo/research-ui.js?v=11"></script></head>')
+            text=text.replace('</head>','<link rel="stylesheet" href="/mathumo/research-ui.css?v=10"><link rel="stylesheet" href="/mathumo/product-theme.css?v=4"><script defer src="/mathumo/research-ui.js?v=12"></script></head>')
             html.write_text(text,encoding='utf8')
     for route in ['live','token','treasury','king']:
         page=site/route/'index.html';page.parent.mkdir(parents=True,exist_ok=True);page.write_text((site/'index.html').read_text(encoding='utf8'),encoding='utf8')
@@ -26,7 +26,7 @@ for folder in ['docs','site']:
         if relative.startswith('agents/'):
             text=text.replace('</head>','<script defer src="/mathumo/agent-report.js?v=1"></script></head>')
         if not relative:
-            text=text.replace('</head>','<script defer src="/mathumo/hero-field.js"></script></head>')
+            text=text.replace('</head>','<script defer src="/mathumo/hero-field.js?v=2"></script></head>')
         if relative:
             text=text.replace('</head>','<script defer src="/mathumo/workspace-layout.js?v=1"></script></head>')
         text=re.sub(r'<title>.*?</title>','<title>'+title+'</title>',text,count=1)
