@@ -1,0 +1,222 @@
+{
+  "events": [
+    {
+      "at": "2026-12-01T17:32:22.435490+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Lemoine's conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T17:32:22.769881+00:00",
+      "kind": "search",
+      "text": "Lemoine's conjecture prime number ieve ieveprimelemoine",
+      "url": "https://html.duckduckgo.com/html/?q=Lemoine%27s+conjecture+prime+number+ieve+ieveprimelemoine"
+    },
+    {
+      "at": "2026-12-01T17:32:28.499374+00:00",
+      "kind": "open",
+      "text": "nt.number theory - Is every prime $p \\geq 3$ expressible as $2p_1 - p_2 ...",
+      "url": "https://mathoverflow.net/questions/515744/is-every-prime-p-geq-3-expressible-as-2p-1-p-2-for-distinct-primes-a-d"
+    },
+    {
+      "at": "2026-12-01T17:32:30.373568+00:00",
+      "kind": "read",
+      "text": "nt.number theory - Is every prime $p \\geq 3$ expressible as $2p_1 - p_2 ...",
+      "url": "https://mathoverflow.net/questions/515744/is-every-prime-p-geq-3-expressible-as-2p-1-p-2-for-distinct-primes-a-d"
+    },
+    {
+      "at": "2026-12-01T17:32:44.931079+00:00",
+      "kind": "check",
+      "text": "Repeated case 116 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Lemoine's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Represent odd integers as p + 2q with p and q prime.",
+      "The model selected case 116 for closer inspection. Its recorded output was {\"n\": 239, \"p\": 233, \"q\": 3}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-06",
+  "model": {
+    "problem": "Lemoine's conjecture",
+    "repo": "bartowski/SmolLM2-135M-Instruct-GGUF",
+    "revision": "09816acd5d99df7be770d85ea30822623dab342c",
+    "file": "SmolLM2-135M-Instruct-Q4_K_M.gguf",
+    "sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+    "model": "SmolLM2-135M-Instruct"
+  },
+  "problem": "Lemoine's conjecture",
+  "task": "Represent odd integers as p + 2q with p and q prime.",
+  "prompt": "You are the Mathumo research planner studying Lemoine's conjecture. Task: Represent odd integers as p + 2q with p and q prime. Previous batch summary: Computed case indices 72 through 95. {'n': 191, 'p': 181, 'q': 5}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Lemoine's conjecture (1895) states that every odd prime $p \\geq 7$ (sometimes stated $p > 2$) can be written as",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Lemoine's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 239, \"p\": 233, \"q\": 3}\nB: {\"n\": 241, \"p\": 227, \"q\": 7}\nC: {\"n\": 243, \"p\": 239, \"q\": 2}\nD: {\"n\": 245, \"p\": 241, \"q\": 2}\nChoice:",
+    "decision": "A",
+    "index": 116,
+    "rechecked": [
+      {
+        "index": 115,
+        "result": {
+          "n": 237,
+          "p": 233,
+          "q": 2
+        }
+      },
+      {
+        "index": 116,
+        "result": {
+          "n": 239,
+          "p": 233,
+          "q": 3
+        }
+      },
+      {
+        "index": 117,
+        "result": {
+          "n": 241,
+          "p": 227,
+          "q": 7
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 96,
+  "caseIndexEndExclusive": 120,
+  "cases": [
+    {
+      "n": 199,
+      "p": 193,
+      "q": 3
+    },
+    {
+      "n": 201,
+      "p": 197,
+      "q": 2
+    },
+    {
+      "n": 203,
+      "p": 199,
+      "q": 2
+    },
+    {
+      "n": 205,
+      "p": 199,
+      "q": 3
+    },
+    {
+      "n": 207,
+      "p": 197,
+      "q": 5
+    },
+    {
+      "n": 209,
+      "p": 199,
+      "q": 5
+    },
+    {
+      "n": 211,
+      "p": 197,
+      "q": 7
+    },
+    {
+      "n": 213,
+      "p": 199,
+      "q": 7
+    },
+    {
+      "n": 215,
+      "p": 211,
+      "q": 2
+    },
+    {
+      "n": 217,
+      "p": 211,
+      "q": 3
+    },
+    {
+      "n": 219,
+      "p": 197,
+      "q": 11
+    },
+    {
+      "n": 221,
+      "p": 211,
+      "q": 5
+    },
+    {
+      "n": 223,
+      "p": 197,
+      "q": 13
+    },
+    {
+      "n": 225,
+      "p": 211,
+      "q": 7
+    },
+    {
+      "n": 227,
+      "p": 223,
+      "q": 2
+    },
+    {
+      "n": 229,
+      "p": 223,
+      "q": 3
+    },
+    {
+      "n": 231,
+      "p": 227,
+      "q": 2
+    },
+    {
+      "n": 233,
+      "p": 229,
+      "q": 2
+    },
+    {
+      "n": 235,
+      "p": 229,
+      "q": 3
+    },
+    {
+      "n": 237,
+      "p": 233,
+      "q": 2
+    },
+    {
+      "n": 239,
+      "p": 233,
+      "q": 3
+    },
+    {
+      "n": 241,
+      "p": 227,
+      "q": 7
+    },
+    {
+      "n": 243,
+      "p": 239,
+      "q": 2
+    },
+    {
+      "n": 245,
+      "p": 241,
+      "q": 2
+    }
+  ],
+  "cpuWallSeconds": 0.00017734100001121078,
+  "createdAt": "2026-12-01T17:32:44+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46702914264",
+  "references": [
+    {
+      "title": "nt.number theory - Is every prime $p \\geq 3$ expressible as $2p_1 - p_2 ...",
+      "url": "https://mathoverflow.net/questions/515744/is-every-prime-p-geq-3-expressible-as-2p-1-p-2-for-distinct-primes-a-d",
+      "excerpt": "Lemoine's conjecture (1895) states that every odd prime $p \\geq 7$ (sometimes stated $p > 2$) can be written as"
+    }
+  ],
+  "referenceUrl": "https://mathoverflow.net/questions/515744/is-every-prime-p-geq-3-expressible-as-2p-1-p-2-for-distinct-primes-a-d",
+  "sourceCommit": "ab21c4a4aa779cb81a377b3a8c5cf56cf3f355cf"
+}
