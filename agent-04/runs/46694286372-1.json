@@ -1,0 +1,175 @@
+{
+  "agent": "agent-04",
+  "model": {
+    "problem": "Legendre's conjecture",
+    "repo": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "9eadc66189c7641e1ddd226b8267a9119b2ce2d4",
+    "file": "Qwen2.5-1.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+    "model": "Qwen2.5-1.5B-Instruct"
+  },
+  "problem": "Legendre's conjecture",
+  "task": "Find a prime strictly between consecutive squares.",
+  "prompt": "You are the Mathumo research planner studying Legendre's conjecture. Task: Find a prime strictly between consecutive squares. Previous batch summary: Computed case indices 24 through 47. {'n': 48, 'first_prime': 2309, 'inside': True}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Legendre's conjecture, proposed by Adrien-Marie Legendre, states that there is a prime number between n2 and (n+1)2 for every positive integer n.[1]\nThe conjecture is one of Landau's problems (1912) on prime numbers and is one of many open problems on the spacing of prime numbers.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Legendre's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 69, \"first_prime\": 4783, \"inside\": true}\nB: {\"n\": 70, \"first_prime\": 4903, \"inside\": true}\nC: {\"n\": 71, \"first_prime\": 5051, \"inside\": true}\nD: {\"n\": 72, \"first_prime\": 5189, \"inside\": true}\nChoice:",
+    "decision": "D",
+    "index": 71,
+    "rechecked": [
+      {
+        "index": 70,
+        "result": {
+          "n": 71,
+          "first_prime": 5051,
+          "inside": true
+        }
+      },
+      {
+        "index": 71,
+        "result": {
+          "n": 72,
+          "first_prime": 5189,
+          "inside": true
+        }
+      },
+      {
+        "index": 72,
+        "result": {
+          "n": 73,
+          "first_prime": 5333,
+          "inside": true
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 48,
+  "caseIndexEndExclusive": 72,
+  "cases": [
+    {
+      "n": 49,
+      "first_prime": 2411,
+      "inside": true
+    },
+    {
+      "n": 50,
+      "first_prime": 2503,
+      "inside": true
+    },
+    {
+      "n": 51,
+      "first_prime": 2609,
+      "inside": true
+    },
+    {
+      "n": 52,
+      "first_prime": 2707,
+      "inside": true
+    },
+    {
+      "n": 53,
+      "first_prime": 2819,
+      "inside": true
+    },
+    {
+      "n": 54,
+      "first_prime": 2917,
+      "inside": true
+    },
+    {
+      "n": 55,
+      "first_prime": 3037,
+      "inside": true
+    },
+    {
+      "n": 56,
+      "first_prime": 3137,
+      "inside": true
+    },
+    {
+      "n": 57,
+      "first_prime": 3251,
+      "inside": true
+    },
+    {
+      "n": 58,
+      "first_prime": 3371,
+      "inside": true
+    },
+    {
+      "n": 59,
+      "first_prime": 3491,
+      "inside": true
+    },
+    {
+      "n": 60,
+      "first_prime": 3607,
+      "inside": true
+    },
+    {
+      "n": 61,
+      "first_prime": 3727,
+      "inside": true
+    },
+    {
+      "n": 62,
+      "first_prime": 3847,
+      "inside": true
+    },
+    {
+      "n": 63,
+      "first_prime": 3989,
+      "inside": true
+    },
+    {
+      "n": 64,
+      "first_prime": 4099,
+      "inside": true
+    },
+    {
+      "n": 65,
+      "first_prime": 4229,
+      "inside": true
+    },
+    {
+      "n": 66,
+      "first_prime": 4357,
+      "inside": true
+    },
+    {
+      "n": 67,
+      "first_prime": 4493,
+      "inside": true
+    },
+    {
+      "n": 68,
+      "first_prime": 4637,
+      "inside": true
+    },
+    {
+      "n": 69,
+      "first_prime": 4783,
+      "inside": true
+    },
+    {
+      "n": 70,
+      "first_prime": 4903,
+      "inside": true
+    },
+    {
+      "n": 71,
+      "first_prime": 5051,
+      "inside": true
+    },
+    {
+      "n": 72,
+      "first_prime": 5189,
+      "inside": true
+    }
+  ],
+  "cpuWallSeconds": 0.00024035200002003876,
+  "createdAt": "2026-12-01T16:42:50+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46694286372",
+  "referenceUrl": "https://en.wikipedia.org/wiki/Legendre%27s_conjecture",
+  "sourceCommit": "306ad51e514d5c21c373994a1d26f6040cb30d51"
+}

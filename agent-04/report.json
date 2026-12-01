@@ -1,6 +1,6 @@
 {
-  "cursor": 48,
-  "steps": 2,
+  "cursor": 72,
+  "steps": 3,
   "notes": [
     {
       "text": "Qwen2.5-1.5B-Instruct selected range scan: 24 cases. Find a prime strictly between consecutive squares.",
@@ -13,16 +13,24 @@
     {
       "text": "After observing the outputs, the model chose case 47 for a local recheck: {\"n\": 48, \"first_prime\": 2309, \"inside\": true}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46688387474-1.json"
+    },
+    {
+      "text": "Qwen2.5-1.5B-Instruct selected range scan: 24 cases. Find a prime strictly between consecutive squares.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46694286372-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 71 for a local recheck: {\"n\": 72, \"first_prime\": 5189, \"inside\": true}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46694286372-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"n\": 47, \"first_prime\": 2213, \"inside\": true}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46688387474-1.json"
+      "text": "{\"n\": 71, \"first_prime\": 5051, \"inside\": true}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46694286372-1.json"
     },
     {
-      "text": "{\"n\": 48, \"first_prime\": 2309, \"inside\": true}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46688387474-1.json"
+      "text": "{\"n\": 72, \"first_prime\": 5189, \"inside\": true}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46694286372-1.json"
     }
   ],
   "verified": [],
@@ -30,68 +38,68 @@
   "conjecture": "Legendre's conjecture",
   "model": "Qwen2.5-1.5B-Instruct",
   "task": "Find a prime strictly between consecutive squares.",
-  "state": "Computing cases",
-  "updatedAt": "2026-12-01T16:42:39+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T16:42:54+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46694286372",
-  "lastStepAt": "2026-12-01T16:13:23+00:00",
-  "summary": "Computed case indices 24 through 47.",
+  "lastStepAt": "2026-12-01T16:42:50+00:00",
+  "summary": "Computed case indices 48 through 71.",
   "lastCases": [
     {
-      "n": 44,
-      "first_prime": 1949,
+      "n": 68,
+      "first_prime": 4637,
       "inside": true
     },
     {
-      "n": 45,
-      "first_prime": 2027,
+      "n": 69,
+      "first_prime": 4783,
       "inside": true
     },
     {
-      "n": 46,
-      "first_prime": 2129,
+      "n": 70,
+      "first_prime": 4903,
       "inside": true
     },
     {
-      "n": 47,
-      "first_prime": 2213,
+      "n": 71,
+      "first_prime": 5051,
       "inside": true
     },
     {
-      "n": 48,
-      "first_prime": 2309,
+      "n": 72,
+      "first_prime": 5189,
       "inside": true
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46688387474-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46694286372-1.json",
   "lastFocus": {
-    "index": 47,
+    "index": 71,
     "observed": {
-      "n": 48,
-      "first_prime": 2309,
+      "n": 72,
+      "first_prime": 5189,
       "inside": true
     },
     "neighbours": [
       {
-        "index": 46,
+        "index": 70,
         "result": {
-          "n": 47,
-          "first_prime": 2213,
+          "n": 71,
+          "first_prime": 5051,
           "inside": true
         }
       },
       {
-        "index": 47,
+        "index": 71,
         "result": {
-          "n": 48,
-          "first_prime": 2309,
+          "n": 72,
+          "first_prime": 5189,
           "inside": true
         }
       },
       {
-        "index": 48,
+        "index": 72,
         "result": {
-          "n": 49,
-          "first_prime": 2411,
+          "n": 73,
+          "first_prime": 5333,
           "inside": true
         }
       }
