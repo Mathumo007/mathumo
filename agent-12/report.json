@@ -1,6 +1,6 @@
 {
-  "cursor": 120,
-  "steps": 5,
+  "cursor": 144,
+  "steps": 6,
   "notes": [
     {
       "text": "TinyLlama-1.1B-Chat-v1.0 selected range scan: 24 cases. Count occurrences of specific values in Pascal rows.",
@@ -37,16 +37,24 @@
     {
       "text": "After observing the outputs, the model chose case 117 for a local recheck: {\"value\": 120, \"positions\": [[10, 3], [10, 7], [16, 2], [16, 14], [120, 1], [120, 119]]}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46707759697-1.json"
+    },
+    {
+      "text": "TinyLlama-1.1B-Chat-v1.0 selected range scan: 24 cases. Count occurrences of specific values in Pascal rows.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46710736989-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 141 for a local recheck: {\"value\": 144, \"positions\": [[144, 1], [144, 143]]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46710736989-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"value\": 121, \"positions\": [[121, 1], [121, 120]]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46707759697-1.json"
+      "text": "{\"value\": 145, \"positions\": [[145, 1], [145, 144]]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46710736989-1.json"
     },
     {
-      "text": "{\"value\": 122, \"positions\": [[122, 1], [122, 121]]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46707759697-1.json"
+      "text": "{\"value\": 146, \"positions\": [[146, 1], [146, 145]]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46710736989-1.json"
     }
   ],
   "verified": [],
@@ -54,187 +62,139 @@
   "conjecture": "Singmaster's conjecture",
   "model": "TinyLlama-1.1B-Chat-v1.0",
   "task": "Count occurrences of specific values in Pascal rows.",
-  "state": "Preparing model",
-  "updatedAt": "2026-12-01T18:09:48+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T18:15:18+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46710736989",
-  "lastStepAt": "2026-12-01T18:04:16+00:00",
-  "summary": "Computed case indices 96 through 119.",
+  "lastStepAt": "2026-12-01T18:15:14+00:00",
+  "summary": "Computed case indices 120 through 143.",
   "lastCases": [
     {
-      "value": 118,
+      "value": 142,
       "positions": [
         [
-          118,
+          142,
           1
         ],
         [
-          118,
-          117
+          142,
+          141
         ]
       ]
     },
     {
-      "value": 119,
+      "value": 143,
       "positions": [
         [
-          119,
+          143,
           1
         ],
         [
-          119,
-          118
+          143,
+          142
         ]
       ]
     },
     {
-      "value": 120,
+      "value": 144,
       "positions": [
         [
-          10,
-          3
-        ],
-        [
-          10,
-          7
-        ],
-        [
-          16,
-          2
-        ],
-        [
-          16,
-          14
-        ],
-        [
-          120,
+          144,
           1
         ],
         [
-          120,
-          119
+          144,
+          143
         ]
       ]
     },
     {
-      "value": 121,
+      "value": 145,
       "positions": [
         [
-          121,
+          145,
           1
         ],
         [
-          121,
-          120
+          145,
+          144
         ]
       ]
     },
     {
-      "value": 122,
+      "value": 146,
       "positions": [
         [
-          122,
+          146,
           1
         ],
         [
-          122,
-          121
+          146,
+          145
         ]
       ]
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46707759697-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46710736989-1.json",
   "lastFocus": {
-    "index": 117,
+    "index": 141,
     "observed": {
-      "value": 120,
+      "value": 144,
       "positions": [
         [
-          10,
-          3
-        ],
-        [
-          10,
-          7
-        ],
-        [
-          16,
-          2
-        ],
-        [
-          16,
-          14
-        ],
-        [
-          120,
+          144,
           1
         ],
         [
-          120,
-          119
+          144,
+          143
         ]
       ]
     },
     "neighbours": [
       {
-        "index": 116,
+        "index": 140,
         "result": {
-          "value": 119,
+          "value": 143,
           "positions": [
             [
-              119,
+              143,
               1
             ],
             [
-              119,
-              118
+              143,
+              142
             ]
           ]
         }
       },
       {
-        "index": 117,
+        "index": 141,
         "result": {
-          "value": 120,
+          "value": 144,
           "positions": [
             [
-              10,
-              3
-            ],
-            [
-              10,
-              7
-            ],
-            [
-              16,
-              2
-            ],
-            [
-              16,
-              14
-            ],
-            [
-              120,
+              144,
               1
             ],
             [
-              120,
-              119
+              144,
+              143
             ]
           ]
         }
       },
       {
-        "index": 118,
+        "index": 142,
         "result": {
-          "value": 121,
+          "value": 145,
           "positions": [
             [
-              121,
+              145,
               1
             ],
             [
-              121,
-              120
+              145,
+              144
             ]
           ]
         }
@@ -242,8 +202,8 @@
     ]
   },
   "lastReading": {
-    "title": "Singmaster's conjecture - Wikipedia",
-    "run": "46707759697-1",
-    "captured": "2026-12-01T18:03:07.892091+00:00"
+    "title": "Repetitions of multinomial coefficients and a generalization of Singmaster's conjecture",
+    "run": "46710736989-1",
+    "captured": "2026-12-01T18:15:11.400490+00:00"
   }
 }
