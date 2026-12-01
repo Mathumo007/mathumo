@@ -6,10 +6,17 @@ ROOT = Path(__file__).resolve().parent
 DATA = json.loads((ROOT / 'mathumo-content.json').read_text(encoding='utf8'))
 DATA['models'] = json.loads((ROOT/'model-catalogue.json').read_text(encoding='utf8'))['models']
 official = json.loads((ROOT/'research/models.json').read_text(encoding='utf8'))
-developers = {'Qwen':'Alibaba', 'SmolLM':'Hugging Face', 'Llama':'Meta', 'gemma':'Google', 'DeepSeek':'DeepSeek', 'TinyLlama':'TinyLlama'}
+model_brands = {
+    'Qwen': ('Alibaba', 'qwen-color.svg'),
+    'SmolLM': ('Hugging Face', 'smollm2.png'),
+    'Llama': ('Meta', 'meta-color.svg'),
+    'gemma': ('Google', 'gemma-color.svg'),
+    'DeepSeek': ('DeepSeek', 'deepseek-color.svg'),
+    'TinyLlama': ('TinyLlama', 'tinyllama.png'),
+}
 for spec in official:
-    developer = next(owner for prefix, owner in developers.items() if spec['model'].startswith(prefix))
-    DATA['models'].append({'id':spec['repo']+'@'+spec['revision'], 'name':spec['model'], 'provider':developer})
+    developer, icon = next(brand for prefix, brand in model_brands.items() if spec['model'].startswith(prefix))
+    DATA['models'].append({'id':spec['repo']+'@'+spec['revision'], 'name':spec['model'], 'provider':developer, 'icon':'/mathumo/labs/'+icon})
 # Stable sorting retains the curated order within the four featured families.
 def model_order(model):
     for rank, family in enumerate(('Claude ', 'GPT-', 'Gemini ', 'Grok ')):

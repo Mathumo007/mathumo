@@ -203,3 +203,8 @@ header .brand img { mix-blend-mode: screen; }
 @container (max-width: 620px) {
   .creation-product .models {grid-template-columns:minmax(0,1fr); max-height:18rem;}
 }
+
+.models .model img {width:20px;height:20px;object-fit:contain;}
+.models .model img[src$="/grok.svg"] {filter:brightness(0) invert(1);}
+.models .model img[src$="/kimi-color.svg"], .models .model img[src$="/zai-color.svg"] {padding:2px;background:#fafafa;border-radius:4px;}
+.models .model img[src$=".png"] {border-radius:4px;}
