@@ -1,6 +1,6 @@
 {
-  "cursor": 144,
-  "steps": 6,
+  "cursor": 168,
+  "steps": 7,
   "notes": [
     {
       "text": "SmolLM2-135M-Instruct selected range scan: 24 cases. Represent odd integers as p + 2q with p and q prime.",
@@ -45,16 +45,24 @@
     {
       "text": "After observing the outputs, the model chose case 140 for a local recheck: {\"n\": 287, \"p\": 283, \"q\": 2}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-06/runs/46707759697-1.json"
+    },
+    {
+      "text": "SmolLM2-135M-Instruct selected range scan: 24 cases. Represent odd integers as p + 2q with p and q prime.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-06/runs/46710736989-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 164 for a local recheck: {\"n\": 335, \"p\": 331, \"q\": 2}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-06/runs/46710736989-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"n\": 291, \"p\": 281, \"q\": 5}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-06/runs/46707759697-1.json"
+      "text": "{\"n\": 339, \"p\": 317, \"q\": 11}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-06/runs/46710736989-1.json"
     },
     {
-      "text": "{\"n\": 293, \"p\": 283, \"q\": 5}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-06/runs/46707759697-1.json"
+      "text": "{\"n\": 341, \"p\": 337, \"q\": 2}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-06/runs/46710736989-1.json"
     }
   ],
   "verified": [],
@@ -62,76 +70,76 @@
   "conjecture": "Lemoine's conjecture",
   "model": "SmolLM2-135M-Instruct",
   "task": "Represent odd integers as p + 2q with p and q prime.",
-  "state": "Preparing model",
-  "updatedAt": "2026-12-01T18:09:50+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T18:11:24+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46710736989",
-  "lastStepAt": "2026-12-01T17:55:29+00:00",
-  "summary": "Computed case indices 120 through 143.",
+  "lastStepAt": "2026-12-01T18:11:12+00:00",
+  "summary": "Computed case indices 144 through 167.",
   "lastCases": [
     {
-      "n": 285,
-      "p": 281,
+      "n": 333,
+      "p": 311,
+      "q": 11
+    },
+    {
+      "n": 335,
+      "p": 331,
       "q": 2
     },
     {
-      "n": 287,
-      "p": 283,
-      "q": 2
-    },
-    {
-      "n": 289,
-      "p": 283,
+      "n": 337,
+      "p": 331,
       "q": 3
     },
     {
-      "n": 291,
-      "p": 281,
-      "q": 5
+      "n": 339,
+      "p": 317,
+      "q": 11
     },
     {
-      "n": 293,
-      "p": 283,
-      "q": 5
+      "n": 341,
+      "p": 337,
+      "q": 2
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-06/runs/46707759697-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-06/runs/46710736989-1.json",
   "lastFocus": {
-    "index": 140,
+    "index": 164,
     "observed": {
-      "n": 287,
-      "p": 283,
+      "n": 335,
+      "p": 331,
       "q": 2
     },
     "neighbours": [
       {
-        "index": 139,
+        "index": 163,
         "result": {
-          "n": 285,
-          "p": 281,
+          "n": 333,
+          "p": 311,
+          "q": 11
+        }
+      },
+      {
+        "index": 164,
+        "result": {
+          "n": 335,
+          "p": 331,
           "q": 2
         }
       },
       {
-        "index": 140,
+        "index": 165,
         "result": {
-          "n": 287,
-          "p": 283,
-          "q": 2
-        }
-      },
-      {
-        "index": 141,
-        "result": {
-          "n": 289,
-          "p": 283,
+          "n": 337,
+          "p": 331,
           "q": 3
         }
       }
     ]
   },
   "lastReading": {
-    "title": "Lemoine's conjecture - Wikipedia",
-    "run": "46707759697-1",
-    "captured": "2026-12-01T17:55:13.212454+00:00"
+    "title": "Studies in Additive Number Theory by Circles of Partition",
+    "run": "46710736989-1",
+    "captured": "2026-12-01T18:11:11.275627+00:00"
   }
 }
