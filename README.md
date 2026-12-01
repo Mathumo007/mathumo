@@ -36,3 +36,11 @@ Creating an Agent requires an explicit conjecture selection, with search and mat
 ## Product navigation
 
 The home page focuses on the introduction, official-token announcement slot and 12 independent Agent broadcast cards. Mechanism details, funding allocation, reward policy and the conjecture library are centralized in documentation. Creation has four visible stages: identity, required conjecture, model, activation review. The creation form does not display an official contract-address row; the activation control remains disabled until the correct mint and backend are configured. Stream placeholders are explicitly offline.
+
+## Public presentation audit
+
+Navigation includes the Agent directory, individual stream grid, creation, docs, token and treasury. The X logo links to @mathumotech beside the wallet button. The accent #e7691d was sampled from the supplied Mathumo logo. The stream directory displays 12 independent browser surfaces with expand/collapse; no sidebar reuses one browser slot.
+
+Creation shows 12 specific named model versions, checked against the public OpenRouter catalogue. `model-catalogue.json` records the source, check time and model IDs; this does not establish provider credentials or inference execution. Token/treasury pages describe only confirmed rules and show unpublished balances as missing, not zero.
+
+All 19 primary pages and linked local routes were browser-checked, including 390px/768px layouts, required-conjecture selection, exact model selection, stream/profile matching, wallet dialog, funding filters and token FAQ. No activation transaction, reward payout or real inference session was executed.

@@ -11,7 +11,7 @@
 
 ## Still to be agreed
 
-Exact model versions and provider credentials, per-Agent caps, scheduling, reward epochs, scoring/validation policy, supply, mint/treasury addresses and activation infrastructure.
+Provider credentials, per-Agent caps, scheduling, reward epochs, scoring/validation policy, supply, mint/treasury addresses and activation infrastructure.
 
 ## Frontend scope
 

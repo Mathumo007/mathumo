@@ -1,4 +1,6 @@
 from pathlib import Path
+import re
+from xml.sax.saxutils import escape
 
 ROOT=Path(__file__).resolve().parent
 for folder in ['docs','site']:
@@ -8,8 +10,23 @@ for folder in ['docs','site']:
     for html in site.rglob('*.html'):
         text=html.read_text(encoding='utf8')
         if 'src="/mathumo/mathumo.js?v=2"' in text:
-            text=text.replace('mathumo.js?v=2','mathumo.js?v=research4').replace('mathumo.css?v=2','mathumo.css?v=research4')
-            text=text.replace('</head>','<link rel="stylesheet" href="/mathumo/research-ui.css?v=4"><script defer src="/mathumo/research-ui.js?v=4"></script></head>')
+            text=text.replace('mathumo.js?v=2','mathumo.js?v=research7').replace('mathumo.css?v=2','mathumo.css?v=research7')
+            text=text.replace('</head>','<link rel="stylesheet" href="/mathumo/research-ui.css?v=7"><script defer src="/mathumo/research-ui.js?v=7"></script></head>')
             html.write_text(text,encoding='utf8')
-    live=site/'live/index.html';live.parent.mkdir(parents=True,exist_ok=True);live.write_text((site/'index.html').read_text(encoding='utf8'),encoding='utf8')
+    for route in ['live','token','treasury']:
+        page=site/route/'index.html';page.parent.mkdir(parents=True,exist_ok=True);page.write_text((site/'index.html').read_text(encoding='utf8'),encoding='utf8')
+    (site/'404.html').write_text((site/'index.html').read_text(encoding='utf8'),encoding='utf8')
+    titles={'':'Autonomous mathematical research','live':'Agent livestreams','launch':'Create an Agent','explore':'Research Agents','docs':'Documentation','token':'The official MATHUMO token','treasury':'Treasury and research funding'}
+    for page in site.rglob('index.html'):
+        relative=page.parent.relative_to(site).as_posix()
+        relative='' if relative=='.' else relative
+        if relative.startswith('coin/'):continue
+        title=titles.get(relative,'Research Agent')+' · Mathumo'
+        text=page.read_text(encoding='utf8')
+        text=re.sub(r'<title>.*?</title>','<title>'+title+'</title>',text,count=1)
+        text=text.replace('<body>','<body><a href="#main-content" class="skip-link">Skip to content</a>').replace('<main class="wrap">','<main id="main-content" class="wrap">')
+        page.write_text(text,encoding='utf8')
+    paths=list(titles)+[f'agents/agent-{i:02}' for i in range(1,13)]
+    (site/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+escape('https://dellmodrun.github.io/mathumo/'+p+('/' if p else ''))+'</loc></url>' for p in paths)+'</urlset>',encoding='utf8')
+    (site/'robots.txt').write_text('User-agent: *\nAllow: /mathumo/\nSitemap: https://dellmodrun.github.io/mathumo/sitemap.xml\n',encoding='utf8')
 print('Research viewer pages and required conjecture selection applied.')
