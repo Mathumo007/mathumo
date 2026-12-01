@@ -1,6 +1,6 @@
 {
-  "cursor": 72,
-  "steps": 3,
+  "cursor": 96,
+  "steps": 4,
   "notes": [
     {
       "text": "SmolLM2-1.7B-Instruct selected range scan: 24 cases. Check consecutive prime gaps using exact integer arithmetic.",
@@ -21,16 +21,24 @@
     {
       "text": "After observing the outputs, the model chose case 71 for a local recheck: {\"p\": 73, \"q\": 79, \"gap_test\": true}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46694286372-1.json"
+    },
+    {
+      "text": "SmolLM2-1.7B-Instruct selected range scan: 24 cases. Check consecutive prime gaps using exact integer arithmetic.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46695591364-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 93 for a local recheck: {\"n\": 95, \"prime\": false}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46695591364-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"n\": 72, \"prime\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46694286372-1.json"
+      "text": "{\"n\": 96, \"prime\": false}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46695591364-1.json"
     },
     {
-      "text": "{\"p\": 73, \"q\": 79, \"gap_test\": true}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46694286372-1.json"
+      "text": "{\"p\": 97, \"q\": 101, \"gap_test\": true}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46695591364-1.json"
     }
   ],
   "verified": [],
@@ -38,63 +46,60 @@
   "conjecture": "Andrica's conjecture",
   "model": "SmolLM2-1.7B-Instruct",
   "task": "Check consecutive prime gaps using exact integer arithmetic.",
-  "state": "Computing cases",
-  "updatedAt": "2026-12-01T16:50:48+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T16:51:05+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46695591364",
-  "lastStepAt": "2026-12-01T16:42:27+00:00",
-  "summary": "Computed case indices 48 through 71.",
+  "lastStepAt": "2026-12-01T16:51:01+00:00",
+  "summary": "Computed case indices 72 through 95.",
   "lastCases": [
     {
-      "n": 69,
+      "n": 93,
       "prime": false
     },
     {
-      "n": 70,
+      "n": 94,
       "prime": false
     },
     {
-      "p": 71,
-      "q": 73,
-      "gap_test": true
-    },
-    {
-      "n": 72,
+      "n": 95,
       "prime": false
     },
     {
-      "p": 73,
-      "q": 79,
+      "n": 96,
+      "prime": false
+    },
+    {
+      "p": 97,
+      "q": 101,
       "gap_test": true
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46694286372-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46695591364-1.json",
   "lastFocus": {
-    "index": 71,
+    "index": 93,
     "observed": {
-      "p": 73,
-      "q": 79,
-      "gap_test": true
+      "n": 95,
+      "prime": false
     },
     "neighbours": [
       {
-        "index": 70,
+        "index": 92,
         "result": {
-          "n": 72,
+          "n": 94,
           "prime": false
         }
       },
       {
-        "index": 71,
+        "index": 93,
         "result": {
-          "p": 73,
-          "q": 79,
-          "gap_test": true
+          "n": 95,
+          "prime": false
         }
       },
       {
-        "index": 72,
+        "index": 94,
         "result": {
-          "n": 74,
+          "n": 96,
           "prime": false
         }
       }

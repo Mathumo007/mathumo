@@ -1,0 +1,152 @@
+{
+  "agent": "agent-05",
+  "model": {
+    "problem": "Andrica's conjecture",
+    "repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+    "revision": "1f03464768bfcc0319fc50da8ff5fb20b6417ba2",
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "model": "SmolLM2-1.7B-Instruct"
+  },
+  "problem": "Andrica's conjecture",
+  "task": "Check consecutive prime gaps using exact integer arithmetic.",
+  "prompt": "You are the Mathumo research planner studying Andrica's conjecture. Task: Check consecutive prime gaps using exact integer arithmetic. Previous batch summary: Computed case indices 48 through 71. {'p': 73, 'q': 79, 'gap_test': True}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Andrica's conjecture (named after Romanian mathematician Dorin Andrica [es]) is a conjecture regarding the gaps between prime numbers.[1]",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Andrica's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 94, \"prime\": false}\nB: {\"n\": 95, \"prime\": false}\nC: {\"n\": 96, \"prime\": false}\nD: {\"p\": 97, \"q\": 101, \"gap_test\": true}\nChoice:",
+    "decision": "B",
+    "index": 93,
+    "rechecked": [
+      {
+        "index": 92,
+        "result": {
+          "n": 94,
+          "prime": false
+        }
+      },
+      {
+        "index": 93,
+        "result": {
+          "n": 95,
+          "prime": false
+        }
+      },
+      {
+        "index": 94,
+        "result": {
+          "n": 96,
+          "prime": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 72,
+  "caseIndexEndExclusive": 96,
+  "cases": [
+    {
+      "n": 74,
+      "prime": false
+    },
+    {
+      "n": 75,
+      "prime": false
+    },
+    {
+      "n": 76,
+      "prime": false
+    },
+    {
+      "n": 77,
+      "prime": false
+    },
+    {
+      "n": 78,
+      "prime": false
+    },
+    {
+      "p": 79,
+      "q": 83,
+      "gap_test": true
+    },
+    {
+      "n": 80,
+      "prime": false
+    },
+    {
+      "n": 81,
+      "prime": false
+    },
+    {
+      "n": 82,
+      "prime": false
+    },
+    {
+      "p": 83,
+      "q": 89,
+      "gap_test": true
+    },
+    {
+      "n": 84,
+      "prime": false
+    },
+    {
+      "n": 85,
+      "prime": false
+    },
+    {
+      "n": 86,
+      "prime": false
+    },
+    {
+      "n": 87,
+      "prime": false
+    },
+    {
+      "n": 88,
+      "prime": false
+    },
+    {
+      "p": 89,
+      "q": 97,
+      "gap_test": true
+    },
+    {
+      "n": 90,
+      "prime": false
+    },
+    {
+      "n": 91,
+      "prime": false
+    },
+    {
+      "n": 92,
+      "prime": false
+    },
+    {
+      "n": 93,
+      "prime": false
+    },
+    {
+      "n": 94,
+      "prime": false
+    },
+    {
+      "n": 95,
+      "prime": false
+    },
+    {
+      "n": 96,
+      "prime": false
+    },
+    {
+      "p": 97,
+      "q": 101,
+      "gap_test": true
+    }
+  ],
+  "cpuWallSeconds": 0.0001187660000070423,
+  "createdAt": "2026-12-01T16:51:01+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46695591364",
+  "referenceUrl": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture",
+  "sourceCommit": "44b53185d49aca2de109d1b495fe498d622e312a"
+}
