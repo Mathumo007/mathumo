@@ -43,8 +43,6 @@ def sample(agent, i):
         n=2*i+7;q=next((q for q in range(2,(n-2)//2+1) if prime(q) and prime(n-2*q)),None)
         return dict(n=n,p=n-2*q if q else None,q=q)
     if agent==7:
-        length=3+i%90
-        # Advance the starting prefix depth with the block; cap per-experiment work.
         length=3+i
         row=[];p=1
         for _ in range(length):

@@ -12,7 +12,7 @@ def write(p,data):
     p.parent.mkdir(parents=True,exist_ok=True)
     p.write_text(json.dumps(data,indent=2,ensure_ascii=False)+'\n','utf8')
 def git(*args,check=True):
-    return subprocess.run(['git','-C',str(journal),*args],check=check,capture_output=True,text=True)
+    return subprocess.run(['git','-C',str(journal),'-c','user.name=Mathumo research','-c','user.email=research@users.noreply.github.com',*args],check=check,stdout=subprocess.DEVNULL,text=True)
 def publish():
     git('add','--',agent)
     if git('diff','--cached','--quiet',check=False).returncode==0:return
