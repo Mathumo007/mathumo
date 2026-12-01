@@ -64,6 +64,10 @@
   }
 
   if (section === 'live') {
+    const requested=new URL(location.href).searchParams.get('agent');
+    if(requested && DATA.agents.some(a=>a.id===requested)){
+      location.replace(ROOT+'agents/'+requested+'/#browser');return;
+    }
     const cards = [...main.querySelectorAll('[data-broadcast-agent]')];
     const label = document.createElement('label');
     label.className = 'viewer-picker';
@@ -76,10 +80,7 @@
     select.onchange = () => {
       const target = document.getElementById(select.value);
       if (!target) return;
-      cards.forEach(card => card.classList.toggle('focused-broadcast',card === target));
-      target.scrollIntoView({block:'start'});
-      target.querySelector('.broadcast-title a').focus({preventScroll:true});
-      history.replaceState(null,'','?agent=' + encodeURIComponent(target.dataset.broadcastAgent));
+      location.assign(ROOT+'agents/'+target.dataset.broadcastAgent+'/#browser');
     };
     label.append(select);
     main.querySelector('.live-broadcast-grid').before(label);
