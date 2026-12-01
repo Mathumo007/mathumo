@@ -1,6 +1,7 @@
 """Capture the browser actually used by a research batch. Never capture the runner desktop."""
 import json
 import os
+from concurrent.futures import ThreadPoolExecutor
 import tempfile
 import time
 from pathlib import Path
@@ -49,6 +50,8 @@ class Workbench:
         self.video=self.page.video
         from broadcast import Broadcast
         self.broadcast=Broadcast(self)
+        self.preview_pool=ThreadPoolExecutor(max_workers=1)
+        self.preview_job=None
         self.events=[]
         self.references=[]
         self.reading_frame=None
@@ -89,6 +92,7 @@ class Workbench:
         keywords=self.infer('Suggest up to four English search keywords for a mathematics paper about '+problem+'. Task: '+task+' Keywords:',grammar,20)
         query=problem+' '+keywords if re.fullmatch(r'[a-zA-Z -]{2,65}',keywords) else problem
         attempts=[('Web',query),('arXiv',query),('arXiv',problem),('Wikipedia',problem)]
+        visited=set()
         for provider,terms in attempts:
             if provider=='Web':
                 url='https://html.duckduckgo.com/html/?'+urlencode(dict(q=terms))
@@ -117,7 +121,7 @@ class Workbench:
                         if parts.hostname in ('duckduckgo.com','html.duckduckgo.com'):
                             destination=parse_qs(parts.query).get('uddg',[''])[0]
                     parsed=urlsplit(destination)
-                    if parsed.scheme!='https' or parsed.hostname not in SCHOLAR_HOSTS:continue
+                    if parsed.scheme!='https' or parsed.hostname not in SCHOLAR_HOSTS or destination.split('#')[0].rstrip('/') in visited:continue
                     candidates.append((title,link,destination))
                     if len(candidates)==5:break
                 if not candidates:continue
@@ -152,11 +156,14 @@ class Workbench:
                 else:
                     excerpt=self.read_page('Reading search result')
                 if excerpt:
-                    self.reference=excerpt[:450];self.source=self.page.url
+                    self.reference=(self.reference+' '+excerpt[:320]).strip()
+                    self.source=self.page.url
+                    visited.update((dest.split('#')[0].rstrip('/'),self.source.split('#')[0].rstrip('/')))
                     self.event('read',title,self.source)
-                    return
+                    if len(self.references)>=2:return
             except Exception as exc:
                 self.event('retry',provider+' search interrupted ('+type(exc).__name__+')')
+        if self.reference:return
         self.event('fallback','Search produced no usable source. Open the conjecture reference.',self.source)
         response=self.page.goto(self.source,wait_until='domcontentloaded',timeout=12000)
         if response and response.ok:self.reference=self.read_page('Reading fallback reference')
@@ -205,11 +212,11 @@ class Workbench:
             '-c','user.email=research@users.noreply.github.com',*args],input=body,stdout=subprocess.PIPE,check=check)
     def blob(self,data):
         return self.git('hash-object','-w','--stdin',body=data).stdout.strip().decode()
-    def upload(self,key,data,live):
-        captured=datetime.now(timezone.utc).isoformat(timespec='milliseconds')
+    def upload(self,key,data,live,phase=None,captured=None):
+        captured=captured or datetime.now(timezone.utc).isoformat(timespec='milliseconds')
         if key=='screen':
             self.jpeg=self.blob(data)
-            self.frame_meta={'run':self.run_id,'phase':self.phase,'captured':captured,'live':live}
+            self.frame_meta={'run':self.run_id,'phase':phase or self.phase,'captured':captured,'live':live}
         else:
             self.replay=self.blob(data)
             self.replay_meta={'run':self.run_id,'phase':'Batch complete','captured':captured,'live':False}
@@ -219,19 +226,25 @@ class Workbench:
         tree=self.git('mktree',body=''.join(f'100644 blob {oid}\t{name}\n' for name,oid in entries).encode()).stdout.strip().decode()
         commit=self.git('commit-tree',tree,'-m','Current browser capture').stdout.strip().decode()
         # This dedicated, parentless branch holds only the latest capture. The append-only research journal is separate.
-        for attempt in range(6):
+        attempts=1 if live else 6
+        for attempt in range(attempts):
             result = self.git('push', '--quiet', '--force', 'origin',
                               commit + ':refs/heads/' + self.branch, check=False)
             if result.returncode == 0:
                 return
-            if attempt < 5:
+            if attempt+1 < attempts:
                 time.sleep(2 ** attempt + self.number / 3)
         if key == 'replay':
             raise RuntimeError('Could not publish the completed browser recording')
         print('Skipped frame after repeated transport errors', flush=True)
     def frame(self,phase,live=True):
         self.phase=phase
-        self.upload('screen',self.page.screenshot(type='jpeg',quality=72,timeout=8000),live)
+        if self.preview_job:
+            if live and not self.preview_job.done():return
+            self.preview_job.result()
+        picture=self.page.screenshot(type='jpeg',quality=72,timeout=8000)
+        captured=datetime.now(timezone.utc).isoformat(timespec='milliseconds')
+        self.preview_job=self.preview_pool.submit(self.upload,'screen',picture,live,phase,captured)
     def display(self,phase,message,*,selectable=False,focus=None):
         metric,measure=METRICS[self.number-1]
         values=[measure(c) for c in self.cases]
@@ -243,9 +256,11 @@ class Workbench:
         self.frame('Inspecting witness')
     def close(self,complete):
         try:
-            if complete:self.frame('Batch complete',False)
             self.broadcast.close()
+            if complete:self.frame('Batch complete',False)
+            if self.preview_job:self.preview_job.result()
             self.context.close()
             if complete:self.upload('replay',Path(self.video.path()).read_bytes(),False)
         finally:
+            self.preview_pool.shutdown(wait=True)
             self.browser.close();self.pw.stop();self.tmp.cleanup()
