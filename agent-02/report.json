@@ -1,6 +1,6 @@
 {
-  "cursor": 120,
-  "steps": 5,
+  "cursor": 144,
+  "steps": 6,
   "notes": [
     {
       "text": "SmolLM2-360M-Instruct selected range scan: 24 cases. Find a prime-pair witness for each even integer.",
@@ -33,16 +33,24 @@
     {
       "text": "After observing the outputs, the model chose case 118 for a local recheck: {\"n\": 240, \"prime_pair\": [7, 233]}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46695591364-1.json"
+    },
+    {
+      "text": "SmolLM2-360M-Instruct selected range scan: 24 cases. Find a prime-pair witness for each even integer.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46697587853-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 143 for a local recheck: {\"n\": 290, \"prime_pair\": [7, 283]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46697587853-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"n\": 240, \"prime_pair\": [7, 233]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46695591364-1.json"
+      "text": "{\"n\": 288, \"prime_pair\": [5, 283]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46697587853-1.json"
     },
     {
-      "text": "{\"n\": 242, \"prime_pair\": [3, 239]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46695591364-1.json"
+      "text": "{\"n\": 290, \"prime_pair\": [7, 283]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46697587853-1.json"
     }
   ],
   "verified": [],
@@ -50,86 +58,86 @@
   "conjecture": "Goldbach's conjecture",
   "model": "SmolLM2-360M-Instruct",
   "task": "Find a prime-pair witness for each even integer.",
-  "state": "Computing cases",
-  "updatedAt": "2026-12-01T16:59:15+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T16:59:35+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46697587853",
-  "lastStepAt": "2026-12-01T16:48:49+00:00",
-  "summary": "Computed case indices 96 through 119.",
+  "lastStepAt": "2026-12-01T16:59:27+00:00",
+  "summary": "Computed case indices 120 through 143.",
   "lastCases": [
     {
-      "n": 234,
+      "n": 282,
       "prime_pair": [
         5,
-        229
+        277
       ]
     },
     {
-      "n": 236,
+      "n": 284,
       "prime_pair": [
         3,
-        233
+        281
       ]
     },
     {
-      "n": 238,
+      "n": 286,
+      "prime_pair": [
+        3,
+        283
+      ]
+    },
+    {
+      "n": 288,
       "prime_pair": [
         5,
-        233
+        283
       ]
     },
     {
-      "n": 240,
+      "n": 290,
       "prime_pair": [
         7,
-        233
-      ]
-    },
-    {
-      "n": 242,
-      "prime_pair": [
-        3,
-        239
+        283
       ]
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46695591364-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46697587853-1.json",
   "lastFocus": {
-    "index": 118,
+    "index": 143,
     "observed": {
-      "n": 240,
+      "n": 290,
       "prime_pair": [
         7,
-        233
+        283
       ]
     },
     "neighbours": [
       {
-        "index": 117,
+        "index": 142,
         "result": {
-          "n": 238,
+          "n": 288,
           "prime_pair": [
             5,
-            233
+            283
           ]
         }
       },
       {
-        "index": 118,
+        "index": 143,
         "result": {
-          "n": 240,
+          "n": 290,
           "prime_pair": [
             7,
-            233
+            283
           ]
         }
       },
       {
-        "index": 119,
+        "index": 144,
         "result": {
-          "n": 242,
+          "n": 292,
           "prime_pair": [
-            3,
-            239
+            11,
+            281
           ]
         }
       }
