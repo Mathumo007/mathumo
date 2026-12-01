@@ -11,7 +11,7 @@ for folder in ['docs','site']:
         text=html.read_text(encoding='utf8')
         if 'src="/mathumo/mathumo.js?v=2"' in text:
             text=text.replace('mathumo.js?v=2','mathumo.js?v=research12').replace('mathumo.css?v=2','mathumo.css?v=research7')
-            text=text.replace('</head>','<link rel="stylesheet" href="/mathumo/research-ui.css?v=10"><link rel="stylesheet" href="/mathumo/product-theme.css?v=7"><script defer src="/mathumo/research-ui.js?v=15"></script></head>')
+            text=text.replace('</head>','<link rel="stylesheet" href="/mathumo/research-ui.css?v=10"><link rel="stylesheet" href="/mathumo/product-theme.css?v=7"><script defer src="/mathumo/research-ui.js?v=16"></script></head>')
             html.write_text(text,encoding='utf8')
     for route in ['live','token','treasury','chalk']:
         page=site/route/'index.html';page.parent.mkdir(parents=True,exist_ok=True);page.write_text((site/'index.html').read_text(encoding='utf8'),encoding='utf8')
