@@ -41,8 +41,6 @@ jobs:
           /tmp/mathumo-browser/bin/python -m playwright install ffmpeg
           echo "/tmp/mathumo-browser/bin" >> "$GITHUB_PATH"
       - name: Load pinned model and run exact experiment
-        env:
-          MATHUMO_SCREEN_WRITE: ${{ secrets.MATHUMO_SCREEN_WRITE }}
         shell: bash
         run: |
           set -euo pipefail

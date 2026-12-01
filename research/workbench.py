@@ -3,10 +3,10 @@ import json
 import os
 import tempfile
 from pathlib import Path
-from urllib.request import Request, urlopen
+import subprocess
+from datetime import datetime, timezone
 from playwright.sync_api import sync_playwright
 
-ORIGIN = 'https://mathumo-screens.zaunmanx.chatgpt.site'
 PAGES = ['Collatz_conjecture','Goldbach%27s_conjecture','Twin_prime','Legendre%27s_conjecture',
          'Andrica%27s_conjecture','Lemoine%27s_conjecture','Gilbreath%27s_conjecture','Perfect_number',
          'Euler_brick','Abc_conjecture','Lonely_runner_conjecture','Singmaster%27s_conjecture']
@@ -22,7 +22,17 @@ METRICS = [
 class Workbench:
     def __init__(self,number,agent,spec,task,run_id):
         self.number=number
-        self.endpoint=ORIGIN+'/'+agent
+        self.branch='screen-'+agent
+        self.repo=os.environ['JOURNAL']
+        self.replay=None
+        self.replay_meta=None
+        previous=self.git('fetch','--quiet','--depth=1','origin','refs/heads/'+self.branch,check=False)
+        if previous.returncode==0:
+            blob=self.git('rev-parse','FETCH_HEAD:replay.webm',check=False)
+            if blob.returncode==0:
+                self.replay=blob.stdout.strip().decode()
+                self.replay_meta=json.loads(self.git('show','FETCH_HEAD:meta.json').stdout).get('replay')
+        self.jpeg=None
         self.run_id=run_id
         self.phase='Opening workbook'
         self.tmp=tempfile.TemporaryDirectory()
@@ -54,15 +64,26 @@ class Workbench:
             task=task,model=spec['model'],source='Reference: '+self.source if self.reference else 'Source: Mathumo conjecture library'))
         self.start=0;self.cases=[]
         self.display('Planning experiment','Reading the experiment task and choosing the next range.')
+    def git(self,*args,body=None,check=True):
+        return subprocess.run(['git','-C',self.repo,'-c','user.name=Mathumo screen recorder',
+            '-c','user.email=research@users.noreply.github.com',*args],input=body,stdout=subprocess.PIPE,check=check)
+    def blob(self,data):
+        return self.git('hash-object','-w','--stdin',body=data).stdout.strip().decode()
     def upload(self,key,data,live):
-        headers={'Content-Type':'image/jpeg' if key=='screen' else 'video/webm',
-            'Authorization':'Bearer '+os.environ['MATHUMO_SCREEN_WRITE'].lstrip(chr(0xfeff)).strip(),'X-Phase':self.phase,
-            'X-Run':self.run_id,'X-Live':'1' if live else '0'}
-        for attempt in range(2):
-            try:
-                with urlopen(Request(self.endpoint+'/'+key,data=data,headers=headers,method='PUT'),timeout=15):return
-            except OSError:
-                if attempt:raise
+        captured=datetime.now(timezone.utc).isoformat(timespec='milliseconds')
+        if key=='screen':
+            self.jpeg=self.blob(data)
+            self.frame_meta={'run':self.run_id,'phase':self.phase,'captured':captured,'live':live}
+        else:
+            self.replay=self.blob(data)
+            self.replay_meta={'run':self.run_id,'phase':'Batch complete','captured':captured,'live':False}
+        meta=self.blob(json.dumps({'screen':self.frame_meta,'replay':self.replay_meta}).encode())
+        entries=[('screen.jpg',self.jpeg),('meta.json',meta)]
+        if self.replay:entries.append(('replay.webm',self.replay))
+        tree=self.git('mktree',body=''.join(f'100644 blob {oid}\t{name}\n' for name,oid in entries).encode()).stdout.strip().decode()
+        commit=self.git('commit-tree',tree,'-m','Current browser capture').stdout.strip().decode()
+        # This dedicated, parentless branch holds only the latest capture. The append-only research journal is separate.
+        self.git('push','--quiet','--force','origin',commit+':refs/heads/'+self.branch)
     def frame(self,phase,live=True):
         self.phase=phase
         self.upload('screen',self.page.screenshot(type='jpeg',quality=72,timeout=8000),live)
