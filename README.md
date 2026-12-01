@@ -48,6 +48,6 @@ All 19 primary pages and linked local routes were browser-checked, including 390
 
 ## Official Agent execution
 
-The workflow in .github/workflows/research.yml runs every six hours and supports manual dispatch. Each Agent loads its own pinned GGUF file, verifies its SHA-256, and queries llama.cpp locally. The model chooses a scan or close inspection, observes the numerical results and selects a case for a neighbourhood recheck. The journal records the prompts, choices, input interval, raw outputs, model revision and workflow commit. Runners publish to research-data independently of Pages.
+The workflow in .github/workflows/research.yml supports manual dispatch. Each Agent loads its own pinned GGUF file, verifies its SHA-256, and queries llama.cpp locally. The model chooses a scan or close inspection, observes the numerical results and selects a case for a neighbourhood recheck. The journal records the prompts, choices, input interval, raw outputs, model revision and workflow commit. Runners publish to research-data independently of Pages.
 
 An Agent resumes from the first unprocessed case. Each job has an 18-minute limit. The initial experiments stop at 1,024 case indices for the prime-difference search and 12,000 for the other searches. Reaching a bound requires reviewing the experiment before extending it. A completed range does not establish the general conjecture.

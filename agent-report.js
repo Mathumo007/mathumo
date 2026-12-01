@@ -55,8 +55,7 @@
       ['Research target',report.conjecture ?? 'Awaiting assignment'],
       ['Reasoning model',report.model ?? 'Unassigned'],
       ['Current experiment',report.task], ['Cases computed',report.cursor],
-      ['Last research step',report.lastStepAt], ['Completed batches',report.steps],
-      ['Schedule','Every six hours']
+      ['Last research step',report.lastStepAt], ['Completed batches',report.steps]
     ]);
     notebook.innerHTML = '<h2>Research notebook</h2>' +
       entries([...(report.notes||[])].reverse(),'The first research note will appear here after publication.');
