@@ -1,6 +1,6 @@
 {
-  "cursor": 144,
-  "steps": 6,
+  "cursor": 168,
+  "steps": 7,
   "notes": [
     {
       "text": "SmolLM2-360M-Instruct selected range scan: 24 cases. Find a prime-pair witness for each even integer.",
@@ -41,16 +41,24 @@
     {
       "text": "After observing the outputs, the model chose case 143 for a local recheck: {\"n\": 290, \"prime_pair\": [7, 283]}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46697587853-1.json"
+    },
+    {
+      "text": "SmolLM2-360M-Instruct selected range scan: 24 cases. Find a prime-pair witness for each even integer.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46701397218-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 167 for a local recheck: {\"n\": 338, \"prime_pair\": [7, 331]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46701397218-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"n\": 288, \"prime_pair\": [5, 283]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46697587853-1.json"
+      "text": "{\"n\": 336, \"prime_pair\": [5, 331]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46701397218-1.json"
     },
     {
-      "text": "{\"n\": 290, \"prime_pair\": [7, 283]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46697587853-1.json"
+      "text": "{\"n\": 338, \"prime_pair\": [7, 331]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46701397218-1.json"
     }
   ],
   "verified": [],
@@ -58,86 +66,86 @@
   "conjecture": "Goldbach's conjecture",
   "model": "SmolLM2-360M-Instruct",
   "task": "Find a prime-pair witness for each even integer.",
-  "state": "Computing cases",
-  "updatedAt": "2026-12-01T17:26:35+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T17:26:51+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46701397218",
-  "lastStepAt": "2026-12-01T16:59:27+00:00",
-  "summary": "Computed case indices 120 through 143.",
+  "lastStepAt": "2026-12-01T17:26:45+00:00",
+  "summary": "Computed case indices 144 through 167.",
   "lastCases": [
     {
-      "n": 282,
+      "n": 330,
       "prime_pair": [
-        5,
-        277
+        13,
+        317
       ]
     },
     {
-      "n": 284,
+      "n": 332,
+      "prime_pair": [
+        19,
+        313
+      ]
+    },
+    {
+      "n": 334,
       "prime_pair": [
         3,
-        281
+        331
       ]
     },
     {
-      "n": 286,
-      "prime_pair": [
-        3,
-        283
-      ]
-    },
-    {
-      "n": 288,
+      "n": 336,
       "prime_pair": [
         5,
-        283
+        331
       ]
     },
     {
-      "n": 290,
+      "n": 338,
       "prime_pair": [
         7,
-        283
+        331
       ]
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46697587853-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46701397218-1.json",
   "lastFocus": {
-    "index": 143,
+    "index": 167,
     "observed": {
-      "n": 290,
+      "n": 338,
       "prime_pair": [
         7,
-        283
+        331
       ]
     },
     "neighbours": [
       {
-        "index": 142,
+        "index": 166,
         "result": {
-          "n": 288,
+          "n": 336,
           "prime_pair": [
             5,
-            283
+            331
           ]
         }
       },
       {
-        "index": 143,
+        "index": 167,
         "result": {
-          "n": 290,
+          "n": 338,
           "prime_pair": [
             7,
-            283
+            331
           ]
         }
       },
       {
-        "index": 144,
+        "index": 168,
         "result": {
-          "n": 292,
+          "n": 340,
           "prime_pair": [
-            11,
-            281
+            3,
+            337
           ]
         }
       }
