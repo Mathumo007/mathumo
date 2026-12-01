@@ -1,6 +1,6 @@
 {
-  "cursor": 30,
-  "steps": 2,
+  "cursor": 54,
+  "steps": 3,
   "notes": [
     {
       "text": "Llama-3.2-1B-Instruct selected range scan: 24 cases. Scan consecutive odd starting points for twin-prime pairs.",
@@ -13,32 +13,24 @@
     {
       "text": "After observing the outputs, the model chose case 27 for a local recheck: {\"start\": 57, \"twin\": false}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46688387474-1.json"
+    },
+    {
+      "text": "Llama-3.2-1B-Instruct selected range scan: 24 cases. Scan consecutive odd starting points for twin-prime pairs.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46695591364-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 51 for a local recheck: {\"start\": 105, \"twin\": false}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46695591364-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"start\": 51, \"twin\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46688387474-1.json"
+      "text": "{\"start\": 107, \"twin\": true}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46695591364-1.json"
     },
     {
-      "text": "{\"start\": 53, \"twin\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46688387474-1.json"
-    },
-    {
-      "text": "{\"start\": 55, \"twin\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46688387474-1.json"
-    },
-    {
-      "text": "{\"start\": 57, \"twin\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46688387474-1.json"
-    },
-    {
-      "text": "{\"start\": 59, \"twin\": true}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46688387474-1.json"
-    },
-    {
-      "text": "{\"start\": 61, \"twin\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46688387474-1.json"
+      "text": "{\"start\": 109, \"twin\": false}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46695591364-1.json"
     }
   ],
   "verified": [],
@@ -46,59 +38,59 @@
   "conjecture": "Twin prime conjecture",
   "model": "Llama-3.2-1B-Instruct",
   "task": "Scan consecutive odd starting points for twin-prime pairs.",
-  "state": "Computing cases",
-  "updatedAt": "2026-12-01T16:49:35+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T16:50:07+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46695591364",
-  "lastStepAt": "2026-12-01T16:13:15+00:00",
-  "summary": "Computed case indices 24 through 29.",
+  "lastStepAt": "2026-12-01T16:50:02+00:00",
+  "summary": "Computed case indices 30 through 53.",
   "lastCases": [
     {
-      "start": 53,
-      "twin": false
-    },
-    {
-      "start": 55,
-      "twin": false
-    },
-    {
-      "start": 57,
-      "twin": false
-    },
-    {
-      "start": 59,
+      "start": 101,
       "twin": true
     },
     {
-      "start": 61,
+      "start": 103,
+      "twin": false
+    },
+    {
+      "start": 105,
+      "twin": false
+    },
+    {
+      "start": 107,
+      "twin": true
+    },
+    {
+      "start": 109,
       "twin": false
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46688387474-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46695591364-1.json",
   "lastFocus": {
-    "index": 27,
+    "index": 51,
     "observed": {
-      "start": 57,
+      "start": 105,
       "twin": false
     },
     "neighbours": [
       {
-        "index": 26,
+        "index": 50,
         "result": {
-          "start": 55,
+          "start": 103,
           "twin": false
         }
       },
       {
-        "index": 27,
+        "index": 51,
         "result": {
-          "start": 57,
+          "start": 105,
           "twin": false
         }
       },
       {
-        "index": 28,
+        "index": 52,
         "result": {
-          "start": 59,
+          "start": 107,
           "twin": true
         }
       }
