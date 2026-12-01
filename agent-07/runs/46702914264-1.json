@@ -1,0 +1,195 @@
+{
+  "events": [
+    {
+      "at": "2026-12-01T17:39:33.032810+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Gilbreath's conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T17:39:33.523187+00:00",
+      "kind": "search",
+      "text": "Gilbreath's conjecture gilbreath conjecture prime differencerowsup",
+      "url": "https://html.duckduckgo.com/html/?q=Gilbreath%27s+conjecture+gilbreath+conjecture+prime+differencerowsup"
+    },
+    {
+      "at": "2026-12-01T17:39:36.283715+00:00",
+      "kind": "open",
+      "text": "Gilbreath's Conjecture - from Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/GilbreathsConjecture.html"
+    },
+    {
+      "at": "2026-12-01T17:39:38.025056+00:00",
+      "kind": "read",
+      "text": "Gilbreath's Conjecture - from Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/GilbreathsConjecture.html"
+    },
+    {
+      "at": "2026-12-01T17:39:53.538502+00:00",
+      "kind": "check",
+      "text": "Repeated case 107 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Gilbreath's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Compute leading entries of successive prime-difference rows.",
+      "The model selected case 107 for closer inspection. Its recorded output was {\"depth\": 109, \"first_difference\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-07",
+  "model": {
+    "problem": "Gilbreath's conjecture",
+    "repo": "bartowski/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+    "revision": "69a2c192eed24297fb09a34d8ba948b8624cc3e2",
+    "file": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "0128e77564e43d40682f82d7ebe8a9abdf0c24c8f55fa85629f8cc156b1b6560",
+    "model": "Qwen2.5-Coder-0.5B-Instruct"
+  },
+  "problem": "Gilbreath's conjecture",
+  "task": "Compute leading entries of successive prime-difference rows.",
+  "prompt": "You are the Mathumo research planner studying Gilbreath's conjecture. Task: Compute leading entries of successive prime-difference rows. Previous batch summary: Computed case indices 60 through 83. {'depth': 85, 'first_difference': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Gilbreath's conjecture states that  for all  in the following array of differences (Guy 1994). Let the difference of successive primes be defined by , and  by",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Gilbreath's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"depth\": 106, \"first_difference\": 1}\nB: {\"depth\": 107, \"first_difference\": 1}\nC: {\"depth\": 108, \"first_difference\": 1}\nD: {\"depth\": 109, \"first_difference\": 1}\nChoice:",
+    "decision": "D",
+    "index": 107,
+    "rechecked": [
+      {
+        "index": 106,
+        "result": {
+          "depth": 108,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 107,
+        "result": {
+          "depth": 109,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 108,
+        "result": {
+          "depth": 110,
+          "first_difference": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 84,
+  "caseIndexEndExclusive": 108,
+  "cases": [
+    {
+      "depth": 86,
+      "first_difference": 1
+    },
+    {
+      "depth": 87,
+      "first_difference": 1
+    },
+    {
+      "depth": 88,
+      "first_difference": 1
+    },
+    {
+      "depth": 89,
+      "first_difference": 1
+    },
+    {
+      "depth": 90,
+      "first_difference": 1
+    },
+    {
+      "depth": 91,
+      "first_difference": 1
+    },
+    {
+      "depth": 92,
+      "first_difference": 1
+    },
+    {
+      "depth": 93,
+      "first_difference": 1
+    },
+    {
+      "depth": 94,
+      "first_difference": 1
+    },
+    {
+      "depth": 95,
+      "first_difference": 1
+    },
+    {
+      "depth": 96,
+      "first_difference": 1
+    },
+    {
+      "depth": 97,
+      "first_difference": 1
+    },
+    {
+      "depth": 98,
+      "first_difference": 1
+    },
+    {
+      "depth": 99,
+      "first_difference": 1
+    },
+    {
+      "depth": 100,
+      "first_difference": 1
+    },
+    {
+      "depth": 101,
+      "first_difference": 1
+    },
+    {
+      "depth": 102,
+      "first_difference": 1
+    },
+    {
+      "depth": 103,
+      "first_difference": 1
+    },
+    {
+      "depth": 104,
+      "first_difference": 1
+    },
+    {
+      "depth": 105,
+      "first_difference": 1
+    },
+    {
+      "depth": 106,
+      "first_difference": 1
+    },
+    {
+      "depth": 107,
+      "first_difference": 1
+    },
+    {
+      "depth": 108,
+      "first_difference": 1
+    },
+    {
+      "depth": 109,
+      "first_difference": 1
+    }
+  ],
+  "cpuWallSeconds": 0.00658703500005231,
+  "createdAt": "2026-12-01T17:39:53+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46702914264",
+  "references": [
+    {
+      "title": "Gilbreath's Conjecture - from Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/GilbreathsConjecture.html",
+      "excerpt": "Gilbreath's conjecture states that  for all  in the following array of differences (Guy 1994). Let the difference of successive primes be defined by , and  by"
+    }
+  ],
+  "referenceUrl": "https://mathworld.wolfram.com/GilbreathsConjecture.html",
+  "sourceCommit": "ab21c4a4aa779cb81a377b3a8c5cf56cf3f355cf"
+}
