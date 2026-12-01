@@ -190,8 +190,8 @@ header .brand img { mix-blend-mode: screen; }
 #create-form { container-type:inline-size; min-width:0; }
 .creation-product .models {
   grid-template-columns:repeat(2,minmax(0,1fr)); gap:4px 6px;
-  max-height:20rem; overflow:auto; align-content:start;
-  padding:4px; scrollbar-gutter:stable;
+  align-content:start;
+  padding:4px;
 }
 .creation-product .models .model {
   display:flex; align-items:center; gap:7px; min-width:0; min-height:38px;
@@ -201,7 +201,7 @@ header .brand img { mix-blend-mode: screen; }
 .models .model small { margin-left:auto; flex:none; font-size:11px; white-space:nowrap; }
 .models .model img { width:15px; height:15px; flex:none; }
 @container (max-width: 620px) {
-  .creation-product .models {grid-template-columns:minmax(0,1fr); max-height:18rem;}
+  .creation-product .models {grid-template-columns:minmax(0,1fr);}
 }
 
 .models .model img {width:20px;height:20px;object-fit:contain;}
