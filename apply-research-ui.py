@@ -10,7 +10,7 @@ for folder in ['docs','site']:
     for html in site.rglob('*.html'):
         text=html.read_text(encoding='utf8')
         if 'src="/mathumo/mathumo.js?v=2"' in text:
-            text=text.replace('mathumo.js?v=2','mathumo.js?v=research9').replace('mathumo.css?v=2','mathumo.css?v=research7')
+            text=text.replace('mathumo.js?v=2','mathumo.js?v=research10').replace('mathumo.css?v=2','mathumo.css?v=research7')
             text=text.replace('</head>','<link rel="stylesheet" href="/mathumo/research-ui.css?v=10"><link rel="stylesheet" href="/mathumo/product-theme.css?v=5"><script defer src="/mathumo/research-ui.js?v=13"></script></head>')
             html.write_text(text,encoding='utf8')
     for route in ['live','token','treasury','king']:
