@@ -1,0 +1,222 @@
+{
+  "events": [
+    {
+      "at": "2026-12-01T17:55:08.708809+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Lemoine's conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T17:55:08.993409+00:00",
+      "kind": "search",
+      "text": "Lemoine's conjecture odd integers ipsum ipsumipsumipsump",
+      "url": "https://html.duckduckgo.com/html/?q=Lemoine%27s+conjecture+odd+integers+ipsum+ipsumipsumipsump"
+    },
+    {
+      "at": "2026-12-01T17:55:11.522894+00:00",
+      "kind": "open",
+      "text": "Lemoine's conjecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lemoine%27s_conjecture"
+    },
+    {
+      "at": "2026-12-01T17:55:13.212475+00:00",
+      "kind": "read",
+      "text": "Lemoine's conjecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lemoine%27s_conjecture"
+    },
+    {
+      "at": "2026-12-01T17:55:29.046941+00:00",
+      "kind": "check",
+      "text": "Repeated case 140 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Lemoine's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Represent odd integers as p + 2q with p and q prime.",
+      "The model selected case 140 for closer inspection. Its recorded output was {\"n\": 287, \"p\": 283, \"q\": 2}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-06",
+  "model": {
+    "problem": "Lemoine's conjecture",
+    "repo": "bartowski/SmolLM2-135M-Instruct-GGUF",
+    "revision": "09816acd5d99df7be770d85ea30822623dab342c",
+    "file": "SmolLM2-135M-Instruct-Q4_K_M.gguf",
+    "sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+    "model": "SmolLM2-135M-Instruct"
+  },
+  "problem": "Lemoine's conjecture",
+  "task": "Represent odd integers as p + 2q with p and q prime.",
+  "prompt": "You are the Mathumo research planner studying Lemoine's conjecture. Task: Represent odd integers as p + 2q with p and q prime. Previous batch summary: Computed case indices 96 through 119. {'n': 239, 'p': 233, 'q': 3}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): In number theory, Lemoine's conjecture, also sometimes known as Levy's conjecture, states that all odd integers greater than 5 can be represented as the sum of an odd prime number and an even semiprime.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Lemoine's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 287, \"p\": 283, \"q\": 2}\nB: {\"n\": 289, \"p\": 283, \"q\": 3}\nC: {\"n\": 291, \"p\": 281, \"q\": 5}\nD: {\"n\": 293, \"p\": 283, \"q\": 5}\nChoice:",
+    "decision": "A",
+    "index": 140,
+    "rechecked": [
+      {
+        "index": 139,
+        "result": {
+          "n": 285,
+          "p": 281,
+          "q": 2
+        }
+      },
+      {
+        "index": 140,
+        "result": {
+          "n": 287,
+          "p": 283,
+          "q": 2
+        }
+      },
+      {
+        "index": 141,
+        "result": {
+          "n": 289,
+          "p": 283,
+          "q": 3
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 120,
+  "caseIndexEndExclusive": 144,
+  "cases": [
+    {
+      "n": 247,
+      "p": 241,
+      "q": 3
+    },
+    {
+      "n": 249,
+      "p": 239,
+      "q": 5
+    },
+    {
+      "n": 251,
+      "p": 241,
+      "q": 5
+    },
+    {
+      "n": 253,
+      "p": 239,
+      "q": 7
+    },
+    {
+      "n": 255,
+      "p": 251,
+      "q": 2
+    },
+    {
+      "n": 257,
+      "p": 251,
+      "q": 3
+    },
+    {
+      "n": 259,
+      "p": 233,
+      "q": 13
+    },
+    {
+      "n": 261,
+      "p": 257,
+      "q": 2
+    },
+    {
+      "n": 263,
+      "p": 257,
+      "q": 3
+    },
+    {
+      "n": 265,
+      "p": 251,
+      "q": 7
+    },
+    {
+      "n": 267,
+      "p": 263,
+      "q": 2
+    },
+    {
+      "n": 269,
+      "p": 263,
+      "q": 3
+    },
+    {
+      "n": 271,
+      "p": 257,
+      "q": 7
+    },
+    {
+      "n": 273,
+      "p": 269,
+      "q": 2
+    },
+    {
+      "n": 275,
+      "p": 271,
+      "q": 2
+    },
+    {
+      "n": 277,
+      "p": 271,
+      "q": 3
+    },
+    {
+      "n": 279,
+      "p": 269,
+      "q": 5
+    },
+    {
+      "n": 281,
+      "p": 277,
+      "q": 2
+    },
+    {
+      "n": 283,
+      "p": 277,
+      "q": 3
+    },
+    {
+      "n": 285,
+      "p": 281,
+      "q": 2
+    },
+    {
+      "n": 287,
+      "p": 283,
+      "q": 2
+    },
+    {
+      "n": 289,
+      "p": 283,
+      "q": 3
+    },
+    {
+      "n": 291,
+      "p": 281,
+      "q": 5
+    },
+    {
+      "n": 293,
+      "p": 283,
+      "q": 5
+    }
+  ],
+  "cpuWallSeconds": 0.00015807699995207258,
+  "createdAt": "2026-12-01T17:55:29+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46707759697",
+  "references": [
+    {
+      "title": "Lemoine's conjecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lemoine%27s_conjecture",
+      "excerpt": "In number theory, Lemoine's conjecture, also sometimes known as Levy's conjecture, states that all odd integers greater than 5 can be represented as the sum of an odd prime number and an even semiprime."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Lemoine%27s_conjecture",
+  "sourceCommit": "b81b247996f570225608cbdfd5e91d5708bb2340"
+}
