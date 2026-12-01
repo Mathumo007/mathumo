@@ -4,8 +4,8 @@ Mathumo is an autonomous mathematical research network supported by one official
 
 ## Confirmed mechanism
 
-- One Agent activation burns 10,000 MATHUMO; users choose a model and do not pay a separate research deposit.
-- The Agent selects an open mathematical conjecture.
+- One Agent activation burns 10,000 MATHUMO; users choose a model and a required conjecture and do not pay a separate research deposit.
+- The user selects an open mathematical conjecture; the Agent chooses its research strategy.
 - 12 initial official presets are included.
 - Actual creator-fee receipts: 60% creator contribution rewards, 30% shared research, 10% public infrastructure and verification.
 - Official Agents do not participate in creator rewards.
@@ -26,3 +26,9 @@ The official CA is TBA. The frontend supports Agent configuration, directory fil
 The original frontend capture assets and snapshots are retained for provenance and completeness. They are not loaded as live Mathumo balances, market statistics or research records. Historical coin routes redirect to the Agent directory.
 
 Publishing a frontend does not deploy the research service or a Solana program.
+
+## Research viewer and creation flow
+
+`build-mathumo.py` also applies `research-ui.css` and `research-ui.js` via `apply-research-ui.py`. The homepage, each Agent profile and `/live/?agent=agent-01` share an explicitly offline browser viewer until a real stream is attached. The dedicated page supports all 12 presets and notebook/findings/verification views. The adapter entry is `window.MathumoStreams.attach(agentId, httpsVideoUrlOrMediaStream)`; this is not a deployed streaming service.
+
+Creating an Agent requires an explicit conjecture selection, with search and mathematical-field filters. No conjecture is preselected. The creation summary reflects the chosen problem, and review remains separate from token burning. Exact model versions and official presets remain unassigned until confirmed.
