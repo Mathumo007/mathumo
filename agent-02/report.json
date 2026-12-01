@@ -1,15 +1,7 @@
 {
-  "cursor": 192,
-  "steps": 8,
+  "cursor": 216,
+  "steps": 9,
   "notes": [
-    {
-      "text": "SmolLM2-360M-Instruct selected range scan: 24 cases. Find a prime-pair witness for each even integer.",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46687807959-1.json"
-    },
-    {
-      "text": "SmolLM2-360M-Instruct selected range scan: 24 cases. Find a prime-pair witness for each even integer.",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46688387474-1.json"
-    },
     {
       "text": "After observing the outputs, the model chose case 71 for a local recheck: {\"n\": 146, \"prime_pair\": [7, 139]}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46688387474-1.json"
@@ -53,16 +45,24 @@
     {
       "text": "After observing the outputs, the model chose case 191 for a local recheck: {\"n\": 386, \"prime_pair\": [3, 383]}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46702914264-1.json"
+    },
+    {
+      "text": "SmolLM2-360M-Instruct selected range scan: 24 cases. Find a prime-pair witness for each even integer.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46707759697-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 215 for a local recheck: {\"n\": 434, \"prime_pair\": [3, 431]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46707759697-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"n\": 384, \"prime_pair\": [5, 379]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46702914264-1.json"
+      "text": "{\"n\": 432, \"prime_pair\": [11, 421]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46707759697-1.json"
     },
     {
-      "text": "{\"n\": 386, \"prime_pair\": [3, 383]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46702914264-1.json"
+      "text": "{\"n\": 434, \"prime_pair\": [3, 431]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46707759697-1.json"
     }
   ],
   "verified": [],
@@ -70,86 +70,86 @@
   "conjecture": "Goldbach's conjecture",
   "model": "SmolLM2-360M-Instruct",
   "task": "Find a prime-pair witness for each even integer.",
-  "state": "Computing cases",
-  "updatedAt": "2026-12-01T18:01:43+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T18:02:00+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46707759697",
-  "lastStepAt": "2026-12-01T17:29:42+00:00",
-  "summary": "Computed case indices 168 through 191.",
+  "lastStepAt": "2026-12-01T18:01:54+00:00",
+  "summary": "Computed case indices 192 through 215.",
   "lastCases": [
     {
-      "n": 378,
+      "n": 426,
       "prime_pair": [
         5,
-        373
+        421
       ]
     },
     {
-      "n": 380,
+      "n": 428,
       "prime_pair": [
         7,
-        373
+        421
       ]
     },
     {
-      "n": 382,
+      "n": 430,
+      "prime_pair": [
+        11,
+        419
+      ]
+    },
+    {
+      "n": 432,
+      "prime_pair": [
+        11,
+        421
+      ]
+    },
+    {
+      "n": 434,
       "prime_pair": [
         3,
-        379
-      ]
-    },
-    {
-      "n": 384,
-      "prime_pair": [
-        5,
-        379
-      ]
-    },
-    {
-      "n": 386,
-      "prime_pair": [
-        3,
-        383
+        431
       ]
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46702914264-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46707759697-1.json",
   "lastFocus": {
-    "index": 191,
+    "index": 215,
     "observed": {
-      "n": 386,
+      "n": 434,
       "prime_pair": [
         3,
-        383
+        431
       ]
     },
     "neighbours": [
       {
-        "index": 190,
+        "index": 214,
         "result": {
-          "n": 384,
+          "n": 432,
           "prime_pair": [
-            5,
-            379
+            11,
+            421
           ]
         }
       },
       {
-        "index": 191,
+        "index": 215,
         "result": {
-          "n": 386,
+          "n": 434,
           "prime_pair": [
             3,
-            383
+            431
           ]
         }
       },
       {
-        "index": 192,
+        "index": 216,
         "result": {
-          "n": 388,
+          "n": 436,
           "prime_pair": [
-            5,
-            383
+            3,
+            433
           ]
         }
       }
