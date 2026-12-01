@@ -1,0 +1,160 @@
+{
+  "agent": "agent-07",
+  "model": {
+    "problem": "Gilbreath's conjecture",
+    "repo": "bartowski/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+    "revision": "69a2c192eed24297fb09a34d8ba948b8624cc3e2",
+    "file": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "0128e77564e43d40682f82d7ebe8a9abdf0c24c8f55fa85629f8cc156b1b6560",
+    "model": "Qwen2.5-Coder-0.5B-Instruct"
+  },
+  "problem": "Gilbreath's conjecture",
+  "task": "Compute leading entries of successive prime-difference rows.",
+  "prompt": "You are the Mathumo research planner studying Gilbreath's conjecture. Task: Compute leading entries of successive prime-difference rows. Previous batch summary: Computed case indices 54 through 59. {'depth': 61, 'first_difference': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Computing the absolute value of the difference between term \n𝑛\n and term \n𝑛\n+\n1\n in this sequence yields the sequence A natural number (1, 2, 3, 4, 5, 6, etc.) is called a prime number (or a prime) if it is greater than 1 and cannot be written as the product of two smaller natural numbers. The numbers greater than 1 that are not prime are called composite numbers.[1] In other words, ⁠\n𝑛\n⁠ is prime if ⁠\n𝑛\n⁠ items cannot be divided up into smaller equal-size groups",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Gilbreath's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"depth\": 82, \"first_difference\": 1}\nB: {\"depth\": 83, \"first_difference\": 1}\nC: {\"depth\": 84, \"first_difference\": 1}\nD: {\"depth\": 85, \"first_difference\": 1}\nChoice:",
+    "decision": "D",
+    "index": 83,
+    "rechecked": [
+      {
+        "index": 82,
+        "result": {
+          "depth": 84,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 83,
+        "result": {
+          "depth": 85,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 84,
+        "result": {
+          "depth": 86,
+          "first_difference": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 60,
+  "caseIndexEndExclusive": 84,
+  "cases": [
+    {
+      "depth": 62,
+      "first_difference": 1
+    },
+    {
+      "depth": 63,
+      "first_difference": 1
+    },
+    {
+      "depth": 64,
+      "first_difference": 1
+    },
+    {
+      "depth": 65,
+      "first_difference": 1
+    },
+    {
+      "depth": 66,
+      "first_difference": 1
+    },
+    {
+      "depth": 67,
+      "first_difference": 1
+    },
+    {
+      "depth": 68,
+      "first_difference": 1
+    },
+    {
+      "depth": 69,
+      "first_difference": 1
+    },
+    {
+      "depth": 70,
+      "first_difference": 1
+    },
+    {
+      "depth": 71,
+      "first_difference": 1
+    },
+    {
+      "depth": 72,
+      "first_difference": 1
+    },
+    {
+      "depth": 73,
+      "first_difference": 1
+    },
+    {
+      "depth": 74,
+      "first_difference": 1
+    },
+    {
+      "depth": 75,
+      "first_difference": 1
+    },
+    {
+      "depth": 76,
+      "first_difference": 1
+    },
+    {
+      "depth": 77,
+      "first_difference": 1
+    },
+    {
+      "depth": 78,
+      "first_difference": 1
+    },
+    {
+      "depth": 79,
+      "first_difference": 1
+    },
+    {
+      "depth": 80,
+      "first_difference": 1
+    },
+    {
+      "depth": 81,
+      "first_difference": 1
+    },
+    {
+      "depth": 82,
+      "first_difference": 1
+    },
+    {
+      "depth": 83,
+      "first_difference": 1
+    },
+    {
+      "depth": 84,
+      "first_difference": 1
+    },
+    {
+      "depth": 85,
+      "first_difference": 1
+    }
+  ],
+  "cpuWallSeconds": 0.003965847999964467,
+  "createdAt": "2026-12-01T17:08:33+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46697587853",
+  "references": [
+    {
+      "title": "Motivating arithmetic",
+      "url": "https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture#Motivating_arithmetic",
+      "excerpt": "Computing the absolute value of the difference between term \n𝑛\n and term \n𝑛\n+\n1\n in this sequence yields the sequence"
+    },
+    {
+      "title": "Definition and examples",
+      "url": "https://en.wikipedia.org/wiki/Prime_number#Definition_and_examples",
+      "excerpt": "A natural number (1, 2, 3, 4, 5, 6, etc.) is called a prime number (or a prime) if it is greater than 1 and cannot be written as the product of two smaller natural numbers. The numbers greater than 1 that are not prime are called composite numbers.[1] In other words, ⁠\n𝑛\n⁠ is prime if ⁠\n𝑛\n⁠ items cannot be divided up into smaller equal-size groups of more than one item,[2] or if it is not possible to arrange ⁠\n𝑛\n⁠ do"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture",
+  "sourceCommit": "694c6dfd43528142f244b3fad81b6f466246b9e3"
+}
