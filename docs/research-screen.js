@@ -39,7 +39,7 @@
       attached=true;
       status('Connecting to live browser','Joining the live broadcast...');
       if(window.Hls && Hls.isSupported()){
-        decoder=new Hls({liveSyncDurationCount:4,liveMaxLatencyDurationCount:22,maxLiveSyncPlaybackRate:1.03,maxBufferLength:48});
+        decoder=new Hls({liveSyncDurationCount:4,liveMaxLatencyDurationCount:22,maxLiveSyncPlaybackRate:1.03,maxBufferLength:48,xhrSetup(xhr,address){if(address.includes('/live.m3u8'))xhr.open('GET',address.split('?')[0]+'?at='+Date.now(),true);}});
         decoder.on(Hls.Events.ERROR,(_,data)=>{if(data.fatal){detach();status('Reconnecting','Reconnecting to the live broadcast...');}});
         decoder.loadSource(playlist);decoder.attachMedia(video);
       }else if(video.canPlayType('application/vnd.apple.mpegurl'))video.src=playlist;
@@ -53,7 +53,11 @@
       try{
         const head=await fetch(playlist,{method:'HEAD',cache:'no-store',signal:AbortSignal.timeout(6000)});
         if(version!==current||!visible||document.hidden)return;
-        if(head.status===404 || (head.ok && head.headers.get('X-Video')==='ended'))offline();
+        if(head.status===404 || (head.ok && head.headers.get('X-Video')==='ended')){
+          const buffered=attached && !video.paused && video.buffered.length &&
+            video.buffered.end(video.buffered.length-1)>video.currentTime+0.2;
+          if(!buffered)offline();
+        }
         else if(head.ok && head.headers.get('X-Video')==='live'){
           if(!attached)connect();
           const phase=await fetch(root+'/screen',{method:'HEAD',cache:'no-store',signal:AbortSignal.timeout(3000)});
