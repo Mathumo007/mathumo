@@ -1,6 +1,6 @@
 {
-  "cursor": 54,
-  "steps": 3,
+  "cursor": 60,
+  "steps": 4,
   "notes": [
     {
       "text": "Qwen2.5-Coder-0.5B-Instruct selected range scan: 24 cases. Compute leading entries of successive prime-difference rows.",
@@ -21,32 +21,40 @@
     {
       "text": "After observing the outputs, the model chose case 51 for a local recheck: {\"depth\": 53, \"first_difference\": 1}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-07/runs/46694286372-1.json"
+    },
+    {
+      "text": "Qwen2.5-Coder-0.5B-Instruct selected close inspection: 6 cases. Compute leading entries of successive prime-difference rows.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-07/runs/46695591364-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 59 for a local recheck: {\"depth\": 61, \"first_difference\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-07/runs/46695591364-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"depth\": 50, \"first_difference\": 1}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-07/runs/46694286372-1.json"
+      "text": "{\"depth\": 56, \"first_difference\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-07/runs/46695591364-1.json"
     },
     {
-      "text": "{\"depth\": 51, \"first_difference\": 1}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-07/runs/46694286372-1.json"
+      "text": "{\"depth\": 57, \"first_difference\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-07/runs/46695591364-1.json"
     },
     {
-      "text": "{\"depth\": 52, \"first_difference\": 1}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-07/runs/46694286372-1.json"
+      "text": "{\"depth\": 58, \"first_difference\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-07/runs/46695591364-1.json"
     },
     {
-      "text": "{\"depth\": 53, \"first_difference\": 1}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-07/runs/46694286372-1.json"
+      "text": "{\"depth\": 59, \"first_difference\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-07/runs/46695591364-1.json"
     },
     {
-      "text": "{\"depth\": 54, \"first_difference\": 1}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-07/runs/46694286372-1.json"
+      "text": "{\"depth\": 60, \"first_difference\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-07/runs/46695591364-1.json"
     },
     {
-      "text": "{\"depth\": 55, \"first_difference\": 1}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-07/runs/46694286372-1.json"
+      "text": "{\"depth\": 61, \"first_difference\": 1}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-07/runs/46695591364-1.json"
     }
   ],
   "verified": [],
@@ -54,59 +62,59 @@
   "conjecture": "Gilbreath's conjecture",
   "model": "Qwen2.5-Coder-0.5B-Instruct",
   "task": "Compute leading entries of successive prime-difference rows.",
-  "state": "Computing cases",
-  "updatedAt": "2026-12-01T16:52:03+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T16:52:25+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46695591364",
-  "lastStepAt": "2026-12-01T16:43:27+00:00",
-  "summary": "Computed case indices 48 through 53.",
+  "lastStepAt": "2026-12-01T16:52:20+00:00",
+  "summary": "Computed case indices 54 through 59.",
   "lastCases": [
     {
-      "depth": 51,
+      "depth": 57,
       "first_difference": 1
     },
     {
-      "depth": 52,
+      "depth": 58,
       "first_difference": 1
     },
     {
-      "depth": 53,
+      "depth": 59,
       "first_difference": 1
     },
     {
-      "depth": 54,
+      "depth": 60,
       "first_difference": 1
     },
     {
-      "depth": 55,
+      "depth": 61,
       "first_difference": 1
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-07/runs/46694286372-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-07/runs/46695591364-1.json",
   "lastFocus": {
-    "index": 51,
+    "index": 59,
     "observed": {
-      "depth": 53,
+      "depth": 61,
       "first_difference": 1
     },
     "neighbours": [
       {
-        "index": 50,
+        "index": 58,
         "result": {
-          "depth": 52,
+          "depth": 60,
           "first_difference": 1
         }
       },
       {
-        "index": 51,
+        "index": 59,
         "result": {
-          "depth": 53,
+          "depth": 61,
           "first_difference": 1
         }
       },
       {
-        "index": 52,
+        "index": 60,
         "result": {
-          "depth": 54,
+          "depth": 62,
           "first_difference": 1
         }
       }
