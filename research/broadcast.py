@@ -27,6 +27,7 @@ class Broadcast:
     def publish(self):
         published = None
         blobs = {}
+        parent = None
         try:
             while True:
                 ended = self.done.is_set()
@@ -44,10 +45,11 @@ class Broadcast:
                         entries.append(('run.txt', self.work.blob(self.work.run_id.encode())))
                         data = ''.join(f'100644 blob {oid}\t{name}\n' for name,oid in entries).encode()
                         tree = self.work.git('mktree',body=data).stdout.strip().decode()
-                        commit = self.work.git('commit-tree',tree,'-m','Browser video segments').stdout.strip().decode()
+                        commit = self.work.git('commit-tree',tree,*(['-p',parent] if parent else []),'-m','Browser video segments').stdout.strip().decode()
                         target = 'refs/heads/video-'+self.work.branch.removeprefix('screen-')
                         for attempt in range(3):
                             if self.work.git('push','--quiet','--force','origin',commit+':'+target,check=False).returncode==0:
+                                parent = commit
                                 published = listing
                                 break
                             time.sleep(attempt+1)

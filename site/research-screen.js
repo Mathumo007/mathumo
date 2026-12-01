@@ -31,6 +31,7 @@
       stream.pause();stream.removeAttribute('src');stream.load();stream.hidden=true;
       if(!playing){img.hidden=false;imageSurface.hidden=false;}
     }
+    stream.onwaiting=()=>{if(attached){state.textContent='Buffering live browser';state.classList.remove('on-air');}};
     stream.onplaying=()=>{if(!attached)return;stream.hidden=false;img.hidden=true;panel.hidden=false;
       surface.classList.add('has-research-screen');state.textContent='Live browser';state.classList.add('on-air');button.hidden=true;};
     async function liveVideo(){
@@ -45,7 +46,7 @@
         if(playing)stopReplay();
         latestVideo=true;attached=true;imageSurface.hidden=false;
         if(window.Hls && Hls.isSupported()){
-          decoder=new Hls({liveSyncDurationCount:2,liveMaxLatencyDurationCount:5,maxBufferLength:14});
+          decoder=new Hls({liveSyncDurationCount:4,liveMaxLatencyDurationCount:7,maxBufferLength:18,xhrSetup(xhr,address){if(address.includes('/live.m3u8'))xhr.open('GET',address+'?at='+Date.now(),true)}});
           decoder.on(Hls.Events.ERROR,(_,data)=>{if(data.fatal)detach();});
           decoder.loadSource(playlist);decoder.attachMedia(stream);
         }else if(stream.canPlayType('application/vnd.apple.mpegurl')){stream.src=playlist;}
@@ -83,7 +84,7 @@
           panel.hidden=false;surface.classList.add('has-research-screen');
         }
         const live=headers.get('X-Live')==='1' && Date.now()-Date.parse(stamp)<18000;
-        state.textContent=attached&&!stream.paused?'Live browser':live?'Recent research frame':'Last captured frame';state.classList.toggle('on-air',attached&&!stream.paused);
+        state.textContent=attached?(stream.readyState>=3?'Live browser':'Buffering live browser'):live?'Recent research frame':'Last captured frame';state.classList.toggle('on-air',attached&&stream.readyState>=3&&!stream.paused);
         interval=live?1400:3500;
         if(!attached && !playing && (Date.now()-lastReplayCheck>20000 || (!live && recording!==run))){
           lastReplayCheck=Date.now();
