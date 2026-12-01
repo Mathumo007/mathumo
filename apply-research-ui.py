@@ -5,13 +5,13 @@ from xml.sax.saxutils import escape
 ROOT=Path(__file__).resolve().parent
 for folder in ['docs','site']:
     site=ROOT/folder
-    for name in ['research-ui.css','research-ui.js','agent-report.js','research-reports.json']:
+    for name in ['research-ui.css','research-ui.js','agent-report.js','research-reports.json','desktop-theme.css']:
         (site/name).write_bytes((ROOT/name).read_bytes())
     for html in site.rglob('*.html'):
         text=html.read_text(encoding='utf8')
         if 'src="/mathumo/mathumo.js?v=2"' in text:
             text=text.replace('mathumo.js?v=2','mathumo.js?v=research7').replace('mathumo.css?v=2','mathumo.css?v=research7')
-            text=text.replace('</head>','<link rel="stylesheet" href="/mathumo/research-ui.css?v=10"><script defer src="/mathumo/research-ui.js?v=8"></script></head>')
+            text=text.replace('</head>','<link rel="stylesheet" href="/mathumo/research-ui.css?v=10"><link rel="stylesheet" href="/mathumo/desktop-theme.css?v=1"><script defer src="/mathumo/research-ui.js?v=8"></script></head>')
             html.write_text(text,encoding='utf8')
     for route in ['live','token','treasury','king']:
         page=site/route/'index.html';page.parent.mkdir(parents=True,exist_ok=True);page.write_text((site/'index.html').read_text(encoding='utf8'),encoding='utf8')
