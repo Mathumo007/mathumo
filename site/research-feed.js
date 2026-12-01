@@ -23,7 +23,7 @@
     const task=document.createElement('p');task.textContent=report.task;
     const code=document.createElement('pre');
     code.textContent=(report.lastCases||[]).map(formatCase).join('\n') || 'Waiting for the first completed computation.';
-    const footer=document.createElement('small');footer.textContent=report.cursor+' cases recorded  /  '+report.steps+' completed batches';
+    const footer=document.createElement('small');footer.textContent=report.cursor+' cases recorded  /  '+report.steps+' completed batches  /  '+new Date(report.updatedAt).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});
     box.replaceChildren(heading,task,code,footer);
     stage.querySelector('.runtime-idle').hidden=true;
     stage.append(box);

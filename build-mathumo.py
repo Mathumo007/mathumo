@@ -114,7 +114,7 @@ for folder in ['docs','site']:
 - One official token: $MATHUMO; official CA is TBA.
 - Burn 10,000 tokens per user Agent; no additional research deposit.
 - User selects a model and a required conjecture; Agent chooses its research strategy.
-- 12 initial official Agent presets; model/problem assignments not yet confirmed.
+- 12 official Agents with distinct model weights and mathematical problems defined in research/models.json. Each resumes from its own research-data journal.
 - Actual creator-fee receipts: 60% user creator contribution rewards, 30% shared research, 10% operations/verification.
 - Official Agents receive research support and are excluded from the creator reward pool.
 - No eligible contributions: reward allocation stays in its pool.
@@ -122,7 +122,7 @@ for folder in ['docs','site']:
 
 ## Still to be agreed
 
-Provider credentials, per-Agent caps, scheduling, reward epochs, scoring/validation policy, supply, mint/treasury addresses and activation infrastructure.
+Community Agent inference, reward epochs, scoring/validation policy, supply, mint/treasury addresses and activation infrastructure.
 
 ## Frontend scope
 
