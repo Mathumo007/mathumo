@@ -1,0 +1,174 @@
+{
+  "agent": "agent-06",
+  "model": {
+    "problem": "Lemoine's conjecture",
+    "repo": "bartowski/SmolLM2-135M-Instruct-GGUF",
+    "revision": "09816acd5d99df7be770d85ea30822623dab342c",
+    "file": "SmolLM2-135M-Instruct-Q4_K_M.gguf",
+    "sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+    "model": "SmolLM2-135M-Instruct"
+  },
+  "problem": "Lemoine's conjecture",
+  "task": "Represent odd integers as p + 2q with p and q prime.",
+  "prompt": "You are the Mathumo research planner studying Lemoine's conjecture. Task: Represent odd integers as p + 2q with p and q prime. Previous batch summary: Computed case indices 0 through 23. . Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Lemoine's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 95, \"p\": 89, \"q\": 3}\nB: {\"n\": 97, \"p\": 83, \"q\": 7}\nC: {\"n\": 99, \"p\": 89, \"q\": 5}\nD: {\"n\": 101, \"p\": 97, \"q\": 2}\nChoice:",
+    "decision": "A",
+    "index": 44,
+    "rechecked": [
+      {
+        "index": 43,
+        "result": {
+          "n": 93,
+          "p": 89,
+          "q": 2
+        }
+      },
+      {
+        "index": 44,
+        "result": {
+          "n": 95,
+          "p": 89,
+          "q": 3
+        }
+      },
+      {
+        "index": 45,
+        "result": {
+          "n": 97,
+          "p": 83,
+          "q": 7
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 24,
+  "caseIndexEndExclusive": 48,
+  "cases": [
+    {
+      "n": 55,
+      "p": 41,
+      "q": 7
+    },
+    {
+      "n": 57,
+      "p": 53,
+      "q": 2
+    },
+    {
+      "n": 59,
+      "p": 53,
+      "q": 3
+    },
+    {
+      "n": 61,
+      "p": 47,
+      "q": 7
+    },
+    {
+      "n": 63,
+      "p": 59,
+      "q": 2
+    },
+    {
+      "n": 65,
+      "p": 61,
+      "q": 2
+    },
+    {
+      "n": 67,
+      "p": 61,
+      "q": 3
+    },
+    {
+      "n": 69,
+      "p": 59,
+      "q": 5
+    },
+    {
+      "n": 71,
+      "p": 67,
+      "q": 2
+    },
+    {
+      "n": 73,
+      "p": 67,
+      "q": 3
+    },
+    {
+      "n": 75,
+      "p": 71,
+      "q": 2
+    },
+    {
+      "n": 77,
+      "p": 73,
+      "q": 2
+    },
+    {
+      "n": 79,
+      "p": 73,
+      "q": 3
+    },
+    {
+      "n": 81,
+      "p": 71,
+      "q": 5
+    },
+    {
+      "n": 83,
+      "p": 79,
+      "q": 2
+    },
+    {
+      "n": 85,
+      "p": 79,
+      "q": 3
+    },
+    {
+      "n": 87,
+      "p": 83,
+      "q": 2
+    },
+    {
+      "n": 89,
+      "p": 83,
+      "q": 3
+    },
+    {
+      "n": 91,
+      "p": 53,
+      "q": 19
+    },
+    {
+      "n": 93,
+      "p": 89,
+      "q": 2
+    },
+    {
+      "n": 95,
+      "p": 89,
+      "q": 3
+    },
+    {
+      "n": 97,
+      "p": 83,
+      "q": 7
+    },
+    {
+      "n": 99,
+      "p": 89,
+      "q": 5
+    },
+    {
+      "n": 101,
+      "p": 97,
+      "q": 2
+    }
+  ],
+  "cpuWallSeconds": 7.920800000249528e-05,
+  "createdAt": "2026-12-01T16:13:08+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46688387474",
+  "sourceCommit": "f197d5da5561f1a43dda1872469d7bb4cbc4615d"
+}
