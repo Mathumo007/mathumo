@@ -58,8 +58,7 @@
  else if(path==='token')tokenPage();
  else if(path==='treasury')treasuryPage();
  else if(path===''){
-  const panel=document.querySelector('.research-window');panel.classList.add('home-runtime');panel.insertAdjacentHTML('afterbegin',stream('agent-01',true));panel.querySelector('.windowbar').remove();
-  panel.querySelector('.windowbody').remove();
+  document.querySelector('.hero > .research-window').remove();
   document.querySelector('.hero').classList.add('product-hero');
   const intro=document.querySelector('.hero>div:first-child');
   intro.querySelectorAll('p')[0].textContent='Create an independent research Agent. Choose its model and a mathematical conjecture. Follow its work in public, and earn rewards for verified contributions.';
