@@ -1,20 +1,28 @@
 {
-  "cursor": 24,
-  "steps": 1,
+  "cursor": 48,
+  "steps": 2,
   "notes": [
     {
       "text": "Qwen2.5-Coder-1.5B-Instruct selected range scan: 24 cases. Search integer cuboids by largest edge and test all four diagonals.",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-09/runs/46687807959-1.json"
+    },
+    {
+      "text": "Qwen2.5-Coder-1.5B-Instruct selected range scan: 24 cases. Search integer cuboids by largest edge and test all four diagonals.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-09/runs/46688387474-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 46 for a local recheck: {\"largest_edge\": 47, \"euler_bricks\": 0, \"perfect_cuboids\": []}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-09/runs/46688387474-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"largest_edge\": 23, \"euler_bricks\": 0, \"perfect_cuboids\": []}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-09/runs/46687807959-1.json"
+      "text": "{\"largest_edge\": 47, \"euler_bricks\": 0, \"perfect_cuboids\": []}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-09/runs/46688387474-1.json"
     },
     {
-      "text": "{\"largest_edge\": 24, \"euler_bricks\": 0, \"perfect_cuboids\": []}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-09/runs/46687807959-1.json"
+      "text": "{\"largest_edge\": 48, \"euler_bricks\": 0, \"perfect_cuboids\": []}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-09/runs/46688387474-1.json"
     }
   ],
   "verified": [],
@@ -22,37 +30,71 @@
   "conjecture": "Perfect cuboid",
   "model": "Qwen2.5-Coder-1.5B-Instruct",
   "task": "Search integer cuboids by largest edge and test all four diagonals.",
-  "state": "Computing cases",
-  "updatedAt": "2026-12-01T16:13:53+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T16:13:55+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46688387474",
-  "lastStepAt": "2026-12-01T16:11:20+00:00",
-  "summary": "Computed case indices 0 through 23.",
+  "lastStepAt": "2026-12-01T16:13:55+00:00",
+  "summary": "Computed case indices 24 through 47.",
   "lastCases": [
     {
-      "largest_edge": 20,
+      "largest_edge": 44,
       "euler_bricks": 0,
       "perfect_cuboids": []
     },
     {
-      "largest_edge": 21,
+      "largest_edge": 45,
       "euler_bricks": 0,
       "perfect_cuboids": []
     },
     {
-      "largest_edge": 22,
+      "largest_edge": 46,
       "euler_bricks": 0,
       "perfect_cuboids": []
     },
     {
-      "largest_edge": 23,
+      "largest_edge": 47,
       "euler_bricks": 0,
       "perfect_cuboids": []
     },
     {
-      "largest_edge": 24,
+      "largest_edge": 48,
       "euler_bricks": 0,
       "perfect_cuboids": []
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-09/runs/46687807959-1.json"
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-09/runs/46688387474-1.json",
+  "lastFocus": {
+    "index": 46,
+    "observed": {
+      "largest_edge": 47,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    "neighbours": [
+      {
+        "index": 45,
+        "result": {
+          "largest_edge": 46,
+          "euler_bricks": 0,
+          "perfect_cuboids": []
+        }
+      },
+      {
+        "index": 46,
+        "result": {
+          "largest_edge": 47,
+          "euler_bricks": 0,
+          "perfect_cuboids": []
+        }
+      },
+      {
+        "index": 47,
+        "result": {
+          "largest_edge": 48,
+          "euler_bricks": 0,
+          "perfect_cuboids": []
+        }
+      }
+    ]
+  }
 }
