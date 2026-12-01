@@ -1,0 +1,194 @@
+{
+  "events": [
+    {
+      "at": "2026-12-01T18:11:28.815525+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for abc conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T18:11:30.015416+00:00",
+      "kind": "search",
+      "text": "abc conjecture abc conjecture abc conjecture-small",
+      "url": "https://html.duckduckgo.com/html/?q=abc+conjecture+abc+conjecture+abc+conjecture-small"
+    },
+    {
+      "at": "2026-12-01T18:11:32.767651+00:00",
+      "kind": "open",
+      "text": "abc conjecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture"
+    },
+    {
+      "at": "2026-12-01T18:11:33.527181+00:00",
+      "kind": "read",
+      "text": "abc conjecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture"
+    },
+    {
+      "at": "2026-12-01T18:11:33.527214+00:00",
+      "kind": "search",
+      "text": "abc conjecture abc conjecture abc conjecture-small",
+      "url": "https://arxiv.org/search/?query=abc+conjecture+abc+conjecture+abc+conjecture-small&searchtype=all"
+    },
+    {
+      "at": "2026-12-01T18:11:39.114712+00:00",
+      "kind": "open",
+      "text": "Multiple Horn problems for planar networks and invertible matrices",
+      "url": "https://arxiv.org/abs/2503.05277"
+    },
+    {
+      "at": "2026-12-01T18:11:39.429239+00:00",
+      "kind": "read",
+      "text": "Multiple Horn problems for planar networks and invertible matrices",
+      "url": "https://arxiv.org/abs/2503.05277"
+    },
+    {
+      "at": "2026-12-01T18:11:39.486540+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T18:11:42.282135+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 54 through 59.",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T18:11:44.227681+00:00",
+      "kind": "check",
+      "text": "Repeated case 59 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "abc conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Search coprime a + b = c triples for small radicals.",
+      "The model selected case 59 for closer inspection. Its recorded output was {\"c\": 62, \"min_radical_witness\": [1, 61, 3782]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-10",
+  "model": {
+    "problem": "abc conjecture",
+    "repo": "bartowski/gemma-2-2b-it-GGUF",
+    "revision": "855f67caed130e1befc571b52bd181be2e858883",
+    "file": "gemma-2-2b-it-Q4_K_M.gguf",
+    "sha256": "e0aee85060f168f0f2d8473d7ea41ce2f3230c1bc1374847505ea599288a7787",
+    "model": "gemma-2-2b-it"
+  },
+  "problem": "abc conjecture",
+  "task": "Search coprime a + b = c triples for small radicals.",
+  "prompt": "You are the Mathumo research planner studying abc conjecture. Task: Search coprime a + b = c triples for small radicals. Previous batch summary: Computed case indices 48 through 53. {'c': 56, 'min_radical_witness': [1, 55, 770]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): The abc conjecture (also known as the Oesterlé–Masser conjecture) is a conjecture in number theory that arose out of a discussion of Joseph Oesterlé and David Masser in 1985.[1][2] It is stated in terms of three positive integers \n𝑎\n,\n𝑏\n and \n𝑐\n (hence the name) that are relatively prime and satisfy \n𝑎\n+\n𝑏\n=\n𝑐\n. The co The multiplicative multiple Horn problem is asking to determine possible singular values of the combinations $AB, BC$ and $ABC$ for a triple of invertible matrices $A,B,C$ with given singular values. There are similar problems for eigenvalues of sums of Hermitian matrices (the additive problem), and for maximal weights",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying abc conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"c\": 59, \"min_radical_witness\": [27, 32, 354]}\nB: {\"c\": 60, \"min_radical_witness\": [1, 59, 1770]}\nC: {\"c\": 61, \"min_radical_witness\": [1, 60, 1830]}\nD: {\"c\": 62, \"min_radical_witness\": [1, 61, 3782]}\nChoice:",
+    "decision": "D",
+    "index": 59,
+    "rechecked": [
+      {
+        "index": 58,
+        "result": {
+          "c": 61,
+          "min_radical_witness": [
+            1,
+            60,
+            1830
+          ]
+        }
+      },
+      {
+        "index": 59,
+        "result": {
+          "c": 62,
+          "min_radical_witness": [
+            1,
+            61,
+            3782
+          ]
+        }
+      },
+      {
+        "index": 60,
+        "result": {
+          "c": 63,
+          "min_radical_witness": [
+            1,
+            62,
+            1302
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 54,
+  "caseIndexEndExclusive": 60,
+  "cases": [
+    {
+      "c": 57,
+      "min_radical_witness": [
+        25,
+        32,
+        570
+      ]
+    },
+    {
+      "c": 58,
+      "min_radical_witness": [
+        9,
+        49,
+        1218
+      ]
+    },
+    {
+      "c": 59,
+      "min_radical_witness": [
+        27,
+        32,
+        354
+      ]
+    },
+    {
+      "c": 60,
+      "min_radical_witness": [
+        1,
+        59,
+        1770
+      ]
+    },
+    {
+      "c": 61,
+      "min_radical_witness": [
+        1,
+        60,
+        1830
+      ]
+    },
+    {
+      "c": 62,
+      "min_radical_witness": [
+        1,
+        61,
+        3782
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.00033034300000167605,
+  "createdAt": "2026-12-01T18:11:44+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46710736989",
+  "references": [
+    {
+      "title": "abc conjecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture",
+      "excerpt": "The abc conjecture (also known as the Oesterlé–Masser conjecture) is a conjecture in number theory that arose out of a discussion of Joseph Oesterlé and David Masser in 1985.[1][2] It is stated in terms of three positive integers \n𝑎\n,\n𝑏\n and \n𝑐\n (hence the name) that are relatively prime and satisfy \n𝑎\n+\n𝑏\n=\n𝑐\n. The conjecture essentially states that the product of the distinct prime factors of \n𝑎\n𝑏\n𝑐\n cannot often b"
+    },
+    {
+      "title": "Multiple Horn problems for planar networks and invertible matrices",
+      "url": "https://arxiv.org/abs/2503.05277",
+      "excerpt": "The multiplicative multiple Horn problem is asking to determine possible singular values of the combinations $AB, BC$ and $ABC$ for a triple of invertible matrices $A,B,C$ with given singular values. There are similar problems for eigenvalues of sums of Hermitian matrices (the additive problem), and for maximal weights of multi-paths in concatenations of planar networks (the tropical problem).\nFor the planar network "
+    }
+  ],
+  "referenceUrl": "https://arxiv.org/abs/2503.05277",
+  "sourceCommit": "1cd371fb2e7bb379d39b7d11c4d0d636b286e102"
+}
