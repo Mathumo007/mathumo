@@ -1,6 +1,6 @@
 {
-  "cursor": 48,
-  "steps": 2,
+  "cursor": 72,
+  "steps": 3,
   "notes": [
     {
       "text": "TinyLlama-1.1B-Chat-v1.0 selected range scan: 24 cases. Count occurrences of specific values in Pascal rows.",
@@ -13,16 +13,24 @@
     {
       "text": "After observing the outputs, the model chose case 45 for a local recheck: {\"value\": 48, \"positions\": [[48, 1], [48, 47]]}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46688387474-1.json"
+    },
+    {
+      "text": "TinyLlama-1.1B-Chat-v1.0 selected range scan: 24 cases. Count occurrences of specific values in Pascal rows.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46695591364-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 69 for a local recheck: {\"value\": 72, \"positions\": [[72, 1], [72, 71]]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46695591364-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"value\": 49, \"positions\": [[49, 1], [49, 48]]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46688387474-1.json"
+      "text": "{\"value\": 73, \"positions\": [[73, 1], [73, 72]]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46695591364-1.json"
     },
     {
-      "text": "{\"value\": 50, \"positions\": [[50, 1], [50, 49]]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46688387474-1.json"
+      "text": "{\"value\": 74, \"positions\": [[74, 1], [74, 73]]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46695591364-1.json"
     }
   ],
   "verified": [],
@@ -30,139 +38,143 @@
   "conjecture": "Singmaster's conjecture",
   "model": "TinyLlama-1.1B-Chat-v1.0",
   "task": "Count occurrences of specific values in Pascal rows.",
-  "state": "Computing cases",
-  "updatedAt": "2026-12-01T16:54:33+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T16:54:48+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46695591364",
-  "lastStepAt": "2026-12-01T16:14:22+00:00",
-  "summary": "Computed case indices 24 through 47.",
+  "lastStepAt": "2026-12-01T16:54:44+00:00",
+  "summary": "Computed case indices 48 through 71.",
   "lastCases": [
     {
-      "value": 46,
+      "value": 70,
       "positions": [
         [
-          46,
+          8,
+          4
+        ],
+        [
+          70,
           1
         ],
         [
-          46,
-          45
+          70,
+          69
         ]
       ]
     },
     {
-      "value": 47,
+      "value": 71,
       "positions": [
         [
-          47,
+          71,
           1
         ],
         [
-          47,
-          46
+          71,
+          70
         ]
       ]
     },
     {
-      "value": 48,
+      "value": 72,
       "positions": [
         [
-          48,
+          72,
           1
         ],
         [
-          48,
-          47
+          72,
+          71
         ]
       ]
     },
     {
-      "value": 49,
+      "value": 73,
       "positions": [
         [
-          49,
+          73,
           1
         ],
         [
-          49,
-          48
+          73,
+          72
         ]
       ]
     },
     {
-      "value": 50,
+      "value": 74,
       "positions": [
         [
-          50,
+          74,
           1
         ],
         [
-          50,
-          49
+          74,
+          73
         ]
       ]
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46688387474-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-12/runs/46695591364-1.json",
   "lastFocus": {
-    "index": 45,
+    "index": 69,
     "observed": {
-      "value": 48,
+      "value": 72,
       "positions": [
         [
-          48,
+          72,
           1
         ],
         [
-          48,
-          47
+          72,
+          71
         ]
       ]
     },
     "neighbours": [
       {
-        "index": 44,
+        "index": 68,
         "result": {
-          "value": 47,
+          "value": 71,
           "positions": [
             [
-              47,
+              71,
               1
             ],
             [
-              47,
-              46
+              71,
+              70
             ]
           ]
         }
       },
       {
-        "index": 45,
+        "index": 69,
         "result": {
-          "value": 48,
+          "value": 72,
           "positions": [
             [
-              48,
+              72,
               1
             ],
             [
-              48,
-              47
+              72,
+              71
             ]
           ]
         }
       },
       {
-        "index": 46,
+        "index": 70,
         "result": {
-          "value": 49,
+          "value": 73,
           "positions": [
             [
-              49,
+              73,
               1
             ],
             [
-              49,
-              48
+              73,
+              72
             ]
           ]
         }

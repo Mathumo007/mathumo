@@ -1,0 +1,419 @@
+{
+  "agent": "agent-12",
+  "model": {
+    "problem": "Singmaster's conjecture",
+    "repo": "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
+    "revision": "52e7645ba7c309695bec7ac98f4f005b139cf465",
+    "file": "tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+    "sha256": "9fecc3b3cd76bba89d504f29b616eedf7da85b96540e490ca5824d3f7d2776a0",
+    "model": "TinyLlama-1.1B-Chat-v1.0"
+  },
+  "problem": "Singmaster's conjecture",
+  "task": "Count occurrences of specific values in Pascal rows.",
+  "prompt": "You are the Mathumo research planner studying Singmaster's conjecture. Task: Count occurrences of specific values in Pascal rows. Previous batch summary: Computed case indices 24 through 47. {'value': 48, 'positions': [[48, 1], [48, 47]]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Singmaster's conjecture is a conjecture in combinatorial number theory, named after the British mathematician David Singmaster who proposed it in 1971. It says that there is a finite upper bound on the multiplicities of entries in Pascal's triangle (other than the number 1, which appears infinitely many times).  It is clear that the only number that appears infinitely many times in Pascal's triangle is 1, because any other number x can appear only within the first x + 1 rows ",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Singmaster's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"value\": 71, \"positions\": [[71, 1], [71, 70]]}\nB: {\"value\": 72, \"positions\": [[72, 1], [72, 71]]}\nC: {\"value\": 73, \"positions\": [[73, 1], [73, 72]]}\nD: {\"value\": 74, \"positions\": [[74, 1], [74, 73]]}\nChoice:",
+    "decision": "B",
+    "index": 69,
+    "rechecked": [
+      {
+        "index": 68,
+        "result": {
+          "value": 71,
+          "positions": [
+            [
+              71,
+              1
+            ],
+            [
+              71,
+              70
+            ]
+          ]
+        }
+      },
+      {
+        "index": 69,
+        "result": {
+          "value": 72,
+          "positions": [
+            [
+              72,
+              1
+            ],
+            [
+              72,
+              71
+            ]
+          ]
+        }
+      },
+      {
+        "index": 70,
+        "result": {
+          "value": 73,
+          "positions": [
+            [
+              73,
+              1
+            ],
+            [
+              73,
+              72
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 48,
+  "caseIndexEndExclusive": 72,
+  "cases": [
+    {
+      "value": 51,
+      "positions": [
+        [
+          51,
+          1
+        ],
+        [
+          51,
+          50
+        ]
+      ]
+    },
+    {
+      "value": 52,
+      "positions": [
+        [
+          52,
+          1
+        ],
+        [
+          52,
+          51
+        ]
+      ]
+    },
+    {
+      "value": 53,
+      "positions": [
+        [
+          53,
+          1
+        ],
+        [
+          53,
+          52
+        ]
+      ]
+    },
+    {
+      "value": 54,
+      "positions": [
+        [
+          54,
+          1
+        ],
+        [
+          54,
+          53
+        ]
+      ]
+    },
+    {
+      "value": 55,
+      "positions": [
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          55,
+          1
+        ],
+        [
+          55,
+          54
+        ]
+      ]
+    },
+    {
+      "value": 56,
+      "positions": [
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          56,
+          1
+        ],
+        [
+          56,
+          55
+        ]
+      ]
+    },
+    {
+      "value": 57,
+      "positions": [
+        [
+          57,
+          1
+        ],
+        [
+          57,
+          56
+        ]
+      ]
+    },
+    {
+      "value": 58,
+      "positions": [
+        [
+          58,
+          1
+        ],
+        [
+          58,
+          57
+        ]
+      ]
+    },
+    {
+      "value": 59,
+      "positions": [
+        [
+          59,
+          1
+        ],
+        [
+          59,
+          58
+        ]
+      ]
+    },
+    {
+      "value": 60,
+      "positions": [
+        [
+          60,
+          1
+        ],
+        [
+          60,
+          59
+        ]
+      ]
+    },
+    {
+      "value": 61,
+      "positions": [
+        [
+          61,
+          1
+        ],
+        [
+          61,
+          60
+        ]
+      ]
+    },
+    {
+      "value": 62,
+      "positions": [
+        [
+          62,
+          1
+        ],
+        [
+          62,
+          61
+        ]
+      ]
+    },
+    {
+      "value": 63,
+      "positions": [
+        [
+          63,
+          1
+        ],
+        [
+          63,
+          62
+        ]
+      ]
+    },
+    {
+      "value": 64,
+      "positions": [
+        [
+          64,
+          1
+        ],
+        [
+          64,
+          63
+        ]
+      ]
+    },
+    {
+      "value": 65,
+      "positions": [
+        [
+          65,
+          1
+        ],
+        [
+          65,
+          64
+        ]
+      ]
+    },
+    {
+      "value": 66,
+      "positions": [
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          66,
+          1
+        ],
+        [
+          66,
+          65
+        ]
+      ]
+    },
+    {
+      "value": 67,
+      "positions": [
+        [
+          67,
+          1
+        ],
+        [
+          67,
+          66
+        ]
+      ]
+    },
+    {
+      "value": 68,
+      "positions": [
+        [
+          68,
+          1
+        ],
+        [
+          68,
+          67
+        ]
+      ]
+    },
+    {
+      "value": 69,
+      "positions": [
+        [
+          69,
+          1
+        ],
+        [
+          69,
+          68
+        ]
+      ]
+    },
+    {
+      "value": 70,
+      "positions": [
+        [
+          8,
+          4
+        ],
+        [
+          70,
+          1
+        ],
+        [
+          70,
+          69
+        ]
+      ]
+    },
+    {
+      "value": 71,
+      "positions": [
+        [
+          71,
+          1
+        ],
+        [
+          71,
+          70
+        ]
+      ]
+    },
+    {
+      "value": 72,
+      "positions": [
+        [
+          72,
+          1
+        ],
+        [
+          72,
+          71
+        ]
+      ]
+    },
+    {
+      "value": 73,
+      "positions": [
+        [
+          73,
+          1
+        ],
+        [
+          73,
+          72
+        ]
+      ]
+    },
+    {
+      "value": 74,
+      "positions": [
+        [
+          74,
+          1
+        ],
+        [
+          74,
+          73
+        ]
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.00024177700002070424,
+  "createdAt": "2026-12-01T16:54:44+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46695591364",
+  "referenceUrl": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture",
+  "sourceCommit": "44b53185d49aca2de109d1b495fe498d622e312a"
+}
