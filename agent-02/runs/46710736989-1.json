@@ -1,0 +1,311 @@
+{
+  "events": [
+    {
+      "at": "2026-12-01T18:10:26.139388+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Goldbach's conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T18:10:26.767890+00:00",
+      "kind": "search",
+      "text": "Goldbach's conjecture Goldbach conjecture-prime number-Goldbach conjecture-prime",
+      "url": "https://html.duckduckgo.com/html/?q=Goldbach%27s+conjecture+Goldbach+conjecture-prime+number-Goldbach+conjecture-prime"
+    },
+    {
+      "at": "2026-12-01T18:10:28.378477+00:00",
+      "kind": "open",
+      "text": "Goldbach's weak conjecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_weak_conjecture"
+    },
+    {
+      "at": "2026-12-01T18:10:28.926899+00:00",
+      "kind": "read",
+      "text": "Goldbach's weak conjecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_weak_conjecture"
+    },
+    {
+      "at": "2026-12-01T18:10:28.926945+00:00",
+      "kind": "search",
+      "text": "Goldbach's conjecture Goldbach conjecture-prime number-Goldbach conjecture-prime",
+      "url": "https://arxiv.org/search/?query=Goldbach%27s+conjecture+Goldbach+conjecture-prime+number-Goldbach+conjecture-prime&searchtype=all"
+    },
+    {
+      "at": "2026-12-01T18:10:30.552758+00:00",
+      "kind": "open",
+      "text": "Landau's problems through ratios of $L$-functions",
+      "url": "https://arxiv.org/abs/2611.18825"
+    },
+    {
+      "at": "2026-12-01T18:10:30.883521+00:00",
+      "kind": "read",
+      "text": "Landau's problems through ratios of $L$-functions",
+      "url": "https://arxiv.org/abs/2611.18825"
+    },
+    {
+      "at": "2026-12-01T18:10:30.963652+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T18:10:32.324490+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 216 through 239.",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T18:10:33.366604+00:00",
+      "kind": "check",
+      "text": "Repeated case 238 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Goldbach's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Find a prime-pair witness for each even integer.",
+      "The model selected case 238 for closer inspection. Its recorded output was {\"n\": 480, \"prime_pair\": [13, 467]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-02",
+  "model": {
+    "problem": "Goldbach's conjecture",
+    "repo": "bartowski/SmolLM2-360M-Instruct-GGUF",
+    "revision": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+    "file": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+    "sha256": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2",
+    "model": "SmolLM2-360M-Instruct"
+  },
+  "problem": "Goldbach's conjecture",
+  "task": "Find a prime-pair witness for each even integer.",
+  "prompt": "You are the Mathumo research planner studying Goldbach's conjecture. Task: Find a prime-pair witness for each even integer. Previous batch summary: Computed case indices 192 through 215. {'n': 434, 'prime_pair': [3, 431]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): In number theory, Goldbach's weak conjecture, also known as the odd Goldbach conjecture, the ternary Goldbach problem, or the 3-primes problem, is the proposition that every odd number greater than 5 can be expressed as the sum of three (not necessarily distinct) primes. Very recently, Lee announced a proof of the Twin Prime Conjecture assuming the Ratios Conjecture for the Riemann zeta function. We obtain conditional asymptotic formulas with power-saving errors for each of Landau's four prime problems. In the function field setting, using Sawin's estimates for factorization functions",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Goldbach's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 476, \"prime_pair\": [13, 463]}\nB: {\"n\": 478, \"prime_pair\": [11, 467]}\nC: {\"n\": 480, \"prime_pair\": [13, 467]}\nD: {\"n\": 482, \"prime_pair\": [3, 479]}\nChoice:",
+    "decision": "C",
+    "index": 238,
+    "rechecked": [
+      {
+        "index": 237,
+        "result": {
+          "n": 478,
+          "prime_pair": [
+            11,
+            467
+          ]
+        }
+      },
+      {
+        "index": 238,
+        "result": {
+          "n": 480,
+          "prime_pair": [
+            13,
+            467
+          ]
+        }
+      },
+      {
+        "index": 239,
+        "result": {
+          "n": 482,
+          "prime_pair": [
+            3,
+            479
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 216,
+  "caseIndexEndExclusive": 240,
+  "cases": [
+    {
+      "n": 436,
+      "prime_pair": [
+        3,
+        433
+      ]
+    },
+    {
+      "n": 438,
+      "prime_pair": [
+        5,
+        433
+      ]
+    },
+    {
+      "n": 440,
+      "prime_pair": [
+        7,
+        433
+      ]
+    },
+    {
+      "n": 442,
+      "prime_pair": [
+        3,
+        439
+      ]
+    },
+    {
+      "n": 444,
+      "prime_pair": [
+        5,
+        439
+      ]
+    },
+    {
+      "n": 446,
+      "prime_pair": [
+        3,
+        443
+      ]
+    },
+    {
+      "n": 448,
+      "prime_pair": [
+        5,
+        443
+      ]
+    },
+    {
+      "n": 450,
+      "prime_pair": [
+        7,
+        443
+      ]
+    },
+    {
+      "n": 452,
+      "prime_pair": [
+        3,
+        449
+      ]
+    },
+    {
+      "n": 454,
+      "prime_pair": [
+        5,
+        449
+      ]
+    },
+    {
+      "n": 456,
+      "prime_pair": [
+        7,
+        449
+      ]
+    },
+    {
+      "n": 458,
+      "prime_pair": [
+        19,
+        439
+      ]
+    },
+    {
+      "n": 460,
+      "prime_pair": [
+        3,
+        457
+      ]
+    },
+    {
+      "n": 462,
+      "prime_pair": [
+        5,
+        457
+      ]
+    },
+    {
+      "n": 464,
+      "prime_pair": [
+        3,
+        461
+      ]
+    },
+    {
+      "n": 466,
+      "prime_pair": [
+        3,
+        463
+      ]
+    },
+    {
+      "n": 468,
+      "prime_pair": [
+        5,
+        463
+      ]
+    },
+    {
+      "n": 470,
+      "prime_pair": [
+        3,
+        467
+      ]
+    },
+    {
+      "n": 472,
+      "prime_pair": [
+        5,
+        467
+      ]
+    },
+    {
+      "n": 474,
+      "prime_pair": [
+        7,
+        467
+      ]
+    },
+    {
+      "n": 476,
+      "prime_pair": [
+        13,
+        463
+      ]
+    },
+    {
+      "n": 478,
+      "prime_pair": [
+        11,
+        467
+      ]
+    },
+    {
+      "n": 480,
+      "prime_pair": [
+        13,
+        467
+      ]
+    },
+    {
+      "n": 482,
+      "prime_pair": [
+        3,
+        479
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.00019354500004453712,
+  "createdAt": "2026-12-01T18:10:33+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46710736989",
+  "references": [
+    {
+      "title": "Goldbach's weak conjecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_weak_conjecture",
+      "excerpt": "In number theory, Goldbach's weak conjecture, also known as the odd Goldbach conjecture, the ternary Goldbach problem, or the 3-primes problem, is the proposition that every odd number greater than 5 can be expressed as the sum of three (not necessarily distinct) primes."
+    },
+    {
+      "title": "Landau's problems through ratios of $L$-functions",
+      "url": "https://arxiv.org/abs/2611.18825",
+      "excerpt": "Very recently, Lee announced a proof of the Twin Prime Conjecture assuming the Ratios Conjecture for the Riemann zeta function. We obtain conditional asymptotic formulas with power-saving errors for each of Landau's four prime problems. In the function field setting, using Sawin's estimates for factorization functions in squarefree progressions and a discriminant cohomology argument, we obtain unconditional Goldbach "
+    }
+  ],
+  "referenceUrl": "https://arxiv.org/abs/2611.18825",
+  "sourceCommit": "1cd371fb2e7bb379d39b7d11c4d0d636b286e102"
+}

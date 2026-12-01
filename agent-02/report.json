@@ -1,15 +1,7 @@
 {
-  "cursor": 216,
-  "steps": 9,
+  "cursor": 240,
+  "steps": 10,
   "notes": [
-    {
-      "text": "After observing the outputs, the model chose case 71 for a local recheck: {\"n\": 146, \"prime_pair\": [7, 139]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46688387474-1.json"
-    },
-    {
-      "text": "SmolLM2-360M-Instruct selected range scan: 24 cases. Find a prime-pair witness for each even integer.",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46694286372-1.json"
-    },
     {
       "text": "After observing the outputs, the model chose case 95 for a local recheck: {\"n\": 194, \"prime_pair\": [3, 191]}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46694286372-1.json"
@@ -53,16 +45,24 @@
     {
       "text": "After observing the outputs, the model chose case 215 for a local recheck: {\"n\": 434, \"prime_pair\": [3, 431]}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46707759697-1.json"
+    },
+    {
+      "text": "SmolLM2-360M-Instruct selected range scan: 24 cases. Find a prime-pair witness for each even integer.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46710736989-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 238 for a local recheck: {\"n\": 480, \"prime_pair\": [13, 467]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46710736989-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"n\": 432, \"prime_pair\": [11, 421]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46707759697-1.json"
+      "text": "{\"n\": 480, \"prime_pair\": [13, 467]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46710736989-1.json"
     },
     {
-      "text": "{\"n\": 434, \"prime_pair\": [3, 431]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46707759697-1.json"
+      "text": "{\"n\": 482, \"prime_pair\": [3, 479]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46710736989-1.json"
     }
   ],
   "verified": [],
@@ -70,94 +70,94 @@
   "conjecture": "Goldbach's conjecture",
   "model": "SmolLM2-360M-Instruct",
   "task": "Find a prime-pair witness for each even integer.",
-  "state": "Preparing model",
-  "updatedAt": "2026-12-01T18:09:50+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T18:10:39+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46710736989",
-  "lastStepAt": "2026-12-01T18:01:54+00:00",
-  "summary": "Computed case indices 192 through 215.",
+  "lastStepAt": "2026-12-01T18:10:33+00:00",
+  "summary": "Computed case indices 216 through 239.",
   "lastCases": [
     {
-      "n": 426,
-      "prime_pair": [
-        5,
-        421
-      ]
-    },
-    {
-      "n": 428,
+      "n": 474,
       "prime_pair": [
         7,
-        421
+        467
       ]
     },
     {
-      "n": 430,
+      "n": 476,
+      "prime_pair": [
+        13,
+        463
+      ]
+    },
+    {
+      "n": 478,
       "prime_pair": [
         11,
-        419
+        467
       ]
     },
     {
-      "n": 432,
+      "n": 480,
       "prime_pair": [
-        11,
-        421
+        13,
+        467
       ]
     },
     {
-      "n": 434,
+      "n": 482,
       "prime_pair": [
         3,
-        431
+        479
       ]
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46707759697-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46710736989-1.json",
   "lastFocus": {
-    "index": 215,
+    "index": 238,
     "observed": {
-      "n": 434,
+      "n": 480,
       "prime_pair": [
-        3,
-        431
+        13,
+        467
       ]
     },
     "neighbours": [
       {
-        "index": 214,
+        "index": 237,
         "result": {
-          "n": 432,
+          "n": 478,
           "prime_pair": [
             11,
-            421
+            467
           ]
         }
       },
       {
-        "index": 215,
+        "index": 238,
         "result": {
-          "n": 434,
+          "n": 480,
           "prime_pair": [
-            3,
-            431
+            13,
+            467
           ]
         }
       },
       {
-        "index": 216,
+        "index": 239,
         "result": {
-          "n": 436,
+          "n": 482,
           "prime_pair": [
             3,
-            433
+            479
           ]
         }
       }
     ]
   },
   "lastReading": {
-    "title": "Goldbach's conjecture - Wikipedia",
-    "run": "46707759697-1",
-    "captured": "2026-12-01T18:01:39.613182+00:00"
+    "title": "Landau's problems through ratios of $L$-functions",
+    "run": "46710736989-1",
+    "captured": "2026-12-01T18:10:30.883487+00:00"
   }
 }
