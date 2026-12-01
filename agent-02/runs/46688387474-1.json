@@ -1,0 +1,228 @@
+{
+  "agent": "agent-02",
+  "model": {
+    "problem": "Goldbach's conjecture",
+    "repo": "bartowski/SmolLM2-360M-Instruct-GGUF",
+    "revision": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+    "file": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+    "sha256": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2",
+    "model": "SmolLM2-360M-Instruct"
+  },
+  "problem": "Goldbach's conjecture",
+  "task": "Find a prime-pair witness for each even integer.",
+  "prompt": "You are the Mathumo research planner studying Goldbach's conjecture. Task: Find a prime-pair witness for each even integer. Previous batch summary: Computed case indices 24 through 47. . Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Goldbach's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 140, \"prime_pair\": [3, 137]}\nB: {\"n\": 142, \"prime_pair\": [3, 139]}\nC: {\"n\": 144, \"prime_pair\": [5, 139]}\nD: {\"n\": 146, \"prime_pair\": [7, 139]}\nChoice:",
+    "decision": "D",
+    "index": 71,
+    "rechecked": [
+      {
+        "index": 70,
+        "result": {
+          "n": 144,
+          "prime_pair": [
+            5,
+            139
+          ]
+        }
+      },
+      {
+        "index": 71,
+        "result": {
+          "n": 146,
+          "prime_pair": [
+            7,
+            139
+          ]
+        }
+      },
+      {
+        "index": 72,
+        "result": {
+          "n": 148,
+          "prime_pair": [
+            11,
+            137
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 48,
+  "caseIndexEndExclusive": 72,
+  "cases": [
+    {
+      "n": 100,
+      "prime_pair": [
+        3,
+        97
+      ]
+    },
+    {
+      "n": 102,
+      "prime_pair": [
+        5,
+        97
+      ]
+    },
+    {
+      "n": 104,
+      "prime_pair": [
+        3,
+        101
+      ]
+    },
+    {
+      "n": 106,
+      "prime_pair": [
+        3,
+        103
+      ]
+    },
+    {
+      "n": 108,
+      "prime_pair": [
+        5,
+        103
+      ]
+    },
+    {
+      "n": 110,
+      "prime_pair": [
+        3,
+        107
+      ]
+    },
+    {
+      "n": 112,
+      "prime_pair": [
+        3,
+        109
+      ]
+    },
+    {
+      "n": 114,
+      "prime_pair": [
+        5,
+        109
+      ]
+    },
+    {
+      "n": 116,
+      "prime_pair": [
+        3,
+        113
+      ]
+    },
+    {
+      "n": 118,
+      "prime_pair": [
+        5,
+        113
+      ]
+    },
+    {
+      "n": 120,
+      "prime_pair": [
+        7,
+        113
+      ]
+    },
+    {
+      "n": 122,
+      "prime_pair": [
+        13,
+        109
+      ]
+    },
+    {
+      "n": 124,
+      "prime_pair": [
+        11,
+        113
+      ]
+    },
+    {
+      "n": 126,
+      "prime_pair": [
+        13,
+        113
+      ]
+    },
+    {
+      "n": 128,
+      "prime_pair": [
+        19,
+        109
+      ]
+    },
+    {
+      "n": 130,
+      "prime_pair": [
+        3,
+        127
+      ]
+    },
+    {
+      "n": 132,
+      "prime_pair": [
+        5,
+        127
+      ]
+    },
+    {
+      "n": 134,
+      "prime_pair": [
+        3,
+        131
+      ]
+    },
+    {
+      "n": 136,
+      "prime_pair": [
+        5,
+        131
+      ]
+    },
+    {
+      "n": 138,
+      "prime_pair": [
+        7,
+        131
+      ]
+    },
+    {
+      "n": 140,
+      "prime_pair": [
+        3,
+        137
+      ]
+    },
+    {
+      "n": 142,
+      "prime_pair": [
+        3,
+        139
+      ]
+    },
+    {
+      "n": 144,
+      "prime_pair": [
+        5,
+        139
+      ]
+    },
+    {
+      "n": 146,
+      "prime_pair": [
+        7,
+        139
+      ]
+    }
+  ],
+  "cpuWallSeconds": 7.749400000989226e-05,
+  "createdAt": "2026-12-01T16:14:01+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46688387474",
+  "sourceCommit": "f197d5da5561f1a43dda1872469d7bb4cbc4615d"
+}

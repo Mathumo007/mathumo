@@ -1,6 +1,6 @@
 {
-  "cursor": 48,
-  "steps": 2,
+  "cursor": 72,
+  "steps": 3,
   "notes": [
     {
       "text": "SmolLM2-360M-Instruct selected range scan: 24 cases. Find a prime-pair witness for each even integer.",
@@ -9,16 +9,24 @@
     {
       "text": "SmolLM2-360M-Instruct selected range scan: 24 cases. Find a prime-pair witness for each even integer.",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46687807959-1.json"
+    },
+    {
+      "text": "SmolLM2-360M-Instruct selected range scan: 24 cases. Find a prime-pair witness for each even integer.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46688387474-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 71 for a local recheck: {\"n\": 146, \"prime_pair\": [7, 139]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46688387474-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"n\": 96, \"prime_pair\": [7, 89]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46687807959-1.json"
+      "text": "{\"n\": 144, \"prime_pair\": [5, 139]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46688387474-1.json"
     },
     {
-      "text": "{\"n\": 98, \"prime_pair\": [19, 79]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46687807959-1.json"
+      "text": "{\"n\": 146, \"prime_pair\": [7, 139]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46688387474-1.json"
     }
   ],
   "verified": [],
@@ -26,47 +34,89 @@
   "conjecture": "Goldbach's conjecture",
   "model": "SmolLM2-360M-Instruct",
   "task": "Find a prime-pair witness for each even integer.",
-  "state": "Computing cases",
-  "updatedAt": "2026-12-01T16:13:52+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T16:14:01+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46688387474",
-  "lastStepAt": "2026-12-01T16:10:14+00:00",
-  "summary": "Computed case indices 24 through 47.",
+  "lastStepAt": "2026-12-01T16:14:01+00:00",
+  "summary": "Computed case indices 48 through 71.",
   "lastCases": [
     {
-      "n": 90,
+      "n": 138,
       "prime_pair": [
         7,
-        83
+        131
       ]
     },
     {
-      "n": 92,
+      "n": 140,
       "prime_pair": [
         3,
-        89
+        137
       ]
     },
     {
-      "n": 94,
+      "n": 142,
+      "prime_pair": [
+        3,
+        139
+      ]
+    },
+    {
+      "n": 144,
       "prime_pair": [
         5,
-        89
+        139
       ]
     },
     {
-      "n": 96,
+      "n": 146,
       "prime_pair": [
         7,
-        89
-      ]
-    },
-    {
-      "n": 98,
-      "prime_pair": [
-        19,
-        79
+        139
       ]
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46687807959-1.json"
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-02/runs/46688387474-1.json",
+  "lastFocus": {
+    "index": 71,
+    "observed": {
+      "n": 146,
+      "prime_pair": [
+        7,
+        139
+      ]
+    },
+    "neighbours": [
+      {
+        "index": 70,
+        "result": {
+          "n": 144,
+          "prime_pair": [
+            5,
+            139
+          ]
+        }
+      },
+      {
+        "index": 71,
+        "result": {
+          "n": 146,
+          "prime_pair": [
+            7,
+            139
+          ]
+        }
+      },
+      {
+        "index": 72,
+        "result": {
+          "n": 148,
+          "prime_pair": [
+            11,
+            137
+          ]
+        }
+      }
+    ]
+  }
 }
