@@ -1,6 +1,6 @@
 {
-  "cursor": 48,
-  "steps": 2,
+  "cursor": 72,
+  "steps": 3,
   "notes": [
     {
       "text": "DeepSeek-R1-Distill-Qwen-1.5B selected range scan: 24 cases. Construct rational separation times for a three-runner subfamily.",
@@ -9,16 +9,24 @@
     {
       "text": "DeepSeek-R1-Distill-Qwen-1.5B selected range scan: 24 cases. Construct rational separation times for a three-runner subfamily.",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-11/runs/46687807959-1.json"
+    },
+    {
+      "text": "DeepSeek-R1-Distill-Qwen-1.5B selected range scan: 24 cases. Construct rational separation times for a three-runner subfamily.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-11/runs/46688387474-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 69 for a local recheck: {\"speeds\": [0, 1, 71], \"witness\": [142, 426]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-11/runs/46688387474-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"speeds\": [0, 1, 48], \"witness\": [98, 288]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-11/runs/46687807959-1.json"
+      "text": "{\"speeds\": [0, 1, 72], \"witness\": [146, 432]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-11/runs/46688387474-1.json"
     },
     {
-      "text": "{\"speeds\": [0, 1, 49], \"witness\": [98, 294]}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-11/runs/46687807959-1.json"
+      "text": "{\"speeds\": [0, 1, 73], \"witness\": [146, 438]}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-11/runs/46688387474-1.json"
     }
   ],
   "verified": [],
@@ -26,67 +34,125 @@
   "conjecture": "Lonely runner",
   "model": "DeepSeek-R1-Distill-Qwen-1.5B",
   "task": "Construct rational separation times for a three-runner subfamily.",
-  "state": "Computing cases",
-  "updatedAt": "2026-12-01T16:14:18+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-01T16:14:22+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46688387474",
-  "lastStepAt": "2026-12-01T16:11:36+00:00",
-  "summary": "Computed case indices 24 through 47.",
+  "lastStepAt": "2026-12-01T16:14:22+00:00",
+  "summary": "Computed case indices 48 through 71.",
   "lastCases": [
     {
       "speeds": [
         0,
         1,
-        45
+        69
       ],
       "witness": [
-        92,
-        270
+        140,
+        414
       ]
     },
     {
       "speeds": [
         0,
         1,
-        46
+        70
       ],
       "witness": [
-        92,
-        276
+        140,
+        420
       ]
     },
     {
       "speeds": [
         0,
         1,
-        47
+        71
       ],
       "witness": [
-        94,
-        282
+        142,
+        426
       ]
     },
     {
       "speeds": [
         0,
         1,
-        48
+        72
       ],
       "witness": [
-        98,
-        288
+        146,
+        432
       ]
     },
     {
       "speeds": [
         0,
         1,
-        49
+        73
       ],
       "witness": [
-        98,
-        294
+        146,
+        438
       ]
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-11/runs/46687807959-1.json"
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-11/runs/46688387474-1.json",
+  "lastFocus": {
+    "index": 69,
+    "observed": {
+      "speeds": [
+        0,
+        1,
+        71
+      ],
+      "witness": [
+        142,
+        426
+      ]
+    },
+    "neighbours": [
+      {
+        "index": 68,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            70
+          ],
+          "witness": [
+            140,
+            420
+          ]
+        }
+      },
+      {
+        "index": 69,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            71
+          ],
+          "witness": [
+            142,
+            426
+          ]
+        }
+      },
+      {
+        "index": 70,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            72
+          ],
+          "witness": [
+            146,
+            432
+          ]
+        }
+      }
+    ]
+  }
 }
