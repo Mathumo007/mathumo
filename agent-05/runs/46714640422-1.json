@@ -1,0 +1,239 @@
+{
+  "events": [
+    {
+      "at": "2026-12-01T18:43:40.384627+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Andrica's conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T18:43:41.593497+00:00",
+      "kind": "search",
+      "text": "Andrica's conjecture Andrica conjectureprime gapconsecutive primegapsingle-s",
+      "url": "https://html.duckduckgo.com/html/?q=Andrica%27s+conjecture+Andrica+conjectureprime+gapconsecutive+primegapsingle-s"
+    },
+    {
+      "at": "2026-12-01T18:43:43.985999+00:00",
+      "kind": "open",
+      "text": "Andrica's conjecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture"
+    },
+    {
+      "at": "2026-12-01T18:43:44.687658+00:00",
+      "kind": "read",
+      "text": "Andrica's conjecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture"
+    },
+    {
+      "at": "2026-12-01T18:43:44.687689+00:00",
+      "kind": "search",
+      "text": "Andrica's conjecture Andrica conjectureprime gapconsecutive primegapsingle-s",
+      "url": "https://arxiv.org/search/?query=Andrica%27s+conjecture+Andrica+conjectureprime+gapconsecutive+primegapsingle-s&searchtype=all"
+    },
+    {
+      "at": "2026-12-01T18:43:46.531964+00:00",
+      "kind": "search",
+      "text": "Andrica's conjecture",
+      "url": "https://arxiv.org/search/?query=Andrica%27s+conjecture&searchtype=all"
+    },
+    {
+      "at": "2026-12-01T18:43:48.691114+00:00",
+      "kind": "open",
+      "text": "Strong version of Andrica's conjecture",
+      "url": "https://arxiv.org/abs/1812.02762"
+    },
+    {
+      "at": "2026-12-01T18:43:48.924625+00:00",
+      "kind": "read",
+      "text": "Strong version of Andrica's conjecture",
+      "url": "https://arxiv.org/abs/1812.02762"
+    },
+    {
+      "at": "2026-12-01T18:43:48.973470+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T18:43:50.828202+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 192 through 215.",
+      "url": null
+    },
+    {
+      "at": "2026-12-01T18:43:51.721223+00:00",
+      "kind": "check",
+      "text": "Repeated case 213 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Andrica's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Check consecutive prime gaps using exact integer arithmetic.",
+      "The model selected case 213 for closer inspection. Its recorded output was {\"n\": 215, \"prime\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-05",
+  "model": {
+    "problem": "Andrica's conjecture",
+    "repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+    "revision": "1f03464768bfcc0319fc50da8ff5fb20b6417ba2",
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "model": "SmolLM2-1.7B-Instruct"
+  },
+  "problem": "Andrica's conjecture",
+  "task": "Check consecutive prime gaps using exact integer arithmetic.",
+  "prompt": "You are the Mathumo research planner studying Andrica's conjecture. Task: Check consecutive prime gaps using exact integer arithmetic. Previous batch summary: Computed case indices 168 through 191. {'p': 193, 'q': 197, 'gap_test': True}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Andrica's conjecture (named after Romanian mathematician Dorin Andrica [es]) is a conjecture regarding the gaps between prime numbers.[1] A strong version of Andrica's conjecture can be formulated as follows: Except for $p_n\\in\\{3,7,13,23,31,113\\}$, that is $n\\in\\{2,4,6,9,11,30\\}$, one has$\\sqrt{p_{n+1}}-\\sqrt{p_n} < \\frac{1}{2}.$ While a proof is far out of reach I shall show that this strong version of Andrica's conjecture is unconditionally and explic",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Andrica's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 214, \"prime\": false}\nB: {\"n\": 215, \"prime\": false}\nC: {\"n\": 216, \"prime\": false}\nD: {\"n\": 217, \"prime\": false}\nChoice:",
+    "decision": "B",
+    "index": 213,
+    "rechecked": [
+      {
+        "index": 212,
+        "result": {
+          "n": 214,
+          "prime": false
+        }
+      },
+      {
+        "index": 213,
+        "result": {
+          "n": 215,
+          "prime": false
+        }
+      },
+      {
+        "index": 214,
+        "result": {
+          "n": 216,
+          "prime": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 192,
+  "caseIndexEndExclusive": 216,
+  "cases": [
+    {
+      "n": 194,
+      "prime": false
+    },
+    {
+      "n": 195,
+      "prime": false
+    },
+    {
+      "n": 196,
+      "prime": false
+    },
+    {
+      "p": 197,
+      "q": 199,
+      "gap_test": true
+    },
+    {
+      "n": 198,
+      "prime": false
+    },
+    {
+      "p": 199,
+      "q": 211,
+      "gap_test": true
+    },
+    {
+      "n": 200,
+      "prime": false
+    },
+    {
+      "n": 201,
+      "prime": false
+    },
+    {
+      "n": 202,
+      "prime": false
+    },
+    {
+      "n": 203,
+      "prime": false
+    },
+    {
+      "n": 204,
+      "prime": false
+    },
+    {
+      "n": 205,
+      "prime": false
+    },
+    {
+      "n": 206,
+      "prime": false
+    },
+    {
+      "n": 207,
+      "prime": false
+    },
+    {
+      "n": 208,
+      "prime": false
+    },
+    {
+      "n": 209,
+      "prime": false
+    },
+    {
+      "n": 210,
+      "prime": false
+    },
+    {
+      "p": 211,
+      "q": 223,
+      "gap_test": true
+    },
+    {
+      "n": 212,
+      "prime": false
+    },
+    {
+      "n": 213,
+      "prime": false
+    },
+    {
+      "n": 214,
+      "prime": false
+    },
+    {
+      "n": 215,
+      "prime": false
+    },
+    {
+      "n": 216,
+      "prime": false
+    },
+    {
+      "n": 217,
+      "prime": false
+    }
+  ],
+  "cpuWallSeconds": 6.685400012429454e-05,
+  "createdAt": "2026-12-01T18:43:51+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46714640422",
+  "references": [
+    {
+      "title": "Andrica's conjecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture",
+      "excerpt": "Andrica's conjecture (named after Romanian mathematician Dorin Andrica [es]) is a conjecture regarding the gaps between prime numbers.[1]"
+    },
+    {
+      "title": "Strong version of Andrica's conjecture",
+      "url": "https://arxiv.org/abs/1812.02762",
+      "excerpt": "A strong version of Andrica's conjecture can be formulated as follows: Except for $p_n\\in\\{3,7,13,23,31,113\\}$, that is $n\\in\\{2,4,6,9,11,30\\}$, one has$\\sqrt{p_{n+1}}-\\sqrt{p_n} < \\frac{1}{2}.$ While a proof is far out of reach I shall show that this strong version of Andrica's conjecture is unconditionally and explicitly verified for all primes below the location of the 81$^{st}$ maximal prime gap, certainly for al"
+    }
+  ],
+  "referenceUrl": "https://arxiv.org/abs/1812.02762",
+  "sourceCommit": "0739d983160c51d95da6408f60239f27608105d9"
+}
