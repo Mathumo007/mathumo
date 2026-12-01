@@ -1,0 +1,97 @@
+{
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 54 through 59. {'n': 61, 'steps': 19, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . The following laws can be verified using the properties of divisibility. They are a special case of rules in modular arithmetic, and are commonly used to check if an equality is likely to be correct by testing the parity of each side. As with ordinary arithmetic, multiplication and addition are commutative and associative in modulo 2 arithmetic, an",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 64, \"steps\": 6, \"terminal\": 1}\nB: {\"n\": 65, \"steps\": 27, \"terminal\": 1}\nC: {\"n\": 66, \"steps\": 27, \"terminal\": 1}\nD: {\"n\": 67, \"steps\": 27, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 65,
+    "rechecked": [
+      {
+        "index": 64,
+        "result": {
+          "n": 66,
+          "steps": 27,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 65,
+        "result": {
+          "n": 67,
+          "steps": 27,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 66,
+        "result": {
+          "n": 68,
+          "steps": 14,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 60,
+  "caseIndexEndExclusive": 66,
+  "cases": [
+    {
+      "n": 62,
+      "steps": 107,
+      "terminal": 1
+    },
+    {
+      "n": 63,
+      "steps": 107,
+      "terminal": 1
+    },
+    {
+      "n": 64,
+      "steps": 6,
+      "terminal": 1
+    },
+    {
+      "n": 65,
+      "steps": 27,
+      "terminal": 1
+    },
+    {
+      "n": 66,
+      "steps": 27,
+      "terminal": 1
+    },
+    {
+      "n": 67,
+      "steps": 27,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 6.0838999957013584e-05,
+  "createdAt": "2026-12-01T16:59:44+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46697587853",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Properties",
+      "url": "https://en.wikipedia.org/wiki/Parity_(mathematics)#Properties",
+      "excerpt": "The following laws can be verified using the properties of divisibility. They are a special case of rules in modular arithmetic, and are commonly used to check if an equality is likely to be correct by testing the parity of each side. As with ordinary arithmetic, multiplication and addition are commutative and associative in modulo 2 arithmetic, and multiplication is distributive over addition. However, subtraction i"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Collatz_conjecture",
+  "sourceCommit": "694c6dfd43528142f244b3fad81b6f466246b9e3"
+}
