@@ -116,7 +116,13 @@
   const caRow=[...document.querySelectorAll('.panel .row')].find(r=>r.firstElementChild.textContent==='Official CA');caRow?.remove();
   const modelReview=document.querySelector('#review-model');modelReview.dataset.modelId=DATA.models[0].id;
   document.querySelectorAll('[data-model]').forEach(button=>{
-    const model=DATA.models[Number(button.dataset.model)];button.dataset.modelId=model.id;button.title=model.id;
+    const index=Number(button.dataset.model);
+    const model=DATA.models[index];button.dataset.modelId=model.id;button.title=model.id;
+    if(index===0 || model.official!==DATA.models[index-1].official){
+      const heading=document.createElement('h3');heading.className='model-section-label';
+      heading.textContent=model.official?'Models used by official Agents':'Provider models';
+      button.before(heading);
+    }
     button.addEventListener('click',()=>{modelReview.dataset.modelId=model.id});
   });
   document.querySelector('#burn-submit').textContent='Activate Agent';
