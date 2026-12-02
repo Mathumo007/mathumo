@@ -258,3 +258,8 @@ dialog.wallet-sheet{box-sizing:border-box;width:min(432px,calc(100vw - 32px));ma
 .community-runtime p,.community-runtime div{overflow-wrap:anywhere}.community-runtime button,.community-runtime a{margin:.3rem .45rem .3rem 0}
 .community-runtime [hidden],#burn-submit[hidden]{display:none!important}.community-note{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;max-width:72ch}
 .model[data-compute-mode="Runs in browser"]::after{content:attr(data-compute-mode);display:block;color:#edab82;font-size:11px}
+
+body.has-home-flow {isolation:isolate;}
+.home-flow {position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1;}
+.has-home-flow .hero-field {display:none;}
+.has-home-flow .product-hero>div:first-child:has(.hero-field):before {content:none;}

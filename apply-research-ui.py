@@ -41,7 +41,8 @@ for folder in ['docs','site']:
         if relative in ('','token','docs'):
             text=text.replace('</head>','<script defer src="/mathumo/official-ca.js?v=1"></script></head>')
         if not relative:
-            text=text.replace('</head>','<script defer src="/mathumo/hero-field.js?v=2"></script></head>')
+            text=text.replace('product-theme.css?v=wallet1','product-theme.css?v=flow3')
+            text=text.replace('</head>','<script defer src="/mathumo/hero-field.js?v=3"></script></head>')
         if relative:
             text=text.replace('</head>','<script defer src="/mathumo/workspace-layout.js?v=4"></script></head>')
         if relative in ('','live') or relative.startswith('agents/'):
