@@ -1,0 +1,263 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T03:26:46.611468+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Lemoine's conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:26:46.846172+00:00",
+      "kind": "search",
+      "text": "Lemoine's conjecture prime number ieve ieveprimelemoine",
+      "url": "https://html.duckduckgo.com/html/?q=Lemoine%27s+conjecture+prime+number+ieve+ieveprimelemoine"
+    },
+    {
+      "at": "2026-12-02T03:26:48.224031+00:00",
+      "kind": "open",
+      "text": "nt.number theory - Is every prime $p \\geq 3$ expressible as $2p_1 - p_2 ...",
+      "url": "https://mathoverflow.net/questions/515744/is-every-prime-p-geq-3-expressible-as-2p-1-p-2-for-distinct-primes-a-d"
+    },
+    {
+      "at": "2026-12-02T03:26:48.945644+00:00",
+      "kind": "read",
+      "text": "nt.number theory - Is every prime $p \\geq 3$ expressible as $2p_1 - p_2 ...",
+      "url": "https://mathoverflow.net/questions/515744/is-every-prime-p-geq-3-expressible-as-2p-1-p-2-for-distinct-primes-a-d"
+    },
+    {
+      "at": "2026-12-02T03:26:48.945677+00:00",
+      "kind": "search",
+      "text": "Lemoine's conjecture prime number ieve ieveprimelemoine",
+      "url": "https://arxiv.org/search/?query=Lemoine%27s+conjecture+prime+number+ieve+ieveprimelemoine&searchtype=all"
+    },
+    {
+      "at": "2026-12-02T03:26:49.328301+00:00",
+      "kind": "search",
+      "text": "Lemoine's conjecture",
+      "url": "https://arxiv.org/search/?query=Lemoine%27s+conjecture&searchtype=all"
+    },
+    {
+      "at": "2026-12-02T03:26:49.981868+00:00",
+      "kind": "open",
+      "text": "Studies in Additive Number Theory by Circles of Partition",
+      "url": "https://arxiv.org/abs/2012.01329"
+    },
+    {
+      "at": "2026-12-02T03:26:50.278908+00:00",
+      "kind": "read",
+      "text": "Studies in Additive Number Theory by Circles of Partition",
+      "url": "https://arxiv.org/abs/2012.01329"
+    },
+    {
+      "at": "2026-12-02T03:26:50.425780+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:26:50.961890+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 216 through 239.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:26:51.398645+00:00",
+      "kind": "check",
+      "text": "Repeated case 236 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Lemoine's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Represent odd integers as p + 2q with p and q prime.",
+      "The model selected case 236 for closer inspection. Its recorded output was {\"n\": 479, \"p\": 457, \"q\": 11}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-06",
+  "model": {
+    "problem": "Lemoine's conjecture",
+    "repo": "bartowski/SmolLM2-135M-Instruct-GGUF",
+    "revision": "09816acd5d99df7be770d85ea30822623dab342c",
+    "file": "SmolLM2-135M-Instruct-Q4_K_M.gguf",
+    "sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+    "model": "SmolLM2-135M-Instruct"
+  },
+  "problem": "Lemoine's conjecture",
+  "task": "Represent odd integers as p + 2q with p and q prime.",
+  "prompt": "You are the Mathumo research planner studying Lemoine's conjecture. Task: Represent odd integers as p + 2q with p and q prime. Previous batch summary: Computed case indices 192 through 215. {'n': 431, 'p': 421, 'q': 5}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Lemoine's conjecture (1895) states that every odd prime $p \\geq 7$ (sometimes stated $p > 2$) can be written as In this paper, we introduce and develop the circle embedding method. This method hinges essentially on a combinatorial-geometric structure which we choose to call circles of partition. We provide applications in the context of problems that relates to deciding on the feasibility of partitioning numbers into certain sub",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Lemoine's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 479, \"p\": 457, \"q\": 11}\nB: {\"n\": 481, \"p\": 467, \"q\": 7}\nC: {\"n\": 483, \"p\": 479, \"q\": 2}\nD: {\"n\": 485, \"p\": 479, \"q\": 3}\nChoice:",
+    "decision": "A",
+    "index": 236,
+    "rechecked": [
+      {
+        "index": 235,
+        "result": {
+          "n": 477,
+          "p": 467,
+          "q": 5
+        }
+      },
+      {
+        "index": 236,
+        "result": {
+          "n": 479,
+          "p": 457,
+          "q": 11
+        }
+      },
+      {
+        "index": 237,
+        "result": {
+          "n": 481,
+          "p": 467,
+          "q": 7
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 216,
+  "caseIndexEndExclusive": 240,
+  "cases": [
+    {
+      "n": 439,
+      "p": 433,
+      "q": 3
+    },
+    {
+      "n": 441,
+      "p": 431,
+      "q": 5
+    },
+    {
+      "n": 443,
+      "p": 439,
+      "q": 2
+    },
+    {
+      "n": 445,
+      "p": 439,
+      "q": 3
+    },
+    {
+      "n": 447,
+      "p": 443,
+      "q": 2
+    },
+    {
+      "n": 449,
+      "p": 443,
+      "q": 3
+    },
+    {
+      "n": 451,
+      "p": 389,
+      "q": 31
+    },
+    {
+      "n": 453,
+      "p": 449,
+      "q": 2
+    },
+    {
+      "n": 455,
+      "p": 449,
+      "q": 3
+    },
+    {
+      "n": 457,
+      "p": 443,
+      "q": 7
+    },
+    {
+      "n": 459,
+      "p": 449,
+      "q": 5
+    },
+    {
+      "n": 461,
+      "p": 457,
+      "q": 2
+    },
+    {
+      "n": 463,
+      "p": 457,
+      "q": 3
+    },
+    {
+      "n": 465,
+      "p": 461,
+      "q": 2
+    },
+    {
+      "n": 467,
+      "p": 463,
+      "q": 2
+    },
+    {
+      "n": 469,
+      "p": 463,
+      "q": 3
+    },
+    {
+      "n": 471,
+      "p": 467,
+      "q": 2
+    },
+    {
+      "n": 473,
+      "p": 467,
+      "q": 3
+    },
+    {
+      "n": 475,
+      "p": 461,
+      "q": 7
+    },
+    {
+      "n": 477,
+      "p": 467,
+      "q": 5
+    },
+    {
+      "n": 479,
+      "p": 457,
+      "q": 11
+    },
+    {
+      "n": 481,
+      "p": 467,
+      "q": 7
+    },
+    {
+      "n": 483,
+      "p": 479,
+      "q": 2
+    },
+    {
+      "n": 485,
+      "p": 479,
+      "q": 3
+    }
+  ],
+  "cpuWallSeconds": 0.0001533019999442331,
+  "createdAt": "2026-12-02T03:26:51+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46802398631",
+  "references": [
+    {
+      "title": "nt.number theory - Is every prime $p \\geq 3$ expressible as $2p_1 - p_2 ...",
+      "url": "https://mathoverflow.net/questions/515744/is-every-prime-p-geq-3-expressible-as-2p-1-p-2-for-distinct-primes-a-d",
+      "excerpt": "Lemoine's conjecture (1895) states that every odd prime $p \\geq 7$ (sometimes stated $p > 2$) can be written as"
+    },
+    {
+      "title": "Studies in Additive Number Theory by Circles of Partition",
+      "url": "https://arxiv.org/abs/2012.01329",
+      "excerpt": "In this paper, we introduce and develop the circle embedding method. This method hinges essentially on a combinatorial-geometric structure which we choose to call circles of partition. We provide applications in the context of problems that relates to deciding on the feasibility of partitioning numbers into certain subset of integers. In particular, our method allows us to partition any sufficiently large number $n\\i"
+    }
+  ],
+  "referenceUrl": "https://arxiv.org/abs/2012.01329",
+  "sourceCommit": "86d508003c97c9aff9ae74ebb385964e3c5c675a"
+}
