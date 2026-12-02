@@ -1,15 +1,7 @@
 {
-  "cursor": 192,
-  "steps": 8,
+  "cursor": 216,
+  "steps": 9,
   "notes": [
-    {
-      "text": "After observing the outputs, the model chose case 47 for a local recheck: {\"n\": 48, \"first_prime\": 2309, \"inside\": true}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46688387474-1.json"
-    },
-    {
-      "text": "Qwen2.5-1.5B-Instruct selected range scan: 24 cases. Find a prime strictly between consecutive squares.",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46694286372-1.json"
-    },
     {
       "text": "After observing the outputs, the model chose case 71 for a local recheck: {\"n\": 72, \"first_prime\": 5189, \"inside\": true}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46694286372-1.json"
@@ -53,16 +45,24 @@
     {
       "text": "After observing the outputs, the model chose case 191 for a local recheck: {\"n\": 192, \"first_prime\": 36871, \"inside\": true}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46714640422-1.json"
+    },
+    {
+      "text": "Qwen2.5-1.5B-Instruct selected range scan: 24 cases. Find a prime strictly between consecutive squares.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46801546219-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 215 for a local recheck: {\"n\": 216, \"first_prime\": 46663, \"inside\": true}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46801546219-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"n\": 191, \"first_prime\": 36493, \"inside\": true}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46714640422-1.json"
+      "text": "{\"n\": 215, \"first_prime\": 46229, \"inside\": true}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46801546219-1.json"
     },
     {
-      "text": "{\"n\": 192, \"first_prime\": 36871, \"inside\": true}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46714640422-1.json"
+      "text": "{\"n\": 216, \"first_prime\": 46663, \"inside\": true}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46801546219-1.json"
     }
   ],
   "verified": [],
@@ -70,68 +70,68 @@
   "conjecture": "Legendre's conjecture",
   "model": "Qwen2.5-1.5B-Instruct",
   "task": "Find a prime strictly between consecutive squares.",
-  "state": "Preparing model",
-  "updatedAt": "2026-12-02T03:18:14+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-02T03:19:30+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46801546219",
-  "lastStepAt": "2026-12-01T18:29:25+00:00",
-  "summary": "Computed case indices 168 through 191.",
+  "lastStepAt": "2026-12-02T03:19:30+00:00",
+  "summary": "Computed case indices 192 through 215.",
   "lastCases": [
     {
-      "n": 188,
-      "first_prime": 35353,
+      "n": 212,
+      "first_prime": 44953,
       "inside": true
     },
     {
-      "n": 189,
-      "first_prime": 35729,
+      "n": 213,
+      "first_prime": 45377,
       "inside": true
     },
     {
-      "n": 190,
-      "first_prime": 36107,
+      "n": 214,
+      "first_prime": 45817,
       "inside": true
     },
     {
-      "n": 191,
-      "first_prime": 36493,
+      "n": 215,
+      "first_prime": 46229,
       "inside": true
     },
     {
-      "n": 192,
-      "first_prime": 36871,
+      "n": 216,
+      "first_prime": 46663,
       "inside": true
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46714640422-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-04/runs/46801546219-1.json",
   "lastFocus": {
-    "index": 191,
+    "index": 215,
     "observed": {
-      "n": 192,
-      "first_prime": 36871,
+      "n": 216,
+      "first_prime": 46663,
       "inside": true
     },
     "neighbours": [
       {
-        "index": 190,
+        "index": 214,
         "result": {
-          "n": 191,
-          "first_prime": 36493,
+          "n": 215,
+          "first_prime": 46229,
           "inside": true
         }
       },
       {
-        "index": 191,
+        "index": 215,
         "result": {
-          "n": 192,
-          "first_prime": 36871,
+          "n": 216,
+          "first_prime": 46663,
           "inside": true
         }
       },
       {
-        "index": 192,
+        "index": 216,
         "result": {
-          "n": 193,
-          "first_prime": 37253,
+          "n": 217,
+          "first_prime": 47093,
           "inside": true
         }
       }
@@ -139,7 +139,7 @@
   },
   "lastReading": {
     "title": "A new kind of numbers and related congruences",
-    "run": "46714640422-1",
-    "captured": "2026-12-01T18:29:20.248393+00:00"
+    "run": "46801546219-1",
+    "captured": "2026-12-02T03:19:25.835589+00:00"
   }
 }

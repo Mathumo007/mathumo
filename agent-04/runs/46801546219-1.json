@@ -1,0 +1,257 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T03:19:20.167861+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Legendre's conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:19:20.858829+00:00",
+      "kind": "search",
+      "text": "Legendre's conjecture Legendre conjecture prime number",
+      "url": "https://html.duckduckgo.com/html/?q=Legendre%27s+conjecture+Legendre+conjecture+prime+number"
+    },
+    {
+      "at": "2026-12-02T03:19:22.790377+00:00",
+      "kind": "open",
+      "text": "Legendre's conjecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Legendre%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T03:19:23.797294+00:00",
+      "kind": "read",
+      "text": "Legendre's conjecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Legendre%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T03:19:23.797326+00:00",
+      "kind": "search",
+      "text": "Legendre's conjecture Legendre conjecture prime number",
+      "url": "https://arxiv.org/search/?query=Legendre%27s+conjecture+Legendre+conjecture+prime+number&searchtype=all"
+    },
+    {
+      "at": "2026-12-02T03:19:25.415729+00:00",
+      "kind": "open",
+      "text": "A new kind of numbers and related congruences",
+      "url": "https://arxiv.org/abs/2607.07638"
+    },
+    {
+      "at": "2026-12-02T03:19:25.835620+00:00",
+      "kind": "read",
+      "text": "A new kind of numbers and related congruences",
+      "url": "https://arxiv.org/abs/2607.07638"
+    },
+    {
+      "at": "2026-12-02T03:19:25.910964+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:19:29.203239+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 192 through 215.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:19:30.648292+00:00",
+      "kind": "check",
+      "text": "Repeated case 215 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Legendre's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Find a prime strictly between consecutive squares.",
+      "The model selected case 215 for closer inspection. Its recorded output was {\"n\": 216, \"first_prime\": 46663, \"inside\": true}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-04",
+  "model": {
+    "problem": "Legendre's conjecture",
+    "repo": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "9eadc66189c7641e1ddd226b8267a9119b2ce2d4",
+    "file": "Qwen2.5-1.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+    "model": "Qwen2.5-1.5B-Instruct"
+  },
+  "problem": "Legendre's conjecture",
+  "task": "Find a prime strictly between consecutive squares.",
+  "prompt": "You are the Mathumo research planner studying Legendre's conjecture. Task: Find a prime strictly between consecutive squares. Previous batch summary: Computed case indices 168 through 191. {'n': 192, 'first_prime': 36871, 'inside': True}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Legendre's conjecture, proposed by Adrien-Marie Legendre, states that there is a prime number between \n𝑛\n2\n and \n(\n𝑛\n+\n1\n)\n2\n for every positive integer \n𝑛\n.[1] The conjecture is one of Landau's problems (1912) on prime numbers and is one of many open problems on the spacing of prime numbers. For integers $l>0$ and $m\\geqslant0$, we introduce the numbers $$S_l^{(m)}(n) = \\sum_{k_1,\\ldots,k_l\\in\\mathbb N\\atop k_1+\\cdots+k_l = n} \\binom n{k_1,\\ldots,k_l}^m \\ \\ (n=0,1,2,\\ldots),$$ and prove that for any prime $p$ not dividing $l+1$ we have the congruence $$\\sum_{n=1}^{p-1}\\frac{(-1)^{mn}}{n^{m-1}}S_l^{(m)}(n)\\",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Legendre's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 213, \"first_prime\": 45377, \"inside\": true}\nB: {\"n\": 214, \"first_prime\": 45817, \"inside\": true}\nC: {\"n\": 215, \"first_prime\": 46229, \"inside\": true}\nD: {\"n\": 216, \"first_prime\": 46663, \"inside\": true}\nChoice:",
+    "decision": "D",
+    "index": 215,
+    "rechecked": [
+      {
+        "index": 214,
+        "result": {
+          "n": 215,
+          "first_prime": 46229,
+          "inside": true
+        }
+      },
+      {
+        "index": 215,
+        "result": {
+          "n": 216,
+          "first_prime": 46663,
+          "inside": true
+        }
+      },
+      {
+        "index": 216,
+        "result": {
+          "n": 217,
+          "first_prime": 47093,
+          "inside": true
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 192,
+  "caseIndexEndExclusive": 216,
+  "cases": [
+    {
+      "n": 193,
+      "first_prime": 37253,
+      "inside": true
+    },
+    {
+      "n": 194,
+      "first_prime": 37643,
+      "inside": true
+    },
+    {
+      "n": 195,
+      "first_prime": 38039,
+      "inside": true
+    },
+    {
+      "n": 196,
+      "first_prime": 38431,
+      "inside": true
+    },
+    {
+      "n": 197,
+      "first_prime": 38821,
+      "inside": true
+    },
+    {
+      "n": 198,
+      "first_prime": 39209,
+      "inside": true
+    },
+    {
+      "n": 199,
+      "first_prime": 39607,
+      "inside": true
+    },
+    {
+      "n": 200,
+      "first_prime": 40009,
+      "inside": true
+    },
+    {
+      "n": 201,
+      "first_prime": 40423,
+      "inside": true
+    },
+    {
+      "n": 202,
+      "first_prime": 40813,
+      "inside": true
+    },
+    {
+      "n": 203,
+      "first_prime": 41213,
+      "inside": true
+    },
+    {
+      "n": 204,
+      "first_prime": 41617,
+      "inside": true
+    },
+    {
+      "n": 205,
+      "first_prime": 42043,
+      "inside": true
+    },
+    {
+      "n": 206,
+      "first_prime": 42437,
+      "inside": true
+    },
+    {
+      "n": 207,
+      "first_prime": 42853,
+      "inside": true
+    },
+    {
+      "n": 208,
+      "first_prime": 43271,
+      "inside": true
+    },
+    {
+      "n": 209,
+      "first_prime": 43691,
+      "inside": true
+    },
+    {
+      "n": 210,
+      "first_prime": 44101,
+      "inside": true
+    },
+    {
+      "n": 211,
+      "first_prime": 44531,
+      "inside": true
+    },
+    {
+      "n": 212,
+      "first_prime": 44953,
+      "inside": true
+    },
+    {
+      "n": 213,
+      "first_prime": 45377,
+      "inside": true
+    },
+    {
+      "n": 214,
+      "first_prime": 45817,
+      "inside": true
+    },
+    {
+      "n": 215,
+      "first_prime": 46229,
+      "inside": true
+    },
+    {
+      "n": 216,
+      "first_prime": 46663,
+      "inside": true
+    }
+  ],
+  "cpuWallSeconds": 0.0003835829999729867,
+  "createdAt": "2026-12-02T03:19:30+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46801546219",
+  "references": [
+    {
+      "title": "Legendre's conjecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Legendre%27s_conjecture",
+      "excerpt": "Legendre's conjecture, proposed by Adrien-Marie Legendre, states that there is a prime number between \n𝑛\n2\n and \n(\n𝑛\n+\n1\n)\n2\n for every positive integer \n𝑛\n.[1] The conjecture is one of Landau's problems (1912) on prime numbers and is one of many open problems on the spacing of prime numbers."
+    },
+    {
+      "title": "A new kind of numbers and related congruences",
+      "url": "https://arxiv.org/abs/2607.07638",
+      "excerpt": "For integers $l>0$ and $m\\geqslant0$, we introduce the numbers $$S_l^{(m)}(n) = \\sum_{k_1,\\ldots,k_l\\in\\mathbb N\\atop k_1+\\cdots+k_l = n} \\binom n{k_1,\\ldots,k_l}^m \\ \\ (n=0,1,2,\\ldots),$$ and prove that for any prime $p$ not dividing $l+1$ we have the congruence $$\\sum_{n=1}^{p-1}\\frac{(-1)^{mn}}{n^{m-1}}S_l^{(m)}(n)\\equiv0\\pmod p.$$ We also obtain a $q$-analogue of this result.\nFor the Domb numbers given by $$D(n)="
+    }
+  ],
+  "referenceUrl": "https://arxiv.org/abs/2607.07638",
+  "sourceCommit": "2f85313f986d63dbdd3325377349820835ae2691"
+}
