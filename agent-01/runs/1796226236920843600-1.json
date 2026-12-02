@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:43:56.920856+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:43:59.060363+00:00",
+      "kind": "open",
+      "text": "graph",
+      "url": "https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)"
+    },
+    {
+      "at": "2026-12-02T15:44:00.464167+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:44:07.190825+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 5100 through 5105.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:44:09.764375+00:00",
+      "kind": "check",
+      "text": "Repeated case 5105 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 5105 for closer inspection. Its recorded output was {\"n\": 5107, \"steps\": 178, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 5094 through 5099. {'n': 5099, 'steps': 116, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . A graph (sometimes called an undirected graph to distinguish it from a directed graph, or a simple graph to distinguish it from a multigraph)[4][5] is a pair G = (V, E), where V is a set whose elements are called vertices (singular: vertex), and E is a set of unordered pairs \n{\n𝑣\n1\n,\n𝑣\n2\n}\n of vertices, whose elements are called edges (sometimes li",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 5104, \"steps\": 59, \"terminal\": 1}\nB: {\"n\": 5105, \"steps\": 59, \"terminal\": 1}\nC: {\"n\": 5106, \"steps\": 178, \"terminal\": 1}\nD: {\"n\": 5107, \"steps\": 178, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 5105,
+    "rechecked": [
+      {
+        "index": 5104,
+        "result": {
+          "n": 5106,
+          "steps": 178,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 5105,
+        "result": {
+          "n": 5107,
+          "steps": 178,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 5106,
+        "result": {
+          "n": 5108,
+          "steps": 59,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 5100,
+  "caseIndexEndExclusive": 5106,
+  "cases": [
+    {
+      "n": 5102,
+      "steps": 85,
+      "terminal": 1
+    },
+    {
+      "n": 5103,
+      "steps": 85,
+      "terminal": 1
+    },
+    {
+      "n": 5104,
+      "steps": 59,
+      "terminal": 1
+    },
+    {
+      "n": 5105,
+      "steps": 59,
+      "terminal": 1
+    },
+    {
+      "n": 5106,
+      "steps": 178,
+      "terminal": 1
+    },
+    {
+      "n": 5107,
+      "steps": 178,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.0001243001315742731,
+  "createdAt": "2026-12-02T15:44:09+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Graph",
+      "url": "https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)#Graph",
+      "excerpt": "A graph (sometimes called an undirected graph to distinguish it from a directed graph, or a simple graph to distinguish it from a multigraph)[4][5] is a pair G = (V, E), where V is a set whose elements are called vertices (singular: vertex), and E is a set of unordered pairs \n{\n𝑣\n1\n,\n𝑣\n2\n}\n of vertices, whose elements are called edges (sometimes links or lines)."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}

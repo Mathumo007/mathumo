@@ -1,0 +1,200 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:44:17.359099+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:44:19.025327+00:00",
+      "kind": "open",
+      "text": "OEIS",
+      "url": "https://en.wikipedia.org/wiki/On-Line_Encyclopedia_of_Integer_Sequences"
+    },
+    {
+      "at": "2026-12-02T15:44:20.605000+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:44:37.323063+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 5592 through 5615.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:44:41.547097+00:00",
+      "kind": "check",
+      "text": "Repeated case 5615 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Andrica's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Check consecutive prime gaps using exact integer arithmetic.",
+      "The model selected case 5615 for closer inspection. Its recorded output was {\"n\": 5617, \"prime\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-05",
+  "model": {
+    "problem": "Andrica's conjecture",
+    "repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+    "revision": "1f03464768bfcc0319fc50da8ff5fb20b6417ba2",
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "model": "SmolLM2-1.7B-Instruct"
+  },
+  "problem": "Andrica's conjecture",
+  "task": "Check consecutive prime gaps using exact integer arithmetic.",
+  "prompt": "You are the Mathumo research planner studying Andrica's conjecture. Task: Check consecutive prime gaps using exact integer arithmetic. Previous batch summary: Computed case indices 5568 through 5591. {'p': 5591, 'q': 5623, 'gap_test': True}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Imran Ghory has used data on the largest prime gaps to confirm the conjecture for \n𝑛\n up to 1.3002×1016.[2] Using a more recent table of maximal gaps, the confirmation value can be extended exhaustively to 2×1019 > 264. Zero is often used to represent non-existent sequence elements. For example, A104157 enumerates the \"smallest prime of n2 consecutive primes to form an n × n magic square of least magic constant, or 0 if no such magic square exists.\" The value of a(1) (a 1 × 1 magic square) is 2; a(3) is 1480028129. But there is no such 2 × 2 magic square, so a(2)",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Andrica's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 5614, \"prime\": false}\nB: {\"n\": 5615, \"prime\": false}\nC: {\"n\": 5616, \"prime\": false}\nD: {\"n\": 5617, \"prime\": false}\nChoice:",
+    "decision": "D",
+    "index": 5615,
+    "rechecked": [
+      {
+        "index": 5614,
+        "result": {
+          "n": 5616,
+          "prime": false
+        }
+      },
+      {
+        "index": 5615,
+        "result": {
+          "n": 5617,
+          "prime": false
+        }
+      },
+      {
+        "index": 5616,
+        "result": {
+          "n": 5618,
+          "prime": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 5592,
+  "caseIndexEndExclusive": 5616,
+  "cases": [
+    {
+      "n": 5594,
+      "prime": false
+    },
+    {
+      "n": 5595,
+      "prime": false
+    },
+    {
+      "n": 5596,
+      "prime": false
+    },
+    {
+      "n": 5597,
+      "prime": false
+    },
+    {
+      "n": 5598,
+      "prime": false
+    },
+    {
+      "n": 5599,
+      "prime": false
+    },
+    {
+      "n": 5600,
+      "prime": false
+    },
+    {
+      "n": 5601,
+      "prime": false
+    },
+    {
+      "n": 5602,
+      "prime": false
+    },
+    {
+      "n": 5603,
+      "prime": false
+    },
+    {
+      "n": 5604,
+      "prime": false
+    },
+    {
+      "n": 5605,
+      "prime": false
+    },
+    {
+      "n": 5606,
+      "prime": false
+    },
+    {
+      "n": 5607,
+      "prime": false
+    },
+    {
+      "n": 5608,
+      "prime": false
+    },
+    {
+      "n": 5609,
+      "prime": false
+    },
+    {
+      "n": 5610,
+      "prime": false
+    },
+    {
+      "n": 5611,
+      "prime": false
+    },
+    {
+      "n": 5612,
+      "prime": false
+    },
+    {
+      "n": 5613,
+      "prime": false
+    },
+    {
+      "n": 5614,
+      "prime": false
+    },
+    {
+      "n": 5615,
+      "prime": false
+    },
+    {
+      "n": 5616,
+      "prime": false
+    },
+    {
+      "n": 5617,
+      "prime": false
+    }
+  ],
+  "cpuWallSeconds": 6.410060450434685e-05,
+  "createdAt": "2026-12-02T15:44:41+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-05/runs",
+  "references": [
+    {
+      "title": "Empirical evidence",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture#Empirical_evidence",
+      "excerpt": "Imran Ghory has used data on the largest prime gaps to confirm the conjecture for \n𝑛\n up to 1.3002×1016.[2] Using a more recent table of maximal gaps, the confirmation value can be extended exhaustively to 2×1019 > 264."
+    },
+    {
+      "title": "Special meaning of zero",
+      "url": "https://en.wikipedia.org/wiki/On-Line_Encyclopedia_of_Integer_Sequences#Special_meaning_of_zero",
+      "excerpt": "Zero is often used to represent non-existent sequence elements. For example, A104157 enumerates the \"smallest prime of n2 consecutive primes to form an n × n magic square of least magic constant, or 0 if no such magic square exists.\" The value of a(1) (a 1 × 1 magic square) is 2; a(3) is 1480028129. But there is no such 2 × 2 magic square, so a(2) is 0. This special usage has a solid mathematical basis in certain cou"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/On-Line_Encyclopedia_of_Integer_Sequences",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
