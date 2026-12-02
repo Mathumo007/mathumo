@@ -1,0 +1,222 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T14:59:47.463417+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Legendre%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T14:59:50.351000+00:00",
+      "kind": "open",
+      "text": "prime number",
+      "url": "https://en.wikipedia.org/wiki/Prime_number"
+    },
+    {
+      "at": "2026-12-02T14:59:54.980519+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:00:05.199638+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 2232 through 2255.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:00:11.852725+00:00",
+      "kind": "check",
+      "text": "Repeated case 2255 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Legendre's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Find a prime strictly between consecutive squares.",
+      "The model selected case 2255 for closer inspection. Its recorded output was {\"n\": 2256, \"first_prime\": 5089541, \"inside\": true}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-04",
+  "model": {
+    "problem": "Legendre's conjecture",
+    "repo": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "9eadc66189c7641e1ddd226b8267a9119b2ce2d4",
+    "file": "Qwen2.5-1.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+    "model": "Qwen2.5-1.5B-Instruct"
+  },
+  "problem": "Legendre's conjecture",
+  "task": "Find a prime strictly between consecutive squares.",
+  "prompt": "You are the Mathumo research planner studying Legendre's conjecture. Task: Find a prime strictly between consecutive squares. Previous batch summary: Computed case indices 2208 through 2231. {'n': 2232, 'first_prime': 4981861, 'inside': True}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): It follows from a result by Ingham that for all sufficiently large \n𝑛\n, there is a prime between the consecutive cubes \n𝑛\n3\n and \n(\n𝑛\n+\n1\n)\n3\n.[7][8] Dudek proved that this holds for all \n𝑛\n≥\n𝑒\n𝑒\n33.217\n≈\n1.01\n⋅\n1\n0\n115809466034000\n.[9]",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Legendre's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 2253, \"first_prime\": 5076017, \"inside\": true}\nB: {\"n\": 2254, \"first_prime\": 5080529, \"inside\": true}\nC: {\"n\": 2255, \"first_prime\": 5085049, \"inside\": true}\nD: {\"n\": 2256, \"first_prime\": 5089541, \"inside\": true}\nChoice:",
+    "decision": "D",
+    "index": 2255,
+    "rechecked": [
+      {
+        "index": 2254,
+        "result": {
+          "n": 2255,
+          "first_prime": 5085049,
+          "inside": true
+        }
+      },
+      {
+        "index": 2255,
+        "result": {
+          "n": 2256,
+          "first_prime": 5089541,
+          "inside": true
+        }
+      },
+      {
+        "index": 2256,
+        "result": {
+          "n": 2257,
+          "first_prime": 5094059,
+          "inside": true
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 2232,
+  "caseIndexEndExclusive": 2256,
+  "cases": [
+    {
+      "n": 2233,
+      "first_prime": 4986299,
+      "inside": true
+    },
+    {
+      "n": 2234,
+      "first_prime": 4990759,
+      "inside": true
+    },
+    {
+      "n": 2235,
+      "first_prime": 4995227,
+      "inside": true
+    },
+    {
+      "n": 2236,
+      "first_prime": 4999703,
+      "inside": true
+    },
+    {
+      "n": 2237,
+      "first_prime": 5004193,
+      "inside": true
+    },
+    {
+      "n": 2238,
+      "first_prime": 5008657,
+      "inside": true
+    },
+    {
+      "n": 2239,
+      "first_prime": 5013133,
+      "inside": true
+    },
+    {
+      "n": 2240,
+      "first_prime": 5017603,
+      "inside": true
+    },
+    {
+      "n": 2241,
+      "first_prime": 5022097,
+      "inside": true
+    },
+    {
+      "n": 2242,
+      "first_prime": 5026589,
+      "inside": true
+    },
+    {
+      "n": 2243,
+      "first_prime": 5031071,
+      "inside": true
+    },
+    {
+      "n": 2244,
+      "first_prime": 5035543,
+      "inside": true
+    },
+    {
+      "n": 2245,
+      "first_prime": 5040031,
+      "inside": true
+    },
+    {
+      "n": 2246,
+      "first_prime": 5044531,
+      "inside": true
+    },
+    {
+      "n": 2247,
+      "first_prime": 5049047,
+      "inside": true
+    },
+    {
+      "n": 2248,
+      "first_prime": 5053507,
+      "inside": true
+    },
+    {
+      "n": 2249,
+      "first_prime": 5058013,
+      "inside": true
+    },
+    {
+      "n": 2250,
+      "first_prime": 5062529,
+      "inside": true
+    },
+    {
+      "n": 2251,
+      "first_prime": 5067047,
+      "inside": true
+    },
+    {
+      "n": 2252,
+      "first_prime": 5071511,
+      "inside": true
+    },
+    {
+      "n": 2253,
+      "first_prime": 5076017,
+      "inside": true
+    },
+    {
+      "n": 2254,
+      "first_prime": 5080529,
+      "inside": true
+    },
+    {
+      "n": 2255,
+      "first_prime": 5085049,
+      "inside": true
+    },
+    {
+      "n": 2256,
+      "first_prime": 5089541,
+      "inside": true
+    }
+  ],
+  "cpuWallSeconds": 0.0055235992185771465,
+  "createdAt": "2026-12-02T15:00:11+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-04/runs",
+  "references": [
+    {
+      "title": "Partial results",
+      "url": "https://en.wikipedia.org/wiki/Legendre%27s_conjecture#Partial_results",
+      "excerpt": "It follows from a result by Ingham that for all sufficiently large \n𝑛\n, there is a prime between the consecutive cubes \n𝑛\n3\n and \n(\n𝑛\n+\n1\n)\n3\n.[7][8] Dudek proved that this holds for all \n𝑛\n≥\n𝑒\n𝑒\n33.217\n≈\n1.01\n⋅\n1\n0\n115809466034000\n.[9]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Legendre%27s_conjecture",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
