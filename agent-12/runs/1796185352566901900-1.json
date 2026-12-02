@@ -1,0 +1,451 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:22:32.566910+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:22:36.291412+00:00",
+      "kind": "open",
+      "text": "big O notation",
+      "url": "https://en.wikipedia.org/wiki/Big_O_notation"
+    },
+    {
+      "at": "2026-12-02T04:22:40.706066+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:22:53.609567+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 2016 through 2039.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:23:05.633818+00:00",
+      "kind": "check",
+      "text": "Repeated case 2037 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Singmaster's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Count occurrences of specific values in Pascal rows.",
+      "The model selected case 2037 for closer inspection. Its recorded output was {\"value\": 2040, \"positions\": [[2040, 1], [2040, 2039]]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-12",
+  "model": {
+    "problem": "Singmaster's conjecture",
+    "repo": "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
+    "revision": "52e7645ba7c309695bec7ac98f4f005b139cf465",
+    "file": "tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+    "sha256": "9fecc3b3cd76bba89d504f29b616eedf7da85b96540e490ca5824d3f7d2776a0",
+    "model": "TinyLlama-1.1B-Chat-v1.0"
+  },
+  "problem": "Singmaster's conjecture",
+  "task": "Count occurrences of specific values in Pascal rows.",
+  "prompt": "You are the Mathumo research planner studying Singmaster's conjecture. Task: Count occurrences of specific values in Pascal rows. Previous batch summary: Computed case indices 1992 through 2015. {'value': 2016, 'positions': [[64, 2], [64, 62], [2016, 1], [2016, 2015]]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Let N(a) be the number of times the number a > 1 appears in Pascal's triangle. In big O notation, the conjecture is: Let \n𝑓\n,\n the function to be estimated, be either a real or complex valued function defined on a domain \n𝐷\n,\n and let \n𝑔\n,\n the comparison function, be a non-negative real valued function defined on the same set \n𝐷\n.\n Common choices for the domain are intervals of real numbers, bounded or unbounded, the set of positive integers, the set of complex",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Singmaster's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"value\": 2039, \"positions\": [[2039, 1], [2039, 2038]]}\nB: {\"value\": 2040, \"positions\": [[2040, 1], [2040, 2039]]}\nC: {\"value\": 2041, \"positions\": [[2041, 1], [2041, 2040]]}\nD: {\"value\": 2042, \"positions\": [[2042, 1], [2042, 2041]]}\nChoice:",
+    "decision": "B",
+    "index": 2037,
+    "rechecked": [
+      {
+        "index": 2036,
+        "result": {
+          "value": 2039,
+          "positions": [
+            [
+              2039,
+              1
+            ],
+            [
+              2039,
+              2038
+            ]
+          ]
+        }
+      },
+      {
+        "index": 2037,
+        "result": {
+          "value": 2040,
+          "positions": [
+            [
+              2040,
+              1
+            ],
+            [
+              2040,
+              2039
+            ]
+          ]
+        }
+      },
+      {
+        "index": 2038,
+        "result": {
+          "value": 2041,
+          "positions": [
+            [
+              2041,
+              1
+            ],
+            [
+              2041,
+              2040
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 2016,
+  "caseIndexEndExclusive": 2040,
+  "cases": [
+    {
+      "value": 2019,
+      "positions": [
+        [
+          2019,
+          1
+        ],
+        [
+          2019,
+          2018
+        ]
+      ]
+    },
+    {
+      "value": 2020,
+      "positions": [
+        [
+          2020,
+          1
+        ],
+        [
+          2020,
+          2019
+        ]
+      ]
+    },
+    {
+      "value": 2021,
+      "positions": [
+        [
+          2021,
+          1
+        ],
+        [
+          2021,
+          2020
+        ]
+      ]
+    },
+    {
+      "value": 2022,
+      "positions": [
+        [
+          2022,
+          1
+        ],
+        [
+          2022,
+          2021
+        ]
+      ]
+    },
+    {
+      "value": 2023,
+      "positions": [
+        [
+          2023,
+          1
+        ],
+        [
+          2023,
+          2022
+        ]
+      ]
+    },
+    {
+      "value": 2024,
+      "positions": [
+        [
+          24,
+          3
+        ],
+        [
+          24,
+          21
+        ],
+        [
+          2024,
+          1
+        ],
+        [
+          2024,
+          2023
+        ]
+      ]
+    },
+    {
+      "value": 2025,
+      "positions": [
+        [
+          2025,
+          1
+        ],
+        [
+          2025,
+          2024
+        ]
+      ]
+    },
+    {
+      "value": 2026,
+      "positions": [
+        [
+          2026,
+          1
+        ],
+        [
+          2026,
+          2025
+        ]
+      ]
+    },
+    {
+      "value": 2027,
+      "positions": [
+        [
+          2027,
+          1
+        ],
+        [
+          2027,
+          2026
+        ]
+      ]
+    },
+    {
+      "value": 2028,
+      "positions": [
+        [
+          2028,
+          1
+        ],
+        [
+          2028,
+          2027
+        ]
+      ]
+    },
+    {
+      "value": 2029,
+      "positions": [
+        [
+          2029,
+          1
+        ],
+        [
+          2029,
+          2028
+        ]
+      ]
+    },
+    {
+      "value": 2030,
+      "positions": [
+        [
+          2030,
+          1
+        ],
+        [
+          2030,
+          2029
+        ]
+      ]
+    },
+    {
+      "value": 2031,
+      "positions": [
+        [
+          2031,
+          1
+        ],
+        [
+          2031,
+          2030
+        ]
+      ]
+    },
+    {
+      "value": 2032,
+      "positions": [
+        [
+          2032,
+          1
+        ],
+        [
+          2032,
+          2031
+        ]
+      ]
+    },
+    {
+      "value": 2033,
+      "positions": [
+        [
+          2033,
+          1
+        ],
+        [
+          2033,
+          2032
+        ]
+      ]
+    },
+    {
+      "value": 2034,
+      "positions": [
+        [
+          2034,
+          1
+        ],
+        [
+          2034,
+          2033
+        ]
+      ]
+    },
+    {
+      "value": 2035,
+      "positions": [
+        [
+          2035,
+          1
+        ],
+        [
+          2035,
+          2034
+        ]
+      ]
+    },
+    {
+      "value": 2036,
+      "positions": [
+        [
+          2036,
+          1
+        ],
+        [
+          2036,
+          2035
+        ]
+      ]
+    },
+    {
+      "value": 2037,
+      "positions": [
+        [
+          2037,
+          1
+        ],
+        [
+          2037,
+          2036
+        ]
+      ]
+    },
+    {
+      "value": 2038,
+      "positions": [
+        [
+          2038,
+          1
+        ],
+        [
+          2038,
+          2037
+        ]
+      ]
+    },
+    {
+      "value": 2039,
+      "positions": [
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2038
+        ]
+      ]
+    },
+    {
+      "value": 2040,
+      "positions": [
+        [
+          2040,
+          1
+        ],
+        [
+          2040,
+          2039
+        ]
+      ]
+    },
+    {
+      "value": 2041,
+      "positions": [
+        [
+          2041,
+          1
+        ],
+        [
+          2041,
+          2040
+        ]
+      ]
+    },
+    {
+      "value": 2042,
+      "positions": [
+        [
+          2042,
+          1
+        ],
+        [
+          2042,
+          2041
+        ]
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.025724300416186452,
+  "createdAt": "2026-12-02T04:23:05+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-12/runs",
+  "references": [
+    {
+      "title": "Statement",
+      "url": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture#Statement",
+      "excerpt": "Let N(a) be the number of times the number a > 1 appears in Pascal's triangle. In big O notation, the conjecture is:"
+    },
+    {
+      "title": "Formal definition",
+      "url": "https://en.wikipedia.org/wiki/Big_O_notation#Formal_definition",
+      "excerpt": "Let \n𝑓\n,\n the function to be estimated, be either a real or complex valued function defined on a domain \n𝐷\n,\n and let \n𝑔\n,\n the comparison function, be a non-negative real valued function defined on the same set \n𝐷\n.\n Common choices for the domain are intervals of real numbers, bounded or unbounded, the set of positive integers, the set of complex numbers and tuples of real/complex numbers. With the domain written ex"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Big_O_notation",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

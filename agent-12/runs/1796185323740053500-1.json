@@ -1,0 +1,467 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:22:03.740068+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:22:07.340451+00:00",
+      "kind": "open",
+      "text": "natural number",
+      "url": "https://en.wikipedia.org/wiki/Natural_number"
+    },
+    {
+      "at": "2026-12-02T04:22:10.212262+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:22:21.322323+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1992 through 2015.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:22:32.551553+00:00",
+      "kind": "check",
+      "text": "Repeated case 2013 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Singmaster's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Count occurrences of specific values in Pascal rows.",
+      "The model selected case 2013 for closer inspection. Its recorded output was {\"value\": 2016, \"positions\": [[64, 2], [64, 62], [2016, 1], [2016, 2015]]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-12",
+  "model": {
+    "problem": "Singmaster's conjecture",
+    "repo": "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
+    "revision": "52e7645ba7c309695bec7ac98f4f005b139cf465",
+    "file": "tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+    "sha256": "9fecc3b3cd76bba89d504f29b616eedf7da85b96540e490ca5824d3f7d2776a0",
+    "model": "TinyLlama-1.1B-Chat-v1.0"
+  },
+  "problem": "Singmaster's conjecture",
+  "task": "Count occurrences of specific values in Pascal rows.",
+  "prompt": "You are the Mathumo research planner studying Singmaster's conjecture. Task: Count occurrences of specific values in Pascal rows. Previous batch summary: Computed case indices 1968 through 1991. {'value': 1992, 'positions': [[1992, 1], [1992, 1991]]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Let N(a) be the number of times the number a > 1 appears in Pascal's triangle. In big O notation, the conjecture is: An intuitive and implicit understanding of natural numbers is developed naturally through using numbers for counting, ordering, and the four basic operations of arithmetic: addition, subtraction, multiplication, and division.[7] Within this are two closely related aspects of what a natural number is: the size of a collection;[8] and a position in a",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Singmaster's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"value\": 2015, \"positions\": [[2015, 1], [2015, 2014]]}\nB: {\"value\": 2016, \"positions\": [[64, 2], [64, 62], [2016, 1], [2016, 2015]]}\nC: {\"value\": 2017, \"positions\": [[2017, 1], [2017, 2016]]}\nD: {\"value\": 2018, \"positions\": [[2018, 1], [2018, 2017]]}\nChoice:",
+    "decision": "B",
+    "index": 2013,
+    "rechecked": [
+      {
+        "index": 2012,
+        "result": {
+          "value": 2015,
+          "positions": [
+            [
+              2015,
+              1
+            ],
+            [
+              2015,
+              2014
+            ]
+          ]
+        }
+      },
+      {
+        "index": 2013,
+        "result": {
+          "value": 2016,
+          "positions": [
+            [
+              64,
+              2
+            ],
+            [
+              64,
+              62
+            ],
+            [
+              2016,
+              1
+            ],
+            [
+              2016,
+              2015
+            ]
+          ]
+        }
+      },
+      {
+        "index": 2014,
+        "result": {
+          "value": 2017,
+          "positions": [
+            [
+              2017,
+              1
+            ],
+            [
+              2017,
+              2016
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1992,
+  "caseIndexEndExclusive": 2016,
+  "cases": [
+    {
+      "value": 1995,
+      "positions": [
+        [
+          1995,
+          1
+        ],
+        [
+          1995,
+          1994
+        ]
+      ]
+    },
+    {
+      "value": 1996,
+      "positions": [
+        [
+          1996,
+          1
+        ],
+        [
+          1996,
+          1995
+        ]
+      ]
+    },
+    {
+      "value": 1997,
+      "positions": [
+        [
+          1997,
+          1
+        ],
+        [
+          1997,
+          1996
+        ]
+      ]
+    },
+    {
+      "value": 1998,
+      "positions": [
+        [
+          1998,
+          1
+        ],
+        [
+          1998,
+          1997
+        ]
+      ]
+    },
+    {
+      "value": 1999,
+      "positions": [
+        [
+          1999,
+          1
+        ],
+        [
+          1999,
+          1998
+        ]
+      ]
+    },
+    {
+      "value": 2000,
+      "positions": [
+        [
+          2000,
+          1
+        ],
+        [
+          2000,
+          1999
+        ]
+      ]
+    },
+    {
+      "value": 2001,
+      "positions": [
+        [
+          2001,
+          1
+        ],
+        [
+          2001,
+          2000
+        ]
+      ]
+    },
+    {
+      "value": 2002,
+      "positions": [
+        [
+          14,
+          5
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          2002,
+          1
+        ],
+        [
+          2002,
+          2001
+        ]
+      ]
+    },
+    {
+      "value": 2003,
+      "positions": [
+        [
+          2003,
+          1
+        ],
+        [
+          2003,
+          2002
+        ]
+      ]
+    },
+    {
+      "value": 2004,
+      "positions": [
+        [
+          2004,
+          1
+        ],
+        [
+          2004,
+          2003
+        ]
+      ]
+    },
+    {
+      "value": 2005,
+      "positions": [
+        [
+          2005,
+          1
+        ],
+        [
+          2005,
+          2004
+        ]
+      ]
+    },
+    {
+      "value": 2006,
+      "positions": [
+        [
+          2006,
+          1
+        ],
+        [
+          2006,
+          2005
+        ]
+      ]
+    },
+    {
+      "value": 2007,
+      "positions": [
+        [
+          2007,
+          1
+        ],
+        [
+          2007,
+          2006
+        ]
+      ]
+    },
+    {
+      "value": 2008,
+      "positions": [
+        [
+          2008,
+          1
+        ],
+        [
+          2008,
+          2007
+        ]
+      ]
+    },
+    {
+      "value": 2009,
+      "positions": [
+        [
+          2009,
+          1
+        ],
+        [
+          2009,
+          2008
+        ]
+      ]
+    },
+    {
+      "value": 2010,
+      "positions": [
+        [
+          2010,
+          1
+        ],
+        [
+          2010,
+          2009
+        ]
+      ]
+    },
+    {
+      "value": 2011,
+      "positions": [
+        [
+          2011,
+          1
+        ],
+        [
+          2011,
+          2010
+        ]
+      ]
+    },
+    {
+      "value": 2012,
+      "positions": [
+        [
+          2012,
+          1
+        ],
+        [
+          2012,
+          2011
+        ]
+      ]
+    },
+    {
+      "value": 2013,
+      "positions": [
+        [
+          2013,
+          1
+        ],
+        [
+          2013,
+          2012
+        ]
+      ]
+    },
+    {
+      "value": 2014,
+      "positions": [
+        [
+          2014,
+          1
+        ],
+        [
+          2014,
+          2013
+        ]
+      ]
+    },
+    {
+      "value": 2015,
+      "positions": [
+        [
+          2015,
+          1
+        ],
+        [
+          2015,
+          2014
+        ]
+      ]
+    },
+    {
+      "value": 2016,
+      "positions": [
+        [
+          64,
+          2
+        ],
+        [
+          64,
+          62
+        ],
+        [
+          2016,
+          1
+        ],
+        [
+          2016,
+          2015
+        ]
+      ]
+    },
+    {
+      "value": 2017,
+      "positions": [
+        [
+          2017,
+          1
+        ],
+        [
+          2017,
+          2016
+        ]
+      ]
+    },
+    {
+      "value": 2018,
+      "positions": [
+        [
+          2018,
+          1
+        ],
+        [
+          2018,
+          2017
+        ]
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.04788239928893745,
+  "createdAt": "2026-12-02T04:22:32+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-12/runs",
+  "references": [
+    {
+      "title": "Statement",
+      "url": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture#Statement",
+      "excerpt": "Let N(a) be the number of times the number a > 1 appears in Pascal's triangle. In big O notation, the conjecture is:"
+    },
+    {
+      "title": "Intuitive concept",
+      "url": "https://en.wikipedia.org/wiki/Natural_number#Intuitive_concept",
+      "excerpt": "An intuitive and implicit understanding of natural numbers is developed naturally through using numbers for counting, ordering, and the four basic operations of arithmetic: addition, subtraction, multiplication, and division.[7] Within this are two closely related aspects of what a natural number is: the size of a collection;[8] and a position in a sequence. The difference between these concepts becomes significant i"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Natural_number",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

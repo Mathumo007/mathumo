@@ -1,0 +1,227 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:21:51.248216+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Perfect_number"
+    },
+    {
+      "at": "2026-12-02T04:22:00.144270+00:00",
+      "kind": "open",
+      "text": "OEIS",
+      "url": "https://en.wikipedia.org/wiki/On-Line_Encyclopedia_of_Integer_Sequences"
+    },
+    {
+      "at": "2026-12-02T04:22:12.774982+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:22:47.899589+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1152 through 1175.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:23:03.115246+00:00",
+      "kind": "check",
+      "text": "Repeated case 1175 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Odd perfect numbers / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Factor odd candidates and compare divisor sums with twice the candidate.",
+      "The model selected case 1175 for closer inspection. Its recorded output was {\"n\": 2353, \"divisor_sum\": 2548, \"perfect\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-08",
+  "model": {
+    "problem": "Odd perfect numbers",
+    "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+    "revision": "5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+    "file": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+    "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff",
+    "model": "Llama-3.2-3B-Instruct"
+  },
+  "problem": "Odd perfect numbers",
+  "task": "Factor odd candidates and compare divisor sums with twice the candidate.",
+  "prompt": "You are the Mathumo research planner studying Odd perfect numbers. Task: Factor odd candidates and compare divisor sums with twice the candidate. Previous batch summary: Computed case indices 1128 through 1151. {'n': 2305, 'divisor_sum': 2772, 'perfect': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): The sum of proper divisors gives various other kinds of numbers. Numbers where the sum is less than the number itself are called deficient, and where it is greater than the number, abundant. These terms, together with perfect itself, come from Greek numerology. A pair of numbers which are the sum of each other's proper divisors are called amicable, Neil Sloane started collecting integer sequences as a graduate student in 1964 to support his work in combinatorics.[8][9] The database was at first stored on punched cards. He published selections from the database in book form twice:",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Odd perfect numbers. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 2347, \"divisor_sum\": 2348, \"perfect\": false}\nB: {\"n\": 2349, \"divisor_sum\": 3630, \"perfect\": false}\nC: {\"n\": 2351, \"divisor_sum\": 2352, \"perfect\": false}\nD: {\"n\": 2353, \"divisor_sum\": 2548, \"perfect\": false}\nChoice:",
+    "decision": "D",
+    "index": 1175,
+    "rechecked": [
+      {
+        "index": 1174,
+        "result": {
+          "n": 2351,
+          "divisor_sum": 2352,
+          "perfect": false
+        }
+      },
+      {
+        "index": 1175,
+        "result": {
+          "n": 2353,
+          "divisor_sum": 2548,
+          "perfect": false
+        }
+      },
+      {
+        "index": 1176,
+        "result": {
+          "n": 2355,
+          "divisor_sum": 3792,
+          "perfect": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1152,
+  "caseIndexEndExclusive": 1176,
+  "cases": [
+    {
+      "n": 2307,
+      "divisor_sum": 3080,
+      "perfect": false
+    },
+    {
+      "n": 2309,
+      "divisor_sum": 2310,
+      "perfect": false
+    },
+    {
+      "n": 2311,
+      "divisor_sum": 2312,
+      "perfect": false
+    },
+    {
+      "n": 2313,
+      "divisor_sum": 3354,
+      "perfect": false
+    },
+    {
+      "n": 2315,
+      "divisor_sum": 2784,
+      "perfect": false
+    },
+    {
+      "n": 2317,
+      "divisor_sum": 2656,
+      "perfect": false
+    },
+    {
+      "n": 2319,
+      "divisor_sum": 3096,
+      "perfect": false
+    },
+    {
+      "n": 2321,
+      "divisor_sum": 2544,
+      "perfect": false
+    },
+    {
+      "n": 2323,
+      "divisor_sum": 2448,
+      "perfect": false
+    },
+    {
+      "n": 2325,
+      "divisor_sum": 3968,
+      "perfect": false
+    },
+    {
+      "n": 2327,
+      "divisor_sum": 2520,
+      "perfect": false
+    },
+    {
+      "n": 2329,
+      "divisor_sum": 2484,
+      "perfect": false
+    },
+    {
+      "n": 2331,
+      "divisor_sum": 3952,
+      "perfect": false
+    },
+    {
+      "n": 2333,
+      "divisor_sum": 2334,
+      "perfect": false
+    },
+    {
+      "n": 2335,
+      "divisor_sum": 2808,
+      "perfect": false
+    },
+    {
+      "n": 2337,
+      "divisor_sum": 3360,
+      "perfect": false
+    },
+    {
+      "n": 2339,
+      "divisor_sum": 2340,
+      "perfect": false
+    },
+    {
+      "n": 2341,
+      "divisor_sum": 2342,
+      "perfect": false
+    },
+    {
+      "n": 2343,
+      "divisor_sum": 3456,
+      "perfect": false
+    },
+    {
+      "n": 2345,
+      "divisor_sum": 3264,
+      "perfect": false
+    },
+    {
+      "n": 2347,
+      "divisor_sum": 2348,
+      "perfect": false
+    },
+    {
+      "n": 2349,
+      "divisor_sum": 3630,
+      "perfect": false
+    },
+    {
+      "n": 2351,
+      "divisor_sum": 2352,
+      "perfect": false
+    },
+    {
+      "n": 2353,
+      "divisor_sum": 2548,
+      "perfect": false
+    }
+  ],
+  "cpuWallSeconds": 0.00029440014623105526,
+  "createdAt": "2026-12-02T04:23:03+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-08/runs",
+  "references": [
+    {
+      "title": "Minor results",
+      "url": "https://en.wikipedia.org/wiki/Perfect_number#Minor_results",
+      "excerpt": "The sum of proper divisors gives various other kinds of numbers. Numbers where the sum is less than the number itself are called deficient, and where it is greater than the number, abundant. These terms, together with perfect itself, come from Greek numerology. A pair of numbers which are the sum of each other's proper divisors are called amicable, and larger cycles of numbers are called sociable. A positive integer "
+    },
+    {
+      "title": "History",
+      "url": "https://en.wikipedia.org/wiki/On-Line_Encyclopedia_of_Integer_Sequences#History",
+      "excerpt": "Neil Sloane started collecting integer sequences as a graduate student in 1964 to support his work in combinatorics.[8][9] The database was at first stored on punched cards. He published selections from the database in book form twice:"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/On-Line_Encyclopedia_of_Integer_Sequences",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
