@@ -1,0 +1,227 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:23:03.129339+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Perfect_number"
+    },
+    {
+      "at": "2026-12-02T04:23:12.601457+00:00",
+      "kind": "open",
+      "text": "René Descartes",
+      "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes"
+    },
+    {
+      "at": "2026-12-02T04:23:23.397049+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:24:05.671104+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1176 through 1199.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:24:21.526230+00:00",
+      "kind": "check",
+      "text": "Repeated case 1199 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Odd perfect numbers / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Factor odd candidates and compare divisor sums with twice the candidate.",
+      "The model selected case 1199 for closer inspection. Its recorded output was {\"n\": 2401, \"divisor_sum\": 2801, \"perfect\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-08",
+  "model": {
+    "problem": "Odd perfect numbers",
+    "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+    "revision": "5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+    "file": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+    "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff",
+    "model": "Llama-3.2-3B-Instruct"
+  },
+  "problem": "Odd perfect numbers",
+  "task": "Factor odd candidates and compare divisor sums with twice the candidate.",
+  "prompt": "You are the Mathumo research planner studying Odd perfect numbers. Task: Factor odd candidates and compare divisor sums with twice the candidate. Previous batch summary: Computed case indices 1152 through 1175. {'n': 2353, 'divisor_sum': 2548, 'perfect': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): The sum of proper divisors gives various other kinds of numbers. Numbers where the sum is less than the number itself are called deficient, and where it is greater than the number, abundant. These terms, together with perfect itself, come from Greek numerology. A pair of numbers which are the sum of each other's proper divisors are called amicable, René Descartes was born in La Haye en Touraine, Province of Touraine (now Descartes, Indre-et-Loire), France, on 31 March 1596.[4] In May 1597, his mother, Jeanne Brochard, died a few days after giving birth to a still-born child.[4][5] Descartes's father, Joachim, was a member of the Parlement of Rennes at Rennes.[6] René lived with his grandmothe",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Odd perfect numbers. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 2395, \"divisor_sum\": 2880, \"perfect\": false}\nB: {\"n\": 2397, \"divisor_sum\": 3456, \"perfect\": false}\nC: {\"n\": 2399, \"divisor_sum\": 2400, \"perfect\": false}\nD: {\"n\": 2401, \"divisor_sum\": 2801, \"perfect\": false}\nChoice:",
+    "decision": "D",
+    "index": 1199,
+    "rechecked": [
+      {
+        "index": 1198,
+        "result": {
+          "n": 2399,
+          "divisor_sum": 2400,
+          "perfect": false
+        }
+      },
+      {
+        "index": 1199,
+        "result": {
+          "n": 2401,
+          "divisor_sum": 2801,
+          "perfect": false
+        }
+      },
+      {
+        "index": 1200,
+        "result": {
+          "n": 2403,
+          "divisor_sum": 3600,
+          "perfect": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1176,
+  "caseIndexEndExclusive": 1200,
+  "cases": [
+    {
+      "n": 2355,
+      "divisor_sum": 3792,
+      "perfect": false
+    },
+    {
+      "n": 2357,
+      "divisor_sum": 2358,
+      "perfect": false
+    },
+    {
+      "n": 2359,
+      "divisor_sum": 2704,
+      "perfect": false
+    },
+    {
+      "n": 2361,
+      "divisor_sum": 3152,
+      "perfect": false
+    },
+    {
+      "n": 2363,
+      "divisor_sum": 2520,
+      "perfect": false
+    },
+    {
+      "n": 2365,
+      "divisor_sum": 3168,
+      "perfect": false
+    },
+    {
+      "n": 2367,
+      "divisor_sum": 3432,
+      "perfect": false
+    },
+    {
+      "n": 2369,
+      "divisor_sum": 2496,
+      "perfect": false
+    },
+    {
+      "n": 2371,
+      "divisor_sum": 2372,
+      "perfect": false
+    },
+    {
+      "n": 2373,
+      "divisor_sum": 3648,
+      "perfect": false
+    },
+    {
+      "n": 2375,
+      "divisor_sum": 3120,
+      "perfect": false
+    },
+    {
+      "n": 2377,
+      "divisor_sum": 2378,
+      "perfect": false
+    },
+    {
+      "n": 2379,
+      "divisor_sum": 3472,
+      "perfect": false
+    },
+    {
+      "n": 2381,
+      "divisor_sum": 2382,
+      "perfect": false
+    },
+    {
+      "n": 2383,
+      "divisor_sum": 2384,
+      "perfect": false
+    },
+    {
+      "n": 2385,
+      "divisor_sum": 4212,
+      "perfect": false
+    },
+    {
+      "n": 2387,
+      "divisor_sum": 3072,
+      "perfect": false
+    },
+    {
+      "n": 2389,
+      "divisor_sum": 2390,
+      "perfect": false
+    },
+    {
+      "n": 2391,
+      "divisor_sum": 3192,
+      "perfect": false
+    },
+    {
+      "n": 2393,
+      "divisor_sum": 2394,
+      "perfect": false
+    },
+    {
+      "n": 2395,
+      "divisor_sum": 2880,
+      "perfect": false
+    },
+    {
+      "n": 2397,
+      "divisor_sum": 3456,
+      "perfect": false
+    },
+    {
+      "n": 2399,
+      "divisor_sum": 2400,
+      "perfect": false
+    },
+    {
+      "n": 2401,
+      "divisor_sum": 2801,
+      "perfect": false
+    }
+  ],
+  "cpuWallSeconds": 0.0002537996042519808,
+  "createdAt": "2026-12-02T04:24:21+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-08/runs",
+  "references": [
+    {
+      "title": "Minor results",
+      "url": "https://en.wikipedia.org/wiki/Perfect_number#Minor_results",
+      "excerpt": "The sum of proper divisors gives various other kinds of numbers. Numbers where the sum is less than the number itself are called deficient, and where it is greater than the number, abundant. These terms, together with perfect itself, come from Greek numerology. A pair of numbers which are the sum of each other's proper divisors are called amicable, and larger cycles of numbers are called sociable. A positive integer "
+    },
+    {
+      "title": "Biography",
+      "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes#Biography",
+      "excerpt": "René Descartes was born in La Haye en Touraine, Province of Touraine (now Descartes, Indre-et-Loire), France, on 31 March 1596.[4] In May 1597, his mother, Jeanne Brochard, died a few days after giving birth to a still-born child.[4][5] Descartes's father, Joachim, was a member of the Parlement of Rennes at Rennes.[6] René lived with his grandmother and with his great-uncle. Although the Descartes family was Roman Ca"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

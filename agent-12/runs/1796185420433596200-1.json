@@ -1,0 +1,451 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:23:40.433616+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:23:43.990977+00:00",
+      "kind": "open",
+      "text": "Erdős",
+      "url": "https://en.wikipedia.org/wiki/Paul_Erd%C5%91s"
+    },
+    {
+      "at": "2026-12-02T04:23:47.067083+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:24:01.231310+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 2064 through 2087.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:24:10.410810+00:00",
+      "kind": "check",
+      "text": "Repeated case 2085 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Singmaster's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Count occurrences of specific values in Pascal rows.",
+      "The model selected case 2085 for closer inspection. Its recorded output was {\"value\": 2088, \"positions\": [[2088, 1], [2088, 2087]]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-12",
+  "model": {
+    "problem": "Singmaster's conjecture",
+    "repo": "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
+    "revision": "52e7645ba7c309695bec7ac98f4f005b139cf465",
+    "file": "tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+    "sha256": "9fecc3b3cd76bba89d504f29b616eedf7da85b96540e490ca5824d3f7d2776a0",
+    "model": "TinyLlama-1.1B-Chat-v1.0"
+  },
+  "problem": "Singmaster's conjecture",
+  "task": "Count occurrences of specific values in Pascal rows.",
+  "prompt": "You are the Mathumo research planner studying Singmaster's conjecture. Task: Count occurrences of specific values in Pascal rows. Previous batch summary: Computed case indices 2040 through 2063. {'value': 2064, 'positions': [[2064, 1], [2064, 2063]]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Let N(a) be the number of times the number a > 1 appears in Pascal's triangle. In big O notation, the conjecture is: Paul Erdős was born on 26 March 1913, in Budapest, Austria-Hungary,[1] the only surviving child of Anna (née Wilhelm) and Lajos Erdős (né Engländer).[2][3] His two sisters, aged three and five, both died of scarlet fever a few days before he was born.[4] He was born to a well-to-do Hungarian-Jewish family, both of his parents worked as high school",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Singmaster's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"value\": 2087, \"positions\": [[2087, 1], [2087, 2086]]}\nB: {\"value\": 2088, \"positions\": [[2088, 1], [2088, 2087]]}\nC: {\"value\": 2089, \"positions\": [[2089, 1], [2089, 2088]]}\nD: {\"value\": 2090, \"positions\": [[2090, 1], [2090, 2089]]}\nChoice:",
+    "decision": "B",
+    "index": 2085,
+    "rechecked": [
+      {
+        "index": 2084,
+        "result": {
+          "value": 2087,
+          "positions": [
+            [
+              2087,
+              1
+            ],
+            [
+              2087,
+              2086
+            ]
+          ]
+        }
+      },
+      {
+        "index": 2085,
+        "result": {
+          "value": 2088,
+          "positions": [
+            [
+              2088,
+              1
+            ],
+            [
+              2088,
+              2087
+            ]
+          ]
+        }
+      },
+      {
+        "index": 2086,
+        "result": {
+          "value": 2089,
+          "positions": [
+            [
+              2089,
+              1
+            ],
+            [
+              2089,
+              2088
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 2064,
+  "caseIndexEndExclusive": 2088,
+  "cases": [
+    {
+      "value": 2067,
+      "positions": [
+        [
+          2067,
+          1
+        ],
+        [
+          2067,
+          2066
+        ]
+      ]
+    },
+    {
+      "value": 2068,
+      "positions": [
+        [
+          2068,
+          1
+        ],
+        [
+          2068,
+          2067
+        ]
+      ]
+    },
+    {
+      "value": 2069,
+      "positions": [
+        [
+          2069,
+          1
+        ],
+        [
+          2069,
+          2068
+        ]
+      ]
+    },
+    {
+      "value": 2070,
+      "positions": [
+        [
+          2070,
+          1
+        ],
+        [
+          2070,
+          2069
+        ]
+      ]
+    },
+    {
+      "value": 2071,
+      "positions": [
+        [
+          2071,
+          1
+        ],
+        [
+          2071,
+          2070
+        ]
+      ]
+    },
+    {
+      "value": 2072,
+      "positions": [
+        [
+          2072,
+          1
+        ],
+        [
+          2072,
+          2071
+        ]
+      ]
+    },
+    {
+      "value": 2073,
+      "positions": [
+        [
+          2073,
+          1
+        ],
+        [
+          2073,
+          2072
+        ]
+      ]
+    },
+    {
+      "value": 2074,
+      "positions": [
+        [
+          2074,
+          1
+        ],
+        [
+          2074,
+          2073
+        ]
+      ]
+    },
+    {
+      "value": 2075,
+      "positions": [
+        [
+          2075,
+          1
+        ],
+        [
+          2075,
+          2074
+        ]
+      ]
+    },
+    {
+      "value": 2076,
+      "positions": [
+        [
+          2076,
+          1
+        ],
+        [
+          2076,
+          2075
+        ]
+      ]
+    },
+    {
+      "value": 2077,
+      "positions": [
+        [
+          2077,
+          1
+        ],
+        [
+          2077,
+          2076
+        ]
+      ]
+    },
+    {
+      "value": 2078,
+      "positions": [
+        [
+          2078,
+          1
+        ],
+        [
+          2078,
+          2077
+        ]
+      ]
+    },
+    {
+      "value": 2079,
+      "positions": [
+        [
+          2079,
+          1
+        ],
+        [
+          2079,
+          2078
+        ]
+      ]
+    },
+    {
+      "value": 2080,
+      "positions": [
+        [
+          65,
+          2
+        ],
+        [
+          65,
+          63
+        ],
+        [
+          2080,
+          1
+        ],
+        [
+          2080,
+          2079
+        ]
+      ]
+    },
+    {
+      "value": 2081,
+      "positions": [
+        [
+          2081,
+          1
+        ],
+        [
+          2081,
+          2080
+        ]
+      ]
+    },
+    {
+      "value": 2082,
+      "positions": [
+        [
+          2082,
+          1
+        ],
+        [
+          2082,
+          2081
+        ]
+      ]
+    },
+    {
+      "value": 2083,
+      "positions": [
+        [
+          2083,
+          1
+        ],
+        [
+          2083,
+          2082
+        ]
+      ]
+    },
+    {
+      "value": 2084,
+      "positions": [
+        [
+          2084,
+          1
+        ],
+        [
+          2084,
+          2083
+        ]
+      ]
+    },
+    {
+      "value": 2085,
+      "positions": [
+        [
+          2085,
+          1
+        ],
+        [
+          2085,
+          2084
+        ]
+      ]
+    },
+    {
+      "value": 2086,
+      "positions": [
+        [
+          2086,
+          1
+        ],
+        [
+          2086,
+          2085
+        ]
+      ]
+    },
+    {
+      "value": 2087,
+      "positions": [
+        [
+          2087,
+          1
+        ],
+        [
+          2087,
+          2086
+        ]
+      ]
+    },
+    {
+      "value": 2088,
+      "positions": [
+        [
+          2088,
+          1
+        ],
+        [
+          2088,
+          2087
+        ]
+      ]
+    },
+    {
+      "value": 2089,
+      "positions": [
+        [
+          2089,
+          1
+        ],
+        [
+          2089,
+          2088
+        ]
+      ]
+    },
+    {
+      "value": 2090,
+      "positions": [
+        [
+          2090,
+          1
+        ],
+        [
+          2090,
+          2089
+        ]
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.040214700158685446,
+  "createdAt": "2026-12-02T04:24:10+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-12/runs",
+  "references": [
+    {
+      "title": "Statement",
+      "url": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture#Statement",
+      "excerpt": "Let N(a) be the number of times the number a > 1 appears in Pascal's triangle. In big O notation, the conjecture is:"
+    },
+    {
+      "title": "Early life and education",
+      "url": "https://en.wikipedia.org/wiki/Paul_Erd%C5%91s#Early_life_and_education",
+      "excerpt": "Paul Erdős was born on 26 March 1913, in Budapest, Austria-Hungary,[1] the only surviving child of Anna (née Wilhelm) and Lajos Erdős (né Engländer).[2][3] His two sisters, aged three and five, both died of scarlet fever a few days before he was born.[4] He was born to a well-to-do Hungarian-Jewish family, both of his parents worked as high school mathematics teachers. His fascination with mathematics developed early"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Paul_Erd%C5%91s",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

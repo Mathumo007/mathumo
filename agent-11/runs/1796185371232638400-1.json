@@ -1,0 +1,389 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:22:51.232657+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:22:57.231170+00:00",
+      "kind": "open",
+      "text": "hypercube",
+      "url": "https://en.wikipedia.org/wiki/Hypercube"
+    },
+    {
+      "at": "2026-12-02T04:23:01.749620+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:23:22.617938+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1704 through 1727.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:23:34.704051+00:00",
+      "kind": "check",
+      "text": "Repeated case 1725 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Lonely runner / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Construct rational separation times for a three-runner subfamily.",
+      "The model selected case 1725 for closer inspection. Its recorded output was {\"speeds\": [0, 1, 1727], \"witness\": [3454, 10362]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-11",
+  "model": {
+    "problem": "Lonely runner",
+    "repo": "bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
+    "revision": "9cc28b17e86fa2415fcb070f8ee5ec27c965aa61",
+    "file": "DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf",
+    "sha256": "1741e5b2d062b07acf048bf0d2c514dadf2a48f94e2b4aa0cfe069af3838ee2f",
+    "model": "DeepSeek-R1-Distill-Qwen-1.5B"
+  },
+  "problem": "Lonely runner",
+  "task": "Construct rational separation times for a three-runner subfamily.",
+  "prompt": "You are the Mathumo research planner studying Lonely runner. Task: Construct rational separation times for a three-runner subfamily. Previous batch summary: Computed case indices 1680 through 1703. {'speeds': [0, 1, 1703], 'witness': [3406, 10218]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For a given setup of runners, let \n𝛿\n denote the smallest of the runners' maximum distances of loneliness, and the gap of loneliness[11] \n𝛿\n𝑛\n denote the minimum \n𝛿\n across all setups with \n𝑛\n runners. In this notation, the conjecture asserts that \n𝛿\n𝑛\n≥\n1\n/\n𝑛\n, a bound which, if correct, cannot be improved. For example, if the runner to be lonely  This can be generalized to any number of dimensions. This process of sweeping out volumes can be formalized mathematically as a Minkowski sum: the d-dimensional hypercube is the Minkowski sum of d mutually perpendicular unit-length line segments, and is therefore an example of a zonotope.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Lonely runner. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"speeds\": [0, 1, 1726], \"witness\": [3452, 10356]}\nB: {\"speeds\": [0, 1, 1727], \"witness\": [3454, 10362]}\nC: {\"speeds\": [0, 1, 1728], \"witness\": [3458, 10368]}\nD: {\"speeds\": [0, 1, 1729], \"witness\": [3458, 10374]}\nChoice:",
+    "decision": "B",
+    "index": 1725,
+    "rechecked": [
+      {
+        "index": 1724,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1726
+          ],
+          "witness": [
+            3452,
+            10356
+          ]
+        }
+      },
+      {
+        "index": 1725,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1727
+          ],
+          "witness": [
+            3454,
+            10362
+          ]
+        }
+      },
+      {
+        "index": 1726,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1728
+          ],
+          "witness": [
+            3458,
+            10368
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1704,
+  "caseIndexEndExclusive": 1728,
+  "cases": [
+    {
+      "speeds": [
+        0,
+        1,
+        1706
+      ],
+      "witness": [
+        3412,
+        10236
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1707
+      ],
+      "witness": [
+        3416,
+        10242
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1708
+      ],
+      "witness": [
+        3416,
+        10248
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1709
+      ],
+      "witness": [
+        3418,
+        10254
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1710
+      ],
+      "witness": [
+        3422,
+        10260
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1711
+      ],
+      "witness": [
+        3422,
+        10266
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1712
+      ],
+      "witness": [
+        3424,
+        10272
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1713
+      ],
+      "witness": [
+        3428,
+        10278
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1714
+      ],
+      "witness": [
+        3428,
+        10284
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1715
+      ],
+      "witness": [
+        3430,
+        10290
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1716
+      ],
+      "witness": [
+        3434,
+        10296
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1717
+      ],
+      "witness": [
+        3434,
+        10302
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1718
+      ],
+      "witness": [
+        3436,
+        10308
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1719
+      ],
+      "witness": [
+        3440,
+        10314
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1720
+      ],
+      "witness": [
+        3440,
+        10320
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1721
+      ],
+      "witness": [
+        3442,
+        10326
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1722
+      ],
+      "witness": [
+        3446,
+        10332
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1723
+      ],
+      "witness": [
+        3446,
+        10338
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1724
+      ],
+      "witness": [
+        3448,
+        10344
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1725
+      ],
+      "witness": [
+        3452,
+        10350
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1726
+      ],
+      "witness": [
+        3452,
+        10356
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1727
+      ],
+      "witness": [
+        3454,
+        10362
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1728
+      ],
+      "witness": [
+        3458,
+        10368
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1729
+      ],
+      "witness": [
+        3458,
+        10374
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.1080832991283387,
+  "createdAt": "2026-12-02T04:23:34+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-11/runs",
+  "references": [
+    {
+      "title": "Known results",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture#Known_results",
+      "excerpt": "For a given setup of runners, let \n𝛿\n denote the smallest of the runners' maximum distances of loneliness, and the gap of loneliness[11] \n𝛿\n𝑛\n denote the minimum \n𝛿\n across all setups with \n𝑛\n runners. In this notation, the conjecture asserts that \n𝛿\n𝑛\n≥\n1\n/\n𝑛\n, a bound which, if correct, cannot be improved. For example, if the runner to be lonely is stationary and speeds \n𝑣\n𝑖\n=\n𝑖\n are chosen, then there is no time a"
+    },
+    {
+      "title": "By the number of dimensions",
+      "url": "https://en.wikipedia.org/wiki/Hypercube#By_the_number_of_dimensions",
+      "excerpt": "This can be generalized to any number of dimensions. This process of sweeping out volumes can be formalized mathematically as a Minkowski sum: the d-dimensional hypercube is the Minkowski sum of d mutually perpendicular unit-length line segments, and is therefore an example of a zonotope."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Hypercube",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

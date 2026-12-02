@@ -1,0 +1,164 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:22:41.806913+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:22:51.658467+00:00",
+      "kind": "open",
+      "text": "Peter Scholze",
+      "url": "https://en.wikipedia.org/wiki/Peter_Scholze"
+    },
+    {
+      "at": "2026-12-02T04:23:01.549212+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:23:29.219451+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 342 through 347.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:23:48.425040+00:00",
+      "kind": "check",
+      "text": "Repeated case 347 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "abc conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Search coprime a + b = c triples for small radicals.",
+      "The model selected case 347 for closer inspection. Its recorded output was {\"c\": 350, \"min_radical_witness\": [107, 243, 22470]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-10",
+  "model": {
+    "problem": "abc conjecture",
+    "repo": "bartowski/gemma-2-2b-it-GGUF",
+    "revision": "855f67caed130e1befc571b52bd181be2e858883",
+    "file": "gemma-2-2b-it-Q4_K_M.gguf",
+    "sha256": "e0aee85060f168f0f2d8473d7ea41ce2f3230c1bc1374847505ea599288a7787",
+    "model": "gemma-2-2b-it"
+  },
+  "problem": "abc conjecture",
+  "task": "Search coprime a + b = c triples for small radicals.",
+  "prompt": "You are the Mathumo research planner studying abc conjecture. Task: Search coprime a + b = c triples for small radicals. Previous batch summary: Computed case indices 336 through 341. {'c': 344, 'min_radical_witness': [1, 343, 602]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): The abc conjecture implies that c can be bounded above by a near-linear function of the radical of abc. Bounds are known that are exponential. Specifically, the following bounds have been proven: Scholze was born in Dresden and grew up in Berlin.[10] His father is a physicist, his mother a computer scientist, and his sister studied chemistry.[11] He attended the Heinrich-Hertz-Gymnasium [de] in Berlin-Friedrichshain, a gymnasium devoted to mathematics and science.[12] As a student, Scholze participated in the International Mathematical Olym",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying abc conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"c\": 347, \"min_radical_witness\": [4, 343, 4858]}\nB: {\"c\": 348, \"min_radical_witness\": [5, 343, 6090]}\nC: {\"c\": 349, \"min_radical_witness\": [25, 324, 10470]}\nD: {\"c\": 350, \"min_radical_witness\": [107, 243, 22470]}\nChoice:",
+    "decision": "D",
+    "index": 347,
+    "rechecked": [
+      {
+        "index": 346,
+        "result": {
+          "c": 349,
+          "min_radical_witness": [
+            25,
+            324,
+            10470
+          ]
+        }
+      },
+      {
+        "index": 347,
+        "result": {
+          "c": 350,
+          "min_radical_witness": [
+            107,
+            243,
+            22470
+          ]
+        }
+      },
+      {
+        "index": 348,
+        "result": {
+          "c": 351,
+          "min_radical_witness": [
+            8,
+            343,
+            546
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 342,
+  "caseIndexEndExclusive": 348,
+  "cases": [
+    {
+      "c": 345,
+      "min_radical_witness": [
+        2,
+        343,
+        4830
+      ]
+    },
+    {
+      "c": 346,
+      "min_radical_witness": [
+        3,
+        343,
+        7266
+      ]
+    },
+    {
+      "c": 347,
+      "min_radical_witness": [
+        4,
+        343,
+        4858
+      ]
+    },
+    {
+      "c": 348,
+      "min_radical_witness": [
+        5,
+        343,
+        6090
+      ]
+    },
+    {
+      "c": 349,
+      "min_radical_witness": [
+        25,
+        324,
+        10470
+      ]
+    },
+    {
+      "c": 350,
+      "min_radical_witness": [
+        107,
+        243,
+        22470
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.006517200265079737,
+  "createdAt": "2026-12-02T04:23:48+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-10/runs",
+  "references": [
+    {
+      "title": "Theoretical results",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture#Theoretical_results",
+      "excerpt": "The abc conjecture implies that c can be bounded above by a near-linear function of the radical of abc. Bounds are known that are exponential. Specifically, the following bounds have been proven:"
+    },
+    {
+      "title": "Early life and education",
+      "url": "https://en.wikipedia.org/wiki/Peter_Scholze#Early_life_and_education",
+      "excerpt": "Scholze was born in Dresden and grew up in Berlin.[10] His father is a physicist, his mother a computer scientist, and his sister studied chemistry.[11] He attended the Heinrich-Hertz-Gymnasium [de] in Berlin-Friedrichshain, a gymnasium devoted to mathematics and science.[12] As a student, Scholze participated in the International Mathematical Olympiad, winning three gold medals and one silver medal.[13]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Peter_Scholze",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
