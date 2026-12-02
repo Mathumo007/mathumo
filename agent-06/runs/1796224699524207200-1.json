@@ -1,0 +1,227 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:18:19.524215+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Lemoine%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:18:20.410123+00:00",
+      "kind": "open",
+      "text": "number theory",
+      "url": "https://en.wikipedia.org/wiki/Number_theory"
+    },
+    {
+      "at": "2026-12-02T15:18:23.241807+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:18:25.497863+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 8154 through 8177.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:18:26.995540+00:00",
+      "kind": "check",
+      "text": "Repeated case 8174 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Lemoine's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Represent odd integers as p + 2q with p and q prime.",
+      "The model selected case 8174 for closer inspection. Its recorded output was {\"n\": 16355, \"p\": 16349, \"q\": 3}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-06",
+  "model": {
+    "problem": "Lemoine's conjecture",
+    "repo": "bartowski/SmolLM2-135M-Instruct-GGUF",
+    "revision": "09816acd5d99df7be770d85ea30822623dab342c",
+    "file": "SmolLM2-135M-Instruct-Q4_K_M.gguf",
+    "sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+    "model": "SmolLM2-135M-Instruct"
+  },
+  "problem": "Lemoine's conjecture",
+  "task": "Represent odd integers as p + 2q with p and q prime.",
+  "prompt": "You are the Mathumo research planner studying Lemoine's conjecture. Task: Represent odd integers as p + 2q with p and q prime. Previous batch summary: Computed case indices 8148 through 8153. {'n': 16307, 'p': 16301, 'q': 3}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Algebraically, the conjecture states that \n2\n𝑛\n+\n1\n=\n𝑝\n+\n2\n𝑞\n always has a solution in primes \n𝑝\n and \n𝑞\n (not necessarily distinct) for \n𝑛\n>\n2\n. The Lemoine conjecture implies Goldbach's weak conjecture. Number theory is the branch of mathematics that studies integers and their properties and relations.[2] The integers comprise a set that extends the set of natural numbers \n{\n1\n,\n2\n,\n3\n,\n…\n}\n to include number \n0\n and the negation of natural numbers \n{\n−\n1\n,\n−\n2\n,\n−\n3\n,\n…\n}\n. Number theorists study prime numbers as well as the properties of mathema",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Lemoine's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 16355, \"p\": 16349, \"q\": 3}\nB: {\"n\": 16357, \"p\": 16319, \"q\": 19}\nC: {\"n\": 16359, \"p\": 16349, \"q\": 5}\nD: {\"n\": 16361, \"p\": 16339, \"q\": 11}\nChoice:",
+    "decision": "A",
+    "index": 8174,
+    "rechecked": [
+      {
+        "index": 8173,
+        "result": {
+          "n": 16353,
+          "p": 16349,
+          "q": 2
+        }
+      },
+      {
+        "index": 8174,
+        "result": {
+          "n": 16355,
+          "p": 16349,
+          "q": 3
+        }
+      },
+      {
+        "index": 8175,
+        "result": {
+          "n": 16357,
+          "p": 16319,
+          "q": 19
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 8154,
+  "caseIndexEndExclusive": 8178,
+  "cases": [
+    {
+      "n": 16315,
+      "p": 16301,
+      "q": 7
+    },
+    {
+      "n": 16317,
+      "p": 16231,
+      "q": 43
+    },
+    {
+      "n": 16319,
+      "p": 16273,
+      "q": 23
+    },
+    {
+      "n": 16321,
+      "p": 16187,
+      "q": 67
+    },
+    {
+      "n": 16323,
+      "p": 16319,
+      "q": 2
+    },
+    {
+      "n": 16325,
+      "p": 16319,
+      "q": 3
+    },
+    {
+      "n": 16327,
+      "p": 16301,
+      "q": 13
+    },
+    {
+      "n": 16329,
+      "p": 16319,
+      "q": 5
+    },
+    {
+      "n": 16331,
+      "p": 16273,
+      "q": 29
+    },
+    {
+      "n": 16333,
+      "p": 16319,
+      "q": 7
+    },
+    {
+      "n": 16335,
+      "p": 16301,
+      "q": 17
+    },
+    {
+      "n": 16337,
+      "p": 16333,
+      "q": 2
+    },
+    {
+      "n": 16339,
+      "p": 16333,
+      "q": 3
+    },
+    {
+      "n": 16341,
+      "p": 16319,
+      "q": 11
+    },
+    {
+      "n": 16343,
+      "p": 16339,
+      "q": 2
+    },
+    {
+      "n": 16345,
+      "p": 16339,
+      "q": 3
+    },
+    {
+      "n": 16347,
+      "p": 16333,
+      "q": 7
+    },
+    {
+      "n": 16349,
+      "p": 16339,
+      "q": 5
+    },
+    {
+      "n": 16351,
+      "p": 16229,
+      "q": 61
+    },
+    {
+      "n": 16353,
+      "p": 16349,
+      "q": 2
+    },
+    {
+      "n": 16355,
+      "p": 16349,
+      "q": 3
+    },
+    {
+      "n": 16357,
+      "p": 16319,
+      "q": 19
+    },
+    {
+      "n": 16359,
+      "p": 16349,
+      "q": 5
+    },
+    {
+      "n": 16361,
+      "p": 16339,
+      "q": 11
+    }
+  ],
+  "cpuWallSeconds": 0.0002655999269336462,
+  "createdAt": "2026-12-02T15:18:26+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-06/runs",
+  "references": [
+    {
+      "title": "Formal definition",
+      "url": "https://en.wikipedia.org/wiki/Lemoine%27s_conjecture#Formal_definition",
+      "excerpt": "Algebraically, the conjecture states that \n2\n𝑛\n+\n1\n=\n𝑝\n+\n2\n𝑞\n always has a solution in primes \n𝑝\n and \n𝑞\n (not necessarily distinct) for \n𝑛\n>\n2\n. The Lemoine conjecture implies Goldbach's weak conjecture."
+    },
+    {
+      "title": "Definition",
+      "url": "https://en.wikipedia.org/wiki/Number_theory#Definition",
+      "excerpt": "Number theory is the branch of mathematics that studies integers and their properties and relations.[2] The integers comprise a set that extends the set of natural numbers \n{\n1\n,\n2\n,\n3\n,\n…\n}\n to include number \n0\n and the negation of natural numbers \n{\n−\n1\n,\n−\n2\n,\n−\n3\n,\n…\n}\n. Number theorists study prime numbers as well as the properties of mathematical objects constructed from integers (for example, rational numbers"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Number_theory",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
