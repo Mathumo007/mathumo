@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:00:15.608145+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:00:17.831835+00:00",
+      "kind": "open",
+      "text": "positive integer",
+      "url": "https://en.wikipedia.org/wiki/Positive_integer"
+    },
+    {
+      "at": "2026-12-02T15:00:22.788400+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:00:28.790699+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 2310 through 2315.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:00:31.531361+00:00",
+      "kind": "check",
+      "text": "Repeated case 2315 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 2315 for closer inspection. Its recorded output was {\"n\": 2317, \"steps\": 32, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 2304 through 2309. {'n': 2311, 'steps': 151, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . Natural numbers can be used to answer questions like \"how many apples are on the table?\"[9] A natural number used in this way describes a characteristic of a finite collection of objects. This characteristic, the size of a collection, is called cardinality and a natural number used to describe or measure it is a cardinal number.",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 2314, \"steps\": 32, \"terminal\": 1}\nB: {\"n\": 2315, \"steps\": 107, \"terminal\": 1}\nC: {\"n\": 2316, \"steps\": 32, \"terminal\": 1}\nD: {\"n\": 2317, \"steps\": 32, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 2315,
+    "rechecked": [
+      {
+        "index": 2314,
+        "result": {
+          "n": 2316,
+          "steps": 32,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 2315,
+        "result": {
+          "n": 2317,
+          "steps": 32,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 2316,
+        "result": {
+          "n": 2318,
+          "steps": 58,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 2310,
+  "caseIndexEndExclusive": 2316,
+  "cases": [
+    {
+      "n": 2312,
+      "steps": 32,
+      "terminal": 1
+    },
+    {
+      "n": 2313,
+      "steps": 107,
+      "terminal": 1
+    },
+    {
+      "n": 2314,
+      "steps": 32,
+      "terminal": 1
+    },
+    {
+      "n": 2315,
+      "steps": 107,
+      "terminal": 1
+    },
+    {
+      "n": 2316,
+      "steps": 32,
+      "terminal": 1
+    },
+    {
+      "n": 2317,
+      "steps": 32,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.00010300008580088615,
+  "createdAt": "2026-12-02T15:00:31+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Size of a collection",
+      "url": "https://en.wikipedia.org/wiki/Positive_integer#Size_of_a_collection",
+      "excerpt": "Natural numbers can be used to answer questions like \"how many apples are on the table?\"[9] A natural number used in this way describes a characteristic of a finite collection of objects. This characteristic, the size of a collection, is called cardinality and a natural number used to describe or measure it is a cardinal number."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Positive_integer",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}

@@ -1,0 +1,264 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:00:19.226625+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:00:23.854714+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:00:25.582350+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 3864 through 3887.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:00:28.196550+00:00",
+      "kind": "check",
+      "text": "Repeated case 3886 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Goldbach's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Find a prime-pair witness for each even integer.",
+      "The model selected case 3886 for closer inspection. Its recorded output was {\"n\": 7776, \"prime_pair\": [17, 7759]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-02",
+  "model": {
+    "problem": "Goldbach's conjecture",
+    "repo": "bartowski/SmolLM2-360M-Instruct-GGUF",
+    "revision": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+    "file": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+    "sha256": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2",
+    "model": "SmolLM2-360M-Instruct"
+  },
+  "problem": "Goldbach's conjecture",
+  "task": "Find a prime-pair witness for each even integer.",
+  "prompt": "You are the Mathumo research planner studying Goldbach's conjecture. Task: Find a prime-pair witness for each even integer. Previous batch summary: Computed case indices 3840 through 3863. {'n': 7728, 'prime_pair': [5, 7723]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Goldbach's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 7772, \"prime_pair\": [13, 7759]}\nB: {\"n\": 7774, \"prime_pair\": [17, 7757]}\nC: {\"n\": 7776, \"prime_pair\": [17, 7759]}\nD: {\"n\": 7778, \"prime_pair\": [19, 7759]}\nChoice:",
+    "decision": "C",
+    "index": 3886,
+    "rechecked": [
+      {
+        "index": 3885,
+        "result": {
+          "n": 7774,
+          "prime_pair": [
+            17,
+            7757
+          ]
+        }
+      },
+      {
+        "index": 3886,
+        "result": {
+          "n": 7776,
+          "prime_pair": [
+            17,
+            7759
+          ]
+        }
+      },
+      {
+        "index": 3887,
+        "result": {
+          "n": 7778,
+          "prime_pair": [
+            19,
+            7759
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 3864,
+  "caseIndexEndExclusive": 3888,
+  "cases": [
+    {
+      "n": 7732,
+      "prime_pair": [
+        5,
+        7727
+      ]
+    },
+    {
+      "n": 7734,
+      "prime_pair": [
+        7,
+        7727
+      ]
+    },
+    {
+      "n": 7736,
+      "prime_pair": [
+        13,
+        7723
+      ]
+    },
+    {
+      "n": 7738,
+      "prime_pair": [
+        11,
+        7727
+      ]
+    },
+    {
+      "n": 7740,
+      "prime_pair": [
+        13,
+        7727
+      ]
+    },
+    {
+      "n": 7742,
+      "prime_pair": [
+        19,
+        7723
+      ]
+    },
+    {
+      "n": 7744,
+      "prime_pair": [
+        3,
+        7741
+      ]
+    },
+    {
+      "n": 7746,
+      "prime_pair": [
+        5,
+        7741
+      ]
+    },
+    {
+      "n": 7748,
+      "prime_pair": [
+        7,
+        7741
+      ]
+    },
+    {
+      "n": 7750,
+      "prime_pair": [
+        23,
+        7727
+      ]
+    },
+    {
+      "n": 7752,
+      "prime_pair": [
+        11,
+        7741
+      ]
+    },
+    {
+      "n": 7754,
+      "prime_pair": [
+        13,
+        7741
+      ]
+    },
+    {
+      "n": 7756,
+      "prime_pair": [
+        3,
+        7753
+      ]
+    },
+    {
+      "n": 7758,
+      "prime_pair": [
+        5,
+        7753
+      ]
+    },
+    {
+      "n": 7760,
+      "prime_pair": [
+        3,
+        7757
+      ]
+    },
+    {
+      "n": 7762,
+      "prime_pair": [
+        3,
+        7759
+      ]
+    },
+    {
+      "n": 7764,
+      "prime_pair": [
+        5,
+        7759
+      ]
+    },
+    {
+      "n": 7766,
+      "prime_pair": [
+        7,
+        7759
+      ]
+    },
+    {
+      "n": 7768,
+      "prime_pair": [
+        11,
+        7757
+      ]
+    },
+    {
+      "n": 7770,
+      "prime_pair": [
+        11,
+        7759
+      ]
+    },
+    {
+      "n": 7772,
+      "prime_pair": [
+        13,
+        7759
+      ]
+    },
+    {
+      "n": 7774,
+      "prime_pair": [
+        17,
+        7757
+      ]
+    },
+    {
+      "n": 7776,
+      "prime_pair": [
+        17,
+        7759
+      ]
+    },
+    {
+      "n": 7778,
+      "prime_pair": [
+        19,
+        7759
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.00023580039851367474,
+  "createdAt": "2026-12-02T15:00:28+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-02/runs",
+  "references": [],
+  "referenceUrl": null,
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
