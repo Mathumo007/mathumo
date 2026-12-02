@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:31:14.467632+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:31:17.457401+00:00",
+      "kind": "open",
+      "text": "logarithmic density",
+      "url": "https://en.wikipedia.org/wiki/Logarithmic_density"
+    },
+    {
+      "at": "2026-12-02T04:31:19.641167+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:31:29.343495+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 2190 through 2195.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:31:33.236922+00:00",
+      "kind": "check",
+      "text": "Repeated case 2195 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 2195 for closer inspection. Its recorded output was {\"n\": 2197, \"steps\": 94, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 2166 through 2189. {'n': 2191, 'steps': 76, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . Let \n𝐴\n be a subset of the set of natural numbers \nℕ\n=\n{\n1\n,\n2\n,\n…\n}\n.\n For any \n𝑛\n∈\nℕ\n, define \n𝐴\n(\n𝑛\n)\n to be the intersection \n𝐴\n(\n𝑛\n)\n=\n{\n1\n,\n2\n,\n…\n,\n𝑛\n}\n∩\n𝐴\n,\n and let \n𝑎\n(\n𝑛\n)\n=\n|\n𝐴\n(\n𝑛\n)\n|\n be the number of elements of \n𝐴\n less than or equal to \n𝑛\n.",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 2194, \"steps\": 138, \"terminal\": 1}\nB: {\"n\": 2195, \"steps\": 138, \"terminal\": 1}\nC: {\"n\": 2196, \"steps\": 94, \"terminal\": 1}\nD: {\"n\": 2197, \"steps\": 94, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 2195,
+    "rechecked": [
+      {
+        "index": 2194,
+        "result": {
+          "n": 2196,
+          "steps": 94,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 2195,
+        "result": {
+          "n": 2197,
+          "steps": 94,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 2196,
+        "result": {
+          "n": 2198,
+          "steps": 32,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 2190,
+  "caseIndexEndExclusive": 2196,
+  "cases": [
+    {
+      "n": 2192,
+      "steps": 94,
+      "terminal": 1
+    },
+    {
+      "n": 2193,
+      "steps": 138,
+      "terminal": 1
+    },
+    {
+      "n": 2194,
+      "steps": 138,
+      "terminal": 1
+    },
+    {
+      "n": 2195,
+      "steps": 138,
+      "terminal": 1
+    },
+    {
+      "n": 2196,
+      "steps": 94,
+      "terminal": 1
+    },
+    {
+      "n": 2197,
+      "steps": 94,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.0002272001001983881,
+  "createdAt": "2026-12-02T04:31:33+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Upper and lower asymptotic density",
+      "url": "https://en.wikipedia.org/wiki/Logarithmic_density#Upper_and_lower_asymptotic_density",
+      "excerpt": "Let \n𝐴\n be a subset of the set of natural numbers \nℕ\n=\n{\n1\n,\n2\n,\n…\n}\n.\n For any \n𝑛\n∈\nℕ\n, define \n𝐴\n(\n𝑛\n)\n to be the intersection \n𝐴\n(\n𝑛\n)\n=\n{\n1\n,\n2\n,\n…\n,\n𝑛\n}\n∩\n𝐴\n,\n and let \n𝑎\n(\n𝑛\n)\n=\n|\n𝐴\n(\n𝑛\n)\n|\n be the number of elements of \n𝐴\n less than or equal to \n𝑛\n."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Logarithmic_density",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
