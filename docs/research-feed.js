@@ -19,7 +19,7 @@
     'Can a box have integer edges, three integer face diagonals and an integer space diagonal?',
     'For coprime integers with a + b = c, how small can the product of the distinct prime factors of abc be relative to c?',
     'On a circular track, when is the stationary runner at least a third of a lap from both moving runners?',
-    'How often can the same integer appear inside Pascal?s triangle?'
+    'How often can the same integer appear in rows of binomial coefficients?'
   ];
   async function updateNotebook(report){
     if(!note)return;
@@ -50,7 +50,7 @@
     noteTime.dateTime=report.lastStepAt;
     noteTime.textContent=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'UTC'}).format(when)+' UTC';
     note.querySelector('[data-note-result]').textContent=questions[Number(report.agent.slice(-2))-1];
-    let narrative='In this run the Agent tested '+cases.length+' inputs. '+report.task+' Repeating the selected case gave this observation: '+observation;
+    let narrative='In this run the Agent tested '+cases.length+' inputs. Repeating the selected case gave this observation: '+observation;
     if(report.agent==='agent-02'){
       const found=cases.filter(c=>Array.isArray(c.prime_pair)).length;
       narrative='The Agent searched for two primes that add up to each of the '+cases.length+' even integers from '+cases[0].n+' through '+cases.at(-1).n+'. It found a pair for '+found+' of them.';
