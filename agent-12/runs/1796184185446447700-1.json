@@ -1,0 +1,446 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:03:05.446478+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:03:08.401701+00:00",
+      "kind": "open",
+      "text": "natural number",
+      "url": "https://en.wikipedia.org/wiki/Natural_number"
+    },
+    {
+      "at": "2026-12-02T04:03:13.074392+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:03:20.305378+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 816 through 839.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:03:27.646470+00:00",
+      "kind": "check",
+      "text": "Repeated case 837 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Singmaster's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Count occurrences of specific values in Pascal rows.",
+      "The model selected case 837 for closer inspection. Its recorded output was {\"value\": 840, \"positions\": [[840, 1], [840, 839]]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-12",
+  "model": {
+    "problem": "Singmaster's conjecture",
+    "repo": "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
+    "revision": "52e7645ba7c309695bec7ac98f4f005b139cf465",
+    "file": "tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+    "sha256": "9fecc3b3cd76bba89d504f29b616eedf7da85b96540e490ca5824d3f7d2776a0",
+    "model": "TinyLlama-1.1B-Chat-v1.0"
+  },
+  "problem": "Singmaster's conjecture",
+  "task": "Count occurrences of specific values in Pascal rows.",
+  "prompt": "You are the Mathumo research planner studying Singmaster's conjecture. Task: Count occurrences of specific values in Pascal rows. Previous batch summary: Computed case indices 792 through 815. {'value': 816, 'positions': [[18, 3], [18, 15], [816, 1], [816, 815]]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Let N(a) be the number of times the number a > 1 appears in Pascal's triangle. In big O notation, the conjecture is:",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Singmaster's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"value\": 839, \"positions\": [[839, 1], [839, 838]]}\nB: {\"value\": 840, \"positions\": [[840, 1], [840, 839]]}\nC: {\"value\": 841, \"positions\": [[841, 1], [841, 840]]}\nD: {\"value\": 842, \"positions\": [[842, 1], [842, 841]]}\nChoice:",
+    "decision": "B",
+    "index": 837,
+    "rechecked": [
+      {
+        "index": 836,
+        "result": {
+          "value": 839,
+          "positions": [
+            [
+              839,
+              1
+            ],
+            [
+              839,
+              838
+            ]
+          ]
+        }
+      },
+      {
+        "index": 837,
+        "result": {
+          "value": 840,
+          "positions": [
+            [
+              840,
+              1
+            ],
+            [
+              840,
+              839
+            ]
+          ]
+        }
+      },
+      {
+        "index": 838,
+        "result": {
+          "value": 841,
+          "positions": [
+            [
+              841,
+              1
+            ],
+            [
+              841,
+              840
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 816,
+  "caseIndexEndExclusive": 840,
+  "cases": [
+    {
+      "value": 819,
+      "positions": [
+        [
+          819,
+          1
+        ],
+        [
+          819,
+          818
+        ]
+      ]
+    },
+    {
+      "value": 820,
+      "positions": [
+        [
+          41,
+          2
+        ],
+        [
+          41,
+          39
+        ],
+        [
+          820,
+          1
+        ],
+        [
+          820,
+          819
+        ]
+      ]
+    },
+    {
+      "value": 821,
+      "positions": [
+        [
+          821,
+          1
+        ],
+        [
+          821,
+          820
+        ]
+      ]
+    },
+    {
+      "value": 822,
+      "positions": [
+        [
+          822,
+          1
+        ],
+        [
+          822,
+          821
+        ]
+      ]
+    },
+    {
+      "value": 823,
+      "positions": [
+        [
+          823,
+          1
+        ],
+        [
+          823,
+          822
+        ]
+      ]
+    },
+    {
+      "value": 824,
+      "positions": [
+        [
+          824,
+          1
+        ],
+        [
+          824,
+          823
+        ]
+      ]
+    },
+    {
+      "value": 825,
+      "positions": [
+        [
+          825,
+          1
+        ],
+        [
+          825,
+          824
+        ]
+      ]
+    },
+    {
+      "value": 826,
+      "positions": [
+        [
+          826,
+          1
+        ],
+        [
+          826,
+          825
+        ]
+      ]
+    },
+    {
+      "value": 827,
+      "positions": [
+        [
+          827,
+          1
+        ],
+        [
+          827,
+          826
+        ]
+      ]
+    },
+    {
+      "value": 828,
+      "positions": [
+        [
+          828,
+          1
+        ],
+        [
+          828,
+          827
+        ]
+      ]
+    },
+    {
+      "value": 829,
+      "positions": [
+        [
+          829,
+          1
+        ],
+        [
+          829,
+          828
+        ]
+      ]
+    },
+    {
+      "value": 830,
+      "positions": [
+        [
+          830,
+          1
+        ],
+        [
+          830,
+          829
+        ]
+      ]
+    },
+    {
+      "value": 831,
+      "positions": [
+        [
+          831,
+          1
+        ],
+        [
+          831,
+          830
+        ]
+      ]
+    },
+    {
+      "value": 832,
+      "positions": [
+        [
+          832,
+          1
+        ],
+        [
+          832,
+          831
+        ]
+      ]
+    },
+    {
+      "value": 833,
+      "positions": [
+        [
+          833,
+          1
+        ],
+        [
+          833,
+          832
+        ]
+      ]
+    },
+    {
+      "value": 834,
+      "positions": [
+        [
+          834,
+          1
+        ],
+        [
+          834,
+          833
+        ]
+      ]
+    },
+    {
+      "value": 835,
+      "positions": [
+        [
+          835,
+          1
+        ],
+        [
+          835,
+          834
+        ]
+      ]
+    },
+    {
+      "value": 836,
+      "positions": [
+        [
+          836,
+          1
+        ],
+        [
+          836,
+          835
+        ]
+      ]
+    },
+    {
+      "value": 837,
+      "positions": [
+        [
+          837,
+          1
+        ],
+        [
+          837,
+          836
+        ]
+      ]
+    },
+    {
+      "value": 838,
+      "positions": [
+        [
+          838,
+          1
+        ],
+        [
+          838,
+          837
+        ]
+      ]
+    },
+    {
+      "value": 839,
+      "positions": [
+        [
+          839,
+          1
+        ],
+        [
+          839,
+          838
+        ]
+      ]
+    },
+    {
+      "value": 840,
+      "positions": [
+        [
+          840,
+          1
+        ],
+        [
+          840,
+          839
+        ]
+      ]
+    },
+    {
+      "value": 841,
+      "positions": [
+        [
+          841,
+          1
+        ],
+        [
+          841,
+          840
+        ]
+      ]
+    },
+    {
+      "value": 842,
+      "positions": [
+        [
+          842,
+          1
+        ],
+        [
+          842,
+          841
+        ]
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.01147510064765811,
+  "createdAt": "2026-12-02T04:03:27+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-12/runs",
+  "references": [
+    {
+      "title": "Statement",
+      "url": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture#Statement",
+      "excerpt": "Let N(a) be the number of times the number a > 1 appears in Pascal's triangle. In big O notation, the conjecture is:"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

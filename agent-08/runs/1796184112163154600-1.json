@@ -1,0 +1,227 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:01:52.163165+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Perfect_number"
+    },
+    {
+      "at": "2026-12-02T04:02:01.333137+00:00",
+      "kind": "open",
+      "text": "Origen",
+      "url": "https://en.wikipedia.org/wiki/Origen"
+    },
+    {
+      "at": "2026-12-02T04:02:11.036957+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:02:38.007020+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 600 through 623.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:02:50.898640+00:00",
+      "kind": "check",
+      "text": "Repeated case 623 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Odd perfect numbers / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Factor odd candidates and compare divisor sums with twice the candidate.",
+      "The model selected case 623 for closer inspection. Its recorded output was {\"n\": 1249, \"divisor_sum\": 1250, \"perfect\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-08",
+  "model": {
+    "problem": "Odd perfect numbers",
+    "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+    "revision": "5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+    "file": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+    "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff",
+    "model": "Llama-3.2-3B-Instruct"
+  },
+  "problem": "Odd perfect numbers",
+  "task": "Factor odd candidates and compare divisor sums with twice the candidate.",
+  "prompt": "You are the Mathumo research planner studying Odd perfect numbers. Task: Factor odd candidates and compare divisor sums with twice the candidate. Previous batch summary: Computed case indices 576 through 599. {'n': 1201, 'divisor_sum': 1202, 'perfect': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): The sum of proper divisors gives various other kinds of numbers. Numbers where the sum is less than the number itself are called deficient, and where it is greater than the number, abundant. These terms, together with perfect itself, come from Greek numerology. A pair of numbers which are the sum of each other's proper divisors are called amicable, In his early twenties Origen became less interested in work as a grammarian[52] and more interested in operating as a rhetor-philosopher.[52] He gave his job as a catechist to his younger colleague Heraclas.[52] Meanwhile, Origen began to style himself as a \"master of philosophy\".[52] Origen's new position as a self-styled Christian philosopher bro",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Odd perfect numbers. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 1243, \"divisor_sum\": 1368, \"perfect\": false}\nB: {\"n\": 1245, \"divisor_sum\": 2016, \"perfect\": false}\nC: {\"n\": 1247, \"divisor_sum\": 1320, \"perfect\": false}\nD: {\"n\": 1249, \"divisor_sum\": 1250, \"perfect\": false}\nChoice:",
+    "decision": "D",
+    "index": 623,
+    "rechecked": [
+      {
+        "index": 622,
+        "result": {
+          "n": 1247,
+          "divisor_sum": 1320,
+          "perfect": false
+        }
+      },
+      {
+        "index": 623,
+        "result": {
+          "n": 1249,
+          "divisor_sum": 1250,
+          "perfect": false
+        }
+      },
+      {
+        "index": 624,
+        "result": {
+          "n": 1251,
+          "divisor_sum": 1820,
+          "perfect": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 600,
+  "caseIndexEndExclusive": 624,
+  "cases": [
+    {
+      "n": 1203,
+      "divisor_sum": 1608,
+      "perfect": false
+    },
+    {
+      "n": 1205,
+      "divisor_sum": 1452,
+      "perfect": false
+    },
+    {
+      "n": 1207,
+      "divisor_sum": 1296,
+      "perfect": false
+    },
+    {
+      "n": 1209,
+      "divisor_sum": 1792,
+      "perfect": false
+    },
+    {
+      "n": 1211,
+      "divisor_sum": 1392,
+      "perfect": false
+    },
+    {
+      "n": 1213,
+      "divisor_sum": 1214,
+      "perfect": false
+    },
+    {
+      "n": 1215,
+      "divisor_sum": 2184,
+      "perfect": false
+    },
+    {
+      "n": 1217,
+      "divisor_sum": 1218,
+      "perfect": false
+    },
+    {
+      "n": 1219,
+      "divisor_sum": 1296,
+      "perfect": false
+    },
+    {
+      "n": 1221,
+      "divisor_sum": 1824,
+      "perfect": false
+    },
+    {
+      "n": 1223,
+      "divisor_sum": 1224,
+      "perfect": false
+    },
+    {
+      "n": 1225,
+      "divisor_sum": 1767,
+      "perfect": false
+    },
+    {
+      "n": 1227,
+      "divisor_sum": 1640,
+      "perfect": false
+    },
+    {
+      "n": 1229,
+      "divisor_sum": 1230,
+      "perfect": false
+    },
+    {
+      "n": 1231,
+      "divisor_sum": 1232,
+      "perfect": false
+    },
+    {
+      "n": 1233,
+      "divisor_sum": 1794,
+      "perfect": false
+    },
+    {
+      "n": 1235,
+      "divisor_sum": 1680,
+      "perfect": false
+    },
+    {
+      "n": 1237,
+      "divisor_sum": 1238,
+      "perfect": false
+    },
+    {
+      "n": 1239,
+      "divisor_sum": 1920,
+      "perfect": false
+    },
+    {
+      "n": 1241,
+      "divisor_sum": 1332,
+      "perfect": false
+    },
+    {
+      "n": 1243,
+      "divisor_sum": 1368,
+      "perfect": false
+    },
+    {
+      "n": 1245,
+      "divisor_sum": 2016,
+      "perfect": false
+    },
+    {
+      "n": 1247,
+      "divisor_sum": 1320,
+      "perfect": false
+    },
+    {
+      "n": 1249,
+      "divisor_sum": 1250,
+      "perfect": false
+    }
+  ],
+  "cpuWallSeconds": 0.00021150032989680767,
+  "createdAt": "2026-12-02T04:02:50+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-08/runs",
+  "references": [
+    {
+      "title": "Minor results",
+      "url": "https://en.wikipedia.org/wiki/Perfect_number#Minor_results",
+      "excerpt": "The sum of proper divisors gives various other kinds of numbers. Numbers where the sum is less than the number itself are called deficient, and where it is greater than the number, abundant. These terms, together with perfect itself, come from Greek numerology. A pair of numbers which are the sum of each other's proper divisors are called amicable, and larger cycles of numbers are called sociable. A positive integer "
+    },
+    {
+      "title": "Travels and early writings",
+      "url": "https://en.wikipedia.org/wiki/Origen#Travels_and_early_writings",
+      "excerpt": "In his early twenties Origen became less interested in work as a grammarian[52] and more interested in operating as a rhetor-philosopher.[52] He gave his job as a catechist to his younger colleague Heraclas.[52] Meanwhile, Origen began to style himself as a \"master of philosophy\".[52] Origen's new position as a self-styled Christian philosopher brought him into conflict with Demetrius, the bishop of Alexandria.[52] D"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Origen",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

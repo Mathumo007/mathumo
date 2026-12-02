@@ -1,0 +1,227 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:02:50.913382+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Perfect_number"
+    },
+    {
+      "at": "2026-12-02T04:02:58.435197+00:00",
+      "kind": "open",
+      "text": "GIMPS",
+      "url": "https://en.wikipedia.org/wiki/GIMPS"
+    },
+    {
+      "at": "2026-12-02T04:03:05.088613+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:03:34.327354+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 624 through 647.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:03:45.956253+00:00",
+      "kind": "check",
+      "text": "Repeated case 647 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Odd perfect numbers / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Factor odd candidates and compare divisor sums with twice the candidate.",
+      "The model selected case 647 for closer inspection. Its recorded output was {\"n\": 1297, \"divisor_sum\": 1298, \"perfect\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-08",
+  "model": {
+    "problem": "Odd perfect numbers",
+    "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+    "revision": "5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+    "file": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+    "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff",
+    "model": "Llama-3.2-3B-Instruct"
+  },
+  "problem": "Odd perfect numbers",
+  "task": "Factor odd candidates and compare divisor sums with twice the candidate.",
+  "prompt": "You are the Mathumo research planner studying Odd perfect numbers. Task: Factor odd candidates and compare divisor sums with twice the candidate. Previous batch summary: Computed case indices 600 through 623. {'n': 1249, 'divisor_sum': 1250, 'perfect': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): The sum of proper divisors gives various other kinds of numbers. Numbers where the sum is less than the number itself are called deficient, and where it is greater than the number, abundant. These terms, together with perfect itself, come from Greek numerology. A pair of numbers which are the sum of each other's proper divisors are called amicable, From its inception until 2018, the project relied primarily on the Lucas–Lehmer primality test (LL),[6] an algorithm that is both specialized for testing Mersenne primes and particularly efficient on binary computer architectures. Before applying it to a given Mersenne number, there was a trial division phase, used to rapidly eliminate many Mersenn",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Odd perfect numbers. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 1291, \"divisor_sum\": 1292, \"perfect\": false}\nB: {\"n\": 1293, \"divisor_sum\": 1728, \"perfect\": false}\nC: {\"n\": 1295, \"divisor_sum\": 1824, \"perfect\": false}\nD: {\"n\": 1297, \"divisor_sum\": 1298, \"perfect\": false}\nChoice:",
+    "decision": "D",
+    "index": 647,
+    "rechecked": [
+      {
+        "index": 646,
+        "result": {
+          "n": 1295,
+          "divisor_sum": 1824,
+          "perfect": false
+        }
+      },
+      {
+        "index": 647,
+        "result": {
+          "n": 1297,
+          "divisor_sum": 1298,
+          "perfect": false
+        }
+      },
+      {
+        "index": 648,
+        "result": {
+          "n": 1299,
+          "divisor_sum": 1736,
+          "perfect": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 624,
+  "caseIndexEndExclusive": 648,
+  "cases": [
+    {
+      "n": 1251,
+      "divisor_sum": 1820,
+      "perfect": false
+    },
+    {
+      "n": 1253,
+      "divisor_sum": 1440,
+      "perfect": false
+    },
+    {
+      "n": 1255,
+      "divisor_sum": 1512,
+      "perfect": false
+    },
+    {
+      "n": 1257,
+      "divisor_sum": 1680,
+      "perfect": false
+    },
+    {
+      "n": 1259,
+      "divisor_sum": 1260,
+      "perfect": false
+    },
+    {
+      "n": 1261,
+      "divisor_sum": 1372,
+      "perfect": false
+    },
+    {
+      "n": 1263,
+      "divisor_sum": 1688,
+      "perfect": false
+    },
+    {
+      "n": 1265,
+      "divisor_sum": 1728,
+      "perfect": false
+    },
+    {
+      "n": 1267,
+      "divisor_sum": 1456,
+      "perfect": false
+    },
+    {
+      "n": 1269,
+      "divisor_sum": 1920,
+      "perfect": false
+    },
+    {
+      "n": 1271,
+      "divisor_sum": 1344,
+      "perfect": false
+    },
+    {
+      "n": 1273,
+      "divisor_sum": 1360,
+      "perfect": false
+    },
+    {
+      "n": 1275,
+      "divisor_sum": 2232,
+      "perfect": false
+    },
+    {
+      "n": 1277,
+      "divisor_sum": 1278,
+      "perfect": false
+    },
+    {
+      "n": 1279,
+      "divisor_sum": 1280,
+      "perfect": false
+    },
+    {
+      "n": 1281,
+      "divisor_sum": 1984,
+      "perfect": false
+    },
+    {
+      "n": 1283,
+      "divisor_sum": 1284,
+      "perfect": false
+    },
+    {
+      "n": 1285,
+      "divisor_sum": 1548,
+      "perfect": false
+    },
+    {
+      "n": 1287,
+      "divisor_sum": 2184,
+      "perfect": false
+    },
+    {
+      "n": 1289,
+      "divisor_sum": 1290,
+      "perfect": false
+    },
+    {
+      "n": 1291,
+      "divisor_sum": 1292,
+      "perfect": false
+    },
+    {
+      "n": 1293,
+      "divisor_sum": 1728,
+      "perfect": false
+    },
+    {
+      "n": 1295,
+      "divisor_sum": 1824,
+      "perfect": false
+    },
+    {
+      "n": 1297,
+      "divisor_sum": 1298,
+      "perfect": false
+    }
+  ],
+  "cpuWallSeconds": 0.00017679971642792225,
+  "createdAt": "2026-12-02T04:03:45+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-08/runs",
+  "references": [
+    {
+      "title": "Minor results",
+      "url": "https://en.wikipedia.org/wiki/Perfect_number#Minor_results",
+      "excerpt": "The sum of proper divisors gives various other kinds of numbers. Numbers where the sum is less than the number itself are called deficient, and where it is greater than the number, abundant. These terms, together with perfect itself, come from Greek numerology. A pair of numbers which are the sum of each other's proper divisors are called amicable, and larger cycles of numbers are called sociable. A positive integer "
+    },
+    {
+      "title": "Algorithm",
+      "url": "https://en.wikipedia.org/wiki/GIMPS#Algorithm",
+      "excerpt": "From its inception until 2018, the project relied primarily on the Lucas–Lehmer primality test (LL),[6] an algorithm that is both specialized for testing Mersenne primes and particularly efficient on binary computer architectures. Before applying it to a given Mersenne number, there was a trial division phase, used to rapidly eliminate many Mersenne numbers with small factors. Pollard's p − 1 algorithm is also used t"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/GIMPS",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

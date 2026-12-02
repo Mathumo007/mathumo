@@ -1,0 +1,389 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:02:40.476592+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:02:44.649529+00:00",
+      "kind": "open",
+      "text": "polyhedron",
+      "url": "https://en.wikipedia.org/wiki/Polyhedron"
+    },
+    {
+      "at": "2026-12-02T04:02:48.927036+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:03:07.772314+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 798 through 821.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:03:16.998177+00:00",
+      "kind": "check",
+      "text": "Repeated case 819 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Lonely runner / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Construct rational separation times for a three-runner subfamily.",
+      "The model selected case 819 for closer inspection. Its recorded output was {\"speeds\": [0, 1, 821], \"witness\": [1642, 4926]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-11",
+  "model": {
+    "problem": "Lonely runner",
+    "repo": "bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
+    "revision": "9cc28b17e86fa2415fcb070f8ee5ec27c965aa61",
+    "file": "DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf",
+    "sha256": "1741e5b2d062b07acf048bf0d2c514dadf2a48f94e2b4aa0cfe069af3838ee2f",
+    "model": "DeepSeek-R1-Distill-Qwen-1.5B"
+  },
+  "problem": "Lonely runner",
+  "task": "Construct rational separation times for a three-runner subfamily.",
+  "prompt": "You are the Mathumo research planner studying Lonely runner. Task: Construct rational separation times for a three-runner subfamily. Previous batch summary: Computed case indices 774 through 797. {'speeds': [0, 1, 797], 'witness': [1594, 4782]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For a given setup of runners, let \n𝛿\n denote the smallest of the runners' maximum distances of loneliness, and the gap of loneliness[11] \n𝛿\n𝑛\n denote the minimum \n𝛿\n across all setups with \n𝑛\n runners. In this notation, the conjecture asserts that \n𝛿\n𝑛\n≥\n1\n/\n𝑛\n, a bound which, if correct, cannot be improved. For example, if the runner to be lonely  Polyhedra may be classified and are often named according to the number of faces. The naming system is based on Classical Greek, and combines a prefix counting the faces with the suffix \"hedron\", meaning \"base\" or \"seat\" and referring to the faces. For example a tetrahedron is a polyhedron with four faces, a pentahedron is a polyhedron with five fa",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Lonely runner. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"speeds\": [0, 1, 820], \"witness\": [1640, 4920]}\nB: {\"speeds\": [0, 1, 821], \"witness\": [1642, 4926]}\nC: {\"speeds\": [0, 1, 822], \"witness\": [1646, 4932]}\nD: {\"speeds\": [0, 1, 823], \"witness\": [1646, 4938]}\nChoice:",
+    "decision": "B",
+    "index": 819,
+    "rechecked": [
+      {
+        "index": 818,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            820
+          ],
+          "witness": [
+            1640,
+            4920
+          ]
+        }
+      },
+      {
+        "index": 819,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            821
+          ],
+          "witness": [
+            1642,
+            4926
+          ]
+        }
+      },
+      {
+        "index": 820,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            822
+          ],
+          "witness": [
+            1646,
+            4932
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 798,
+  "caseIndexEndExclusive": 822,
+  "cases": [
+    {
+      "speeds": [
+        0,
+        1,
+        800
+      ],
+      "witness": [
+        1600,
+        4800
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        801
+      ],
+      "witness": [
+        1604,
+        4806
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        802
+      ],
+      "witness": [
+        1604,
+        4812
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        803
+      ],
+      "witness": [
+        1606,
+        4818
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        804
+      ],
+      "witness": [
+        1610,
+        4824
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        805
+      ],
+      "witness": [
+        1610,
+        4830
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        806
+      ],
+      "witness": [
+        1612,
+        4836
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        807
+      ],
+      "witness": [
+        1616,
+        4842
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        808
+      ],
+      "witness": [
+        1616,
+        4848
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        809
+      ],
+      "witness": [
+        1618,
+        4854
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        810
+      ],
+      "witness": [
+        1622,
+        4860
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        811
+      ],
+      "witness": [
+        1622,
+        4866
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        812
+      ],
+      "witness": [
+        1624,
+        4872
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        813
+      ],
+      "witness": [
+        1628,
+        4878
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        814
+      ],
+      "witness": [
+        1628,
+        4884
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        815
+      ],
+      "witness": [
+        1630,
+        4890
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        816
+      ],
+      "witness": [
+        1634,
+        4896
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        817
+      ],
+      "witness": [
+        1634,
+        4902
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        818
+      ],
+      "witness": [
+        1636,
+        4908
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        819
+      ],
+      "witness": [
+        1640,
+        4914
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        820
+      ],
+      "witness": [
+        1640,
+        4920
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        821
+      ],
+      "witness": [
+        1642,
+        4926
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        822
+      ],
+      "witness": [
+        1646,
+        4932
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        823
+      ],
+      "witness": [
+        1646,
+        4938
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.035432399017736316,
+  "createdAt": "2026-12-02T04:03:16+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-11/runs",
+  "references": [
+    {
+      "title": "Known results",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture#Known_results",
+      "excerpt": "For a given setup of runners, let \n𝛿\n denote the smallest of the runners' maximum distances of loneliness, and the gap of loneliness[11] \n𝛿\n𝑛\n denote the minimum \n𝛿\n across all setups with \n𝑛\n runners. In this notation, the conjecture asserts that \n𝛿\n𝑛\n≥\n1\n/\n𝑛\n, a bound which, if correct, cannot be improved. For example, if the runner to be lonely is stationary and speeds \n𝑣\n𝑖\n=\n𝑖\n are chosen, then there is no time a"
+    },
+    {
+      "title": "Number of faces",
+      "url": "https://en.wikipedia.org/wiki/Polyhedron#Number_of_faces",
+      "excerpt": "Polyhedra may be classified and are often named according to the number of faces. The naming system is based on Classical Greek, and combines a prefix counting the faces with the suffix \"hedron\", meaning \"base\" or \"seat\" and referring to the faces. For example a tetrahedron is a polyhedron with four faces, a pentahedron is a polyhedron with five faces, a hexahedron is a polyhedron with six faces, etc.[18] For a compl"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Polyhedron",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
