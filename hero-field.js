@@ -11,14 +11,14 @@
   let faces = [], silver, emblem;
   const clamp = n => Math.max(-1, Math.min(1, n));
 
-  // Draw a single viewport-sized field. Text and cards remain on their own layers.
+  // Keep the contours inside the clipped hero artwork.
   const canvas = document.createElement('canvas');
   canvas.className = 'home-flow';
   canvas.setAttribute('aria-hidden', 'true');
   const ctx = canvas.getContext('2d');
+  let updateContours = () => {};
   if (ctx) {
-    document.body.classList.add('has-home-flow');
-    document.body.prepend(canvas);
+    field.replaceChildren(canvas);
     let width, height, phase = 0, lastDraw = 0, loop = 0;
     const strokes = [];
     function resize() {
@@ -44,8 +44,6 @@
       const count = narrow ? 14 : 25;
       const reach = width * (narrow ? .48 : .46);
       const step = narrow ? 14 : 18;
-      const scroll = Math.min(1, window.scrollY / Math.max(1, hero.offsetHeight));
-      ctx.globalAlpha = 1 - .65 * scroll;
       for (let side = 0; side < 2; side++) {
         ctx.strokeStyle = strokes[side];
         ctx.lineWidth = narrow ? .85 : 1;
@@ -74,13 +72,14 @@
     }
     function motion() {
       cancelAnimationFrame(loop);
-      if (document.hidden) return;
+      if (document.hidden || !visible) return;
       draw();
       if (!reduce.matches) {
         lastDraw = performance.now();
         loop = requestAnimationFrame(animate);
       }
     }
+    updateContours = motion;
     new ResizeObserver(resize).observe(canvas);
     reduce.addEventListener('change', motion);
     document.addEventListener('visibilitychange', motion);
@@ -138,7 +137,7 @@
   },{passive:true});
   document.documentElement.addEventListener('pointerleave',reset);
   window.addEventListener('blur',reset);
-  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync();}).observe(hero);
+  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync();updateContours();}).observe(hero);
   reduce.addEventListener('change',sync);
   document.addEventListener('visibilitychange',sync);
 
