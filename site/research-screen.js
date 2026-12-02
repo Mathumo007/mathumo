@@ -4,6 +4,13 @@
   for(const surface of document.querySelectorAll('[data-runtime]')){
     const root=origin+'/'+surface.dataset.runtime;
     const playlist=root+'/live.m3u8';
+    const card=surface.closest('.live-broadcast-grid .broadcast-card');
+    function announce(onAir){
+      if(!card)return;
+      const badge=card.querySelector('.broadcast-title span');
+      if(badge)badge.textContent=onAir?'ON AIR':'OFF AIR';
+      card.style.order=onAir?'-1':'0';
+    }
     const stage=surface.querySelector('.runtime-stage');
     const panel=document.createElement('figure');
     panel.className='research-screen';
@@ -48,17 +55,20 @@
     }
     async function poll(){
       clearTimeout(timer);
-      if(!visible||document.hidden||pending)return;
+      if((!visible&&!card)||document.hidden||pending)return;
       pending=true;const current=version;
       try{
         const head=await fetch(playlist,{method:'HEAD',cache:'no-store',signal:AbortSignal.timeout(6000)});
-        if(version!==current||!visible||document.hidden)return;
+        if(version!==current||document.hidden)return;
         if(head.status===404 || (head.ok && head.headers.get('X-Video')==='ended')){
+          announce(false);
           const buffered=attached && !video.paused && video.buffered.length &&
             video.buffered.end(video.buffered.length-1)>video.currentTime+0.2;
           if(!buffered)offline();
         }
         else if(head.ok && head.headers.get('X-Video')==='live'){
+          announce(true);
+          if(!visible)return;
           if(!attached)connect();
           const phase=await fetch(root+'/screen',{method:'HEAD',cache:'no-store',signal:AbortSignal.timeout(3000)});
           const at=phase.headers.get('X-Captured');
@@ -67,11 +77,12 @@
           }
         }else if(!attached)status('Reconnecting','Checking the broadcast connection...');
       }catch{if(!attached&&version===current)status('Reconnecting','Checking the broadcast connection...');}
-      finally{pending=false;if(visible&&!document.hidden)timer=setTimeout(poll,2000);}
+      finally{pending=false;if((visible||card)&&!document.hidden)timer=setTimeout(poll,visible?2000:6000);}
     }
     function visibility(){
       version++;clearTimeout(timer);
-      if(visible&&!document.hidden)poll();else if(attached)detach();
+      if((!visible||document.hidden)&&attached)detach();
+      if((visible||card)&&!document.hidden)poll();
     }
     new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;visibility();},{rootMargin:'150px'}).observe(surface);
     document.addEventListener('visibilitychange',visibility);
