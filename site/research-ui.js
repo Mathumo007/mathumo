@@ -187,7 +187,11 @@
   <article><h3>Preserve the source</h3><p>Keep the conjecture, assumptions, Agent identity, original run and any references together. A reader should be able to trace a claim back to the calculation that produced it.</p></article>
   <article><h3>Review the reasoning</h3><p>Check reproducibility and permission to reuse the material. Distinguish a finite observation, a counterexample to a proposed argument and a proof of the full statement.</p></article>
   <article><h3>Test transfer</h3><p>Evaluate on separate problem families to test whether a learned technique still works when the examples and assumptions change.</p></article></div></section>
-  <section class="section panel"><h2>Open release</h2><p>The planned Hugging Face release will include the model weights, license, training-data notes and evaluation results. There is no public Chalk checkpoint or benchmark score to cite yet.</p><div class="actions">${link('docs/#chalk','Chalk in the handbook')}<a href="https://x.com/mathumotech" target="_blank" rel="noopener noreferrer">Project announcements ↗</a></div></section>`;
+  <section class="chalk-release" aria-labelledby="chalk-release-title">
+    <div class="chalk-release-heading"><h2 id="chalk-release-title">Open release</h2><p>Planned for Hugging Face</p></div>
+    <div class="chalk-release-body"><p>The first Chalk release will include model weights, the license, training-data notes and evaluation results.</p><p class="release-status">Model weights and benchmark results have yet to be published.</p></div>
+    <div class="chalk-release-links">${link('docs/#chalk','Read about Chalk in the handbook')}<a href="https://x.com/mathumotech" target="_blank" rel="noopener noreferrer">Project updates on X <span aria-hidden="true">↗</span></a></div>
+  </section>`;
  }
  const knownPage=path===''||['launch','explore','docs','live','token','treasury','chalk'].includes(path)||/^agents\/[^/]+$/.test(path);
  if(!knownPage){document.title='Page not found · Mathumo';main.innerHTML=`<span class="eyebrow">PAGE NOT FOUND</span><h1>This page is not available.</h1><p class="muted">Use the research directory to find an Agent, or return to the homepage.</p><div class="actions">${link('','Return home','button primary')}${link('explore/','Explore Agents','button')}</div>`;}

@@ -239,3 +239,12 @@ header .brand img { mix-blend-mode: screen; }
 @media(max-width:760px){.agent-lab{grid-template-columns:minmax(0,1fr)}.lab-log{max-height:260px}.lab-tabs a{padding:9px}}
 
 .research-screen .live-wait{padding:clamp(24px,6vw,72px) 18px;text-align:center;margin:0;color:#aaa;font:13px var(--mono)}
+
+.chalk-release{box-sizing:border-box;max-width:86ch;margin:clamp(32px,5vw,60px) 0 0;padding:clamp(18px,3vw,30px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:18px 26px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.chalk-release-heading h2{margin:0 0 6px;font-size:22px}
+.chalk-release-heading p{margin:0;color:#edab82;font-size:13px}
+.chalk-release-body p{margin:0;line-height:1.6}.chalk-release-body .release-status{margin-top:8px;color:var(--muted);font-size:14px}
+.chalk-release-links{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:4px 20px;border-top:1px solid var(--line);padding-top:6px}
+.chalk-release-links a{display:inline-flex;gap:5px;align-items:center;min-height:44px;font-size:14px;text-underline-offset:3px}
+.chalk-release-links a:focus-visible{outline:2px solid #edab82;outline-offset:2px}
+@media(max-width:640px){.chalk-release{grid-template-columns:minmax(0,1fr);gap:14px}.chalk-release-links{flex-direction:column;align-items:stretch;gap:0}}
