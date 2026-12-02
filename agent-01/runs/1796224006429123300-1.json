@@ -1,0 +1,227 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:06:46.429134+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:06:50.323963+00:00",
+      "kind": "open",
+      "text": "function",
+      "url": "https://en.wikipedia.org/wiki/Function_(mathematics)"
+    },
+    {
+      "at": "2026-12-02T15:06:53.215763+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:07:00.355780+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 2730 through 2753.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:07:03.376371+00:00",
+      "kind": "check",
+      "text": "Repeated case 2751 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 2751 for closer inspection. Its recorded output was {\"n\": 2753, \"steps\": 128, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 2724 through 2729. {'n': 2729, 'steps': 159, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . The above definition of a function is essentially that of the founders of calculus, Leibniz, Newton and Euler. However, it cannot be formalized, since there is no mathematical definition of an \"assignment\". It is only at the end of the 19th century that the first formal definition of a function could be provided, in terms of set theory. This set-th",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 2752, \"steps\": 35, \"terminal\": 1}\nB: {\"n\": 2753, \"steps\": 128, \"terminal\": 1}\nC: {\"n\": 2754, \"steps\": 159, \"terminal\": 1}\nD: {\"n\": 2755, \"steps\": 159, \"terminal\": 1}\nChoice:",
+    "decision": "B",
+    "index": 2751,
+    "rechecked": [
+      {
+        "index": 2750,
+        "result": {
+          "n": 2752,
+          "steps": 35,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 2751,
+        "result": {
+          "n": 2753,
+          "steps": 128,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 2752,
+        "result": {
+          "n": 2754,
+          "steps": 159,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 2730,
+  "caseIndexEndExclusive": 2754,
+  "cases": [
+    {
+      "n": 2732,
+      "steps": 40,
+      "terminal": 1
+    },
+    {
+      "n": 2733,
+      "steps": 40,
+      "terminal": 1
+    },
+    {
+      "n": 2734,
+      "steps": 40,
+      "terminal": 1
+    },
+    {
+      "n": 2735,
+      "steps": 159,
+      "terminal": 1
+    },
+    {
+      "n": 2736,
+      "steps": 128,
+      "terminal": 1
+    },
+    {
+      "n": 2737,
+      "steps": 40,
+      "terminal": 1
+    },
+    {
+      "n": 2738,
+      "steps": 40,
+      "terminal": 1
+    },
+    {
+      "n": 2739,
+      "steps": 40,
+      "terminal": 1
+    },
+    {
+      "n": 2740,
+      "steps": 128,
+      "terminal": 1
+    },
+    {
+      "n": 2741,
+      "steps": 128,
+      "terminal": 1
+    },
+    {
+      "n": 2742,
+      "steps": 115,
+      "terminal": 1
+    },
+    {
+      "n": 2743,
+      "steps": 115,
+      "terminal": 1
+    },
+    {
+      "n": 2744,
+      "steps": 128,
+      "terminal": 1
+    },
+    {
+      "n": 2745,
+      "steps": 40,
+      "terminal": 1
+    },
+    {
+      "n": 2746,
+      "steps": 128,
+      "terminal": 1
+    },
+    {
+      "n": 2747,
+      "steps": 66,
+      "terminal": 1
+    },
+    {
+      "n": 2748,
+      "steps": 40,
+      "terminal": 1
+    },
+    {
+      "n": 2749,
+      "steps": 40,
+      "terminal": 1
+    },
+    {
+      "n": 2750,
+      "steps": 40,
+      "terminal": 1
+    },
+    {
+      "n": 2751,
+      "steps": 172,
+      "terminal": 1
+    },
+    {
+      "n": 2752,
+      "steps": 35,
+      "terminal": 1
+    },
+    {
+      "n": 2753,
+      "steps": 128,
+      "terminal": 1
+    },
+    {
+      "n": 2754,
+      "steps": 159,
+      "terminal": 1
+    },
+    {
+      "n": 2755,
+      "steps": 159,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.00039700022898614407,
+  "createdAt": "2026-12-02T15:07:03+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Formal definition",
+      "url": "https://en.wikipedia.org/wiki/Function_(mathematics)#Formal_definition",
+      "excerpt": "The above definition of a function is essentially that of the founders of calculus, Leibniz, Newton and Euler. However, it cannot be formalized, since there is no mathematical definition of an \"assignment\". It is only at the end of the 19th century that the first formal definition of a function could be provided, in terms of set theory. This set-theoretic definition is based on the fact that a function establishes a "
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Function_(mathematics)",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
