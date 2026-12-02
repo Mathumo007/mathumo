@@ -53,7 +53,10 @@
       if(sw){
         const {accounts}=silent && sw.accounts.length ? sw : await sw.features['standard:connect'].connect(silent?{silent:true}:undefined);
         const choose=list=>list.find(a=>a.chains.some(c=>c.startsWith('solana:')));
-        const session=account=>({id:w.id,address:account.address,disconnect:()=>sw.features['standard:disconnect']?.disconnect(),
+        const session=account=>({id:w.id,address:account.address,signTx:sw.features['solana:signTransaction']?async tx=>{
+          const [result]=await sw.features['solana:signTransaction'].signTransaction({account,chain:'solana:mainnet',transaction:tx.serialize({requireAllSignatures:false,verifySignatures:false})});
+          return result.signedTransaction;
+        }:null,disconnect:()=>sw.features['standard:disconnect']?.disconnect(),
           sign:async message=>{
             const feature=sw.features['solana:signMessage'];
             if(!feature)throw Error('This account does not support message signing.');
@@ -69,7 +72,7 @@
         if(silent && !provider.publicKey && w.id!=='phantom')return;
         const result=silent && provider.publicKey ? provider : await provider.connect(silent?{onlyIfTrusted:true}:undefined);
         const address=String(provider.publicKey||result?.publicKey||'');if(!address)throw Error('No wallet address returned.');
-        const session=a=>({id:w.id,address:String(a),disconnect:()=>provider.disconnect?.(),sign:async message=>{
+        const session=a=>({id:w.id,address:String(a),signTx:provider.signTransaction?async tx=>(await provider.signTransaction(tx)).serialize():null,disconnect:()=>provider.disconnect?.(),sign:async message=>{
           if(!provider.signMessage)throw Error('This wallet does not support message signing.');
           const signed=w.id==='backpack' && provider===window.backpack ? await provider.signMessage(message,provider.publicKey) : await provider.signMessage(message,'utf8');return signed.signature||signed;
         }});
@@ -94,12 +97,13 @@
     const saved=wallets.find(w=>w.id===sessionStorage.getItem('mathumo:wallet'));
     if(saved&&(standard(saved)||saved.injected()))connect(saved,true);
   }catch{}
+  if(path==='explore')import('./community-ui.js').then(m=>m.directory()).catch(()=>{});
   const form=document.querySelector('#create-form');if(!form)return;
   const formStatus=document.querySelector('#form-status');
   const createButton=form.querySelector('[type=submit]');
   const loadButton=document.createElement('button');loadButton.type='button';loadButton.textContent='Restore saved configuration';
   createButton.after(loadButton);
-  let revision=null,working=false;
+  let revision=null,working=false,savedDraft=null;
   const say=text=>{formStatus.textContent=text;};
   const name=form.querySelector('#agent-name'),intent=form.querySelector('#agent-desc');
   function snapshot(){
@@ -113,26 +117,31 @@
     form.querySelector('#problem-search').value='';form.querySelector('#problem-area').value='';form.querySelector('#problem-search').dispatchEvent(new Event('input',{bubbles:true}));
     model.click();problem.querySelector('input').click();name.dispatchEvent(new Event('input',{bubbles:true}));
   }
+  async function signed(action,fields){
+    const selected=current;if(!selected)throw Error('Connect your Solana wallet.');
+    const message='Mathumo Agent configuration\n'+JSON.stringify({site:'https://mathumo007.github.io/mathumo/',action,wallet:selected.address,time:Date.now(),...fields},null,2);
+    const signature=await selected.sign(new TextEncoder().encode(message));
+    if(current!==selected)throw Error('Wallet changed. Please retry.');
+    const res=await fetch('https://mathumo-ca.zaunmanx.chatgpt.site/agent-config',{method:'POST',headers:{'Content-Type':'application/json'},cache:'no-store',signal:AbortSignal.timeout(40000),body:JSON.stringify({message,signature:btoa(String.fromCharCode(...signature))})});
+    const result=await res.json();if(!res.ok)throw Error(result.error||'The research service is unavailable.');
+    if(current!==selected)throw Error('Wallet changed. Restore the original wallet.');return result;
+  }
   async function operation(action){
     if(working)return;
     if(!current){say('Connect your wallet, then choose Save or Restore.');open();return;}
     if(action==='save' && (!form.reportValidity()||!name.value.trim())){say('Enter an Agent name and select a conjecture.');return;}
-    const selected=current;const message='Mathumo Agent configuration\n'+JSON.stringify({site:'https://mathumo007.github.io/mathumo/',action,wallet:selected.address,time:Date.now(),revision,...(action==='save'?{draft:snapshot()}:{})},null,2);
     working=true;createButton.disabled=loadButton.disabled=true;say('Review the message in your wallet. No transaction or fee is involved.');
     try{
-      const signature=await selected.sign(new TextEncoder().encode(message));
-      if(current!==selected)throw Error('Wallet account changed. Please try again.');
-      const res=await fetch('https://mathumo-ca.zaunmanx.chatgpt.site/agent-config',{method:'POST',headers:{'Content-Type':'application/json'},cache:'no-store',signal:AbortSignal.timeout(18000),body:JSON.stringify({message,signature:btoa(String.fromCharCode(...signature))})});
-      const data=await res.json();
-      if(!res.ok)throw Error(data.error||'The configuration service is unavailable.');
-      if(current!==selected)throw Error('Wallet account changed. Reconnect the original wallet to see its configuration.');
-      revision=data.revision;
+      const data=await signed(action,{revision,...(action==='save'?{draft:snapshot()}:{})});
+      revision=data.revision;savedDraft=data.draft?JSON.stringify(data.draft):null;
       if(action==='read' && data.draft)restore(data.draft);
+      document.dispatchEvent(new Event('mathumo-config-saved'));
       say(action==='save'?'Configuration saved to your wallet profile. Research activation opens separately.':data.draft?'Your saved configuration has been restored.':'This wallet has no saved configuration yet.');
     }catch(e){say(e.code===4001?'Signature declined. Your saved configuration is unchanged.':e.message||'Request failed. Try restoring your saved configuration.');}
     finally{working=false;createButton.disabled=loadButton.disabled=false;}
   }
   form.addEventListener('submit',e=>{e.preventDefault();operation('save');});
   loadButton.onclick=()=>operation('read');
-  document.addEventListener('mathumo-wallet-change',()=>{revision=null;say('');});
+  document.addEventListener('mathumo-wallet-change',()=>{revision=null;savedDraft=null;say('');});
+  import('./community-ui.js').then(m=>m.builder({form,account:()=>current,snapshot,saved:()=>JSON.stringify(snapshot())===savedDraft?revision:null,signed,restore})).catch(()=>say('Research tools could not load. Configuration saving remains available.'));
 })();
