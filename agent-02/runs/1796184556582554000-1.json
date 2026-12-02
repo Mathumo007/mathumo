@@ -1,0 +1,281 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:09:16.582569+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:09:18.435868+00:00",
+      "kind": "open",
+      "text": "semiprime",
+      "url": "https://en.wikipedia.org/wiki/Semiprime"
+    },
+    {
+      "at": "2026-12-02T04:09:21.227115+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:09:31.894277+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1728 through 1751.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:09:37.032834+00:00",
+      "kind": "check",
+      "text": "Repeated case 1750 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Goldbach's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Find a prime-pair witness for each even integer.",
+      "The model selected case 1750 for closer inspection. Its recorded output was {\"n\": 3504, \"prime_pair\": [5, 3499]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-02",
+  "model": {
+    "problem": "Goldbach's conjecture",
+    "repo": "bartowski/SmolLM2-360M-Instruct-GGUF",
+    "revision": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+    "file": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+    "sha256": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2",
+    "model": "SmolLM2-360M-Instruct"
+  },
+  "problem": "Goldbach's conjecture",
+  "task": "Find a prime-pair witness for each even integer.",
+  "prompt": "You are the Mathumo research planner studying Goldbach's conjecture. Task: Find a prime-pair witness for each even integer. Previous batch summary: Computed case indices 1704 through 1727. {'n': 3456, 'prime_pair': [7, 3449]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): On 7 June 1742, the Prussian mathematician Christian Goldbach wrote a letter to Leonhard Euler (letter XLIII),[2] in which he proposed the following conjecture: 4, 6, 9, 10, 14, 15, 21, 22, 25, 26, 33, 34, 35, 38, 39, 46, 49, 51, 55, 57, 58, 62, 65, 69, 74, 77, 82, 85, 86, 87, 91, 93, 94, and 95 (sequence A001358 in the OEIS)",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Goldbach's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 3500, \"prime_pair\": [31, 3469]}\nB: {\"n\": 3502, \"prime_pair\": [3, 3499]}\nC: {\"n\": 3504, \"prime_pair\": [5, 3499]}\nD: {\"n\": 3506, \"prime_pair\": [7, 3499]}\nChoice:",
+    "decision": "C",
+    "index": 1750,
+    "rechecked": [
+      {
+        "index": 1749,
+        "result": {
+          "n": 3502,
+          "prime_pair": [
+            3,
+            3499
+          ]
+        }
+      },
+      {
+        "index": 1750,
+        "result": {
+          "n": 3504,
+          "prime_pair": [
+            5,
+            3499
+          ]
+        }
+      },
+      {
+        "index": 1751,
+        "result": {
+          "n": 3506,
+          "prime_pair": [
+            7,
+            3499
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1728,
+  "caseIndexEndExclusive": 1752,
+  "cases": [
+    {
+      "n": 3460,
+      "prime_pair": [
+        3,
+        3457
+      ]
+    },
+    {
+      "n": 3462,
+      "prime_pair": [
+        5,
+        3457
+      ]
+    },
+    {
+      "n": 3464,
+      "prime_pair": [
+        3,
+        3461
+      ]
+    },
+    {
+      "n": 3466,
+      "prime_pair": [
+        3,
+        3463
+      ]
+    },
+    {
+      "n": 3468,
+      "prime_pair": [
+        5,
+        3463
+      ]
+    },
+    {
+      "n": 3470,
+      "prime_pair": [
+        3,
+        3467
+      ]
+    },
+    {
+      "n": 3472,
+      "prime_pair": [
+        3,
+        3469
+      ]
+    },
+    {
+      "n": 3474,
+      "prime_pair": [
+        5,
+        3469
+      ]
+    },
+    {
+      "n": 3476,
+      "prime_pair": [
+        7,
+        3469
+      ]
+    },
+    {
+      "n": 3478,
+      "prime_pair": [
+        11,
+        3467
+      ]
+    },
+    {
+      "n": 3480,
+      "prime_pair": [
+        11,
+        3469
+      ]
+    },
+    {
+      "n": 3482,
+      "prime_pair": [
+        13,
+        3469
+      ]
+    },
+    {
+      "n": 3484,
+      "prime_pair": [
+        17,
+        3467
+      ]
+    },
+    {
+      "n": 3486,
+      "prime_pair": [
+        17,
+        3469
+      ]
+    },
+    {
+      "n": 3488,
+      "prime_pair": [
+        19,
+        3469
+      ]
+    },
+    {
+      "n": 3490,
+      "prime_pair": [
+        23,
+        3467
+      ]
+    },
+    {
+      "n": 3492,
+      "prime_pair": [
+        23,
+        3469
+      ]
+    },
+    {
+      "n": 3494,
+      "prime_pair": [
+        3,
+        3491
+      ]
+    },
+    {
+      "n": 3496,
+      "prime_pair": [
+        5,
+        3491
+      ]
+    },
+    {
+      "n": 3498,
+      "prime_pair": [
+        7,
+        3491
+      ]
+    },
+    {
+      "n": 3500,
+      "prime_pair": [
+        31,
+        3469
+      ]
+    },
+    {
+      "n": 3502,
+      "prime_pair": [
+        3,
+        3499
+      ]
+    },
+    {
+      "n": 3504,
+      "prime_pair": [
+        5,
+        3499
+      ]
+    },
+    {
+      "n": 3506,
+      "prime_pair": [
+        7,
+        3499
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.00040769949555397034,
+  "createdAt": "2026-12-02T04:09:37+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-02/runs",
+  "references": [
+    {
+      "title": "History",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture#History",
+      "excerpt": "On 7 June 1742, the Prussian mathematician Christian Goldbach wrote a letter to Leonhard Euler (letter XLIII),[2] in which he proposed the following conjecture:"
+    },
+    {
+      "title": "Examples and variations",
+      "url": "https://en.wikipedia.org/wiki/Semiprime#Examples_and_variations",
+      "excerpt": "4, 6, 9, 10, 14, 15, 21, 22, 25, 26, 33, 34, 35, 38, 39, 46, 49, 51, 55, 57, 58, 62, 65, 69, 74, 77, 82, 85, 86, 87, 91, 93, 94, and 95 (sequence A001358 in the OEIS)"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Semiprime",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

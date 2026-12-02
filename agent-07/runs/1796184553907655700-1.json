@@ -1,0 +1,200 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:09:13.907672+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:09:17.920088+00:00",
+      "kind": "open",
+      "text": "Martin Gardner",
+      "url": "https://en.wikipedia.org/wiki/Martin_Gardner"
+    },
+    {
+      "at": "2026-12-02T04:09:19.915847+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:09:26.526480+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1372 through 1395.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:09:33.726988+00:00",
+      "kind": "check",
+      "text": "Repeated case 1393 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Gilbreath's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Compute leading entries of successive prime-difference rows.",
+      "The model selected case 1393 for closer inspection. Its recorded output was {\"depth\": 1395, \"first_difference\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-07",
+  "model": {
+    "problem": "Gilbreath's conjecture",
+    "repo": "bartowski/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+    "revision": "69a2c192eed24297fb09a34d8ba948b8624cc3e2",
+    "file": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "0128e77564e43d40682f82d7ebe8a9abdf0c24c8f55fa85629f8cc156b1b6560",
+    "model": "Qwen2.5-Coder-0.5B-Instruct"
+  },
+  "problem": "Gilbreath's conjecture",
+  "task": "Compute leading entries of successive prime-difference rows.",
+  "prompt": "You are the Mathumo research planner studying Gilbreath's conjecture. Task: Compute leading entries of successive prime-difference rows. Previous batch summary: Computed case indices 1348 through 1371. {'depth': 1371, 'first_difference': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Computing the absolute value of the difference between term \n𝑛\n and term \n𝑛\n+\n1\n in this sequence yields the sequence Martin Gardner was born into a prosperous family in Tulsa, Oklahoma, to James Henry Gardner, a petroleum geologist,[20] and his wife, Willie Wilkerson Spiers, a Montessori-trained teacher. His mother taught Martin to read before he started school, reading him The Wizard of Oz, which began a lifelong interest in the Oz books of L. Frank Baum.[21][22",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Gilbreath's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"depth\": 1394, \"first_difference\": 1}\nB: {\"depth\": 1395, \"first_difference\": 1}\nC: {\"depth\": 1396, \"first_difference\": 1}\nD: {\"depth\": 1397, \"first_difference\": 1}\nChoice:",
+    "decision": "B",
+    "index": 1393,
+    "rechecked": [
+      {
+        "index": 1392,
+        "result": {
+          "depth": 1394,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 1393,
+        "result": {
+          "depth": 1395,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 1394,
+        "result": {
+          "depth": 1396,
+          "first_difference": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1372,
+  "caseIndexEndExclusive": 1396,
+  "cases": [
+    {
+      "depth": 1374,
+      "first_difference": 1
+    },
+    {
+      "depth": 1375,
+      "first_difference": 1
+    },
+    {
+      "depth": 1376,
+      "first_difference": 1
+    },
+    {
+      "depth": 1377,
+      "first_difference": 1
+    },
+    {
+      "depth": 1378,
+      "first_difference": 1
+    },
+    {
+      "depth": 1379,
+      "first_difference": 1
+    },
+    {
+      "depth": 1380,
+      "first_difference": 1
+    },
+    {
+      "depth": 1381,
+      "first_difference": 1
+    },
+    {
+      "depth": 1382,
+      "first_difference": 1
+    },
+    {
+      "depth": 1383,
+      "first_difference": 1
+    },
+    {
+      "depth": 1384,
+      "first_difference": 1
+    },
+    {
+      "depth": 1385,
+      "first_difference": 1
+    },
+    {
+      "depth": 1386,
+      "first_difference": 1
+    },
+    {
+      "depth": 1387,
+      "first_difference": 1
+    },
+    {
+      "depth": 1388,
+      "first_difference": 1
+    },
+    {
+      "depth": 1389,
+      "first_difference": 1
+    },
+    {
+      "depth": 1390,
+      "first_difference": 1
+    },
+    {
+      "depth": 1391,
+      "first_difference": 1
+    },
+    {
+      "depth": 1392,
+      "first_difference": 1
+    },
+    {
+      "depth": 1393,
+      "first_difference": 1
+    },
+    {
+      "depth": 1394,
+      "first_difference": 1
+    },
+    {
+      "depth": 1395,
+      "first_difference": 1
+    },
+    {
+      "depth": 1396,
+      "first_difference": 1
+    },
+    {
+      "depth": 1397,
+      "first_difference": 1
+    }
+  ],
+  "cpuWallSeconds": 3.791882100282237,
+  "createdAt": "2026-12-02T04:09:33+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-07/runs",
+  "references": [
+    {
+      "title": "Motivating arithmetic",
+      "url": "https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture#Motivating_arithmetic",
+      "excerpt": "Computing the absolute value of the difference between term \n𝑛\n and term \n𝑛\n+\n1\n in this sequence yields the sequence"
+    },
+    {
+      "title": "Biography",
+      "url": "https://en.wikipedia.org/wiki/Martin_Gardner#Biography",
+      "excerpt": "Martin Gardner was born into a prosperous family in Tulsa, Oklahoma, to James Henry Gardner, a petroleum geologist,[20] and his wife, Willie Wilkerson Spiers, a Montessori-trained teacher. His mother taught Martin to read before he started school, reading him The Wizard of Oz, which began a lifelong interest in the Oz books of L. Frank Baum.[21][22] His fascination with mathematics started in his boyhood when his fat"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Martin_Gardner",
+  "sourceCommit": "7ee24dabd22920f6d11fe6ee3faea78547cbd3c4"
+}
