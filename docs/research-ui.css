@@ -25,5 +25,8 @@
 .note-byline{font-size:13px}.note-byline time{color:#adadb4;font-size:12px}
 .home-notebook h3{font-size:clamp(18px,2.2vw,26px);margin:12px 0 8px;line-height:1.3;overflow-wrap:anywhere}
 .note-links a,.home-chalk .chalk-link{display:inline-block;font-size:14px;color:#edab82;text-underline-offset:4px;padding-block:6px}
-.home-chalk .guide-links h3{font-size:15px;margin:0 0 8px}
+.home-chalk .guide-links{display:flex;flex-direction:column;align-self:start;min-width:0;gap:0}
+.home-chalk .guide-links h3{margin:0 0 6px;font-size:15px;line-height:1.4}
+.home-chalk .guide-links a{display:flex;align-items:center;box-sizing:border-box;min-height:44px;padding:10px 0;line-height:1.45}
+.home-chalk .guide-links a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media(max-width:700px){.home-notebook{grid-template-columns:1fr}.home-chalk{grid-template-columns:1fr}.note-links{row-gap:2px}}
