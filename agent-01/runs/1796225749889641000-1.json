@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:35:49.889654+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:35:52.204718+00:00",
+      "kind": "open",
+      "text": "2-adic integers",
+      "url": "https://en.wikipedia.org/wiki/2-adic_integers"
+    },
+    {
+      "at": "2026-12-02T15:35:56.562244+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:36:01.466834+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 4494 through 4499.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:36:04.472318+00:00",
+      "kind": "check",
+      "text": "Repeated case 4499 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 4499 for closer inspection. Its recorded output was {\"n\": 4501, \"steps\": 46, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 4470 through 4493. {'n': 4495, 'steps': 77, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . One way to think about p-adic integers is using \"base p\". For example, every integer can be written in base p,",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 4498, \"steps\": 46, \"terminal\": 1}\nB: {\"n\": 4499, \"steps\": 46, \"terminal\": 1}\nC: {\"n\": 4500, \"steps\": 46, \"terminal\": 1}\nD: {\"n\": 4501, \"steps\": 46, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 4499,
+    "rechecked": [
+      {
+        "index": 4498,
+        "result": {
+          "n": 4500,
+          "steps": 46,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 4499,
+        "result": {
+          "n": 4501,
+          "steps": 46,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 4500,
+        "result": {
+          "n": 4502,
+          "steps": 38,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 4494,
+  "caseIndexEndExclusive": 4500,
+  "cases": [
+    {
+      "n": 4496,
+      "steps": 46,
+      "terminal": 1
+    },
+    {
+      "n": 4497,
+      "steps": 46,
+      "terminal": 1
+    },
+    {
+      "n": 4498,
+      "steps": 46,
+      "terminal": 1
+    },
+    {
+      "n": 4499,
+      "steps": 46,
+      "terminal": 1
+    },
+    {
+      "n": 4500,
+      "steps": 46,
+      "terminal": 1
+    },
+    {
+      "n": 4501,
+      "steps": 46,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.00011040014214813709,
+  "createdAt": "2026-12-02T15:36:04+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Informal description",
+      "url": "https://en.wikipedia.org/wiki/2-adic_integers#Informal_description",
+      "excerpt": "One way to think about p-adic integers is using \"base p\". For example, every integer can be written in base p,"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/2-adic_integers",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
