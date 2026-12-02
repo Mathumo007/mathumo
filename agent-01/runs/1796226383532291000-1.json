@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:46:23.532299+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:46:25.665384+00:00",
+      "kind": "open",
+      "text": "entire function",
+      "url": "https://en.wikipedia.org/wiki/Entire_function"
+    },
+    {
+      "at": "2026-12-02T15:46:27.186229+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:46:34.092466+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 5184 through 5189.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:46:36.660936+00:00",
+      "kind": "check",
+      "text": "Repeated case 5189 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 5189 for closer inspection. Its recorded output was {\"n\": 5191, \"steps\": 72, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 5160 through 5183. {'n': 5185, 'steps': 41, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . Entire functions may grow as fast as any increasing function: for any increasing function \n𝑔\n:\n[\n0\n,\n∞\n)\n→\n[\n0\n,\n∞\n)\n there exists an entire function \n𝑓\n such that \n𝑓\n(\n𝑥\n)\n>\n𝑔\n(\n|\n𝑥\n|\n)\n for all real ⁠\n𝑥\n⁠. Such a function \n𝑓\n may be easily found of the form:\n𝑓\n(\n𝑧\n)\n=\n𝑐\n+\n∑\n𝑘\n=\n1\n∞\n(\n𝑧\n𝑘\n)\n𝑛\n𝑘\nfor a constant \n𝑐\n and a strictly increasing sequence",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 5188, \"steps\": 103, \"terminal\": 1}\nB: {\"n\": 5189, \"steps\": 103, \"terminal\": 1}\nC: {\"n\": 5190, \"steps\": 103, \"terminal\": 1}\nD: {\"n\": 5191, \"steps\": 72, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 5189,
+    "rechecked": [
+      {
+        "index": 5188,
+        "result": {
+          "n": 5190,
+          "steps": 103,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 5189,
+        "result": {
+          "n": 5191,
+          "steps": 72,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 5190,
+        "result": {
+          "n": 5192,
+          "steps": 147,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 5184,
+  "caseIndexEndExclusive": 5190,
+  "cases": [
+    {
+      "n": 5186,
+      "steps": 41,
+      "terminal": 1
+    },
+    {
+      "n": 5187,
+      "steps": 41,
+      "terminal": 1
+    },
+    {
+      "n": 5188,
+      "steps": 103,
+      "terminal": 1
+    },
+    {
+      "n": 5189,
+      "steps": 103,
+      "terminal": 1
+    },
+    {
+      "n": 5190,
+      "steps": 103,
+      "terminal": 1
+    },
+    {
+      "n": 5191,
+      "steps": 72,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.00011079991236329079,
+  "createdAt": "2026-12-02T15:46:36+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Growth",
+      "url": "https://en.wikipedia.org/wiki/Entire_function#Growth",
+      "excerpt": "Entire functions may grow as fast as any increasing function: for any increasing function \n𝑔\n:\n[\n0\n,\n∞\n)\n→\n[\n0\n,\n∞\n)\n there exists an entire function \n𝑓\n such that \n𝑓\n(\n𝑥\n)\n>\n𝑔\n(\n|\n𝑥\n|\n)\n for all real ⁠\n𝑥\n⁠. Such a function \n𝑓\n may be easily found of the form:\n𝑓\n(\n𝑧\n)\n=\n𝑐\n+\n∑\n𝑘\n=\n1\n∞\n(\n𝑧\n𝑘\n)\n𝑛\n𝑘\nfor a constant \n𝑐\n and a strictly increasing sequence of positive integers ⁠\n𝑛\n𝑘\n⁠. Any such sequence defines an entire fun"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Entire_function",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
