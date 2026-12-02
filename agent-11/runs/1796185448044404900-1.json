@@ -1,0 +1,389 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:24:08.044418+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:24:15.628600+00:00",
+      "kind": "open",
+      "text": "number theory",
+      "url": "https://en.wikipedia.org/wiki/Number_theory"
+    },
+    {
+      "at": "2026-12-02T04:24:18.566417+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:24:38.602122+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1752 through 1775.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:24:50.429253+00:00",
+      "kind": "check",
+      "text": "Repeated case 1773 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Lonely runner / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Construct rational separation times for a three-runner subfamily.",
+      "The model selected case 1773 for closer inspection. Its recorded output was {\"speeds\": [0, 1, 1775], \"witness\": [3550, 10650]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-11",
+  "model": {
+    "problem": "Lonely runner",
+    "repo": "bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
+    "revision": "9cc28b17e86fa2415fcb070f8ee5ec27c965aa61",
+    "file": "DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf",
+    "sha256": "1741e5b2d062b07acf048bf0d2c514dadf2a48f94e2b4aa0cfe069af3838ee2f",
+    "model": "DeepSeek-R1-Distill-Qwen-1.5B"
+  },
+  "problem": "Lonely runner",
+  "task": "Construct rational separation times for a three-runner subfamily.",
+  "prompt": "You are the Mathumo research planner studying Lonely runner. Task: Construct rational separation times for a three-runner subfamily. Previous batch summary: Computed case indices 1728 through 1751. {'speeds': [0, 1, 1751], 'witness': [3502, 10506]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For a given setup of runners, let \n𝛿\n denote the smallest of the runners' maximum distances of loneliness, and the gap of loneliness[11] \n𝛿\n𝑛\n denote the minimum \n𝛿\n across all setups with \n𝑛\n runners. In this notation, the conjecture asserts that \n𝛿\n𝑛\n≥\n1\n/\n𝑛\n, a bound which, if correct, cannot be improved. For example, if the runner to be lonely  Elementary number theory deals with the topics in number theory by means of basic methods in arithmetic.[4] Its primary subjects of study are divisibility, factorization, and primality, as well as congruences in modular arithmetic.[71][12] Other topics in elementary number theory include Diophantine equations, continued fractions, integer partition",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Lonely runner. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"speeds\": [0, 1, 1774], \"witness\": [3548, 10644]}\nB: {\"speeds\": [0, 1, 1775], \"witness\": [3550, 10650]}\nC: {\"speeds\": [0, 1, 1776], \"witness\": [3554, 10656]}\nD: {\"speeds\": [0, 1, 1777], \"witness\": [3554, 10662]}\nChoice:",
+    "decision": "B",
+    "index": 1773,
+    "rechecked": [
+      {
+        "index": 1772,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1774
+          ],
+          "witness": [
+            3548,
+            10644
+          ]
+        }
+      },
+      {
+        "index": 1773,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1775
+          ],
+          "witness": [
+            3550,
+            10650
+          ]
+        }
+      },
+      {
+        "index": 1774,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1776
+          ],
+          "witness": [
+            3554,
+            10656
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1752,
+  "caseIndexEndExclusive": 1776,
+  "cases": [
+    {
+      "speeds": [
+        0,
+        1,
+        1754
+      ],
+      "witness": [
+        3508,
+        10524
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1755
+      ],
+      "witness": [
+        3512,
+        10530
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1756
+      ],
+      "witness": [
+        3512,
+        10536
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1757
+      ],
+      "witness": [
+        3514,
+        10542
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1758
+      ],
+      "witness": [
+        3518,
+        10548
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1759
+      ],
+      "witness": [
+        3518,
+        10554
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1760
+      ],
+      "witness": [
+        3520,
+        10560
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1761
+      ],
+      "witness": [
+        3524,
+        10566
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1762
+      ],
+      "witness": [
+        3524,
+        10572
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1763
+      ],
+      "witness": [
+        3526,
+        10578
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1764
+      ],
+      "witness": [
+        3530,
+        10584
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1765
+      ],
+      "witness": [
+        3530,
+        10590
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1766
+      ],
+      "witness": [
+        3532,
+        10596
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1767
+      ],
+      "witness": [
+        3536,
+        10602
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1768
+      ],
+      "witness": [
+        3536,
+        10608
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1769
+      ],
+      "witness": [
+        3538,
+        10614
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1770
+      ],
+      "witness": [
+        3542,
+        10620
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1771
+      ],
+      "witness": [
+        3542,
+        10626
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1772
+      ],
+      "witness": [
+        3544,
+        10632
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1773
+      ],
+      "witness": [
+        3548,
+        10638
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1774
+      ],
+      "witness": [
+        3548,
+        10644
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1775
+      ],
+      "witness": [
+        3550,
+        10650
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1776
+      ],
+      "witness": [
+        3554,
+        10656
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1777
+      ],
+      "witness": [
+        3554,
+        10662
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.12472069985233247,
+  "createdAt": "2026-12-02T04:24:50+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-11/runs",
+  "references": [
+    {
+      "title": "Known results",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture#Known_results",
+      "excerpt": "For a given setup of runners, let \n𝛿\n denote the smallest of the runners' maximum distances of loneliness, and the gap of loneliness[11] \n𝛿\n𝑛\n denote the minimum \n𝛿\n across all setups with \n𝑛\n runners. In this notation, the conjecture asserts that \n𝛿\n𝑛\n≥\n1\n/\n𝑛\n, a bound which, if correct, cannot be improved. For example, if the runner to be lonely is stationary and speeds \n𝑣\n𝑖\n=\n𝑖\n are chosen, then there is no time a"
+    },
+    {
+      "title": "Main subdivisions",
+      "url": "https://en.wikipedia.org/wiki/Number_theory#Main_subdivisions",
+      "excerpt": "Elementary number theory deals with the topics in number theory by means of basic methods in arithmetic.[4] Its primary subjects of study are divisibility, factorization, and primality, as well as congruences in modular arithmetic.[71][12] Other topics in elementary number theory include Diophantine equations, continued fractions, integer partitions, and Diophantine approximations.[72]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Number_theory",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

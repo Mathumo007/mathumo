@@ -1,0 +1,227 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:24:31.651791+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Euler_brick"
+    },
+    {
+      "at": "2026-12-02T04:24:36.205051+00:00",
+      "kind": "open",
+      "text": "Saunderson",
+      "url": "https://en.wikipedia.org/wiki/Nicholas_Saunderson"
+    },
+    {
+      "at": "2026-12-02T04:24:38.334618+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:24:57.603946+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1848 through 1871.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:25:07.407738+00:00",
+      "kind": "check",
+      "text": "Repeated case 1870 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Perfect cuboid / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Search integer cuboids by largest edge and test all four diagonals.",
+      "The model selected case 1870 for closer inspection. Its recorded output was {\"largest_edge\": 1871, \"euler_bricks\": 0, \"perfect_cuboids\": []}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-09",
+  "model": {
+    "problem": "Perfect cuboid",
+    "repo": "bartowski/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "revision": "1af47f78b1f9b0c242fabe43f7a365d5a67f3207",
+    "file": "Qwen2.5-Coder-1.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "f530705d447660a4336c329981af164b471b60b974b1d808d57e8ec9fe23b239",
+    "model": "Qwen2.5-Coder-1.5B-Instruct"
+  },
+  "problem": "Perfect cuboid",
+  "task": "Search integer cuboids by largest edge and test all four diagonals.",
+  "prompt": "You are the Mathumo research planner studying Perfect cuboid. Task: Search integer cuboids by largest edge and test all four diagonals. Previous batch summary: Computed case indices 1824 through 1847. {'largest_edge': 1847, 'euler_bricks': 0, 'perfect_cuboids': []}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): The smallest Euler brick, discovered by Paul Halcke in 1719, has edges (a, b, c) = (44, 117, 240) and face diagonals (d, e, f ) = (125, 244, 267).[2] Some other small primitive solutions, given as edges (a, b, c) — face diagonals (d, e, f), are below: His importance was as a charismatic and skilled teacher at exactly the time when mathematics started to become important at University of Cambridge. Part of Saunderson's role as the Lucasian professor was to disseminate the Principia Mathematica so that it was accessible to undergraduates and college tutors. Ultimately through his teaching during h",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Perfect cuboid. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"largest_edge\": 1869, \"euler_bricks\": 0, \"perfect_cuboids\": []}\nB: {\"largest_edge\": 1870, \"euler_bricks\": 0, \"perfect_cuboids\": []}\nC: {\"largest_edge\": 1871, \"euler_bricks\": 0, \"perfect_cuboids\": []}\nD: {\"largest_edge\": 1872, \"euler_bricks\": 0, \"perfect_cuboids\": []}\nChoice:",
+    "decision": "C",
+    "index": 1870,
+    "rechecked": [
+      {
+        "index": 1869,
+        "result": {
+          "largest_edge": 1870,
+          "euler_bricks": 0,
+          "perfect_cuboids": []
+        }
+      },
+      {
+        "index": 1870,
+        "result": {
+          "largest_edge": 1871,
+          "euler_bricks": 0,
+          "perfect_cuboids": []
+        }
+      },
+      {
+        "index": 1871,
+        "result": {
+          "largest_edge": 1872,
+          "euler_bricks": 0,
+          "perfect_cuboids": []
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1848,
+  "caseIndexEndExclusive": 1872,
+  "cases": [
+    {
+      "largest_edge": 1849,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1850,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1851,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1852,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1853,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1854,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1855,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1856,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1857,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1858,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1859,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1860,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1861,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1862,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1863,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1864,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1865,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1866,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1867,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1868,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1869,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1870,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1871,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1872,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    }
+  ],
+  "cpuWallSeconds": 0.01737530017271638,
+  "createdAt": "2026-12-02T04:25:07+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-09/runs",
+  "references": [
+    {
+      "title": "Examples",
+      "url": "https://en.wikipedia.org/wiki/Euler_brick#Examples",
+      "excerpt": "The smallest Euler brick, discovered by Paul Halcke in 1719, has edges (a, b, c) = (44, 117, 240) and face diagonals (d, e, f ) = (125, 244, 267).[2] Some other small primitive solutions, given as edges (a, b, c) — face diagonals (d, e, f), are below:"
+    },
+    {
+      "title": "Mathematics",
+      "url": "https://en.wikipedia.org/wiki/Nicholas_Saunderson#Mathematics",
+      "excerpt": "His importance was as a charismatic and skilled teacher at exactly the time when mathematics started to become important at University of Cambridge. Part of Saunderson's role as the Lucasian professor was to disseminate the Principia Mathematica so that it was accessible to undergraduates and college tutors. Ultimately through his teaching during his term in office, he reformed the decaying, traditional curriculum of"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Nicholas_Saunderson",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

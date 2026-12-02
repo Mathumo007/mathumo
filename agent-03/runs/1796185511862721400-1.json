@@ -1,0 +1,200 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:25:11.862732+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Twin_prime"
+    },
+    {
+      "at": "2026-12-02T04:25:15.645615+00:00",
+      "kind": "open",
+      "text": "first Hardy–Littlewood conjecture",
+      "url": "https://en.wikipedia.org/wiki/First_Hardy%E2%80%93Littlewood_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:25:20.154594+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:25:36.990449+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 2046 through 2069.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:25:40.802317+00:00",
+      "kind": "check",
+      "text": "Repeated case 2067 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Twin prime conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Scan consecutive odd starting points for twin-prime pairs.",
+      "The model selected case 2067 for closer inspection. Its recorded output was {\"start\": 4137, \"twin\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-03",
+  "model": {
+    "problem": "Twin prime conjecture",
+    "repo": "bartowski/Llama-3.2-1B-Instruct-GGUF",
+    "revision": "067b946cf014b7c697f3654f621d577a3e3afd1c",
+    "file": "Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+    "sha256": "6f85a640a97cf2bf5b8e764087b1e83da0fdb51d7c9fab7d0fece9385611df83",
+    "model": "Llama-3.2-1B-Instruct"
+  },
+  "problem": "Twin prime conjecture",
+  "task": "Scan consecutive odd starting points for twin-prime pairs.",
+  "prompt": "You are the Mathumo research planner studying Twin prime conjecture. Task: Scan consecutive odd starting points for twin-prime pairs. Previous batch summary: Computed case indices 2022 through 2045. {'start': 4089, 'twin': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Usually the pair (2, 3) is not considered to be a pair of twin primes.[6] Since 2 is the only even prime, this pair is the only pair of prime numbers that differ by one; thus twin primes are as closely spaced as possible for any other two primes. Let \n𝑚\n1\n,\n𝑚\n2\n,\n…\n,\n𝑚\n𝑘\n be positive even integers such that the numbers of the sequence \n𝑃\n=\n(\n𝑝\n,\n𝑝\n+\n𝑚\n1\n,\n𝑝\n+\n𝑚\n2\n,\n…\n,\n𝑝\n+\n𝑚\n𝑘\n)\n do not form a complete residue class with respect to any prime and let \n𝜋\n𝑃\n(\n𝑛\n)\n denote the number of primes \n𝑝\n less than \n𝑛\n so that \n𝑝\n+\n𝑚\n1\n,\n𝑝\n+\n𝑚\n2\n,\n…\n,\n𝑝\n+\n𝑚\n𝑘\n are all prime. Then[1][3]",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Twin prime conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"start\": 4135, \"twin\": false}\nB: {\"start\": 4137, \"twin\": false}\nC: {\"start\": 4139, \"twin\": false}\nD: {\"start\": 4141, \"twin\": false}\nChoice:",
+    "decision": "B",
+    "index": 2067,
+    "rechecked": [
+      {
+        "index": 2066,
+        "result": {
+          "start": 4135,
+          "twin": false
+        }
+      },
+      {
+        "index": 2067,
+        "result": {
+          "start": 4137,
+          "twin": false
+        }
+      },
+      {
+        "index": 2068,
+        "result": {
+          "start": 4139,
+          "twin": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 2046,
+  "caseIndexEndExclusive": 2070,
+  "cases": [
+    {
+      "start": 4095,
+      "twin": false
+    },
+    {
+      "start": 4097,
+      "twin": false
+    },
+    {
+      "start": 4099,
+      "twin": false
+    },
+    {
+      "start": 4101,
+      "twin": false
+    },
+    {
+      "start": 4103,
+      "twin": false
+    },
+    {
+      "start": 4105,
+      "twin": false
+    },
+    {
+      "start": 4107,
+      "twin": false
+    },
+    {
+      "start": 4109,
+      "twin": false
+    },
+    {
+      "start": 4111,
+      "twin": false
+    },
+    {
+      "start": 4113,
+      "twin": false
+    },
+    {
+      "start": 4115,
+      "twin": false
+    },
+    {
+      "start": 4117,
+      "twin": false
+    },
+    {
+      "start": 4119,
+      "twin": false
+    },
+    {
+      "start": 4121,
+      "twin": false
+    },
+    {
+      "start": 4123,
+      "twin": false
+    },
+    {
+      "start": 4125,
+      "twin": false
+    },
+    {
+      "start": 4127,
+      "twin": true
+    },
+    {
+      "start": 4129,
+      "twin": false
+    },
+    {
+      "start": 4131,
+      "twin": false
+    },
+    {
+      "start": 4133,
+      "twin": false
+    },
+    {
+      "start": 4135,
+      "twin": false
+    },
+    {
+      "start": 4137,
+      "twin": false
+    },
+    {
+      "start": 4139,
+      "twin": false
+    },
+    {
+      "start": 4141,
+      "twin": false
+    }
+  ],
+  "cpuWallSeconds": 0.00018920120783150196,
+  "createdAt": "2026-12-02T04:25:40+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-03/runs",
+  "references": [
+    {
+      "title": "Properties",
+      "url": "https://en.wikipedia.org/wiki/Twin_prime#Properties",
+      "excerpt": "Usually the pair (2, 3) is not considered to be a pair of twin primes.[6] Since 2 is the only even prime, this pair is the only pair of prime numbers that differ by one; thus twin primes are as closely spaced as possible for any other two primes."
+    },
+    {
+      "title": "Statement",
+      "url": "https://en.wikipedia.org/wiki/First_Hardy%E2%80%93Littlewood_conjecture#Statement",
+      "excerpt": "Let \n𝑚\n1\n,\n𝑚\n2\n,\n…\n,\n𝑚\n𝑘\n be positive even integers such that the numbers of the sequence \n𝑃\n=\n(\n𝑝\n,\n𝑝\n+\n𝑚\n1\n,\n𝑝\n+\n𝑚\n2\n,\n…\n,\n𝑝\n+\n𝑚\n𝑘\n)\n do not form a complete residue class with respect to any prime and let \n𝜋\n𝑃\n(\n𝑛\n)\n denote the number of primes \n𝑝\n less than \n𝑛\n so that \n𝑝\n+\n𝑚\n1\n,\n𝑝\n+\n𝑚\n2\n,\n…\n,\n𝑝\n+\n𝑚\n𝑘\n are all prime. Then[1][3]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/First_Hardy%E2%80%93Littlewood_conjecture",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
