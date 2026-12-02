@@ -1,0 +1,389 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:17:47.962863+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:17:54.262222+00:00",
+      "kind": "open",
+      "text": "algebraic function fields",
+      "url": "https://en.wikipedia.org/wiki/Algebraic_function_field"
+    },
+    {
+      "at": "2026-12-02T04:17:59.716594+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:18:16.824495+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1488 through 1511.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:18:27.404593+00:00",
+      "kind": "check",
+      "text": "Repeated case 1509 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Lonely runner / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Construct rational separation times for a three-runner subfamily.",
+      "The model selected case 1509 for closer inspection. Its recorded output was {\"speeds\": [0, 1, 1511], \"witness\": [3022, 9066]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-11",
+  "model": {
+    "problem": "Lonely runner",
+    "repo": "bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
+    "revision": "9cc28b17e86fa2415fcb070f8ee5ec27c965aa61",
+    "file": "DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf",
+    "sha256": "1741e5b2d062b07acf048bf0d2c514dadf2a48f94e2b4aa0cfe069af3838ee2f",
+    "model": "DeepSeek-R1-Distill-Qwen-1.5B"
+  },
+  "problem": "Lonely runner",
+  "task": "Construct rational separation times for a three-runner subfamily.",
+  "prompt": "You are the Mathumo research planner studying Lonely runner. Task: Construct rational separation times for a three-runner subfamily. Previous batch summary: Computed case indices 1464 through 1487. {'speeds': [0, 1, 1487], 'witness': [2974, 8922]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For a given setup of runners, let \n𝛿\n denote the smallest of the runners' maximum distances of loneliness, and the gap of loneliness[11] \n𝛿\n𝑛\n denote the minimum \n𝛿\n across all setups with \n𝑛\n runners. In this notation, the conjecture asserts that \n𝛿\n𝑛\n≥\n1\n/\n𝑛\n, a bound which, if correct, cannot be improved. For example, if the runner to be lonely  The function field of an algebraic variety of dimension \n𝑛\n over \n𝑘\n is an algebraic function field of \n𝑛\n variables over \n𝑘\n. Two varieties are birationally equivalent if and only if their function fields are isomorphic (but note that non-isomorphic varieties may have the same function field). Assigning to each variety its function field yields a",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Lonely runner. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"speeds\": [0, 1, 1510], \"witness\": [3020, 9060]}\nB: {\"speeds\": [0, 1, 1511], \"witness\": [3022, 9066]}\nC: {\"speeds\": [0, 1, 1512], \"witness\": [3026, 9072]}\nD: {\"speeds\": [0, 1, 1513], \"witness\": [3026, 9078]}\nChoice:",
+    "decision": "B",
+    "index": 1509,
+    "rechecked": [
+      {
+        "index": 1508,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1510
+          ],
+          "witness": [
+            3020,
+            9060
+          ]
+        }
+      },
+      {
+        "index": 1509,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1511
+          ],
+          "witness": [
+            3022,
+            9066
+          ]
+        }
+      },
+      {
+        "index": 1510,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1512
+          ],
+          "witness": [
+            3026,
+            9072
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1488,
+  "caseIndexEndExclusive": 1512,
+  "cases": [
+    {
+      "speeds": [
+        0,
+        1,
+        1490
+      ],
+      "witness": [
+        2980,
+        8940
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1491
+      ],
+      "witness": [
+        2984,
+        8946
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1492
+      ],
+      "witness": [
+        2984,
+        8952
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1493
+      ],
+      "witness": [
+        2986,
+        8958
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1494
+      ],
+      "witness": [
+        2990,
+        8964
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1495
+      ],
+      "witness": [
+        2990,
+        8970
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1496
+      ],
+      "witness": [
+        2992,
+        8976
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1497
+      ],
+      "witness": [
+        2996,
+        8982
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1498
+      ],
+      "witness": [
+        2996,
+        8988
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1499
+      ],
+      "witness": [
+        2998,
+        8994
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1500
+      ],
+      "witness": [
+        3002,
+        9000
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1501
+      ],
+      "witness": [
+        3002,
+        9006
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1502
+      ],
+      "witness": [
+        3004,
+        9012
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1503
+      ],
+      "witness": [
+        3008,
+        9018
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1504
+      ],
+      "witness": [
+        3008,
+        9024
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1505
+      ],
+      "witness": [
+        3010,
+        9030
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1506
+      ],
+      "witness": [
+        3014,
+        9036
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1507
+      ],
+      "witness": [
+        3014,
+        9042
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1508
+      ],
+      "witness": [
+        3016,
+        9048
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1509
+      ],
+      "witness": [
+        3020,
+        9054
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1510
+      ],
+      "witness": [
+        3020,
+        9060
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1511
+      ],
+      "witness": [
+        3022,
+        9066
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1512
+      ],
+      "witness": [
+        3026,
+        9072
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1513
+      ],
+      "witness": [
+        3026,
+        9078
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.0775649999268353,
+  "createdAt": "2026-12-02T04:18:27+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-11/runs",
+  "references": [
+    {
+      "title": "Known results",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture#Known_results",
+      "excerpt": "For a given setup of runners, let \n𝛿\n denote the smallest of the runners' maximum distances of loneliness, and the gap of loneliness[11] \n𝛿\n𝑛\n denote the minimum \n𝛿\n across all setups with \n𝑛\n runners. In this notation, the conjecture asserts that \n𝛿\n𝑛\n≥\n1\n/\n𝑛\n, a bound which, if correct, cannot be improved. For example, if the runner to be lonely is stationary and speeds \n𝑣\n𝑖\n=\n𝑖\n are chosen, then there is no time a"
+    },
+    {
+      "title": "Function fields arising from varieties, curves and Riemann surfaces",
+      "url": "https://en.wikipedia.org/wiki/Algebraic_function_field#Function_fields_arising_from_varieties%2C_curves_and_Riemann_surfaces",
+      "excerpt": "The function field of an algebraic variety of dimension \n𝑛\n over \n𝑘\n is an algebraic function field of \n𝑛\n variables over \n𝑘\n. Two varieties are birationally equivalent if and only if their function fields are isomorphic (but note that non-isomorphic varieties may have the same function field). Assigning to each variety its function field yields a duality (contravariant equivalence) between the category of varieties "
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Algebraic_function_field",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

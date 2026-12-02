@@ -1,0 +1,308 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:17:15.830834+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:17:27.600726+00:00",
+      "kind": "open",
+      "text": "effectively computable",
+      "url": "https://en.wikipedia.org/wiki/Effectively_computable"
+    },
+    {
+      "at": "2026-12-02T04:17:36.528865+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:18:04.102810+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 288 through 311.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:18:21.178328+00:00",
+      "kind": "check",
+      "text": "Repeated case 311 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "abc conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Search coprime a + b = c triples for small radicals.",
+      "The model selected case 311 for closer inspection. Its recorded output was {\"c\": 314, \"min_radical_witness\": [25, 289, 26690]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-10",
+  "model": {
+    "problem": "abc conjecture",
+    "repo": "bartowski/gemma-2-2b-it-GGUF",
+    "revision": "855f67caed130e1befc571b52bd181be2e858883",
+    "file": "gemma-2-2b-it-Q4_K_M.gguf",
+    "sha256": "e0aee85060f168f0f2d8473d7ea41ce2f3230c1bc1374847505ea599288a7787",
+    "model": "gemma-2-2b-it"
+  },
+  "problem": "abc conjecture",
+  "task": "Search coprime a + b = c triples for small radicals.",
+  "prompt": "You are the Mathumo research planner studying abc conjecture. Task: Search coprime a + b = c triples for small radicals. Previous batch summary: Computed case indices 282 through 287. {'c': 290, 'min_radical_witness': [1, 289, 4930]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): The abc conjecture implies that c can be bounded above by a near-linear function of the radical of abc. Bounds are known that are exponential. Specifically, the following bounds have been proven: Computability of a function is an informal notion. One way to describe it is to say that a function is computable if its value can be obtained by an effective procedure. With more rigor, a function \n𝑓\n:\nℕ\n𝑘\n→\nℕ\n is computable if there is an effective procedure that, given any k-tuple \n𝐱\n of natural numbers, will produce the value \n𝑓\n(\n𝐱\n)\n.[1] In a",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying abc conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"c\": 311, \"min_radical_witness\": [68, 243, 31722]}\nB: {\"c\": 312, \"min_radical_witness\": [1, 311, 24258]}\nC: {\"c\": 313, \"min_radical_witness\": [25, 288, 9390]}\nD: {\"c\": 314, \"min_radical_witness\": [25, 289, 26690]}\nChoice:",
+    "decision": "D",
+    "index": 311,
+    "rechecked": [
+      {
+        "index": 310,
+        "result": {
+          "c": 313,
+          "min_radical_witness": [
+            25,
+            288,
+            9390
+          ]
+        }
+      },
+      {
+        "index": 311,
+        "result": {
+          "c": 314,
+          "min_radical_witness": [
+            25,
+            289,
+            26690
+          ]
+        }
+      },
+      {
+        "index": 312,
+        "result": {
+          "c": 315,
+          "min_radical_witness": [
+            59,
+            256,
+            12390
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 288,
+  "caseIndexEndExclusive": 312,
+  "cases": [
+    {
+      "c": 291,
+      "min_radical_witness": [
+        2,
+        289,
+        9894
+      ]
+    },
+    {
+      "c": 292,
+      "min_radical_witness": [
+        49,
+        243,
+        3066
+      ]
+    },
+    {
+      "c": 293,
+      "min_radical_witness": [
+        5,
+        288,
+        8790
+      ]
+    },
+    {
+      "c": 294,
+      "min_radical_witness": [
+        125,
+        169,
+        2730
+      ]
+    },
+    {
+      "c": 295,
+      "min_radical_witness": [
+        1,
+        294,
+        12390
+      ]
+    },
+    {
+      "c": 296,
+      "min_radical_witness": [
+        7,
+        289,
+        8806
+      ]
+    },
+    {
+      "c": 297,
+      "min_radical_witness": [
+        128,
+        169,
+        858
+      ]
+    },
+    {
+      "c": 298,
+      "min_radical_witness": [
+        1,
+        297,
+        9834
+      ]
+    },
+    {
+      "c": 299,
+      "min_radical_witness": [
+        56,
+        243,
+        12558
+      ]
+    },
+    {
+      "c": 300,
+      "min_radical_witness": [
+        11,
+        289,
+        5610
+      ]
+    },
+    {
+      "c": 301,
+      "min_radical_witness": [
+        1,
+        300,
+        9030
+      ]
+    },
+    {
+      "c": 302,
+      "min_radical_witness": [
+        5,
+        297,
+        49830
+      ]
+    },
+    {
+      "c": 303,
+      "min_radical_witness": [
+        128,
+        175,
+        21210
+      ]
+    },
+    {
+      "c": 304,
+      "min_radical_witness": [
+        61,
+        243,
+        6954
+      ]
+    },
+    {
+      "c": 305,
+      "min_radical_witness": [
+        49,
+        256,
+        4270
+      ]
+    },
+    {
+      "c": 306,
+      "min_radical_witness": [
+        1,
+        305,
+        31110
+      ]
+    },
+    {
+      "c": 307,
+      "min_radical_witness": [
+        64,
+        243,
+        1842
+      ]
+    },
+    {
+      "c": 308,
+      "min_radical_witness": [
+        65,
+        243,
+        30030
+      ]
+    },
+    {
+      "c": 309,
+      "min_radical_witness": [
+        64,
+        245,
+        21630
+      ]
+    },
+    {
+      "c": 310,
+      "min_radical_witness": [
+        67,
+        243,
+        62310
+      ]
+    },
+    {
+      "c": 311,
+      "min_radical_witness": [
+        68,
+        243,
+        31722
+      ]
+    },
+    {
+      "c": 312,
+      "min_radical_witness": [
+        1,
+        311,
+        24258
+      ]
+    },
+    {
+      "c": 313,
+      "min_radical_witness": [
+        25,
+        288,
+        9390
+      ]
+    },
+    {
+      "c": 314,
+      "min_radical_witness": [
+        25,
+        289,
+        26690
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.01979179959744215,
+  "createdAt": "2026-12-02T04:18:21+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-10/runs",
+  "references": [
+    {
+      "title": "Theoretical results",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture#Theoretical_results",
+      "excerpt": "The abc conjecture implies that c can be bounded above by a near-linear function of the radical of abc. Bounds are known that are exponential. Specifically, the following bounds have been proven:"
+    },
+    {
+      "title": "Definition",
+      "url": "https://en.wikipedia.org/wiki/Effectively_computable#Definition",
+      "excerpt": "Computability of a function is an informal notion. One way to describe it is to say that a function is computable if its value can be obtained by an effective procedure. With more rigor, a function \n𝑓\n:\nℕ\n𝑘\n→\nℕ\n is computable if there is an effective procedure that, given any k-tuple \n𝐱\n of natural numbers, will produce the value \n𝑓\n(\n𝐱\n)\n.[1] In agreement with this definition, the remainder of this article presumes "
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Effectively_computable",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

@@ -1,0 +1,442 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:17:35.926642+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:17:37.542406+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:17:43.859963+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1704 through 1727.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:17:53.766576+00:00",
+      "kind": "check",
+      "text": "Repeated case 1725 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Singmaster's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Count occurrences of specific values in Pascal rows.",
+      "The model selected case 1725 for closer inspection. Its recorded output was {\"value\": 1728, \"positions\": [[1728, 1], [1728, 1727]]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-12",
+  "model": {
+    "problem": "Singmaster's conjecture",
+    "repo": "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
+    "revision": "52e7645ba7c309695bec7ac98f4f005b139cf465",
+    "file": "tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+    "sha256": "9fecc3b3cd76bba89d504f29b616eedf7da85b96540e490ca5824d3f7d2776a0",
+    "model": "TinyLlama-1.1B-Chat-v1.0"
+  },
+  "problem": "Singmaster's conjecture",
+  "task": "Count occurrences of specific values in Pascal rows.",
+  "prompt": "You are the Mathumo research planner studying Singmaster's conjecture. Task: Count occurrences of specific values in Pascal rows. Previous batch summary: Computed case indices 1680 through 1703. {'value': 1704, 'positions': [[1704, 1], [1704, 1703]]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Singmaster's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"value\": 1727, \"positions\": [[1727, 1], [1727, 1726]]}\nB: {\"value\": 1728, \"positions\": [[1728, 1], [1728, 1727]]}\nC: {\"value\": 1729, \"positions\": [[1729, 1], [1729, 1728]]}\nD: {\"value\": 1730, \"positions\": [[1730, 1], [1730, 1729]]}\nChoice:",
+    "decision": "B",
+    "index": 1725,
+    "rechecked": [
+      {
+        "index": 1724,
+        "result": {
+          "value": 1727,
+          "positions": [
+            [
+              1727,
+              1
+            ],
+            [
+              1727,
+              1726
+            ]
+          ]
+        }
+      },
+      {
+        "index": 1725,
+        "result": {
+          "value": 1728,
+          "positions": [
+            [
+              1728,
+              1
+            ],
+            [
+              1728,
+              1727
+            ]
+          ]
+        }
+      },
+      {
+        "index": 1726,
+        "result": {
+          "value": 1729,
+          "positions": [
+            [
+              1729,
+              1
+            ],
+            [
+              1729,
+              1728
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1704,
+  "caseIndexEndExclusive": 1728,
+  "cases": [
+    {
+      "value": 1707,
+      "positions": [
+        [
+          1707,
+          1
+        ],
+        [
+          1707,
+          1706
+        ]
+      ]
+    },
+    {
+      "value": 1708,
+      "positions": [
+        [
+          1708,
+          1
+        ],
+        [
+          1708,
+          1707
+        ]
+      ]
+    },
+    {
+      "value": 1709,
+      "positions": [
+        [
+          1709,
+          1
+        ],
+        [
+          1709,
+          1708
+        ]
+      ]
+    },
+    {
+      "value": 1710,
+      "positions": [
+        [
+          1710,
+          1
+        ],
+        [
+          1710,
+          1709
+        ]
+      ]
+    },
+    {
+      "value": 1711,
+      "positions": [
+        [
+          59,
+          2
+        ],
+        [
+          59,
+          57
+        ],
+        [
+          1711,
+          1
+        ],
+        [
+          1711,
+          1710
+        ]
+      ]
+    },
+    {
+      "value": 1712,
+      "positions": [
+        [
+          1712,
+          1
+        ],
+        [
+          1712,
+          1711
+        ]
+      ]
+    },
+    {
+      "value": 1713,
+      "positions": [
+        [
+          1713,
+          1
+        ],
+        [
+          1713,
+          1712
+        ]
+      ]
+    },
+    {
+      "value": 1714,
+      "positions": [
+        [
+          1714,
+          1
+        ],
+        [
+          1714,
+          1713
+        ]
+      ]
+    },
+    {
+      "value": 1715,
+      "positions": [
+        [
+          1715,
+          1
+        ],
+        [
+          1715,
+          1714
+        ]
+      ]
+    },
+    {
+      "value": 1716,
+      "positions": [
+        [
+          13,
+          6
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          1716,
+          1
+        ],
+        [
+          1716,
+          1715
+        ]
+      ]
+    },
+    {
+      "value": 1717,
+      "positions": [
+        [
+          1717,
+          1
+        ],
+        [
+          1717,
+          1716
+        ]
+      ]
+    },
+    {
+      "value": 1718,
+      "positions": [
+        [
+          1718,
+          1
+        ],
+        [
+          1718,
+          1717
+        ]
+      ]
+    },
+    {
+      "value": 1719,
+      "positions": [
+        [
+          1719,
+          1
+        ],
+        [
+          1719,
+          1718
+        ]
+      ]
+    },
+    {
+      "value": 1720,
+      "positions": [
+        [
+          1720,
+          1
+        ],
+        [
+          1720,
+          1719
+        ]
+      ]
+    },
+    {
+      "value": 1721,
+      "positions": [
+        [
+          1721,
+          1
+        ],
+        [
+          1721,
+          1720
+        ]
+      ]
+    },
+    {
+      "value": 1722,
+      "positions": [
+        [
+          1722,
+          1
+        ],
+        [
+          1722,
+          1721
+        ]
+      ]
+    },
+    {
+      "value": 1723,
+      "positions": [
+        [
+          1723,
+          1
+        ],
+        [
+          1723,
+          1722
+        ]
+      ]
+    },
+    {
+      "value": 1724,
+      "positions": [
+        [
+          1724,
+          1
+        ],
+        [
+          1724,
+          1723
+        ]
+      ]
+    },
+    {
+      "value": 1725,
+      "positions": [
+        [
+          1725,
+          1
+        ],
+        [
+          1725,
+          1724
+        ]
+      ]
+    },
+    {
+      "value": 1726,
+      "positions": [
+        [
+          1726,
+          1
+        ],
+        [
+          1726,
+          1725
+        ]
+      ]
+    },
+    {
+      "value": 1727,
+      "positions": [
+        [
+          1727,
+          1
+        ],
+        [
+          1727,
+          1726
+        ]
+      ]
+    },
+    {
+      "value": 1728,
+      "positions": [
+        [
+          1728,
+          1
+        ],
+        [
+          1728,
+          1727
+        ]
+      ]
+    },
+    {
+      "value": 1729,
+      "positions": [
+        [
+          1729,
+          1
+        ],
+        [
+          1729,
+          1728
+        ]
+      ]
+    },
+    {
+      "value": 1730,
+      "positions": [
+        [
+          1730,
+          1
+        ],
+        [
+          1730,
+          1729
+        ]
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.028914299560710788,
+  "createdAt": "2026-12-02T04:17:53+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-12/runs",
+  "references": [],
+  "referenceUrl": null,
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
