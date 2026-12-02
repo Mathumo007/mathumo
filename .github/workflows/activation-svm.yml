@@ -1,0 +1,20 @@
+name: Local Solana activation test
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  receipt:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    defaults:
+      run:
+        working-directory: community
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --no-save litesvm@1.6.3
+      - run: node --test admission.test.mjs
+      - run: node checks/burn.cjs
