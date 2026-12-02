@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:45:44.450695+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:45:46.682295+00:00",
+      "kind": "open",
+      "text": "power of 2",
+      "url": "https://en.wikipedia.org/wiki/Power_of_2"
+    },
+    {
+      "at": "2026-12-02T15:45:48.719034+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:45:55.209085+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 5148 through 5153.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:45:57.790250+00:00",
+      "kind": "check",
+      "text": "Repeated case 5151 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 5151 for closer inspection. Its recorded output was {\"n\": 5153, \"steps\": 147, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 5142 through 5147. {'n': 5149, 'steps': 147, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . Starting with 2 the last digit is periodic with period 4, with the cycle 2–4–8–6–, and starting with 4 the last two digits are periodic with period 20. These patterns are generally true of any power, with respect to any base. The pattern continues where each pattern has starting point 2k, and the period is the multiplicative order of 2 modulo 5k, w",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 5152, \"steps\": 103, \"terminal\": 1}\nB: {\"n\": 5153, \"steps\": 147, \"terminal\": 1}\nC: {\"n\": 5154, \"steps\": 28, \"terminal\": 1}\nD: {\"n\": 5155, \"steps\": 28, \"terminal\": 1}\nChoice:",
+    "decision": "B",
+    "index": 5151,
+    "rechecked": [
+      {
+        "index": 5150,
+        "result": {
+          "n": 5152,
+          "steps": 103,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 5151,
+        "result": {
+          "n": 5153,
+          "steps": 147,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 5152,
+        "result": {
+          "n": 5154,
+          "steps": 28,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 5148,
+  "caseIndexEndExclusive": 5154,
+  "cases": [
+    {
+      "n": 5150,
+      "steps": 147,
+      "terminal": 1
+    },
+    {
+      "n": 5151,
+      "steps": 90,
+      "terminal": 1
+    },
+    {
+      "n": 5152,
+      "steps": 103,
+      "terminal": 1
+    },
+    {
+      "n": 5153,
+      "steps": 147,
+      "terminal": 1
+    },
+    {
+      "n": 5154,
+      "steps": 28,
+      "terminal": 1
+    },
+    {
+      "n": 5155,
+      "steps": 28,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.00011460017412900925,
+  "createdAt": "2026-12-02T15:45:57+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "First 64 powers of two",
+      "url": "https://en.wikipedia.org/wiki/Power_of_2#First_64_powers_of_two",
+      "excerpt": "Starting with 2 the last digit is periodic with period 4, with the cycle 2–4–8–6–, and starting with 4 the last two digits are periodic with period 20. These patterns are generally true of any power, with respect to any base. The pattern continues where each pattern has starting point 2k, and the period is the multiplicative order of 2 modulo 5k, which is φ(5k) = 4 × 5k−1 (see Multiplicative group of integers modulo "
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Power_of_2",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
