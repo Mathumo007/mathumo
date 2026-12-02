@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:35:14.290731+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:35:16.537758+00:00",
+      "kind": "open",
+      "text": "complex plane",
+      "url": "https://en.wikipedia.org/wiki/Complex_plane"
+    },
+    {
+      "at": "2026-12-02T15:35:21.565355+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:35:26.015528+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 4440 through 4445.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:35:28.989116+00:00",
+      "kind": "check",
+      "text": "Repeated case 4445 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 4445 for closer inspection. Its recorded output was {\"n\": 4447, \"steps\": 183, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 4416 through 4439. {'n': 4441, 'steps': 183, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . In complex analysis, the complex numbers are customarily represented by the symbol z, which can be separated into its real (x) and imaginary (y) parts:",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 4444, \"steps\": 33, \"terminal\": 1}\nB: {\"n\": 4445, \"steps\": 33, \"terminal\": 1}\nC: {\"n\": 4446, \"steps\": 183, \"terminal\": 1}\nD: {\"n\": 4447, \"steps\": 183, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 4445,
+    "rechecked": [
+      {
+        "index": 4444,
+        "result": {
+          "n": 4446,
+          "steps": 183,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 4445,
+        "result": {
+          "n": 4447,
+          "steps": 183,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 4446,
+        "result": {
+          "n": 4448,
+          "steps": 46,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 4440,
+  "caseIndexEndExclusive": 4446,
+  "cases": [
+    {
+      "n": 4442,
+      "steps": 33,
+      "terminal": 1
+    },
+    {
+      "n": 4443,
+      "steps": 95,
+      "terminal": 1
+    },
+    {
+      "n": 4444,
+      "steps": 33,
+      "terminal": 1
+    },
+    {
+      "n": 4445,
+      "steps": 33,
+      "terminal": 1
+    },
+    {
+      "n": 4446,
+      "steps": 183,
+      "terminal": 1
+    },
+    {
+      "n": 4447,
+      "steps": 183,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.0001898000482469797,
+  "createdAt": "2026-12-02T15:35:28+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Complex numbers",
+      "url": "https://en.wikipedia.org/wiki/Complex_plane#Complex_numbers",
+      "excerpt": "In complex analysis, the complex numbers are customarily represented by the symbol z, which can be separated into its real (x) and imaginary (y) parts:"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Complex_plane",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
