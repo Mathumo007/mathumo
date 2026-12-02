@@ -1,0 +1,257 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T03:27:20.444819+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Legendre's conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:27:21.369127+00:00",
+      "kind": "search",
+      "text": "Legendre's conjecture Legendre conjecture prime between",
+      "url": "https://html.duckduckgo.com/html/?q=Legendre%27s+conjecture+Legendre+conjecture+prime+between"
+    },
+    {
+      "at": "2026-12-02T03:27:24.737907+00:00",
+      "kind": "open",
+      "text": "Legendre's Conjecture -- from Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/LegendresConjecture.html"
+    },
+    {
+      "at": "2026-12-02T03:27:25.853276+00:00",
+      "kind": "read",
+      "text": "Legendre's Conjecture -- from Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/LegendresConjecture.html"
+    },
+    {
+      "at": "2026-12-02T03:27:25.853309+00:00",
+      "kind": "search",
+      "text": "Legendre's conjecture Legendre conjecture prime between",
+      "url": "https://arxiv.org/search/?query=Legendre%27s+conjecture+Legendre+conjecture+prime+between&searchtype=all"
+    },
+    {
+      "at": "2026-12-02T03:27:27.969118+00:00",
+      "kind": "open",
+      "text": "On the Existence of Integers with at Most 3 Prime Factors Between Every Pair of Consecutive Squares",
+      "url": "https://arxiv.org/abs/2603.10356"
+    },
+    {
+      "at": "2026-12-02T03:27:28.587917+00:00",
+      "kind": "read",
+      "text": "On the Existence of Integers with at Most 3 Prime Factors Between Every Pair of Consecutive Squares",
+      "url": "https://arxiv.org/abs/2603.10356"
+    },
+    {
+      "at": "2026-12-02T03:27:28.877810+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:27:32.880610+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 216 through 239.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:27:35.522988+00:00",
+      "kind": "check",
+      "text": "Repeated case 239 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Legendre's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Find a prime strictly between consecutive squares.",
+      "The model selected case 239 for closer inspection. Its recorded output was {\"n\": 240, \"first_prime\": 57601, \"inside\": true}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-04",
+  "model": {
+    "problem": "Legendre's conjecture",
+    "repo": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "9eadc66189c7641e1ddd226b8267a9119b2ce2d4",
+    "file": "Qwen2.5-1.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+    "model": "Qwen2.5-1.5B-Instruct"
+  },
+  "problem": "Legendre's conjecture",
+  "task": "Find a prime strictly between consecutive squares.",
+  "prompt": "You are the Mathumo research planner studying Legendre's conjecture. Task: Find a prime strictly between consecutive squares. Previous batch summary: Computed case indices 192 through 215. {'n': 216, 'first_prime': 46663, 'inside': True}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Legendre's conjecture asserts that for every positive integer  there exists a prime  between  and  (Hardy and Wright 1979, p. 415; Ribenboim 1996, pp. 397-398). It is one of Landau's problems. We prove an explicit analogue of Legendre's conjecture for almost primes. Namely, for every integer $n \\geq 1$, the interval $(n^2,(n+1)^2)$ contains an integer having at most $3$ prime factors, counted with multiplicity. This improves the previous best result of Dudek and Johnston, who showed that every such interval",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Legendre's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 237, \"first_prime\": 56171, \"inside\": true}\nB: {\"n\": 238, \"first_prime\": 56659, \"inside\": true}\nC: {\"n\": 239, \"first_prime\": 57131, \"inside\": true}\nD: {\"n\": 240, \"first_prime\": 57601, \"inside\": true}\nChoice:",
+    "decision": "D",
+    "index": 239,
+    "rechecked": [
+      {
+        "index": 238,
+        "result": {
+          "n": 239,
+          "first_prime": 57131,
+          "inside": true
+        }
+      },
+      {
+        "index": 239,
+        "result": {
+          "n": 240,
+          "first_prime": 57601,
+          "inside": true
+        }
+      },
+      {
+        "index": 240,
+        "result": {
+          "n": 241,
+          "first_prime": 58099,
+          "inside": true
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 216,
+  "caseIndexEndExclusive": 240,
+  "cases": [
+    {
+      "n": 217,
+      "first_prime": 47093,
+      "inside": true
+    },
+    {
+      "n": 218,
+      "first_prime": 47527,
+      "inside": true
+    },
+    {
+      "n": 219,
+      "first_prime": 47963,
+      "inside": true
+    },
+    {
+      "n": 220,
+      "first_prime": 48407,
+      "inside": true
+    },
+    {
+      "n": 221,
+      "first_prime": 48847,
+      "inside": true
+    },
+    {
+      "n": 222,
+      "first_prime": 49297,
+      "inside": true
+    },
+    {
+      "n": 223,
+      "first_prime": 49739,
+      "inside": true
+    },
+    {
+      "n": 224,
+      "first_prime": 50177,
+      "inside": true
+    },
+    {
+      "n": 225,
+      "first_prime": 50627,
+      "inside": true
+    },
+    {
+      "n": 226,
+      "first_prime": 51109,
+      "inside": true
+    },
+    {
+      "n": 227,
+      "first_prime": 51539,
+      "inside": true
+    },
+    {
+      "n": 228,
+      "first_prime": 51991,
+      "inside": true
+    },
+    {
+      "n": 229,
+      "first_prime": 52453,
+      "inside": true
+    },
+    {
+      "n": 230,
+      "first_prime": 52901,
+      "inside": true
+    },
+    {
+      "n": 231,
+      "first_prime": 53377,
+      "inside": true
+    },
+    {
+      "n": 232,
+      "first_prime": 53831,
+      "inside": true
+    },
+    {
+      "n": 233,
+      "first_prime": 54293,
+      "inside": true
+    },
+    {
+      "n": 234,
+      "first_prime": 54767,
+      "inside": true
+    },
+    {
+      "n": 235,
+      "first_prime": 55229,
+      "inside": true
+    },
+    {
+      "n": 236,
+      "first_prime": 55697,
+      "inside": true
+    },
+    {
+      "n": 237,
+      "first_prime": 56171,
+      "inside": true
+    },
+    {
+      "n": 238,
+      "first_prime": 56659,
+      "inside": true
+    },
+    {
+      "n": 239,
+      "first_prime": 57131,
+      "inside": true
+    },
+    {
+      "n": 240,
+      "first_prime": 57601,
+      "inside": true
+    }
+  ],
+  "cpuWallSeconds": 0.000624816000012629,
+  "createdAt": "2026-12-02T03:27:35+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46802398631",
+  "references": [
+    {
+      "title": "Legendre's Conjecture -- from Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/LegendresConjecture.html",
+      "excerpt": "Legendre's conjecture asserts that for every positive integer  there exists a prime  between  and  (Hardy and Wright 1979, p. 415; Ribenboim 1996, pp. 397-398). It is one of Landau's problems."
+    },
+    {
+      "title": "On the Existence of Integers with at Most 3 Prime Factors Between Every Pair of Consecutive Squares",
+      "url": "https://arxiv.org/abs/2603.10356",
+      "excerpt": "We prove an explicit analogue of Legendre's conjecture for almost primes. Namely, for every integer $n \\geq 1$, the interval $(n^2,(n+1)^2)$ contains an integer having at most $3$ prime factors, counted with multiplicity. This improves the previous best result of Dudek and Johnston, who showed that every such interval contains an integer with at most $4$ prime factors. The proof is divided into two ranges. For $n^2 \\"
+    }
+  ],
+  "referenceUrl": "https://arxiv.org/abs/2603.10356",
+  "sourceCommit": "86d508003c97c9aff9ae74ebb385964e3c5c675a"
+}
