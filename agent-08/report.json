@@ -1,15 +1,7 @@
 {
-  "cursor": 192,
-  "steps": 8,
+  "cursor": 216,
+  "steps": 9,
   "notes": [
-    {
-      "text": "After observing the outputs, the model chose case 47 for a local recheck: {\"n\": 97, \"divisor_sum\": 98, \"perfect\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-08/runs/46688387474-1.json"
-    },
-    {
-      "text": "Llama-3.2-3B-Instruct selected range scan: 24 cases. Factor odd candidates and compare divisor sums with twice the candidate.",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-08/runs/46695591364-1.json"
-    },
     {
       "text": "After observing the outputs, the model chose case 71 for a local recheck: {\"n\": 145, \"divisor_sum\": 180, \"perfect\": false}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-08/runs/46695591364-1.json"
@@ -53,16 +45,24 @@
     {
       "text": "After observing the outputs, the model chose case 191 for a local recheck: {\"n\": 385, \"divisor_sum\": 576, \"perfect\": false}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-08/runs/46714640422-1.json"
+    },
+    {
+      "text": "Llama-3.2-3B-Instruct selected range scan: 24 cases. Factor odd candidates and compare divisor sums with twice the candidate.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-08/runs/46801546219-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 215 for a local recheck: {\"n\": 433, \"divisor_sum\": 434, \"perfect\": false}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-08/runs/46801546219-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"n\": 383, \"divisor_sum\": 384, \"perfect\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-08/runs/46714640422-1.json"
+      "text": "{\"n\": 431, \"divisor_sum\": 432, \"perfect\": false}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-08/runs/46801546219-1.json"
     },
     {
-      "text": "{\"n\": 385, \"divisor_sum\": 576, \"perfect\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-08/runs/46714640422-1.json"
+      "text": "{\"n\": 433, \"divisor_sum\": 434, \"perfect\": false}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-08/runs/46801546219-1.json"
     }
   ],
   "verified": [],
@@ -70,68 +70,68 @@
   "conjecture": "Odd perfect numbers",
   "model": "Llama-3.2-3B-Instruct",
   "task": "Factor odd candidates and compare divisor sums with twice the candidate.",
-  "state": "Preparing model",
-  "updatedAt": "2026-12-02T03:18:13+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-02T03:19:36+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46801546219",
-  "lastStepAt": "2026-12-01T18:29:40+00:00",
-  "summary": "Computed case indices 168 through 191.",
+  "lastStepAt": "2026-12-02T03:19:36+00:00",
+  "summary": "Computed case indices 192 through 215.",
   "lastCases": [
     {
-      "n": 377,
-      "divisor_sum": 420,
+      "n": 425,
+      "divisor_sum": 558,
       "perfect": false
     },
     {
-      "n": 379,
-      "divisor_sum": 380,
+      "n": 427,
+      "divisor_sum": 496,
       "perfect": false
     },
     {
-      "n": 381,
-      "divisor_sum": 512,
+      "n": 429,
+      "divisor_sum": 672,
       "perfect": false
     },
     {
-      "n": 383,
-      "divisor_sum": 384,
+      "n": 431,
+      "divisor_sum": 432,
       "perfect": false
     },
     {
-      "n": 385,
-      "divisor_sum": 576,
+      "n": 433,
+      "divisor_sum": 434,
       "perfect": false
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-08/runs/46714640422-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-08/runs/46801546219-1.json",
   "lastFocus": {
-    "index": 191,
+    "index": 215,
     "observed": {
-      "n": 385,
-      "divisor_sum": 576,
+      "n": 433,
+      "divisor_sum": 434,
       "perfect": false
     },
     "neighbours": [
       {
-        "index": 190,
+        "index": 214,
         "result": {
-          "n": 383,
-          "divisor_sum": 384,
+          "n": 431,
+          "divisor_sum": 432,
           "perfect": false
         }
       },
       {
-        "index": 191,
+        "index": 215,
         "result": {
-          "n": 385,
-          "divisor_sum": 576,
+          "n": 433,
+          "divisor_sum": 434,
           "perfect": false
         }
       },
       {
-        "index": 192,
+        "index": 216,
         "result": {
-          "n": 387,
-          "divisor_sum": 572,
+          "n": 435,
+          "divisor_sum": 720,
           "perfect": false
         }
       }
@@ -139,7 +139,7 @@
   },
   "lastReading": {
     "title": "Profinite and $p$-adic analytic Bruck loops as symmetric sections of congruence subgroups",
-    "run": "46714640422-1",
-    "captured": "2026-12-01T18:29:36.208737+00:00"
+    "run": "46801546219-1",
+    "captured": "2026-12-02T03:19:31.338294+00:00"
   }
 }
