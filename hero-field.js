@@ -1,4 +1,4 @@
-(() => {
+﻿(() => {
   const field = document.querySelector('.hero-field');
   const image = document.querySelector('img.hero-emblem');
   if (!field || !image) return;
@@ -10,82 +10,6 @@
   let targetX = 0, targetY = 0, x = 0, y = 0;
   let faces = [], silver, emblem;
   const clamp = n => Math.max(-1, Math.min(1, n));
-
-  // Keep the contours inside the clipped hero artwork.
-  const canvas = document.createElement('canvas');
-  canvas.className = 'home-flow';
-  canvas.setAttribute('aria-hidden', 'true');
-  const ctx = canvas.getContext('2d');
-  let updateContours = () => {};
-  if (ctx) {
-    field.replaceChildren(canvas);
-    let width, height, phase = 0, lastDraw = 0, loop = 0;
-    const strokes = [];
-    function resize() {
-      width = canvas.clientWidth; height = canvas.clientHeight;
-      const scale = Math.min(devicePixelRatio || 1, 1.5);
-      canvas.width = Math.round(width * scale); canvas.height = Math.round(height * scale);
-      ctx.setTransform(scale, 0, 0, scale, 0, 0);
-      strokes.length = 0;
-      for (let side = 0; side < 2; side++) {
-        const edge = side ? width : 0;
-        const grad = ctx.createLinearGradient(edge, 0, width * .5, 0);
-        grad.addColorStop(0, 'rgba(180,180,191,.60)');
-        grad.addColorStop(.44, 'rgba(168,166,178,.43)');
-        grad.addColorStop(.82, 'rgba(140,139,153,.13)');
-        grad.addColorStop(1, 'rgba(140,139,153,0)');
-        strokes.push(grad);
-      }
-      draw();
-    }
-    function draw() {
-      ctx.clearRect(0, 0, width, height);
-      const narrow = width < 680;
-      const count = narrow ? 14 : 25;
-      const reach = width * (narrow ? .48 : .46);
-      const step = narrow ? 14 : 18;
-      for (let side = 0; side < 2; side++) {
-        ctx.strokeStyle = strokes[side];
-        ctx.lineWidth = narrow ? .85 : 1;
-        ctx.beginPath();
-        for (let n = 0; n < count; n++) {
-          const band = n / (count - 1);
-          for (let py = -step; py < height + step; py += step) {
-            const t = py / height;
-            const bend = Math.sin(t * 6.6 + side * 2.4 + phase + band * 1.5);
-            const ripple = Math.sin(t * 11.4 - phase * .78 + band * 2.3 + side);
-            const edge = reach * (-.40 + band * 1.15 + .22 * bend + .08 * ripple);
-            const px = side ? width - edge : edge;
-            if (py === -step) ctx.moveTo(px, py); else ctx.lineTo(px, py);
-          }
-        }
-        ctx.stroke();
-      }
-    }
-    function animate(now) {
-      if (now - lastDraw >= 1000 / 60 - 1) {
-        phase += Math.min(now - lastDraw, 60) * .00046;
-        lastDraw = now;
-        draw();
-      }
-      loop = requestAnimationFrame(animate);
-    }
-    function motion() {
-      cancelAnimationFrame(loop);
-      if (document.hidden || !visible) return;
-      draw();
-      if (!reduce.matches) {
-        lastDraw = performance.now();
-        loop = requestAnimationFrame(animate);
-      }
-    }
-    updateContours = motion;
-    new ResizeObserver(resize).observe(canvas);
-    reduce.addEventListener('change', motion);
-    document.addEventListener('visibilitychange', motion);
-    window.addEventListener('pageshow', motion);
-    resize(); motion();
-  }
 
   // Rotate the same extruded vertices used to draw the no-script image.
   function paint() {
@@ -137,7 +61,7 @@
   },{passive:true});
   document.documentElement.addEventListener('pointerleave',reset);
   window.addEventListener('blur',reset);
-  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync();updateContours();}).observe(hero);
+  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync();}).observe(hero);
   reduce.addEventListener('change',sync);
   document.addEventListener('visibilitychange',sync);
 
