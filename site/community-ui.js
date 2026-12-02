@@ -159,7 +159,7 @@ export function builder({form,account,snapshot,saved,signed,restore}){
  function originalRevision(){return intent?.revision;}
  resume.onclick=()=>action(async()=>{
   const who=account(),p=receipt();if(!p)return;
-  if(p.wire && p.height && !p.sent){chain=await import('./community-lib/chain.js');await submit(p,who);return;}
+  if(p.wire && p.height && !p.sent){chain=await import('./community-lib/chain.js');try{await submit(p,who);}catch(e){message.textContent=e.message;await confirm(p);}return;}
   await confirm(p);
  });
  publish.onclick=()=>action(async()=>{await signed('publish',{agent:profile.id,note:journal.text});message.textContent='The new note is published.';journal=null;note.textContent='';});

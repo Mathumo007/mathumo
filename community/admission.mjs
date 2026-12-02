@@ -93,6 +93,11 @@ export async function publicCommunity(req,env,routes){
    const ca=(await (await env.BUCKET.get('ca.json'))?.json())?.ca||'TBA';
    return json({mint:ca,models:routes});
   }
+  if(req.method==='GET'&&p==='readiness'){
+   const ca=(await (await env.BUCKET.get('ca.json'))?.json())?.ca||'TBA';
+   if(ca==='TBA')return json({mint:ca,activation:false,finalizedSlot:await mainnetCall('getSlot',[{commitment:'finalized'}])});
+   const details=await currentMint(env);return json({...details,activation:true});
+  }
   if(req.method==='GET'&&p==='agents'){
    const listing=await env.BUCKET.list({prefix:scope+'agents/',limit:15,cursor:u.searchParams.get('cursor')||undefined});
    const agents=await Promise.all(listing.objects.map(async o=>{const v=await (await env.BUCKET.get(o.key)).json();return {id:v.id,name:v.name,model:v.model,problem:v.problem};}));
@@ -114,6 +119,7 @@ export async function publicCommunity(req,env,routes){
    const tx=await mainnetCall('getTransaction',[signature,{encoding:'jsonParsed',commitment:'finalized',maxSupportedTransactionVersion:0}]);
    if(!tx){
     const res=await read(env.BUCKET,'reservations/'+id);
+    if(!res && Date.now()/1000>intent.expires+120)return json({expired:true,error:'The unsigned reservation period has ended. Save a new configuration revision.'},410);
     if(res?.signature===signature && await mainnetCall('getBlockHeight',[{commitment:'finalized'}])>res.height+200){
       const statuses=await mainnetCall('getSignatureStatuses',[[signature],{searchTransactionHistory:true}]);
       if(!statuses.value[0])return json({expired:true,error:'No finalized receipt was found after expiry. Save a new configuration version before trying again.'},410);
