@@ -1,0 +1,204 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:26:33.605680+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:26:37.196087+00:00",
+      "kind": "open",
+      "text": "prime numbers",
+      "url": "https://en.wikipedia.org/wiki/Prime_number"
+    },
+    {
+      "at": "2026-12-02T15:26:41.078385+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:26:56.961410+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 4224 through 4247.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:27:01.227984+00:00",
+      "kind": "check",
+      "text": "Repeated case 4245 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Andrica's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Check consecutive prime gaps using exact integer arithmetic.",
+      "The model selected case 4245 for closer inspection. Its recorded output was {\"n\": 4247, \"prime\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-05",
+  "model": {
+    "problem": "Andrica's conjecture",
+    "repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+    "revision": "1f03464768bfcc0319fc50da8ff5fb20b6417ba2",
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "model": "SmolLM2-1.7B-Instruct"
+  },
+  "problem": "Andrica's conjecture",
+  "task": "Check consecutive prime gaps using exact integer arithmetic.",
+  "prompt": "You are the Mathumo research planner studying Andrica's conjecture. Task: Check consecutive prime gaps using exact integer arithmetic. Previous batch summary: Computed case indices 4200 through 4223. {'n': 4223, 'prime': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Imran Ghory has used data on the largest prime gaps to confirm the conjecture for \n𝑛\n up to 1.3002×1016.[2] Using a more recent table of maximal gaps, the confirmation value can be extended exhaustively to 2×1019 > 264. A natural number (1, 2, 3, 4, 5, 6, etc.) is called a prime number (or a prime) if it is greater than 1 and cannot be written as the product of two smaller natural numbers. The numbers greater than 1 that are not prime are called composite numbers.[1] In other words, ⁠\n𝑛\n⁠ is prime if ⁠\n𝑛\n⁠ items cannot be divided up into smaller equal-size groups",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Andrica's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 4246, \"prime\": false}\nB: {\"n\": 4247, \"prime\": false}\nC: {\"n\": 4248, \"prime\": false}\nD: {\"n\": 4249, \"prime\": false}\nChoice:",
+    "decision": "B",
+    "index": 4245,
+    "rechecked": [
+      {
+        "index": 4244,
+        "result": {
+          "n": 4246,
+          "prime": false
+        }
+      },
+      {
+        "index": 4245,
+        "result": {
+          "n": 4247,
+          "prime": false
+        }
+      },
+      {
+        "index": 4246,
+        "result": {
+          "n": 4248,
+          "prime": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 4224,
+  "caseIndexEndExclusive": 4248,
+  "cases": [
+    {
+      "n": 4226,
+      "prime": false
+    },
+    {
+      "n": 4227,
+      "prime": false
+    },
+    {
+      "n": 4228,
+      "prime": false
+    },
+    {
+      "p": 4229,
+      "q": 4231,
+      "gap_test": true
+    },
+    {
+      "n": 4230,
+      "prime": false
+    },
+    {
+      "p": 4231,
+      "q": 4241,
+      "gap_test": true
+    },
+    {
+      "n": 4232,
+      "prime": false
+    },
+    {
+      "n": 4233,
+      "prime": false
+    },
+    {
+      "n": 4234,
+      "prime": false
+    },
+    {
+      "n": 4235,
+      "prime": false
+    },
+    {
+      "n": 4236,
+      "prime": false
+    },
+    {
+      "n": 4237,
+      "prime": false
+    },
+    {
+      "n": 4238,
+      "prime": false
+    },
+    {
+      "n": 4239,
+      "prime": false
+    },
+    {
+      "n": 4240,
+      "prime": false
+    },
+    {
+      "p": 4241,
+      "q": 4243,
+      "gap_test": true
+    },
+    {
+      "n": 4242,
+      "prime": false
+    },
+    {
+      "p": 4243,
+      "q": 4253,
+      "gap_test": true
+    },
+    {
+      "n": 4244,
+      "prime": false
+    },
+    {
+      "n": 4245,
+      "prime": false
+    },
+    {
+      "n": 4246,
+      "prime": false
+    },
+    {
+      "n": 4247,
+      "prime": false
+    },
+    {
+      "n": 4248,
+      "prime": false
+    },
+    {
+      "n": 4249,
+      "prime": false
+    }
+  ],
+  "cpuWallSeconds": 0.0001231988426297903,
+  "createdAt": "2026-12-02T15:27:01+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-05/runs",
+  "references": [
+    {
+      "title": "Empirical evidence",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture#Empirical_evidence",
+      "excerpt": "Imran Ghory has used data on the largest prime gaps to confirm the conjecture for \n𝑛\n up to 1.3002×1016.[2] Using a more recent table of maximal gaps, the confirmation value can be extended exhaustively to 2×1019 > 264."
+    },
+    {
+      "title": "Definition and examples",
+      "url": "https://en.wikipedia.org/wiki/Prime_number#Definition_and_examples",
+      "excerpt": "A natural number (1, 2, 3, 4, 5, 6, etc.) is called a prime number (or a prime) if it is greater than 1 and cannot be written as the product of two smaller natural numbers. The numbers greater than 1 that are not prime are called composite numbers.[1] In other words, ⁠\n𝑛\n⁠ is prime if ⁠\n𝑛\n⁠ items cannot be divided up into smaller equal-size groups of more than one item,[2] or if it is not possible to arrange ⁠\n𝑛\n⁠ do"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Prime_number",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}

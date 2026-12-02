@@ -1,0 +1,198 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:27:52.815124+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:27:56.402406+00:00",
+      "kind": "open",
+      "text": "Dorin Andrica",
+      "url": "https://en.wikipedia.org/wiki/Dorin_Andrica?action=edit&redlink=1"
+    },
+    {
+      "at": "2026-12-02T15:27:57.826243+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:28:07.299735+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 4320 through 4343.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:28:11.255094+00:00",
+      "kind": "check",
+      "text": "Repeated case 4341 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Andrica's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Check consecutive prime gaps using exact integer arithmetic.",
+      "The model selected case 4341 for closer inspection. Its recorded output was {\"n\": 4343, \"prime\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-05",
+  "model": {
+    "problem": "Andrica's conjecture",
+    "repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+    "revision": "1f03464768bfcc0319fc50da8ff5fb20b6417ba2",
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "model": "SmolLM2-1.7B-Instruct"
+  },
+  "problem": "Andrica's conjecture",
+  "task": "Check consecutive prime gaps using exact integer arithmetic.",
+  "prompt": "You are the Mathumo research planner studying Andrica's conjecture. Task: Check consecutive prime gaps using exact integer arithmetic. Previous batch summary: Computed case indices 4296 through 4319. {'n': 4321, 'prime': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Imran Ghory has used data on the largest prime gaps to confirm the conjecture for \n𝑛\n up to 1.3002×1016.[2] Using a more recent table of maximal gaps, the confirmation value can be extended exhaustively to 2×1019 > 264.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Andrica's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 4342, \"prime\": false}\nB: {\"n\": 4343, \"prime\": false}\nC: {\"n\": 4344, \"prime\": false}\nD: {\"n\": 4345, \"prime\": false}\nChoice:",
+    "decision": "B",
+    "index": 4341,
+    "rechecked": [
+      {
+        "index": 4340,
+        "result": {
+          "n": 4342,
+          "prime": false
+        }
+      },
+      {
+        "index": 4341,
+        "result": {
+          "n": 4343,
+          "prime": false
+        }
+      },
+      {
+        "index": 4342,
+        "result": {
+          "n": 4344,
+          "prime": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 4320,
+  "caseIndexEndExclusive": 4344,
+  "cases": [
+    {
+      "n": 4322,
+      "prime": false
+    },
+    {
+      "n": 4323,
+      "prime": false
+    },
+    {
+      "n": 4324,
+      "prime": false
+    },
+    {
+      "n": 4325,
+      "prime": false
+    },
+    {
+      "n": 4326,
+      "prime": false
+    },
+    {
+      "p": 4327,
+      "q": 4337,
+      "gap_test": true
+    },
+    {
+      "n": 4328,
+      "prime": false
+    },
+    {
+      "n": 4329,
+      "prime": false
+    },
+    {
+      "n": 4330,
+      "prime": false
+    },
+    {
+      "n": 4331,
+      "prime": false
+    },
+    {
+      "n": 4332,
+      "prime": false
+    },
+    {
+      "n": 4333,
+      "prime": false
+    },
+    {
+      "n": 4334,
+      "prime": false
+    },
+    {
+      "n": 4335,
+      "prime": false
+    },
+    {
+      "n": 4336,
+      "prime": false
+    },
+    {
+      "p": 4337,
+      "q": 4339,
+      "gap_test": true
+    },
+    {
+      "n": 4338,
+      "prime": false
+    },
+    {
+      "p": 4339,
+      "q": 4349,
+      "gap_test": true
+    },
+    {
+      "n": 4340,
+      "prime": false
+    },
+    {
+      "n": 4341,
+      "prime": false
+    },
+    {
+      "n": 4342,
+      "prime": false
+    },
+    {
+      "n": 4343,
+      "prime": false
+    },
+    {
+      "n": 4344,
+      "prime": false
+    },
+    {
+      "n": 4345,
+      "prime": false
+    }
+  ],
+  "cpuWallSeconds": 0.00010770000517368317,
+  "createdAt": "2026-12-02T15:28:11+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-05/runs",
+  "references": [
+    {
+      "title": "Empirical evidence",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture#Empirical_evidence",
+      "excerpt": "Imran Ghory has used data on the largest prime gaps to confirm the conjecture for \n𝑛\n up to 1.3002×1016.[2] Using a more recent table of maximal gaps, the confirmation value can be extended exhaustively to 2×1019 > 264."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
