@@ -1,0 +1,222 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:25:51.416072+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Perfect_number"
+    },
+    {
+      "at": "2026-12-02T04:25:59.698785+00:00",
+      "kind": "open",
+      "text": "GIMPS",
+      "url": "https://en.wikipedia.org/wiki/GIMPS"
+    },
+    {
+      "at": "2026-12-02T04:26:01.476409+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:26:22.517370+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1248 through 1271.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:26:37.495290+00:00",
+      "kind": "check",
+      "text": "Repeated case 1271 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Odd perfect numbers / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Factor odd candidates and compare divisor sums with twice the candidate.",
+      "The model selected case 1271 for closer inspection. Its recorded output was {\"n\": 2545, \"divisor_sum\": 3060, \"perfect\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-08",
+  "model": {
+    "problem": "Odd perfect numbers",
+    "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+    "revision": "5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+    "file": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+    "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff",
+    "model": "Llama-3.2-3B-Instruct"
+  },
+  "problem": "Odd perfect numbers",
+  "task": "Factor odd candidates and compare divisor sums with twice the candidate.",
+  "prompt": "You are the Mathumo research planner studying Odd perfect numbers. Task: Factor odd candidates and compare divisor sums with twice the candidate. Previous batch summary: Computed case indices 1224 through 1247. {'n': 2497, 'divisor_sum': 2736, 'perfect': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): The sum of proper divisors gives various other kinds of numbers. Numbers where the sum is less than the number itself are called deficient, and where it is greater than the number, abundant. These terms, together with perfect itself, come from Greek numerology. A pair of numbers which are the sum of each other's proper divisors are called amicable,",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Odd perfect numbers. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 2539, \"divisor_sum\": 2540, \"perfect\": false}\nB: {\"n\": 2541, \"divisor_sum\": 4256, \"perfect\": false}\nC: {\"n\": 2543, \"divisor_sum\": 2544, \"perfect\": false}\nD: {\"n\": 2545, \"divisor_sum\": 3060, \"perfect\": false}\nChoice:",
+    "decision": "D",
+    "index": 1271,
+    "rechecked": [
+      {
+        "index": 1270,
+        "result": {
+          "n": 2543,
+          "divisor_sum": 2544,
+          "perfect": false
+        }
+      },
+      {
+        "index": 1271,
+        "result": {
+          "n": 2545,
+          "divisor_sum": 3060,
+          "perfect": false
+        }
+      },
+      {
+        "index": 1272,
+        "result": {
+          "n": 2547,
+          "divisor_sum": 3692,
+          "perfect": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1248,
+  "caseIndexEndExclusive": 1272,
+  "cases": [
+    {
+      "n": 2499,
+      "divisor_sum": 4104,
+      "perfect": false
+    },
+    {
+      "n": 2501,
+      "divisor_sum": 2604,
+      "perfect": false
+    },
+    {
+      "n": 2503,
+      "divisor_sum": 2504,
+      "perfect": false
+    },
+    {
+      "n": 2505,
+      "divisor_sum": 4032,
+      "perfect": false
+    },
+    {
+      "n": 2507,
+      "divisor_sum": 2640,
+      "perfect": false
+    },
+    {
+      "n": 2509,
+      "divisor_sum": 2716,
+      "perfect": false
+    },
+    {
+      "n": 2511,
+      "divisor_sum": 3872,
+      "perfect": false
+    },
+    {
+      "n": 2513,
+      "divisor_sum": 2880,
+      "perfect": false
+    },
+    {
+      "n": 2515,
+      "divisor_sum": 3024,
+      "perfect": false
+    },
+    {
+      "n": 2517,
+      "divisor_sum": 3360,
+      "perfect": false
+    },
+    {
+      "n": 2519,
+      "divisor_sum": 2760,
+      "perfect": false
+    },
+    {
+      "n": 2521,
+      "divisor_sum": 2522,
+      "perfect": false
+    },
+    {
+      "n": 2523,
+      "divisor_sum": 3484,
+      "perfect": false
+    },
+    {
+      "n": 2525,
+      "divisor_sum": 3162,
+      "perfect": false
+    },
+    {
+      "n": 2527,
+      "divisor_sum": 3048,
+      "perfect": false
+    },
+    {
+      "n": 2529,
+      "divisor_sum": 3666,
+      "perfect": false
+    },
+    {
+      "n": 2531,
+      "divisor_sum": 2532,
+      "perfect": false
+    },
+    {
+      "n": 2533,
+      "divisor_sum": 2700,
+      "perfect": false
+    },
+    {
+      "n": 2535,
+      "divisor_sum": 4392,
+      "perfect": false
+    },
+    {
+      "n": 2537,
+      "divisor_sum": 2640,
+      "perfect": false
+    },
+    {
+      "n": 2539,
+      "divisor_sum": 2540,
+      "perfect": false
+    },
+    {
+      "n": 2541,
+      "divisor_sum": 4256,
+      "perfect": false
+    },
+    {
+      "n": 2543,
+      "divisor_sum": 2544,
+      "perfect": false
+    },
+    {
+      "n": 2545,
+      "divisor_sum": 3060,
+      "perfect": false
+    }
+  ],
+  "cpuWallSeconds": 0.0002844003029167652,
+  "createdAt": "2026-12-02T04:26:37+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-08/runs",
+  "references": [
+    {
+      "title": "Minor results",
+      "url": "https://en.wikipedia.org/wiki/Perfect_number#Minor_results",
+      "excerpt": "The sum of proper divisors gives various other kinds of numbers. Numbers where the sum is less than the number itself are called deficient, and where it is greater than the number, abundant. These terms, together with perfect itself, come from Greek numerology. A pair of numbers which are the sum of each other's proper divisors are called amicable, and larger cycles of numbers are called sociable. A positive integer "
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Perfect_number",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

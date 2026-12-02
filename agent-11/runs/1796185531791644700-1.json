@@ -1,0 +1,384 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:25:31.791661+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:25:36.331814+00:00",
+      "kind": "open",
+      "text": "Jörg Wills",
+      "url": "https://en.wikipedia.org/wiki/J%C3%B6rg_Wills?action=edit&redlink=1"
+    },
+    {
+      "at": "2026-12-02T04:25:38.539221+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:25:52.926181+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1800 through 1823.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:26:05.442181+00:00",
+      "kind": "check",
+      "text": "Repeated case 1821 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Lonely runner / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Construct rational separation times for a three-runner subfamily.",
+      "The model selected case 1821 for closer inspection. Its recorded output was {\"speeds\": [0, 1, 1823], \"witness\": [3646, 10938]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-11",
+  "model": {
+    "problem": "Lonely runner",
+    "repo": "bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
+    "revision": "9cc28b17e86fa2415fcb070f8ee5ec27c965aa61",
+    "file": "DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf",
+    "sha256": "1741e5b2d062b07acf048bf0d2c514dadf2a48f94e2b4aa0cfe069af3838ee2f",
+    "model": "DeepSeek-R1-Distill-Qwen-1.5B"
+  },
+  "problem": "Lonely runner",
+  "task": "Construct rational separation times for a three-runner subfamily.",
+  "prompt": "You are the Mathumo research planner studying Lonely runner. Task: Construct rational separation times for a three-runner subfamily. Previous batch summary: Computed case indices 1776 through 1799. {'speeds': [0, 1, 1799], 'witness': [3598, 10794]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For a given setup of runners, let \n𝛿\n denote the smallest of the runners' maximum distances of loneliness, and the gap of loneliness[11] \n𝛿\n𝑛\n denote the minimum \n𝛿\n across all setups with \n𝑛\n runners. In this notation, the conjecture asserts that \n𝛿\n𝑛\n≥\n1\n/\n𝑛\n, a bound which, if correct, cannot be improved. For example, if the runner to be lonely ",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Lonely runner. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"speeds\": [0, 1, 1822], \"witness\": [3644, 10932]}\nB: {\"speeds\": [0, 1, 1823], \"witness\": [3646, 10938]}\nC: {\"speeds\": [0, 1, 1824], \"witness\": [3650, 10944]}\nD: {\"speeds\": [0, 1, 1825], \"witness\": [3650, 10950]}\nChoice:",
+    "decision": "B",
+    "index": 1821,
+    "rechecked": [
+      {
+        "index": 1820,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1822
+          ],
+          "witness": [
+            3644,
+            10932
+          ]
+        }
+      },
+      {
+        "index": 1821,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1823
+          ],
+          "witness": [
+            3646,
+            10938
+          ]
+        }
+      },
+      {
+        "index": 1822,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1824
+          ],
+          "witness": [
+            3650,
+            10944
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1800,
+  "caseIndexEndExclusive": 1824,
+  "cases": [
+    {
+      "speeds": [
+        0,
+        1,
+        1802
+      ],
+      "witness": [
+        3604,
+        10812
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1803
+      ],
+      "witness": [
+        3608,
+        10818
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1804
+      ],
+      "witness": [
+        3608,
+        10824
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1805
+      ],
+      "witness": [
+        3610,
+        10830
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1806
+      ],
+      "witness": [
+        3614,
+        10836
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1807
+      ],
+      "witness": [
+        3614,
+        10842
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1808
+      ],
+      "witness": [
+        3616,
+        10848
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1809
+      ],
+      "witness": [
+        3620,
+        10854
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1810
+      ],
+      "witness": [
+        3620,
+        10860
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1811
+      ],
+      "witness": [
+        3622,
+        10866
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1812
+      ],
+      "witness": [
+        3626,
+        10872
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1813
+      ],
+      "witness": [
+        3626,
+        10878
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1814
+      ],
+      "witness": [
+        3628,
+        10884
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1815
+      ],
+      "witness": [
+        3632,
+        10890
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1816
+      ],
+      "witness": [
+        3632,
+        10896
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1817
+      ],
+      "witness": [
+        3634,
+        10902
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1818
+      ],
+      "witness": [
+        3638,
+        10908
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1819
+      ],
+      "witness": [
+        3638,
+        10914
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1820
+      ],
+      "witness": [
+        3640,
+        10920
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1821
+      ],
+      "witness": [
+        3644,
+        10926
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1822
+      ],
+      "witness": [
+        3644,
+        10932
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1823
+      ],
+      "witness": [
+        3646,
+        10938
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1824
+      ],
+      "witness": [
+        3650,
+        10944
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1825
+      ],
+      "witness": [
+        3650,
+        10950
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.09963099984452128,
+  "createdAt": "2026-12-02T04:26:05+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-11/runs",
+  "references": [
+    {
+      "title": "Known results",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture#Known_results",
+      "excerpt": "For a given setup of runners, let \n𝛿\n denote the smallest of the runners' maximum distances of loneliness, and the gap of loneliness[11] \n𝛿\n𝑛\n denote the minimum \n𝛿\n across all setups with \n𝑛\n runners. In this notation, the conjecture asserts that \n𝛿\n𝑛\n≥\n1\n/\n𝑛\n, a bound which, if correct, cannot be improved. For example, if the runner to be lonely is stationary and speeds \n𝑣\n𝑖\n=\n𝑖\n are chosen, then there is no time a"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

@@ -1,0 +1,189 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:26:29.697924+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:26:30.736815+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:26:40.240224+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 2064 through 2087.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:26:48.665601+00:00",
+      "kind": "check",
+      "text": "Repeated case 2085 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Andrica's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Check consecutive prime gaps using exact integer arithmetic.",
+      "The model selected case 2085 for closer inspection. Its recorded output was {\"p\": 2087, \"q\": 2089, \"gap_test\": true}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-05",
+  "model": {
+    "problem": "Andrica's conjecture",
+    "repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+    "revision": "1f03464768bfcc0319fc50da8ff5fb20b6417ba2",
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "model": "SmolLM2-1.7B-Instruct"
+  },
+  "problem": "Andrica's conjecture",
+  "task": "Check consecutive prime gaps using exact integer arithmetic.",
+  "prompt": "You are the Mathumo research planner studying Andrica's conjecture. Task: Check consecutive prime gaps using exact integer arithmetic. Previous batch summary: Computed case indices 2040 through 2063. {'p': 2063, 'q': 2069, 'gap_test': True}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Andrica's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 2086, \"prime\": false}\nB: {\"p\": 2087, \"q\": 2089, \"gap_test\": true}\nC: {\"n\": 2088, \"prime\": false}\nD: {\"p\": 2089, \"q\": 2099, \"gap_test\": true}\nChoice:",
+    "decision": "B",
+    "index": 2085,
+    "rechecked": [
+      {
+        "index": 2084,
+        "result": {
+          "n": 2086,
+          "prime": false
+        }
+      },
+      {
+        "index": 2085,
+        "result": {
+          "p": 2087,
+          "q": 2089,
+          "gap_test": true
+        }
+      },
+      {
+        "index": 2086,
+        "result": {
+          "n": 2088,
+          "prime": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 2064,
+  "caseIndexEndExclusive": 2088,
+  "cases": [
+    {
+      "n": 2066,
+      "prime": false
+    },
+    {
+      "n": 2067,
+      "prime": false
+    },
+    {
+      "n": 2068,
+      "prime": false
+    },
+    {
+      "p": 2069,
+      "q": 2081,
+      "gap_test": true
+    },
+    {
+      "n": 2070,
+      "prime": false
+    },
+    {
+      "n": 2071,
+      "prime": false
+    },
+    {
+      "n": 2072,
+      "prime": false
+    },
+    {
+      "n": 2073,
+      "prime": false
+    },
+    {
+      "n": 2074,
+      "prime": false
+    },
+    {
+      "n": 2075,
+      "prime": false
+    },
+    {
+      "n": 2076,
+      "prime": false
+    },
+    {
+      "n": 2077,
+      "prime": false
+    },
+    {
+      "n": 2078,
+      "prime": false
+    },
+    {
+      "n": 2079,
+      "prime": false
+    },
+    {
+      "n": 2080,
+      "prime": false
+    },
+    {
+      "p": 2081,
+      "q": 2083,
+      "gap_test": true
+    },
+    {
+      "n": 2082,
+      "prime": false
+    },
+    {
+      "p": 2083,
+      "q": 2087,
+      "gap_test": true
+    },
+    {
+      "n": 2084,
+      "prime": false
+    },
+    {
+      "n": 2085,
+      "prime": false
+    },
+    {
+      "n": 2086,
+      "prime": false
+    },
+    {
+      "p": 2087,
+      "q": 2089,
+      "gap_test": true
+    },
+    {
+      "n": 2088,
+      "prime": false
+    },
+    {
+      "p": 2089,
+      "q": 2099,
+      "gap_test": true
+    }
+  ],
+  "cpuWallSeconds": 0.00032200058922171593,
+  "createdAt": "2026-12-02T04:26:48+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-05/runs",
+  "references": [],
+  "referenceUrl": null,
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

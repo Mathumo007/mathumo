@@ -1,0 +1,372 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:26:05.463783+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:26:06.491679+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:26:14.077663+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1824 through 1847.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:26:26.720347+00:00",
+      "kind": "check",
+      "text": "Repeated case 1845 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Lonely runner / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Construct rational separation times for a three-runner subfamily.",
+      "The model selected case 1845 for closer inspection. Its recorded output was {\"speeds\": [0, 1, 1847], \"witness\": [3694, 11082]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-11",
+  "model": {
+    "problem": "Lonely runner",
+    "repo": "bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
+    "revision": "9cc28b17e86fa2415fcb070f8ee5ec27c965aa61",
+    "file": "DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf",
+    "sha256": "1741e5b2d062b07acf048bf0d2c514dadf2a48f94e2b4aa0cfe069af3838ee2f",
+    "model": "DeepSeek-R1-Distill-Qwen-1.5B"
+  },
+  "problem": "Lonely runner",
+  "task": "Construct rational separation times for a three-runner subfamily.",
+  "prompt": "You are the Mathumo research planner studying Lonely runner. Task: Construct rational separation times for a three-runner subfamily. Previous batch summary: Computed case indices 1800 through 1823. {'speeds': [0, 1, 1823], 'witness': [3646, 10938]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Lonely runner. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"speeds\": [0, 1, 1846], \"witness\": [3692, 11076]}\nB: {\"speeds\": [0, 1, 1847], \"witness\": [3694, 11082]}\nC: {\"speeds\": [0, 1, 1848], \"witness\": [3698, 11088]}\nD: {\"speeds\": [0, 1, 1849], \"witness\": [3698, 11094]}\nChoice:",
+    "decision": "B",
+    "index": 1845,
+    "rechecked": [
+      {
+        "index": 1844,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1846
+          ],
+          "witness": [
+            3692,
+            11076
+          ]
+        }
+      },
+      {
+        "index": 1845,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1847
+          ],
+          "witness": [
+            3694,
+            11082
+          ]
+        }
+      },
+      {
+        "index": 1846,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1848
+          ],
+          "witness": [
+            3698,
+            11088
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1824,
+  "caseIndexEndExclusive": 1848,
+  "cases": [
+    {
+      "speeds": [
+        0,
+        1,
+        1826
+      ],
+      "witness": [
+        3652,
+        10956
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1827
+      ],
+      "witness": [
+        3656,
+        10962
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1828
+      ],
+      "witness": [
+        3656,
+        10968
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1829
+      ],
+      "witness": [
+        3658,
+        10974
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1830
+      ],
+      "witness": [
+        3662,
+        10980
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1831
+      ],
+      "witness": [
+        3662,
+        10986
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1832
+      ],
+      "witness": [
+        3664,
+        10992
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1833
+      ],
+      "witness": [
+        3668,
+        10998
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1834
+      ],
+      "witness": [
+        3668,
+        11004
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1835
+      ],
+      "witness": [
+        3670,
+        11010
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1836
+      ],
+      "witness": [
+        3674,
+        11016
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1837
+      ],
+      "witness": [
+        3674,
+        11022
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1838
+      ],
+      "witness": [
+        3676,
+        11028
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1839
+      ],
+      "witness": [
+        3680,
+        11034
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1840
+      ],
+      "witness": [
+        3680,
+        11040
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1841
+      ],
+      "witness": [
+        3682,
+        11046
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1842
+      ],
+      "witness": [
+        3686,
+        11052
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1843
+      ],
+      "witness": [
+        3686,
+        11058
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1844
+      ],
+      "witness": [
+        3688,
+        11064
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1845
+      ],
+      "witness": [
+        3692,
+        11070
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1846
+      ],
+      "witness": [
+        3692,
+        11076
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1847
+      ],
+      "witness": [
+        3694,
+        11082
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1848
+      ],
+      "witness": [
+        3698,
+        11088
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1849
+      ],
+      "witness": [
+        3698,
+        11094
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.12729529989883304,
+  "createdAt": "2026-12-02T04:26:26+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-11/runs",
+  "references": [],
+  "referenceUrl": null,
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
