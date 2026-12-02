@@ -1,0 +1,200 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:30:31.551735+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Twin_prime"
+    },
+    {
+      "at": "2026-12-02T15:30:34.226617+00:00",
+      "kind": "open",
+      "text": "John Littlewood",
+      "url": "https://en.wikipedia.org/wiki/John_Edensor_Littlewood"
+    },
+    {
+      "at": "2026-12-02T15:30:37.087609+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:30:42.724424+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 4884 through 4907.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:30:45.226180+00:00",
+      "kind": "check",
+      "text": "Repeated case 4905 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Twin prime conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Scan consecutive odd starting points for twin-prime pairs.",
+      "The model selected case 4905 for closer inspection. Its recorded output was {\"start\": 9813, \"twin\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-03",
+  "model": {
+    "problem": "Twin prime conjecture",
+    "repo": "bartowski/Llama-3.2-1B-Instruct-GGUF",
+    "revision": "067b946cf014b7c697f3654f621d577a3e3afd1c",
+    "file": "Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+    "sha256": "6f85a640a97cf2bf5b8e764087b1e83da0fdb51d7c9fab7d0fece9385611df83",
+    "model": "Llama-3.2-1B-Instruct"
+  },
+  "problem": "Twin prime conjecture",
+  "task": "Scan consecutive odd starting points for twin-prime pairs.",
+  "prompt": "You are the Mathumo research planner studying Twin prime conjecture. Task: Scan consecutive odd starting points for twin-prime pairs. Previous batch summary: Computed case indices 4878 through 4883. {'start': 9765, 'twin': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Usually the pair (2, 3) is not considered to be a pair of twin primes.[6] Since 2 is the only even prime, this pair is the only pair of prime numbers that differ by one; thus twin primes are as closely spaced as possible for any other two primes. Littlewood collaborated for many years with G. H. Hardy. Together they devised the first Hardy–Littlewood conjecture, a strong form of the twin prime conjecture, and the second Hardy–Littlewood conjecture.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Twin prime conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"start\": 9811, \"twin\": false}\nB: {\"start\": 9813, \"twin\": false}\nC: {\"start\": 9815, \"twin\": false}\nD: {\"start\": 9817, \"twin\": false}\nChoice:",
+    "decision": "B",
+    "index": 4905,
+    "rechecked": [
+      {
+        "index": 4904,
+        "result": {
+          "start": 9811,
+          "twin": false
+        }
+      },
+      {
+        "index": 4905,
+        "result": {
+          "start": 9813,
+          "twin": false
+        }
+      },
+      {
+        "index": 4906,
+        "result": {
+          "start": 9815,
+          "twin": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 4884,
+  "caseIndexEndExclusive": 4908,
+  "cases": [
+    {
+      "start": 9771,
+      "twin": false
+    },
+    {
+      "start": 9773,
+      "twin": false
+    },
+    {
+      "start": 9775,
+      "twin": false
+    },
+    {
+      "start": 9777,
+      "twin": false
+    },
+    {
+      "start": 9779,
+      "twin": false
+    },
+    {
+      "start": 9781,
+      "twin": false
+    },
+    {
+      "start": 9783,
+      "twin": false
+    },
+    {
+      "start": 9785,
+      "twin": false
+    },
+    {
+      "start": 9787,
+      "twin": false
+    },
+    {
+      "start": 9789,
+      "twin": false
+    },
+    {
+      "start": 9791,
+      "twin": false
+    },
+    {
+      "start": 9793,
+      "twin": false
+    },
+    {
+      "start": 9795,
+      "twin": false
+    },
+    {
+      "start": 9797,
+      "twin": false
+    },
+    {
+      "start": 9799,
+      "twin": false
+    },
+    {
+      "start": 9801,
+      "twin": false
+    },
+    {
+      "start": 9803,
+      "twin": false
+    },
+    {
+      "start": 9805,
+      "twin": false
+    },
+    {
+      "start": 9807,
+      "twin": false
+    },
+    {
+      "start": 9809,
+      "twin": false
+    },
+    {
+      "start": 9811,
+      "twin": false
+    },
+    {
+      "start": 9813,
+      "twin": false
+    },
+    {
+      "start": 9815,
+      "twin": false
+    },
+    {
+      "start": 9817,
+      "twin": false
+    }
+  ],
+  "cpuWallSeconds": 0.0001771003007888794,
+  "createdAt": "2026-12-02T15:30:45+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-03/runs",
+  "references": [
+    {
+      "title": "Properties",
+      "url": "https://en.wikipedia.org/wiki/Twin_prime#Properties",
+      "excerpt": "Usually the pair (2, 3) is not considered to be a pair of twin primes.[6] Since 2 is the only even prime, this pair is the only pair of prime numbers that differ by one; thus twin primes are as closely spaced as possible for any other two primes."
+    },
+    {
+      "title": "Collaboration with G. H. Hardy",
+      "url": "https://en.wikipedia.org/wiki/John_Edensor_Littlewood#Collaboration_with_G._H._Hardy",
+      "excerpt": "Littlewood collaborated for many years with G. H. Hardy. Together they devised the first Hardy–Littlewood conjecture, a strong form of the twin prime conjecture, and the second Hardy–Littlewood conjecture."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/John_Edensor_Littlewood",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}

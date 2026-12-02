@@ -1,0 +1,222 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:29:42.114819+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Lemoine%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:29:43.101529+00:00",
+      "kind": "open",
+      "text": "number theory",
+      "url": "https://en.wikipedia.org/wiki/Number_theory"
+    },
+    {
+      "at": "2026-12-02T15:29:47.745882+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:29:49.122559+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 9990 through 10013.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:29:50.521873+00:00",
+      "kind": "check",
+      "text": "Repeated case 10010 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Lemoine's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Represent odd integers as p + 2q with p and q prime.",
+      "The model selected case 10010 for closer inspection. Its recorded output was {\"n\": 20027, \"p\": 20023, \"q\": 2}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-06",
+  "model": {
+    "problem": "Lemoine's conjecture",
+    "repo": "bartowski/SmolLM2-135M-Instruct-GGUF",
+    "revision": "09816acd5d99df7be770d85ea30822623dab342c",
+    "file": "SmolLM2-135M-Instruct-Q4_K_M.gguf",
+    "sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+    "model": "SmolLM2-135M-Instruct"
+  },
+  "problem": "Lemoine's conjecture",
+  "task": "Represent odd integers as p + 2q with p and q prime.",
+  "prompt": "You are the Mathumo research planner studying Lemoine's conjecture. Task: Represent odd integers as p + 2q with p and q prime. Previous batch summary: Computed case indices 9966 through 9989. {'n': 19979, 'p': 19973, 'q': 3}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Algebraically, the conjecture states that \n2\n𝑛\n+\n1\n=\n𝑝\n+\n2\n𝑞\n always has a solution in primes \n𝑝\n and \n𝑞\n (not necessarily distinct) for \n𝑛\n>\n2\n. The Lemoine conjecture implies Goldbach's weak conjecture.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Lemoine's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 20027, \"p\": 20023, \"q\": 2}\nB: {\"n\": 20029, \"p\": 20023, \"q\": 3}\nC: {\"n\": 20031, \"p\": 20021, \"q\": 5}\nD: {\"n\": 20033, \"p\": 20029, \"q\": 2}\nChoice:",
+    "decision": "A",
+    "index": 10010,
+    "rechecked": [
+      {
+        "index": 10009,
+        "result": {
+          "n": 20025,
+          "p": 20021,
+          "q": 2
+        }
+      },
+      {
+        "index": 10010,
+        "result": {
+          "n": 20027,
+          "p": 20023,
+          "q": 2
+        }
+      },
+      {
+        "index": 10011,
+        "result": {
+          "n": 20029,
+          "p": 20023,
+          "q": 3
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 9990,
+  "caseIndexEndExclusive": 10014,
+  "cases": [
+    {
+      "n": 19987,
+      "p": 19973,
+      "q": 7
+    },
+    {
+      "n": 19989,
+      "p": 19979,
+      "q": 5
+    },
+    {
+      "n": 19991,
+      "p": 19813,
+      "q": 89
+    },
+    {
+      "n": 19993,
+      "p": 19979,
+      "q": 7
+    },
+    {
+      "n": 19995,
+      "p": 19991,
+      "q": 2
+    },
+    {
+      "n": 19997,
+      "p": 19993,
+      "q": 2
+    },
+    {
+      "n": 19999,
+      "p": 19993,
+      "q": 3
+    },
+    {
+      "n": 20001,
+      "p": 19997,
+      "q": 2
+    },
+    {
+      "n": 20003,
+      "p": 19997,
+      "q": 3
+    },
+    {
+      "n": 20005,
+      "p": 19991,
+      "q": 7
+    },
+    {
+      "n": 20007,
+      "p": 19997,
+      "q": 5
+    },
+    {
+      "n": 20009,
+      "p": 19963,
+      "q": 23
+    },
+    {
+      "n": 20011,
+      "p": 19997,
+      "q": 7
+    },
+    {
+      "n": 20013,
+      "p": 19991,
+      "q": 11
+    },
+    {
+      "n": 20015,
+      "p": 20011,
+      "q": 2
+    },
+    {
+      "n": 20017,
+      "p": 20011,
+      "q": 3
+    },
+    {
+      "n": 20019,
+      "p": 19997,
+      "q": 11
+    },
+    {
+      "n": 20021,
+      "p": 20011,
+      "q": 5
+    },
+    {
+      "n": 20023,
+      "p": 19997,
+      "q": 13
+    },
+    {
+      "n": 20025,
+      "p": 20021,
+      "q": 2
+    },
+    {
+      "n": 20027,
+      "p": 20023,
+      "q": 2
+    },
+    {
+      "n": 20029,
+      "p": 20023,
+      "q": 3
+    },
+    {
+      "n": 20031,
+      "p": 20021,
+      "q": 5
+    },
+    {
+      "n": 20033,
+      "p": 20029,
+      "q": 2
+    }
+  ],
+  "cpuWallSeconds": 0.0002755995374172926,
+  "createdAt": "2026-12-02T15:29:50+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-06/runs",
+  "references": [
+    {
+      "title": "Formal definition",
+      "url": "https://en.wikipedia.org/wiki/Lemoine%27s_conjecture#Formal_definition",
+      "excerpt": "Algebraically, the conjecture states that \n2\n𝑛\n+\n1\n=\n𝑝\n+\n2\n𝑞\n always has a solution in primes \n𝑝\n and \n𝑞\n (not necessarily distinct) for \n𝑛\n>\n2\n. The Lemoine conjecture implies Goldbach's weak conjecture."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Lemoine%27s_conjecture",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
