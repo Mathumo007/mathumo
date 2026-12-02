@@ -1,0 +1,203 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:06:39.117790+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:06:43.676629+00:00",
+      "kind": "open",
+      "text": "inequality",
+      "url": "https://en.wikipedia.org/wiki/Inequality_(mathematics)"
+    },
+    {
+      "at": "2026-12-02T04:06:45.838306+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:07:02.882746+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1056 through 1079.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:07:09.064253+00:00",
+      "kind": "check",
+      "text": "Repeated case 1077 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Andrica's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Check consecutive prime gaps using exact integer arithmetic.",
+      "The model selected case 1077 for closer inspection. Its recorded output was {\"n\": 1079, \"prime\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-05",
+  "model": {
+    "problem": "Andrica's conjecture",
+    "repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+    "revision": "1f03464768bfcc0319fc50da8ff5fb20b6417ba2",
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "model": "SmolLM2-1.7B-Instruct"
+  },
+  "problem": "Andrica's conjecture",
+  "task": "Check consecutive prime gaps using exact integer arithmetic.",
+  "prompt": "You are the Mathumo research planner studying Andrica's conjecture. Task: Check consecutive prime gaps using exact integer arithmetic. Previous batch summary: Computed case indices 1032 through 1055. {'n': 1057, 'prime': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Imran Ghory has used data on the largest prime gaps to confirm the conjecture for \n𝑛\n up to 1.3002×1016.[2] Using a more recent table of maximal gaps, the confirmation value can be extended exhaustively to 2×1019 > 264. In either case, a is not equal to b. These relations are known as strict inequalities,[1] meaning that a is strictly less than or strictly greater than b. Equality is excluded.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Andrica's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 1078, \"prime\": false}\nB: {\"n\": 1079, \"prime\": false}\nC: {\"n\": 1080, \"prime\": false}\nD: {\"n\": 1081, \"prime\": false}\nChoice:",
+    "decision": "B",
+    "index": 1077,
+    "rechecked": [
+      {
+        "index": 1076,
+        "result": {
+          "n": 1078,
+          "prime": false
+        }
+      },
+      {
+        "index": 1077,
+        "result": {
+          "n": 1079,
+          "prime": false
+        }
+      },
+      {
+        "index": 1078,
+        "result": {
+          "n": 1080,
+          "prime": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1056,
+  "caseIndexEndExclusive": 1080,
+  "cases": [
+    {
+      "n": 1058,
+      "prime": false
+    },
+    {
+      "n": 1059,
+      "prime": false
+    },
+    {
+      "n": 1060,
+      "prime": false
+    },
+    {
+      "p": 1061,
+      "q": 1063,
+      "gap_test": true
+    },
+    {
+      "n": 1062,
+      "prime": false
+    },
+    {
+      "p": 1063,
+      "q": 1069,
+      "gap_test": true
+    },
+    {
+      "n": 1064,
+      "prime": false
+    },
+    {
+      "n": 1065,
+      "prime": false
+    },
+    {
+      "n": 1066,
+      "prime": false
+    },
+    {
+      "n": 1067,
+      "prime": false
+    },
+    {
+      "n": 1068,
+      "prime": false
+    },
+    {
+      "p": 1069,
+      "q": 1087,
+      "gap_test": true
+    },
+    {
+      "n": 1070,
+      "prime": false
+    },
+    {
+      "n": 1071,
+      "prime": false
+    },
+    {
+      "n": 1072,
+      "prime": false
+    },
+    {
+      "n": 1073,
+      "prime": false
+    },
+    {
+      "n": 1074,
+      "prime": false
+    },
+    {
+      "n": 1075,
+      "prime": false
+    },
+    {
+      "n": 1076,
+      "prime": false
+    },
+    {
+      "n": 1077,
+      "prime": false
+    },
+    {
+      "n": 1078,
+      "prime": false
+    },
+    {
+      "n": 1079,
+      "prime": false
+    },
+    {
+      "n": 1080,
+      "prime": false
+    },
+    {
+      "n": 1081,
+      "prime": false
+    }
+  ],
+  "cpuWallSeconds": 0.00012999982573091984,
+  "createdAt": "2026-12-02T04:07:09+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-05/runs",
+  "references": [
+    {
+      "title": "Empirical evidence",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture#Empirical_evidence",
+      "excerpt": "Imran Ghory has used data on the largest prime gaps to confirm the conjecture for \n𝑛\n up to 1.3002×1016.[2] Using a more recent table of maximal gaps, the confirmation value can be extended exhaustively to 2×1019 > 264."
+    },
+    {
+      "title": "Notation",
+      "url": "https://en.wikipedia.org/wiki/Inequality_(mathematics)#Notation",
+      "excerpt": "In either case, a is not equal to b. These relations are known as strict inequalities,[1] meaning that a is strictly less than or strictly greater than b. Equality is excluded."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

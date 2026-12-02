@@ -1,0 +1,227 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:05:52.598633+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Perfect_number"
+    },
+    {
+      "at": "2026-12-02T04:06:00.806347+00:00",
+      "kind": "open",
+      "text": "Euclid",
+      "url": "https://en.wikipedia.org/wiki/Euclid"
+    },
+    {
+      "at": "2026-12-02T04:06:10.296990+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:06:51.586356+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 720 through 743.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:07:06.810763+00:00",
+      "kind": "check",
+      "text": "Repeated case 743 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Odd perfect numbers / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Factor odd candidates and compare divisor sums with twice the candidate.",
+      "The model selected case 743 for closer inspection. Its recorded output was {\"n\": 1489, \"divisor_sum\": 1490, \"perfect\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-08",
+  "model": {
+    "problem": "Odd perfect numbers",
+    "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+    "revision": "5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+    "file": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+    "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff",
+    "model": "Llama-3.2-3B-Instruct"
+  },
+  "problem": "Odd perfect numbers",
+  "task": "Factor odd candidates and compare divisor sums with twice the candidate.",
+  "prompt": "You are the Mathumo research planner studying Odd perfect numbers. Task: Factor odd candidates and compare divisor sums with twice the candidate. Previous batch summary: Computed case indices 696 through 719. {'n': 1441, 'divisor_sum': 1584, 'perfect': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): The sum of proper divisors gives various other kinds of numbers. Numbers where the sum is less than the number itself are called deficient, and where it is greater than the number, abundant. These terms, together with perfect itself, come from Greek numerology. A pair of numbers which are the sum of each other's proper divisors are called amicable, The English name 'Euclid' is the anglicized version of the Ancient Greek name Eukleídes (Εὐκλείδης).[4][a] It is derived from 'eu-' (εὖ; 'well'), 'klês' (-κλῆς; 'fame'), meaning \"renowned, glorious\",[6] and the suffix '-ides' (-ίδης, 'son of'). In English, by metonymy, 'Euclid' can mean his most well-known work, Euclid's Elements, or a copy thereof",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Odd perfect numbers. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 1483, \"divisor_sum\": 1484, \"perfect\": false}\nB: {\"n\": 1485, \"divisor_sum\": 2880, \"perfect\": false}\nC: {\"n\": 1487, \"divisor_sum\": 1488, \"perfect\": false}\nD: {\"n\": 1489, \"divisor_sum\": 1490, \"perfect\": false}\nChoice:",
+    "decision": "D",
+    "index": 743,
+    "rechecked": [
+      {
+        "index": 742,
+        "result": {
+          "n": 1487,
+          "divisor_sum": 1488,
+          "perfect": false
+        }
+      },
+      {
+        "index": 743,
+        "result": {
+          "n": 1489,
+          "divisor_sum": 1490,
+          "perfect": false
+        }
+      },
+      {
+        "index": 744,
+        "result": {
+          "n": 1491,
+          "divisor_sum": 2304,
+          "perfect": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 720,
+  "caseIndexEndExclusive": 744,
+  "cases": [
+    {
+      "n": 1443,
+      "divisor_sum": 2128,
+      "perfect": false
+    },
+    {
+      "n": 1445,
+      "divisor_sum": 1842,
+      "perfect": false
+    },
+    {
+      "n": 1447,
+      "divisor_sum": 1448,
+      "perfect": false
+    },
+    {
+      "n": 1449,
+      "divisor_sum": 2496,
+      "perfect": false
+    },
+    {
+      "n": 1451,
+      "divisor_sum": 1452,
+      "perfect": false
+    },
+    {
+      "n": 1453,
+      "divisor_sum": 1454,
+      "perfect": false
+    },
+    {
+      "n": 1455,
+      "divisor_sum": 2352,
+      "perfect": false
+    },
+    {
+      "n": 1457,
+      "divisor_sum": 1536,
+      "perfect": false
+    },
+    {
+      "n": 1459,
+      "divisor_sum": 1460,
+      "perfect": false
+    },
+    {
+      "n": 1461,
+      "divisor_sum": 1952,
+      "perfect": false
+    },
+    {
+      "n": 1463,
+      "divisor_sum": 1920,
+      "perfect": false
+    },
+    {
+      "n": 1465,
+      "divisor_sum": 1764,
+      "perfect": false
+    },
+    {
+      "n": 1467,
+      "divisor_sum": 2132,
+      "perfect": false
+    },
+    {
+      "n": 1469,
+      "divisor_sum": 1596,
+      "perfect": false
+    },
+    {
+      "n": 1471,
+      "divisor_sum": 1472,
+      "perfect": false
+    },
+    {
+      "n": 1473,
+      "divisor_sum": 1968,
+      "perfect": false
+    },
+    {
+      "n": 1475,
+      "divisor_sum": 1860,
+      "perfect": false
+    },
+    {
+      "n": 1477,
+      "divisor_sum": 1696,
+      "perfect": false
+    },
+    {
+      "n": 1479,
+      "divisor_sum": 2160,
+      "perfect": false
+    },
+    {
+      "n": 1481,
+      "divisor_sum": 1482,
+      "perfect": false
+    },
+    {
+      "n": 1483,
+      "divisor_sum": 1484,
+      "perfect": false
+    },
+    {
+      "n": 1485,
+      "divisor_sum": 2880,
+      "perfect": false
+    },
+    {
+      "n": 1487,
+      "divisor_sum": 1488,
+      "perfect": false
+    },
+    {
+      "n": 1489,
+      "divisor_sum": 1490,
+      "perfect": false
+    }
+  ],
+  "cpuWallSeconds": 0.00039499998092651367,
+  "createdAt": "2026-12-02T04:07:06+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-08/runs",
+  "references": [
+    {
+      "title": "Minor results",
+      "url": "https://en.wikipedia.org/wiki/Perfect_number#Minor_results",
+      "excerpt": "The sum of proper divisors gives various other kinds of numbers. Numbers where the sum is less than the number itself are called deficient, and where it is greater than the number, abundant. These terms, together with perfect itself, come from Greek numerology. A pair of numbers which are the sum of each other's proper divisors are called amicable, and larger cycles of numbers are called sociable. A positive integer "
+    },
+    {
+      "title": "Life",
+      "url": "https://en.wikipedia.org/wiki/Euclid#Life",
+      "excerpt": "The English name 'Euclid' is the anglicized version of the Ancient Greek name Eukleídes (Εὐκλείδης).[4][a] It is derived from 'eu-' (εὖ; 'well'), 'klês' (-κλῆς; 'fame'), meaning \"renowned, glorious\",[6] and the suffix '-ides' (-ίδης, 'son of'). In English, by metonymy, 'Euclid' can mean his most well-known work, Euclid's Elements, or a copy thereof,[5] and is sometimes synonymous with 'geometry'.[2]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Euclid",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
