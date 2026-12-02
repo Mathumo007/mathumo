@@ -1,0 +1,281 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:09:06.373490+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:09:08.442544+00:00",
+      "kind": "open",
+      "text": "Annals of Mathematics Studies",
+      "url": "https://en.wikipedia.org/wiki/Annals_of_Mathematics_Studies"
+    },
+    {
+      "at": "2026-12-02T15:09:10.887955+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:09:16.848292+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 4920 through 4943.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:09:19.443038+00:00",
+      "kind": "check",
+      "text": "Repeated case 4942 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Goldbach's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Find a prime-pair witness for each even integer.",
+      "The model selected case 4942 for closer inspection. Its recorded output was {\"n\": 9888, \"prime_pair\": [5, 9883]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-02",
+  "model": {
+    "problem": "Goldbach's conjecture",
+    "repo": "bartowski/SmolLM2-360M-Instruct-GGUF",
+    "revision": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+    "file": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+    "sha256": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2",
+    "model": "SmolLM2-360M-Instruct"
+  },
+  "problem": "Goldbach's conjecture",
+  "task": "Find a prime-pair witness for each even integer.",
+  "prompt": "You are the Mathumo research planner studying Goldbach's conjecture. Task: Find a prime-pair witness for each even integer. Previous batch summary: Computed case indices 4896 through 4919. {'n': 9840, 'prime_pair': [7, 9833]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): On 7 June 1742, the Prussian mathematician Christian Goldbach wrote a letter to Leonhard Euler (letter XLIII),[2] in which he proposed the following conjecture: When the Institute for Advanced Study opened in 1933, its professors would give courses of lectures where notes were taken and written up.  Originally these were mimeographed and distributed by the Princeton University math department.  When Albert W. Tucker joined the department, he was put in charge of the mimographing machine, which eventually t",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Goldbach's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 9884, \"prime_pair\": [13, 9871]}\nB: {\"n\": 9886, \"prime_pair\": [3, 9883]}\nC: {\"n\": 9888, \"prime_pair\": [5, 9883]}\nD: {\"n\": 9890, \"prime_pair\": [3, 9887]}\nChoice:",
+    "decision": "C",
+    "index": 4942,
+    "rechecked": [
+      {
+        "index": 4941,
+        "result": {
+          "n": 9886,
+          "prime_pair": [
+            3,
+            9883
+          ]
+        }
+      },
+      {
+        "index": 4942,
+        "result": {
+          "n": 9888,
+          "prime_pair": [
+            5,
+            9883
+          ]
+        }
+      },
+      {
+        "index": 4943,
+        "result": {
+          "n": 9890,
+          "prime_pair": [
+            3,
+            9887
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 4920,
+  "caseIndexEndExclusive": 4944,
+  "cases": [
+    {
+      "n": 9844,
+      "prime_pair": [
+        5,
+        9839
+      ]
+    },
+    {
+      "n": 9846,
+      "prime_pair": [
+        7,
+        9839
+      ]
+    },
+    {
+      "n": 9848,
+      "prime_pair": [
+        19,
+        9829
+      ]
+    },
+    {
+      "n": 9850,
+      "prime_pair": [
+        11,
+        9839
+      ]
+    },
+    {
+      "n": 9852,
+      "prime_pair": [
+        13,
+        9839
+      ]
+    },
+    {
+      "n": 9854,
+      "prime_pair": [
+        3,
+        9851
+      ]
+    },
+    {
+      "n": 9856,
+      "prime_pair": [
+        5,
+        9851
+      ]
+    },
+    {
+      "n": 9858,
+      "prime_pair": [
+        7,
+        9851
+      ]
+    },
+    {
+      "n": 9860,
+      "prime_pair": [
+        3,
+        9857
+      ]
+    },
+    {
+      "n": 9862,
+      "prime_pair": [
+        3,
+        9859
+      ]
+    },
+    {
+      "n": 9864,
+      "prime_pair": [
+        5,
+        9859
+      ]
+    },
+    {
+      "n": 9866,
+      "prime_pair": [
+        7,
+        9859
+      ]
+    },
+    {
+      "n": 9868,
+      "prime_pair": [
+        11,
+        9857
+      ]
+    },
+    {
+      "n": 9870,
+      "prime_pair": [
+        11,
+        9859
+      ]
+    },
+    {
+      "n": 9872,
+      "prime_pair": [
+        13,
+        9859
+      ]
+    },
+    {
+      "n": 9874,
+      "prime_pair": [
+        3,
+        9871
+      ]
+    },
+    {
+      "n": 9876,
+      "prime_pair": [
+        5,
+        9871
+      ]
+    },
+    {
+      "n": 9878,
+      "prime_pair": [
+        7,
+        9871
+      ]
+    },
+    {
+      "n": 9880,
+      "prime_pair": [
+        23,
+        9857
+      ]
+    },
+    {
+      "n": 9882,
+      "prime_pair": [
+        11,
+        9871
+      ]
+    },
+    {
+      "n": 9884,
+      "prime_pair": [
+        13,
+        9871
+      ]
+    },
+    {
+      "n": 9886,
+      "prime_pair": [
+        3,
+        9883
+      ]
+    },
+    {
+      "n": 9888,
+      "prime_pair": [
+        5,
+        9883
+      ]
+    },
+    {
+      "n": 9890,
+      "prime_pair": [
+        3,
+        9887
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.00024219974875450134,
+  "createdAt": "2026-12-02T15:09:19+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-02/runs",
+  "references": [
+    {
+      "title": "History",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture#History",
+      "excerpt": "On 7 June 1742, the Prussian mathematician Christian Goldbach wrote a letter to Leonhard Euler (letter XLIII),[2] in which he proposed the following conjecture:"
+    },
+    {
+      "title": "Annals of Mathematics Studies - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Annals_of_Mathematics_Studies",
+      "excerpt": "When the Institute for Advanced Study opened in 1933, its professors would give courses of lectures where notes were taken and written up.  Originally these were mimeographed and distributed by the Princeton University math department.  When Albert W. Tucker joined the department, he was put in charge of the mimographing machine, which eventually turned into coordinating all of the note taking process. In 1940 the An"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Annals_of_Mathematics_Studies",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
