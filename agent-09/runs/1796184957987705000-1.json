@@ -1,0 +1,227 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:15:57.987722+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Euler_brick"
+    },
+    {
+      "at": "2026-12-02T04:16:03.153991+00:00",
+      "kind": "open",
+      "text": "rectangular cuboid",
+      "url": "https://en.wikipedia.org/wiki/Rectangular_cuboid"
+    },
+    {
+      "at": "2026-12-02T04:16:05.310002+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:16:24.165215+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1464 through 1487.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:16:34.946682+00:00",
+      "kind": "check",
+      "text": "Repeated case 1486 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Perfect cuboid / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Search integer cuboids by largest edge and test all four diagonals.",
+      "The model selected case 1486 for closer inspection. Its recorded output was {\"largest_edge\": 1487, \"euler_bricks\": 0, \"perfect_cuboids\": []}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-09",
+  "model": {
+    "problem": "Perfect cuboid",
+    "repo": "bartowski/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "revision": "1af47f78b1f9b0c242fabe43f7a365d5a67f3207",
+    "file": "Qwen2.5-Coder-1.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "f530705d447660a4336c329981af164b471b60b974b1d808d57e8ec9fe23b239",
+    "model": "Qwen2.5-Coder-1.5B-Instruct"
+  },
+  "problem": "Perfect cuboid",
+  "task": "Search integer cuboids by largest edge and test all four diagonals.",
+  "prompt": "You are the Mathumo research planner studying Perfect cuboid. Task: Search integer cuboids by largest edge and test all four diagonals. Previous batch summary: Computed case indices 1440 through 1463. {'largest_edge': 1463, 'euler_bricks': 0, 'perfect_cuboids': []}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): The smallest Euler brick, discovered by Paul Halcke in 1719, has edges (a, b, c) = (44, 117, 240) and face diagonals (d, e, f ) = (125, 244, 267).[2] Some other small primitive solutions, given as edges (a, b, c) — face diagonals (d, e, f), are below: A rectangular cuboid with integer edges, as well as integer face diagonals, is called an Euler brick; for example, with sides 44, 117, and 240. A perfect cuboid is an Euler brick whose space diagonal is also an integer. It is currently unknown whether a perfect cuboid actually exists.[10]",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Perfect cuboid. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"largest_edge\": 1485, \"euler_bricks\": 0, \"perfect_cuboids\": []}\nB: {\"largest_edge\": 1486, \"euler_bricks\": 0, \"perfect_cuboids\": []}\nC: {\"largest_edge\": 1487, \"euler_bricks\": 0, \"perfect_cuboids\": []}\nD: {\"largest_edge\": 1488, \"euler_bricks\": 0, \"perfect_cuboids\": []}\nChoice:",
+    "decision": "C",
+    "index": 1486,
+    "rechecked": [
+      {
+        "index": 1485,
+        "result": {
+          "largest_edge": 1486,
+          "euler_bricks": 0,
+          "perfect_cuboids": []
+        }
+      },
+      {
+        "index": 1486,
+        "result": {
+          "largest_edge": 1487,
+          "euler_bricks": 0,
+          "perfect_cuboids": []
+        }
+      },
+      {
+        "index": 1487,
+        "result": {
+          "largest_edge": 1488,
+          "euler_bricks": 0,
+          "perfect_cuboids": []
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1464,
+  "caseIndexEndExclusive": 1488,
+  "cases": [
+    {
+      "largest_edge": 1465,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1466,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1467,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1468,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1469,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1470,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1471,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1472,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1473,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1474,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1475,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1476,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1477,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1478,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1479,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1480,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1481,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1482,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1483,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1484,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1485,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1486,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1487,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 1488,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    }
+  ],
+  "cpuWallSeconds": 0.012756999349221587,
+  "createdAt": "2026-12-02T04:16:34+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-09/runs",
+  "references": [
+    {
+      "title": "Examples",
+      "url": "https://en.wikipedia.org/wiki/Euler_brick#Examples",
+      "excerpt": "The smallest Euler brick, discovered by Paul Halcke in 1719, has edges (a, b, c) = (44, 117, 240) and face diagonals (d, e, f ) = (125, 244, 267).[2] Some other small primitive solutions, given as edges (a, b, c) — face diagonals (d, e, f), are below:"
+    },
+    {
+      "title": "Related polyhedra",
+      "url": "https://en.wikipedia.org/wiki/Rectangular_cuboid#Related_polyhedra",
+      "excerpt": "A rectangular cuboid with integer edges, as well as integer face diagonals, is called an Euler brick; for example, with sides 44, 117, and 240. A perfect cuboid is an Euler brick whose space diagonal is also an integer. It is currently unknown whether a perfect cuboid actually exists.[10]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Rectangular_cuboid",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
