@@ -1,15 +1,7 @@
 {
-  "cursor": 216,
-  "steps": 9,
+  "cursor": 240,
+  "steps": 10,
   "notes": [
-    {
-      "text": "After observing the outputs, the model chose case 71 for a local recheck: {\"p\": 73, \"q\": 79, \"gap_test\": true}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46694286372-1.json"
-    },
-    {
-      "text": "SmolLM2-1.7B-Instruct selected range scan: 24 cases. Check consecutive prime gaps using exact integer arithmetic.",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46695591364-1.json"
-    },
     {
       "text": "After observing the outputs, the model chose case 93 for a local recheck: {\"n\": 95, \"prime\": false}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46695591364-1.json"
@@ -53,16 +45,24 @@
     {
       "text": "After observing the outputs, the model chose case 213 for a local recheck: {\"n\": 215, \"prime\": false}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46714640422-1.json"
+    },
+    {
+      "text": "SmolLM2-1.7B-Instruct selected range scan: 24 cases. Check consecutive prime gaps using exact integer arithmetic.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46801546219-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 237 for a local recheck: {\"p\": 239, \"q\": 241, \"gap_test\": true}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46801546219-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"n\": 216, \"prime\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46714640422-1.json"
+      "text": "{\"n\": 240, \"prime\": false}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46801546219-1.json"
     },
     {
-      "text": "{\"n\": 217, \"prime\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46714640422-1.json"
+      "text": "{\"p\": 241, \"q\": 251, \"gap_test\": true}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46801546219-1.json"
     }
   ],
   "verified": [],
@@ -70,59 +70,63 @@
   "conjecture": "Andrica's conjecture",
   "model": "SmolLM2-1.7B-Instruct",
   "task": "Check consecutive prime gaps using exact integer arithmetic.",
-  "state": "Preparing model",
-  "updatedAt": "2026-12-02T03:18:18+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-02T03:19:37+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46801546219",
-  "lastStepAt": "2026-12-01T18:43:51+00:00",
-  "summary": "Computed case indices 192 through 215.",
+  "lastStepAt": "2026-12-02T03:19:37+00:00",
+  "summary": "Computed case indices 216 through 239.",
   "lastCases": [
     {
-      "n": 213,
+      "n": 237,
       "prime": false
     },
     {
-      "n": 214,
+      "n": 238,
       "prime": false
     },
     {
-      "n": 215,
+      "p": 239,
+      "q": 241,
+      "gap_test": true
+    },
+    {
+      "n": 240,
       "prime": false
     },
     {
-      "n": 216,
-      "prime": false
-    },
-    {
-      "n": 217,
-      "prime": false
+      "p": 241,
+      "q": 251,
+      "gap_test": true
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46714640422-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/46801546219-1.json",
   "lastFocus": {
-    "index": 213,
+    "index": 237,
     "observed": {
-      "n": 215,
-      "prime": false
+      "p": 239,
+      "q": 241,
+      "gap_test": true
     },
     "neighbours": [
       {
-        "index": 212,
+        "index": 236,
         "result": {
-          "n": 214,
+          "n": 238,
           "prime": false
         }
       },
       {
-        "index": 213,
+        "index": 237,
         "result": {
-          "n": 215,
-          "prime": false
+          "p": 239,
+          "q": 241,
+          "gap_test": true
         }
       },
       {
-        "index": 214,
+        "index": 238,
         "result": {
-          "n": 216,
+          "n": 240,
           "prime": false
         }
       }
@@ -130,7 +134,7 @@
   },
   "lastReading": {
     "title": "Strong version of Andrica's conjecture",
-    "run": "46714640422-1",
-    "captured": "2026-12-01T18:43:48.924598+00:00"
+    "run": "46801546219-1",
+    "captured": "2026-12-02T03:19:34.342354+00:00"
   }
 }
