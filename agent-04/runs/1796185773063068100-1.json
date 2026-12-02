@@ -1,0 +1,210 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:29:33.063077+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Legendre%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:29:41.078130+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:29:48.020967+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 2088 through 2111.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:29:57.744503+00:00",
+      "kind": "check",
+      "text": "Repeated case 2111 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Legendre's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Find a prime strictly between consecutive squares.",
+      "The model selected case 2111 for closer inspection. Its recorded output was {\"n\": 2112, \"first_prime\": 4460549, \"inside\": true}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-04",
+  "model": {
+    "problem": "Legendre's conjecture",
+    "repo": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "9eadc66189c7641e1ddd226b8267a9119b2ce2d4",
+    "file": "Qwen2.5-1.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+    "model": "Qwen2.5-1.5B-Instruct"
+  },
+  "problem": "Legendre's conjecture",
+  "task": "Find a prime strictly between consecutive squares.",
+  "prompt": "You are the Mathumo research planner studying Legendre's conjecture. Task: Find a prime strictly between consecutive squares. Previous batch summary: Computed case indices 2064 through 2087. {'n': 2088, 'first_prime': 4359749, 'inside': True}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Legendre's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 2109, \"first_prime\": 4447889, \"inside\": true}\nB: {\"n\": 2110, \"first_prime\": 4452131, \"inside\": true}\nC: {\"n\": 2111, \"first_prime\": 4456327, \"inside\": true}\nD: {\"n\": 2112, \"first_prime\": 4460549, \"inside\": true}\nChoice:",
+    "decision": "D",
+    "index": 2111,
+    "rechecked": [
+      {
+        "index": 2110,
+        "result": {
+          "n": 2111,
+          "first_prime": 4456327,
+          "inside": true
+        }
+      },
+      {
+        "index": 2111,
+        "result": {
+          "n": 2112,
+          "first_prime": 4460549,
+          "inside": true
+        }
+      },
+      {
+        "index": 2112,
+        "result": {
+          "n": 2113,
+          "first_prime": 4464781,
+          "inside": true
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 2088,
+  "caseIndexEndExclusive": 2112,
+  "cases": [
+    {
+      "n": 2089,
+      "first_prime": 4363927,
+      "inside": true
+    },
+    {
+      "n": 2090,
+      "first_prime": 4368107,
+      "inside": true
+    },
+    {
+      "n": 2091,
+      "first_prime": 4372289,
+      "inside": true
+    },
+    {
+      "n": 2092,
+      "first_prime": 4376467,
+      "inside": true
+    },
+    {
+      "n": 2093,
+      "first_prime": 4380683,
+      "inside": true
+    },
+    {
+      "n": 2094,
+      "first_prime": 4384837,
+      "inside": true
+    },
+    {
+      "n": 2095,
+      "first_prime": 4389029,
+      "inside": true
+    },
+    {
+      "n": 2096,
+      "first_prime": 4393217,
+      "inside": true
+    },
+    {
+      "n": 2097,
+      "first_prime": 4397431,
+      "inside": true
+    },
+    {
+      "n": 2098,
+      "first_prime": 4401641,
+      "inside": true
+    },
+    {
+      "n": 2099,
+      "first_prime": 4405829,
+      "inside": true
+    },
+    {
+      "n": 2100,
+      "first_prime": 4410019,
+      "inside": true
+    },
+    {
+      "n": 2101,
+      "first_prime": 4414217,
+      "inside": true
+    },
+    {
+      "n": 2102,
+      "first_prime": 4418417,
+      "inside": true
+    },
+    {
+      "n": 2103,
+      "first_prime": 4422617,
+      "inside": true
+    },
+    {
+      "n": 2104,
+      "first_prime": 4426843,
+      "inside": true
+    },
+    {
+      "n": 2105,
+      "first_prime": 4431029,
+      "inside": true
+    },
+    {
+      "n": 2106,
+      "first_prime": 4435237,
+      "inside": true
+    },
+    {
+      "n": 2107,
+      "first_prime": 4439453,
+      "inside": true
+    },
+    {
+      "n": 2108,
+      "first_prime": 4443689,
+      "inside": true
+    },
+    {
+      "n": 2109,
+      "first_prime": 4447889,
+      "inside": true
+    },
+    {
+      "n": 2110,
+      "first_prime": 4452131,
+      "inside": true
+    },
+    {
+      "n": 2111,
+      "first_prime": 4456327,
+      "inside": true
+    },
+    {
+      "n": 2112,
+      "first_prime": 4460549,
+      "inside": true
+    }
+  ],
+  "cpuWallSeconds": 0.01161519973538816,
+  "createdAt": "2026-12-02T04:29:57+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-04/runs",
+  "references": [],
+  "referenceUrl": null,
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

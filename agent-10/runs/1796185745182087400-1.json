@@ -1,0 +1,164 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:29:05.182095+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:29:19.087214+00:00",
+      "kind": "open",
+      "text": "Kyoto",
+      "url": "https://en.wikipedia.org/wiki/Kyoto_University"
+    },
+    {
+      "at": "2026-12-02T04:29:28.317388+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:29:50.374406+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 396 through 401.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:30:07.854544+00:00",
+      "kind": "check",
+      "text": "Repeated case 401 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "abc conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Search coprime a + b = c triples for small radicals.",
+      "The model selected case 401 for closer inspection. Its recorded output was {\"c\": 404, \"min_radical_witness\": [1, 403, 81406]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-10",
+  "model": {
+    "problem": "abc conjecture",
+    "repo": "bartowski/gemma-2-2b-it-GGUF",
+    "revision": "855f67caed130e1befc571b52bd181be2e858883",
+    "file": "gemma-2-2b-it-Q4_K_M.gguf",
+    "sha256": "e0aee85060f168f0f2d8473d7ea41ce2f3230c1bc1374847505ea599288a7787",
+    "model": "gemma-2-2b-it"
+  },
+  "problem": "abc conjecture",
+  "task": "Search coprime a + b = c triples for small radicals.",
+  "prompt": "You are the Mathumo research planner studying abc conjecture. Task: Search coprime a + b = c triples for small radicals. Previous batch summary: Computed case indices 390 through 395. {'c': 398, 'min_radical_witness': [23, 375, 137310]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): The abc conjecture implies that c can be bounded above by a near-linear function of the radical of abc. Bounds are known that are exponential. Specifically, the following bounds have been proven: Kyoto University can trace its roots back to the Chemistry School (舎密局, Seimi-kyoku), an institution for Chemistry and Physics founded in Osaka in 1869. Seimi is a Japanese transcription of the Dutch word chemie, meaning chemistry.[9] In 1894, this institution was replaced by the Third Higher School, which was a specialised boys' boarding school. B",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying abc conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"c\": 401, \"min_radical_witness\": [1, 400, 4010]}\nB: {\"c\": 402, \"min_radical_witness\": [1, 401, 161202]}\nC: {\"c\": 403, \"min_radical_witness\": [3, 400, 12090]}\nD: {\"c\": 404, \"min_radical_witness\": [1, 403, 81406]}\nChoice:",
+    "decision": "D",
+    "index": 401,
+    "rechecked": [
+      {
+        "index": 400,
+        "result": {
+          "c": 403,
+          "min_radical_witness": [
+            3,
+            400,
+            12090
+          ]
+        }
+      },
+      {
+        "index": 401,
+        "result": {
+          "c": 404,
+          "min_radical_witness": [
+            1,
+            403,
+            81406
+          ]
+        }
+      },
+      {
+        "index": 402,
+        "result": {
+          "c": 405,
+          "min_radical_witness": [
+            13,
+            392,
+            2730
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 396,
+  "caseIndexEndExclusive": 402,
+  "cases": [
+    {
+      "c": 399,
+      "min_radical_witness": [
+        143,
+        256,
+        114114
+      ]
+    },
+    {
+      "c": 400,
+      "min_radical_witness": [
+        49,
+        351,
+        2730
+      ]
+    },
+    {
+      "c": 401,
+      "min_radical_witness": [
+        1,
+        400,
+        4010
+      ]
+    },
+    {
+      "c": 402,
+      "min_radical_witness": [
+        1,
+        401,
+        161202
+      ]
+    },
+    {
+      "c": 403,
+      "min_radical_witness": [
+        3,
+        400,
+        12090
+      ]
+    },
+    {
+      "c": 404,
+      "min_radical_witness": [
+        1,
+        403,
+        81406
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.007285799831151962,
+  "createdAt": "2026-12-02T04:30:07+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-10/runs",
+  "references": [
+    {
+      "title": "Theoretical results",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture#Theoretical_results",
+      "excerpt": "The abc conjecture implies that c can be bounded above by a near-linear function of the radical of abc. Bounds are known that are exponential. Specifically, the following bounds have been proven:"
+    },
+    {
+      "title": "History",
+      "url": "https://en.wikipedia.org/wiki/Kyoto_University#History",
+      "excerpt": "Kyoto University can trace its roots back to the Chemistry School (舎密局, Seimi-kyoku), an institution for Chemistry and Physics founded in Osaka in 1869. Seimi is a Japanese transcription of the Dutch word chemie, meaning chemistry.[9] In 1894, this institution was replaced by the Third Higher School, which was a specialised boys' boarding school. Back then, the country had only one university, the Imperial University"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Kyoto_University",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

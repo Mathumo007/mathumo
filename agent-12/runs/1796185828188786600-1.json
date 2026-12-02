@@ -1,0 +1,443 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:30:28.188803+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:30:31.498662+00:00",
+      "kind": "open",
+      "text": "natural number",
+      "url": "https://en.wikipedia.org/wiki/Natural_number"
+    },
+    {
+      "at": "2026-12-02T04:30:34.058336+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:30:44.041936+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 2424 through 2447.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:30:52.921099+00:00",
+      "kind": "check",
+      "text": "Repeated case 2445 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Singmaster's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Count occurrences of specific values in Pascal rows.",
+      "The model selected case 2445 for closer inspection. Its recorded output was {\"value\": 2448, \"positions\": [[2448, 1], [2448, 2447]]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-12",
+  "model": {
+    "problem": "Singmaster's conjecture",
+    "repo": "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
+    "revision": "52e7645ba7c309695bec7ac98f4f005b139cf465",
+    "file": "tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+    "sha256": "9fecc3b3cd76bba89d504f29b616eedf7da85b96540e490ca5824d3f7d2776a0",
+    "model": "TinyLlama-1.1B-Chat-v1.0"
+  },
+  "problem": "Singmaster's conjecture",
+  "task": "Count occurrences of specific values in Pascal rows.",
+  "prompt": "You are the Mathumo research planner studying Singmaster's conjecture. Task: Count occurrences of specific values in Pascal rows. Previous batch summary: Computed case indices 2400 through 2423. {'value': 2424, 'positions': [[2424, 1], [2424, 2423]]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Let N(a) be the number of times the number a > 1 appears in Pascal's triangle. In big O notation, the conjecture is: An intuitive and implicit understanding of natural numbers is developed naturally through using numbers for counting, ordering, and the four basic operations of arithmetic: addition, subtraction, multiplication, and division.[7] Within this are two closely related aspects of what a natural number is: the size of a collection;[8] and a position in a",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Singmaster's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"value\": 2447, \"positions\": [[2447, 1], [2447, 2446]]}\nB: {\"value\": 2448, \"positions\": [[2448, 1], [2448, 2447]]}\nC: {\"value\": 2449, \"positions\": [[2449, 1], [2449, 2448]]}\nD: {\"value\": 2450, \"positions\": [[2450, 1], [2450, 2449]]}\nChoice:",
+    "decision": "B",
+    "index": 2445,
+    "rechecked": [
+      {
+        "index": 2444,
+        "result": {
+          "value": 2447,
+          "positions": [
+            [
+              2447,
+              1
+            ],
+            [
+              2447,
+              2446
+            ]
+          ]
+        }
+      },
+      {
+        "index": 2445,
+        "result": {
+          "value": 2448,
+          "positions": [
+            [
+              2448,
+              1
+            ],
+            [
+              2448,
+              2447
+            ]
+          ]
+        }
+      },
+      {
+        "index": 2446,
+        "result": {
+          "value": 2449,
+          "positions": [
+            [
+              2449,
+              1
+            ],
+            [
+              2449,
+              2448
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 2424,
+  "caseIndexEndExclusive": 2448,
+  "cases": [
+    {
+      "value": 2427,
+      "positions": [
+        [
+          2427,
+          1
+        ],
+        [
+          2427,
+          2426
+        ]
+      ]
+    },
+    {
+      "value": 2428,
+      "positions": [
+        [
+          2428,
+          1
+        ],
+        [
+          2428,
+          2427
+        ]
+      ]
+    },
+    {
+      "value": 2429,
+      "positions": [
+        [
+          2429,
+          1
+        ],
+        [
+          2429,
+          2428
+        ]
+      ]
+    },
+    {
+      "value": 2430,
+      "positions": [
+        [
+          2430,
+          1
+        ],
+        [
+          2430,
+          2429
+        ]
+      ]
+    },
+    {
+      "value": 2431,
+      "positions": [
+        [
+          2431,
+          1
+        ],
+        [
+          2431,
+          2430
+        ]
+      ]
+    },
+    {
+      "value": 2432,
+      "positions": [
+        [
+          2432,
+          1
+        ],
+        [
+          2432,
+          2431
+        ]
+      ]
+    },
+    {
+      "value": 2433,
+      "positions": [
+        [
+          2433,
+          1
+        ],
+        [
+          2433,
+          2432
+        ]
+      ]
+    },
+    {
+      "value": 2434,
+      "positions": [
+        [
+          2434,
+          1
+        ],
+        [
+          2434,
+          2433
+        ]
+      ]
+    },
+    {
+      "value": 2435,
+      "positions": [
+        [
+          2435,
+          1
+        ],
+        [
+          2435,
+          2434
+        ]
+      ]
+    },
+    {
+      "value": 2436,
+      "positions": [
+        [
+          2436,
+          1
+        ],
+        [
+          2436,
+          2435
+        ]
+      ]
+    },
+    {
+      "value": 2437,
+      "positions": [
+        [
+          2437,
+          1
+        ],
+        [
+          2437,
+          2436
+        ]
+      ]
+    },
+    {
+      "value": 2438,
+      "positions": [
+        [
+          2438,
+          1
+        ],
+        [
+          2438,
+          2437
+        ]
+      ]
+    },
+    {
+      "value": 2439,
+      "positions": [
+        [
+          2439,
+          1
+        ],
+        [
+          2439,
+          2438
+        ]
+      ]
+    },
+    {
+      "value": 2440,
+      "positions": [
+        [
+          2440,
+          1
+        ],
+        [
+          2440,
+          2439
+        ]
+      ]
+    },
+    {
+      "value": 2441,
+      "positions": [
+        [
+          2441,
+          1
+        ],
+        [
+          2441,
+          2440
+        ]
+      ]
+    },
+    {
+      "value": 2442,
+      "positions": [
+        [
+          2442,
+          1
+        ],
+        [
+          2442,
+          2441
+        ]
+      ]
+    },
+    {
+      "value": 2443,
+      "positions": [
+        [
+          2443,
+          1
+        ],
+        [
+          2443,
+          2442
+        ]
+      ]
+    },
+    {
+      "value": 2444,
+      "positions": [
+        [
+          2444,
+          1
+        ],
+        [
+          2444,
+          2443
+        ]
+      ]
+    },
+    {
+      "value": 2445,
+      "positions": [
+        [
+          2445,
+          1
+        ],
+        [
+          2445,
+          2444
+        ]
+      ]
+    },
+    {
+      "value": 2446,
+      "positions": [
+        [
+          2446,
+          1
+        ],
+        [
+          2446,
+          2445
+        ]
+      ]
+    },
+    {
+      "value": 2447,
+      "positions": [
+        [
+          2447,
+          1
+        ],
+        [
+          2447,
+          2446
+        ]
+      ]
+    },
+    {
+      "value": 2448,
+      "positions": [
+        [
+          2448,
+          1
+        ],
+        [
+          2448,
+          2447
+        ]
+      ]
+    },
+    {
+      "value": 2449,
+      "positions": [
+        [
+          2449,
+          1
+        ],
+        [
+          2449,
+          2448
+        ]
+      ]
+    },
+    {
+      "value": 2450,
+      "positions": [
+        [
+          2450,
+          1
+        ],
+        [
+          2450,
+          2449
+        ]
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.04030190012417734,
+  "createdAt": "2026-12-02T04:30:52+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-12/runs",
+  "references": [
+    {
+      "title": "Statement",
+      "url": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture#Statement",
+      "excerpt": "Let N(a) be the number of times the number a > 1 appears in Pascal's triangle. In big O notation, the conjecture is:"
+    },
+    {
+      "title": "Intuitive concept",
+      "url": "https://en.wikipedia.org/wiki/Natural_number#Intuitive_concept",
+      "excerpt": "An intuitive and implicit understanding of natural numbers is developed naturally through using numbers for counting, ordering, and the four basic operations of arithmetic: addition, subtraction, multiplication, and division.[7] Within this are two closely related aspects of what a natural number is: the size of a collection;[8] and a position in a sequence. The difference between these concepts becomes significant i"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Natural_number",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

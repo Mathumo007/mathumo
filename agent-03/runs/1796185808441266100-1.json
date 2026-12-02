@@ -1,0 +1,200 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:30:08.441276+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Twin_prime"
+    },
+    {
+      "at": "2026-12-02T04:30:12.050152+00:00",
+      "kind": "open",
+      "text": "limit inferior",
+      "url": "https://en.wikipedia.org/wiki/Limit_inferior"
+    },
+    {
+      "at": "2026-12-02T04:30:14.130546+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:30:31.790721+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 2322 through 2345.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:30:36.032282+00:00",
+      "kind": "check",
+      "text": "Repeated case 2343 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Twin prime conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Scan consecutive odd starting points for twin-prime pairs.",
+      "The model selected case 2343 for closer inspection. Its recorded output was {\"start\": 4689, \"twin\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-03",
+  "model": {
+    "problem": "Twin prime conjecture",
+    "repo": "bartowski/Llama-3.2-1B-Instruct-GGUF",
+    "revision": "067b946cf014b7c697f3654f621d577a3e3afd1c",
+    "file": "Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+    "sha256": "6f85a640a97cf2bf5b8e764087b1e83da0fdb51d7c9fab7d0fece9385611df83",
+    "model": "Llama-3.2-1B-Instruct"
+  },
+  "problem": "Twin prime conjecture",
+  "task": "Scan consecutive odd starting points for twin-prime pairs.",
+  "prompt": "You are the Mathumo research planner studying Twin prime conjecture. Task: Scan consecutive odd starting points for twin-prime pairs. Previous batch summary: Computed case indices 2298 through 2321. {'start': 4641, 'twin': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Usually the pair (2, 3) is not considered to be a pair of twin primes.[6] Since 2 is the only even prime, this pair is the only pair of prime numbers that differ by one; thus twin primes are as closely spaced as possible for any other two primes. The limit inferior of a sequence \n(\n𝑥\n𝑛\n)\n is defined by\nlim inf\n𝑛\n→\n∞\n𝑥\n𝑛\n:=\nlim\n𝑛\n→\n∞\n(\ninf\n𝑚\n≥\n𝑛\n𝑥\n𝑚\n)\nor\nlim inf\n𝑛\n→\n∞\n𝑥\n𝑛\n:=\nsup\n𝑛\n≥\n0\ninf\n𝑚\n≥\n𝑛\n𝑥\n𝑚\n=\nsup\n⁡\n{\ninf\n⁡\n{\n𝑥\n𝑚\n:\n𝑚\n≥\n𝑛\n}\n:\n𝑛\n≥\n0\n}\n.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Twin prime conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"start\": 4687, \"twin\": false}\nB: {\"start\": 4689, \"twin\": false}\nC: {\"start\": 4691, \"twin\": false}\nD: {\"start\": 4693, \"twin\": false}\nChoice:",
+    "decision": "B",
+    "index": 2343,
+    "rechecked": [
+      {
+        "index": 2342,
+        "result": {
+          "start": 4687,
+          "twin": false
+        }
+      },
+      {
+        "index": 2343,
+        "result": {
+          "start": 4689,
+          "twin": false
+        }
+      },
+      {
+        "index": 2344,
+        "result": {
+          "start": 4691,
+          "twin": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 2322,
+  "caseIndexEndExclusive": 2346,
+  "cases": [
+    {
+      "start": 4647,
+      "twin": false
+    },
+    {
+      "start": 4649,
+      "twin": true
+    },
+    {
+      "start": 4651,
+      "twin": false
+    },
+    {
+      "start": 4653,
+      "twin": false
+    },
+    {
+      "start": 4655,
+      "twin": false
+    },
+    {
+      "start": 4657,
+      "twin": false
+    },
+    {
+      "start": 4659,
+      "twin": false
+    },
+    {
+      "start": 4661,
+      "twin": false
+    },
+    {
+      "start": 4663,
+      "twin": false
+    },
+    {
+      "start": 4665,
+      "twin": false
+    },
+    {
+      "start": 4667,
+      "twin": false
+    },
+    {
+      "start": 4669,
+      "twin": false
+    },
+    {
+      "start": 4671,
+      "twin": false
+    },
+    {
+      "start": 4673,
+      "twin": false
+    },
+    {
+      "start": 4675,
+      "twin": false
+    },
+    {
+      "start": 4677,
+      "twin": false
+    },
+    {
+      "start": 4679,
+      "twin": false
+    },
+    {
+      "start": 4681,
+      "twin": false
+    },
+    {
+      "start": 4683,
+      "twin": false
+    },
+    {
+      "start": 4685,
+      "twin": false
+    },
+    {
+      "start": 4687,
+      "twin": false
+    },
+    {
+      "start": 4689,
+      "twin": false
+    },
+    {
+      "start": 4691,
+      "twin": false
+    },
+    {
+      "start": 4693,
+      "twin": false
+    }
+  ],
+  "cpuWallSeconds": 0.00022230087779462337,
+  "createdAt": "2026-12-02T04:30:36+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-03/runs",
+  "references": [
+    {
+      "title": "Properties",
+      "url": "https://en.wikipedia.org/wiki/Twin_prime#Properties",
+      "excerpt": "Usually the pair (2, 3) is not considered to be a pair of twin primes.[6] Since 2 is the only even prime, this pair is the only pair of prime numbers that differ by one; thus twin primes are as closely spaced as possible for any other two primes."
+    },
+    {
+      "title": "Definition for sequences",
+      "url": "https://en.wikipedia.org/wiki/Limit_inferior#Definition_for_sequences",
+      "excerpt": "The limit inferior of a sequence \n(\n𝑥\n𝑛\n)\n is defined by\nlim inf\n𝑛\n→\n∞\n𝑥\n𝑛\n:=\nlim\n𝑛\n→\n∞\n(\ninf\n𝑚\n≥\n𝑛\n𝑥\n𝑚\n)\nor\nlim inf\n𝑛\n→\n∞\n𝑥\n𝑛\n:=\nsup\n𝑛\n≥\n0\ninf\n𝑚\n≥\n𝑛\n𝑥\n𝑚\n=\nsup\n⁡\n{\ninf\n⁡\n{\n𝑥\n𝑚\n:\n𝑚\n≥\n𝑛\n}\n:\n𝑛\n≥\n0\n}\n."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Limit_inferior",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

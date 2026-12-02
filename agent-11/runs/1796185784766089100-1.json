@@ -1,0 +1,389 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:29:44.766097+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:29:50.315221+00:00",
+      "kind": "open",
+      "text": "fractional part",
+      "url": "https://en.wikipedia.org/wiki/Fractional_part"
+    },
+    {
+      "at": "2026-12-02T04:29:54.805921+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:30:13.785093+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1968 through 1991.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:30:26.628428+00:00",
+      "kind": "check",
+      "text": "Repeated case 1989 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Lonely runner / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Construct rational separation times for a three-runner subfamily.",
+      "The model selected case 1989 for closer inspection. Its recorded output was {\"speeds\": [0, 1, 1991], \"witness\": [3982, 11946]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-11",
+  "model": {
+    "problem": "Lonely runner",
+    "repo": "bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
+    "revision": "9cc28b17e86fa2415fcb070f8ee5ec27c965aa61",
+    "file": "DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf",
+    "sha256": "1741e5b2d062b07acf048bf0d2c514dadf2a48f94e2b4aa0cfe069af3838ee2f",
+    "model": "DeepSeek-R1-Distill-Qwen-1.5B"
+  },
+  "problem": "Lonely runner",
+  "task": "Construct rational separation times for a three-runner subfamily.",
+  "prompt": "You are the Mathumo research planner studying Lonely runner. Task: Construct rational separation times for a three-runner subfamily. Previous batch summary: Computed case indices 1944 through 1967. {'speeds': [0, 1, 1967], 'witness': [3934, 11802]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For a given setup of runners, let \n𝛿\n denote the smallest of the runners' maximum distances of loneliness, and the gap of loneliness[11] \n𝛿\n𝑛\n denote the minimum \n𝛿\n across all setups with \n𝑛\n runners. In this notation, the conjecture asserts that \n𝛿\n𝑛\n≥\n1\n/\n𝑛\n, a bound which, if correct, cannot be improved. For example, if the runner to be lonely  Every real number can be essentially uniquely represented as a simple continued fraction, namely as the sum of its integer part and the reciprocal of its fractional part which is written as the sum of its integer part and the reciprocal of its fractional part, and so on.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Lonely runner. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"speeds\": [0, 1, 1990], \"witness\": [3980, 11940]}\nB: {\"speeds\": [0, 1, 1991], \"witness\": [3982, 11946]}\nC: {\"speeds\": [0, 1, 1992], \"witness\": [3986, 11952]}\nD: {\"speeds\": [0, 1, 1993], \"witness\": [3986, 11958]}\nChoice:",
+    "decision": "B",
+    "index": 1989,
+    "rechecked": [
+      {
+        "index": 1988,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1990
+          ],
+          "witness": [
+            3980,
+            11940
+          ]
+        }
+      },
+      {
+        "index": 1989,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1991
+          ],
+          "witness": [
+            3982,
+            11946
+          ]
+        }
+      },
+      {
+        "index": 1990,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1992
+          ],
+          "witness": [
+            3986,
+            11952
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1968,
+  "caseIndexEndExclusive": 1992,
+  "cases": [
+    {
+      "speeds": [
+        0,
+        1,
+        1970
+      ],
+      "witness": [
+        3940,
+        11820
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1971
+      ],
+      "witness": [
+        3944,
+        11826
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1972
+      ],
+      "witness": [
+        3944,
+        11832
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1973
+      ],
+      "witness": [
+        3946,
+        11838
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1974
+      ],
+      "witness": [
+        3950,
+        11844
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1975
+      ],
+      "witness": [
+        3950,
+        11850
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1976
+      ],
+      "witness": [
+        3952,
+        11856
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1977
+      ],
+      "witness": [
+        3956,
+        11862
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1978
+      ],
+      "witness": [
+        3956,
+        11868
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1979
+      ],
+      "witness": [
+        3958,
+        11874
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1980
+      ],
+      "witness": [
+        3962,
+        11880
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1981
+      ],
+      "witness": [
+        3962,
+        11886
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1982
+      ],
+      "witness": [
+        3964,
+        11892
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1983
+      ],
+      "witness": [
+        3968,
+        11898
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1984
+      ],
+      "witness": [
+        3968,
+        11904
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1985
+      ],
+      "witness": [
+        3970,
+        11910
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1986
+      ],
+      "witness": [
+        3974,
+        11916
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1987
+      ],
+      "witness": [
+        3974,
+        11922
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1988
+      ],
+      "witness": [
+        3976,
+        11928
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1989
+      ],
+      "witness": [
+        3980,
+        11934
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1990
+      ],
+      "witness": [
+        3980,
+        11940
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1991
+      ],
+      "witness": [
+        3982,
+        11946
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1992
+      ],
+      "witness": [
+        3986,
+        11952
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1993
+      ],
+      "witness": [
+        3986,
+        11958
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.1120795994065702,
+  "createdAt": "2026-12-02T04:30:26+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-11/runs",
+  "references": [
+    {
+      "title": "Known results",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture#Known_results",
+      "excerpt": "For a given setup of runners, let \n𝛿\n denote the smallest of the runners' maximum distances of loneliness, and the gap of loneliness[11] \n𝛿\n𝑛\n denote the minimum \n𝛿\n across all setups with \n𝑛\n runners. In this notation, the conjecture asserts that \n𝛿\n𝑛\n≥\n1\n/\n𝑛\n, a bound which, if correct, cannot be improved. For example, if the runner to be lonely is stationary and speeds \n𝑣\n𝑖\n=\n𝑖\n are chosen, then there is no time a"
+    },
+    {
+      "title": "Relation to continued fractions",
+      "url": "https://en.wikipedia.org/wiki/Fractional_part#Relation_to_continued_fractions",
+      "excerpt": "Every real number can be essentially uniquely represented as a simple continued fraction, namely as the sum of its integer part and the reciprocal of its fractional part which is written as the sum of its integer part and the reciprocal of its fractional part, and so on."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Fractional_part",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
