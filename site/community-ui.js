@@ -100,7 +100,19 @@ export function builder({form,account,snapshot,saved,signed,restore}){
   if(loaded!==model||!engine){
    if(engine)await engine.unload();engine=null;loaded='';
    const ml=await import('./community-lib/inference.js');
-   engine=await ml.CreateMLCEngine(model,{initProgressCallback:p=>{message.textContent=p.text;}},{context_window_size:1024});loaded=model;
+   const options={initProgressCallback:p=>{message.textContent=p.text;}};
+   for(let attempt=0;attempt<3;attempt++){
+    const candidate=new ml.MLCEngine(options);
+    try{
+     await candidate.reload(model,{context_window_size:1024});
+     engine=candidate;loaded=model;break;
+    }catch(error){
+     try{await candidate.unload();}catch{}
+     if(attempt===2||!/(fetch|network|connection)/i.test(String(error)))throw error;
+     message.textContent='Download interrupted. Retrying from the browser cache?';
+     await new Promise(resolve=>setTimeout(resolve,1200*(attempt+1)));
+    }
+   }
   }
   const previous=journal?.text;
   message.textContent='Generating a research note on this device…';
