@@ -1,0 +1,459 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:05:11.399909+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:05:16.304997+00:00",
+      "kind": "open",
+      "text": "big O notation",
+      "url": "https://en.wikipedia.org/wiki/Big_O_notation"
+    },
+    {
+      "at": "2026-12-02T04:05:18.825043+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:05:28.827777+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 984 through 1007.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:05:37.541946+00:00",
+      "kind": "check",
+      "text": "Repeated case 1005 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Singmaster's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Count occurrences of specific values in Pascal rows.",
+      "The model selected case 1005 for closer inspection. Its recorded output was {\"value\": 1008, \"positions\": [[1008, 1], [1008, 1007]]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-12",
+  "model": {
+    "problem": "Singmaster's conjecture",
+    "repo": "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
+    "revision": "52e7645ba7c309695bec7ac98f4f005b139cf465",
+    "file": "tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+    "sha256": "9fecc3b3cd76bba89d504f29b616eedf7da85b96540e490ca5824d3f7d2776a0",
+    "model": "TinyLlama-1.1B-Chat-v1.0"
+  },
+  "problem": "Singmaster's conjecture",
+  "task": "Count occurrences of specific values in Pascal rows.",
+  "prompt": "You are the Mathumo research planner studying Singmaster's conjecture. Task: Count occurrences of specific values in Pascal rows. Previous batch summary: Computed case indices 960 through 983. {'value': 984, 'positions': [[984, 1], [984, 983]]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Let N(a) be the number of times the number a > 1 appears in Pascal's triangle. In big O notation, the conjecture is: Let \n𝑓\n,\n the function to be estimated, be either a real or complex valued function defined on a domain \n𝐷\n,\n and let \n𝑔\n,\n the comparison function, be a non-negative real valued function defined on the same set \n𝐷\n.\n Common choices for the domain are intervals of real numbers, bounded or unbounded, the set of positive integers, the set of complex",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Singmaster's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"value\": 1007, \"positions\": [[1007, 1], [1007, 1006]]}\nB: {\"value\": 1008, \"positions\": [[1008, 1], [1008, 1007]]}\nC: {\"value\": 1009, \"positions\": [[1009, 1], [1009, 1008]]}\nD: {\"value\": 1010, \"positions\": [[1010, 1], [1010, 1009]]}\nChoice:",
+    "decision": "B",
+    "index": 1005,
+    "rechecked": [
+      {
+        "index": 1004,
+        "result": {
+          "value": 1007,
+          "positions": [
+            [
+              1007,
+              1
+            ],
+            [
+              1007,
+              1006
+            ]
+          ]
+        }
+      },
+      {
+        "index": 1005,
+        "result": {
+          "value": 1008,
+          "positions": [
+            [
+              1008,
+              1
+            ],
+            [
+              1008,
+              1007
+            ]
+          ]
+        }
+      },
+      {
+        "index": 1006,
+        "result": {
+          "value": 1009,
+          "positions": [
+            [
+              1009,
+              1
+            ],
+            [
+              1009,
+              1008
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 984,
+  "caseIndexEndExclusive": 1008,
+  "cases": [
+    {
+      "value": 987,
+      "positions": [
+        [
+          987,
+          1
+        ],
+        [
+          987,
+          986
+        ]
+      ]
+    },
+    {
+      "value": 988,
+      "positions": [
+        [
+          988,
+          1
+        ],
+        [
+          988,
+          987
+        ]
+      ]
+    },
+    {
+      "value": 989,
+      "positions": [
+        [
+          989,
+          1
+        ],
+        [
+          989,
+          988
+        ]
+      ]
+    },
+    {
+      "value": 990,
+      "positions": [
+        [
+          45,
+          2
+        ],
+        [
+          45,
+          43
+        ],
+        [
+          990,
+          1
+        ],
+        [
+          990,
+          989
+        ]
+      ]
+    },
+    {
+      "value": 991,
+      "positions": [
+        [
+          991,
+          1
+        ],
+        [
+          991,
+          990
+        ]
+      ]
+    },
+    {
+      "value": 992,
+      "positions": [
+        [
+          992,
+          1
+        ],
+        [
+          992,
+          991
+        ]
+      ]
+    },
+    {
+      "value": 993,
+      "positions": [
+        [
+          993,
+          1
+        ],
+        [
+          993,
+          992
+        ]
+      ]
+    },
+    {
+      "value": 994,
+      "positions": [
+        [
+          994,
+          1
+        ],
+        [
+          994,
+          993
+        ]
+      ]
+    },
+    {
+      "value": 995,
+      "positions": [
+        [
+          995,
+          1
+        ],
+        [
+          995,
+          994
+        ]
+      ]
+    },
+    {
+      "value": 996,
+      "positions": [
+        [
+          996,
+          1
+        ],
+        [
+          996,
+          995
+        ]
+      ]
+    },
+    {
+      "value": 997,
+      "positions": [
+        [
+          997,
+          1
+        ],
+        [
+          997,
+          996
+        ]
+      ]
+    },
+    {
+      "value": 998,
+      "positions": [
+        [
+          998,
+          1
+        ],
+        [
+          998,
+          997
+        ]
+      ]
+    },
+    {
+      "value": 999,
+      "positions": [
+        [
+          999,
+          1
+        ],
+        [
+          999,
+          998
+        ]
+      ]
+    },
+    {
+      "value": 1000,
+      "positions": [
+        [
+          1000,
+          1
+        ],
+        [
+          1000,
+          999
+        ]
+      ]
+    },
+    {
+      "value": 1001,
+      "positions": [
+        [
+          14,
+          4
+        ],
+        [
+          14,
+          10
+        ],
+        [
+          1001,
+          1
+        ],
+        [
+          1001,
+          1000
+        ]
+      ]
+    },
+    {
+      "value": 1002,
+      "positions": [
+        [
+          1002,
+          1
+        ],
+        [
+          1002,
+          1001
+        ]
+      ]
+    },
+    {
+      "value": 1003,
+      "positions": [
+        [
+          1003,
+          1
+        ],
+        [
+          1003,
+          1002
+        ]
+      ]
+    },
+    {
+      "value": 1004,
+      "positions": [
+        [
+          1004,
+          1
+        ],
+        [
+          1004,
+          1003
+        ]
+      ]
+    },
+    {
+      "value": 1005,
+      "positions": [
+        [
+          1005,
+          1
+        ],
+        [
+          1005,
+          1004
+        ]
+      ]
+    },
+    {
+      "value": 1006,
+      "positions": [
+        [
+          1006,
+          1
+        ],
+        [
+          1006,
+          1005
+        ]
+      ]
+    },
+    {
+      "value": 1007,
+      "positions": [
+        [
+          1007,
+          1
+        ],
+        [
+          1007,
+          1006
+        ]
+      ]
+    },
+    {
+      "value": 1008,
+      "positions": [
+        [
+          1008,
+          1
+        ],
+        [
+          1008,
+          1007
+        ]
+      ]
+    },
+    {
+      "value": 1009,
+      "positions": [
+        [
+          1009,
+          1
+        ],
+        [
+          1009,
+          1008
+        ]
+      ]
+    },
+    {
+      "value": 1010,
+      "positions": [
+        [
+          1010,
+          1
+        ],
+        [
+          1010,
+          1009
+        ]
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.024211399955675006,
+  "createdAt": "2026-12-02T04:05:37+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-12/runs",
+  "references": [
+    {
+      "title": "Statement",
+      "url": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture#Statement",
+      "excerpt": "Let N(a) be the number of times the number a > 1 appears in Pascal's triangle. In big O notation, the conjecture is:"
+    },
+    {
+      "title": "Formal definition",
+      "url": "https://en.wikipedia.org/wiki/Big_O_notation#Formal_definition",
+      "excerpt": "Let \n𝑓\n,\n the function to be estimated, be either a real or complex valued function defined on a domain \n𝐷\n,\n and let \n𝑔\n,\n the comparison function, be a non-negative real valued function defined on the same set \n𝐷\n.\n Common choices for the domain are intervals of real numbers, bounded or unbounded, the set of positive integers, the set of complex numbers and tuples of real/complex numbers. With the domain written ex"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Big_O_notation",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

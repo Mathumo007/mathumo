@@ -1,0 +1,200 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:04:47.779646+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Twin_prime"
+    },
+    {
+      "at": "2026-12-02T04:04:52.495908+00:00",
+      "kind": "open",
+      "text": "Helmut Maier",
+      "url": "https://en.wikipedia.org/wiki/Helmut_Maier"
+    },
+    {
+      "at": "2026-12-02T04:04:57.643918+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:05:06.672682+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 792 through 815.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:05:10.953513+00:00",
+      "kind": "check",
+      "text": "Repeated case 813 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Twin prime conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Scan consecutive odd starting points for twin-prime pairs.",
+      "The model selected case 813 for closer inspection. Its recorded output was {\"start\": 1629, \"twin\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-03",
+  "model": {
+    "problem": "Twin prime conjecture",
+    "repo": "bartowski/Llama-3.2-1B-Instruct-GGUF",
+    "revision": "067b946cf014b7c697f3654f621d577a3e3afd1c",
+    "file": "Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+    "sha256": "6f85a640a97cf2bf5b8e764087b1e83da0fdb51d7c9fab7d0fece9385611df83",
+    "model": "Llama-3.2-1B-Instruct"
+  },
+  "problem": "Twin prime conjecture",
+  "task": "Scan consecutive odd starting points for twin-prime pairs.",
+  "prompt": "You are the Mathumo research planner studying Twin prime conjecture. Task: Scan consecutive odd starting points for twin-prime pairs. Previous batch summary: Computed case indices 786 through 791. {'start': 1581, 'twin': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Usually the pair (2, 3) is not considered to be a pair of twin primes.[6] Since 2 is the only even prime, this pair is the only pair of prime numbers that differ by one; thus twin primes are as closely spaced as possible for any other two primes. Maier's PhD thesis was an extension of his paper Chains of large gaps between consecutive primes.[3] In this paper Maier applied for the first time what is now known as Maier's matrix method. This method later on led him and other mathematicians to the discovery of unexpected irregularities in the distribution of prime numbers.[2] There have been v",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Twin prime conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"start\": 1627, \"twin\": false}\nB: {\"start\": 1629, \"twin\": false}\nC: {\"start\": 1631, \"twin\": false}\nD: {\"start\": 1633, \"twin\": false}\nChoice:",
+    "decision": "B",
+    "index": 813,
+    "rechecked": [
+      {
+        "index": 812,
+        "result": {
+          "start": 1627,
+          "twin": false
+        }
+      },
+      {
+        "index": 813,
+        "result": {
+          "start": 1629,
+          "twin": false
+        }
+      },
+      {
+        "index": 814,
+        "result": {
+          "start": 1631,
+          "twin": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 792,
+  "caseIndexEndExclusive": 816,
+  "cases": [
+    {
+      "start": 1587,
+      "twin": false
+    },
+    {
+      "start": 1589,
+      "twin": false
+    },
+    {
+      "start": 1591,
+      "twin": false
+    },
+    {
+      "start": 1593,
+      "twin": false
+    },
+    {
+      "start": 1595,
+      "twin": false
+    },
+    {
+      "start": 1597,
+      "twin": false
+    },
+    {
+      "start": 1599,
+      "twin": false
+    },
+    {
+      "start": 1601,
+      "twin": false
+    },
+    {
+      "start": 1603,
+      "twin": false
+    },
+    {
+      "start": 1605,
+      "twin": false
+    },
+    {
+      "start": 1607,
+      "twin": true
+    },
+    {
+      "start": 1609,
+      "twin": false
+    },
+    {
+      "start": 1611,
+      "twin": false
+    },
+    {
+      "start": 1613,
+      "twin": false
+    },
+    {
+      "start": 1615,
+      "twin": false
+    },
+    {
+      "start": 1617,
+      "twin": false
+    },
+    {
+      "start": 1619,
+      "twin": true
+    },
+    {
+      "start": 1621,
+      "twin": false
+    },
+    {
+      "start": 1623,
+      "twin": false
+    },
+    {
+      "start": 1625,
+      "twin": false
+    },
+    {
+      "start": 1627,
+      "twin": false
+    },
+    {
+      "start": 1629,
+      "twin": false
+    },
+    {
+      "start": 1631,
+      "twin": false
+    },
+    {
+      "start": 1633,
+      "twin": false
+    }
+  ],
+  "cpuWallSeconds": 0.0002566003240644932,
+  "createdAt": "2026-12-02T04:05:10+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-03/runs",
+  "references": [
+    {
+      "title": "Properties",
+      "url": "https://en.wikipedia.org/wiki/Twin_prime#Properties",
+      "excerpt": "Usually the pair (2, 3) is not considered to be a pair of twin primes.[6] Since 2 is the only even prime, this pair is the only pair of prime numbers that differ by one; thus twin primes are as closely spaced as possible for any other two primes."
+    },
+    {
+      "title": "Research and academic positions",
+      "url": "https://en.wikipedia.org/wiki/Helmut_Maier#Research_and_academic_positions",
+      "excerpt": "Maier's PhD thesis was an extension of his paper Chains of large gaps between consecutive primes.[3] In this paper Maier applied for the first time what is now known as Maier's matrix method. This method later on led him and other mathematicians to the discovery of unexpected irregularities in the distribution of prime numbers.[2] There have been various other applications of Maier's Matrix Method, such as on irreduc"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Helmut_Maier",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

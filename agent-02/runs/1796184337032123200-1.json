@@ -1,0 +1,281 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:05:37.032132+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:05:39.784875+00:00",
+      "kind": "open",
+      "text": "constraints",
+      "url": "https://en.wikipedia.org/wiki/Constraint_(mathematics)"
+    },
+    {
+      "at": "2026-12-02T04:05:42.929349+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:05:49.958374+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1392 through 1415.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:05:55.019675+00:00",
+      "kind": "check",
+      "text": "Repeated case 1414 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Goldbach's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Find a prime-pair witness for each even integer.",
+      "The model selected case 1414 for closer inspection. Its recorded output was {\"n\": 2832, \"prime_pair\": [13, 2819]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-02",
+  "model": {
+    "problem": "Goldbach's conjecture",
+    "repo": "bartowski/SmolLM2-360M-Instruct-GGUF",
+    "revision": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+    "file": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+    "sha256": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2",
+    "model": "SmolLM2-360M-Instruct"
+  },
+  "problem": "Goldbach's conjecture",
+  "task": "Find a prime-pair witness for each even integer.",
+  "prompt": "You are the Mathumo research planner studying Goldbach's conjecture. Task: Find a prime-pair witness for each even integer. Previous batch summary: Computed case indices 1368 through 1391. {'n': 2784, 'prime_pair': [7, 2777]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): On 7 June 1742, the Prussian mathematician Christian Goldbach wrote a letter to Leonhard Euler (letter XLIII),[2] in which he proposed the following conjecture: In this example, the first line defines the function to be minimized (called the objective function, loss function, or cost function). The second and third lines define two constraints, the first of which is an inequality constraint and the second of which is an equality constraint. These two constraints are hard constraints, meaning that it is req",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Goldbach's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 2828, \"prime_pair\": [31, 2797]}\nB: {\"n\": 2830, \"prime_pair\": [11, 2819]}\nC: {\"n\": 2832, \"prime_pair\": [13, 2819]}\nD: {\"n\": 2834, \"prime_pair\": [31, 2803]}\nChoice:",
+    "decision": "C",
+    "index": 1414,
+    "rechecked": [
+      {
+        "index": 1413,
+        "result": {
+          "n": 2830,
+          "prime_pair": [
+            11,
+            2819
+          ]
+        }
+      },
+      {
+        "index": 1414,
+        "result": {
+          "n": 2832,
+          "prime_pair": [
+            13,
+            2819
+          ]
+        }
+      },
+      {
+        "index": 1415,
+        "result": {
+          "n": 2834,
+          "prime_pair": [
+            31,
+            2803
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1392,
+  "caseIndexEndExclusive": 1416,
+  "cases": [
+    {
+      "n": 2788,
+      "prime_pair": [
+        11,
+        2777
+      ]
+    },
+    {
+      "n": 2790,
+      "prime_pair": [
+        13,
+        2777
+      ]
+    },
+    {
+      "n": 2792,
+      "prime_pair": [
+        3,
+        2789
+      ]
+    },
+    {
+      "n": 2794,
+      "prime_pair": [
+        3,
+        2791
+      ]
+    },
+    {
+      "n": 2796,
+      "prime_pair": [
+        5,
+        2791
+      ]
+    },
+    {
+      "n": 2798,
+      "prime_pair": [
+        7,
+        2791
+      ]
+    },
+    {
+      "n": 2800,
+      "prime_pair": [
+        3,
+        2797
+      ]
+    },
+    {
+      "n": 2802,
+      "prime_pair": [
+        5,
+        2797
+      ]
+    },
+    {
+      "n": 2804,
+      "prime_pair": [
+        3,
+        2801
+      ]
+    },
+    {
+      "n": 2806,
+      "prime_pair": [
+        3,
+        2803
+      ]
+    },
+    {
+      "n": 2808,
+      "prime_pair": [
+        5,
+        2803
+      ]
+    },
+    {
+      "n": 2810,
+      "prime_pair": [
+        7,
+        2803
+      ]
+    },
+    {
+      "n": 2812,
+      "prime_pair": [
+        11,
+        2801
+      ]
+    },
+    {
+      "n": 2814,
+      "prime_pair": [
+        11,
+        2803
+      ]
+    },
+    {
+      "n": 2816,
+      "prime_pair": [
+        13,
+        2803
+      ]
+    },
+    {
+      "n": 2818,
+      "prime_pair": [
+        17,
+        2801
+      ]
+    },
+    {
+      "n": 2820,
+      "prime_pair": [
+        17,
+        2803
+      ]
+    },
+    {
+      "n": 2822,
+      "prime_pair": [
+        3,
+        2819
+      ]
+    },
+    {
+      "n": 2824,
+      "prime_pair": [
+        5,
+        2819
+      ]
+    },
+    {
+      "n": 2826,
+      "prime_pair": [
+        7,
+        2819
+      ]
+    },
+    {
+      "n": 2828,
+      "prime_pair": [
+        31,
+        2797
+      ]
+    },
+    {
+      "n": 2830,
+      "prime_pair": [
+        11,
+        2819
+      ]
+    },
+    {
+      "n": 2832,
+      "prime_pair": [
+        13,
+        2819
+      ]
+    },
+    {
+      "n": 2834,
+      "prime_pair": [
+        31,
+        2803
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.0002557002007961273,
+  "createdAt": "2026-12-02T04:05:55+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-02/runs",
+  "references": [
+    {
+      "title": "History",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture#History",
+      "excerpt": "On 7 June 1742, the Prussian mathematician Christian Goldbach wrote a letter to Leonhard Euler (letter XLIII),[2] in which he proposed the following conjecture:"
+    },
+    {
+      "title": "Example",
+      "url": "https://en.wikipedia.org/wiki/Constraint_(mathematics)#Example",
+      "excerpt": "In this example, the first line defines the function to be minimized (called the objective function, loss function, or cost function). The second and third lines define two constraints, the first of which is an inequality constraint and the second of which is an equality constraint. These two constraints are hard constraints, meaning that it is required that they be satisfied; they define the feasible set of candidat"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Constraint_(mathematics)",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

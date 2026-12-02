@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:05:40.925535+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:05:44.180147+00:00",
+      "kind": "open",
+      "text": "fractal",
+      "url": "https://en.wikipedia.org/wiki/Fractal"
+    },
+    {
+      "at": "2026-12-02T04:05:47.355676+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:05:55.505693+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 948 through 953.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:05:59.216701+00:00",
+      "kind": "check",
+      "text": "Repeated case 951 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 951 for closer inspection. Its recorded output was {\"n\": 953, \"steps\": 28, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 942 through 947. {'n': 949, 'steps': 36, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . The word \"fractal\" often has different connotations for mathematicians and the general public, where the public is more likely to be familiar with fractal art than the mathematical concept. The mathematical concept is difficult to define formally, even for mathematicians, but key features can be understood with a little mathematical background.",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 952, \"steps\": 36, \"terminal\": 1}\nB: {\"n\": 953, \"steps\": 28, \"terminal\": 1}\nC: {\"n\": 954, \"steps\": 36, \"terminal\": 1}\nD: {\"n\": 955, \"steps\": 28, \"terminal\": 1}\nChoice:",
+    "decision": "B",
+    "index": 951,
+    "rechecked": [
+      {
+        "index": 950,
+        "result": {
+          "n": 952,
+          "steps": 36,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 951,
+        "result": {
+          "n": 953,
+          "steps": 28,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 952,
+        "result": {
+          "n": 954,
+          "steps": 36,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 948,
+  "caseIndexEndExclusive": 954,
+  "cases": [
+    {
+      "n": 950,
+      "steps": 28,
+      "terminal": 1
+    },
+    {
+      "n": 951,
+      "steps": 28,
+      "terminal": 1
+    },
+    {
+      "n": 952,
+      "steps": 36,
+      "terminal": 1
+    },
+    {
+      "n": 953,
+      "steps": 28,
+      "terminal": 1
+    },
+    {
+      "n": 954,
+      "steps": 36,
+      "terminal": 1
+    },
+    {
+      "n": 955,
+      "steps": 28,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.00013410020619630814,
+  "createdAt": "2026-12-02T04:05:59+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Introduction",
+      "url": "https://en.wikipedia.org/wiki/Fractal#Introduction",
+      "excerpt": "The word \"fractal\" often has different connotations for mathematicians and the general public, where the public is more likely to be familiar with fractal art than the mathematical concept. The mathematical concept is difficult to define formally, even for mathematicians, but key features can be understood with a little mathematical background."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Fractal",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
