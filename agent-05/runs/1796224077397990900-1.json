@@ -1,0 +1,204 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:07:57.397999+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:07:59.232526+00:00",
+      "kind": "open",
+      "text": "prime gap",
+      "url": "https://en.wikipedia.org/wiki/Prime_gap"
+    },
+    {
+      "at": "2026-12-02T15:08:03.069226+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:08:19.635466+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 2904 through 2927.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:08:25.840315+00:00",
+      "kind": "check",
+      "text": "Repeated case 2925 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Andrica's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Check consecutive prime gaps using exact integer arithmetic.",
+      "The model selected case 2925 for closer inspection. Its recorded output was {\"p\": 2927, \"q\": 2939, \"gap_test\": true}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-05",
+  "model": {
+    "problem": "Andrica's conjecture",
+    "repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+    "revision": "1f03464768bfcc0319fc50da8ff5fb20b6417ba2",
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "model": "SmolLM2-1.7B-Instruct"
+  },
+  "problem": "Andrica's conjecture",
+  "task": "Check consecutive prime gaps using exact integer arithmetic.",
+  "prompt": "You are the Mathumo research planner studying Andrica's conjecture. Task: Check consecutive prime gaps using exact integer arithmetic. Previous batch summary: Computed case indices 2880 through 2903. {'p': 2903, 'q': 2909, 'gap_test': True}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Imran Ghory has used data on the largest prime gaps to confirm the conjecture for \n𝑛\n up to 1.3002×1016.[2] Using a more recent table of maximal gaps, the confirmation value can be extended exhaustively to 2×1019 > 264. The first, smallest, and only odd prime gap is the gap of size 1 between 2, the only even prime number, and 3, the first odd prime. All other prime gaps are even. There is only one pair of consecutive gaps having length 2: the gaps \n𝑔\n2\n and \n𝑔\n3\n between the primes 3, 5, and 7.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Andrica's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 2926, \"prime\": false}\nB: {\"p\": 2927, \"q\": 2939, \"gap_test\": true}\nC: {\"n\": 2928, \"prime\": false}\nD: {\"n\": 2929, \"prime\": false}\nChoice:",
+    "decision": "B",
+    "index": 2925,
+    "rechecked": [
+      {
+        "index": 2924,
+        "result": {
+          "n": 2926,
+          "prime": false
+        }
+      },
+      {
+        "index": 2925,
+        "result": {
+          "p": 2927,
+          "q": 2939,
+          "gap_test": true
+        }
+      },
+      {
+        "index": 2926,
+        "result": {
+          "n": 2928,
+          "prime": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 2904,
+  "caseIndexEndExclusive": 2928,
+  "cases": [
+    {
+      "n": 2906,
+      "prime": false
+    },
+    {
+      "n": 2907,
+      "prime": false
+    },
+    {
+      "n": 2908,
+      "prime": false
+    },
+    {
+      "p": 2909,
+      "q": 2917,
+      "gap_test": true
+    },
+    {
+      "n": 2910,
+      "prime": false
+    },
+    {
+      "n": 2911,
+      "prime": false
+    },
+    {
+      "n": 2912,
+      "prime": false
+    },
+    {
+      "n": 2913,
+      "prime": false
+    },
+    {
+      "n": 2914,
+      "prime": false
+    },
+    {
+      "n": 2915,
+      "prime": false
+    },
+    {
+      "n": 2916,
+      "prime": false
+    },
+    {
+      "p": 2917,
+      "q": 2927,
+      "gap_test": true
+    },
+    {
+      "n": 2918,
+      "prime": false
+    },
+    {
+      "n": 2919,
+      "prime": false
+    },
+    {
+      "n": 2920,
+      "prime": false
+    },
+    {
+      "n": 2921,
+      "prime": false
+    },
+    {
+      "n": 2922,
+      "prime": false
+    },
+    {
+      "n": 2923,
+      "prime": false
+    },
+    {
+      "n": 2924,
+      "prime": false
+    },
+    {
+      "n": 2925,
+      "prime": false
+    },
+    {
+      "n": 2926,
+      "prime": false
+    },
+    {
+      "p": 2927,
+      "q": 2939,
+      "gap_test": true
+    },
+    {
+      "n": 2928,
+      "prime": false
+    },
+    {
+      "n": 2929,
+      "prime": false
+    }
+  ],
+  "cpuWallSeconds": 0.00023329933173954487,
+  "createdAt": "2026-12-02T15:08:25+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-05/runs",
+  "references": [
+    {
+      "title": "Empirical evidence",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture#Empirical_evidence",
+      "excerpt": "Imran Ghory has used data on the largest prime gaps to confirm the conjecture for \n𝑛\n up to 1.3002×1016.[2] Using a more recent table of maximal gaps, the confirmation value can be extended exhaustively to 2×1019 > 264."
+    },
+    {
+      "title": "Simple observations",
+      "url": "https://en.wikipedia.org/wiki/Prime_gap#Simple_observations",
+      "excerpt": "The first, smallest, and only odd prime gap is the gap of size 1 between 2, the only even prime number, and 3, the first odd prime. All other prime gaps are even. There is only one pair of consecutive gaps having length 2: the gaps \n𝑔\n2\n and \n𝑔\n3\n between the primes 3, 5, and 7."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Prime_gap",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
