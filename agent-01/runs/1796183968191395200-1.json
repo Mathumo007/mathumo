@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T03:59:28.191432+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T03:59:31.064701+00:00",
+      "kind": "open",
+      "text": "central limit theorem",
+      "url": "https://en.wikipedia.org/wiki/Central_limit_theorem"
+    },
+    {
+      "at": "2026-12-02T03:59:35.004199+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:59:42.921941+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 576 through 581.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:59:46.532901+00:00",
+      "kind": "check",
+      "text": "Repeated case 581 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 581 for closer inspection. Its recorded output was {\"n\": 583, \"steps\": 30, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 570 through 575. {'n': 577, 'steps': 30, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . Let \n(\n𝑋\n𝑛\n)\n𝑛\n≥\n1\n be a sequence of i.i.d. random variables having a distribution with expected value given by \n𝜇\n and finite variance given by \n𝜎\n2\n.\n Suppose we are interested in the sample average",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 580, \"steps\": 118, \"terminal\": 1}\nB: {\"n\": 581, \"steps\": 118, \"terminal\": 1}\nC: {\"n\": 582, \"steps\": 118, \"terminal\": 1}\nD: {\"n\": 583, \"steps\": 30, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 581,
+    "rechecked": [
+      {
+        "index": 580,
+        "result": {
+          "n": 582,
+          "steps": 118,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 581,
+        "result": {
+          "n": 583,
+          "steps": 30,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 582,
+        "result": {
+          "n": 584,
+          "steps": 118,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 576,
+  "caseIndexEndExclusive": 582,
+  "cases": [
+    {
+      "n": 578,
+      "steps": 30,
+      "terminal": 1
+    },
+    {
+      "n": 579,
+      "steps": 30,
+      "terminal": 1
+    },
+    {
+      "n": 580,
+      "steps": 118,
+      "terminal": 1
+    },
+    {
+      "n": 581,
+      "steps": 118,
+      "terminal": 1
+    },
+    {
+      "n": 582,
+      "steps": 118,
+      "terminal": 1
+    },
+    {
+      "n": 583,
+      "steps": 30,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.00012780027464032173,
+  "createdAt": "2026-12-02T03:59:46+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Classical CLT",
+      "url": "https://en.wikipedia.org/wiki/Central_limit_theorem#Classical_CLT",
+      "excerpt": "Let \n(\n𝑋\n𝑛\n)\n𝑛\n≥\n1\n be a sequence of i.i.d. random variables having a distribution with expected value given by \n𝜇\n and finite variance given by \n𝜎\n2\n.\n Suppose we are interested in the sample average"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Central_limit_theorem",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

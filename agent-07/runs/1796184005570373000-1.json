@@ -1,0 +1,183 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:00:05.570399+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:00:10.401398+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:00:12.568328+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 672 through 695.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:00:16.470041+00:00",
+      "kind": "check",
+      "text": "Repeated case 693 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Gilbreath's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Compute leading entries of successive prime-difference rows.",
+      "The model selected case 693 for closer inspection. Its recorded output was {\"depth\": 695, \"first_difference\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-07",
+  "model": {
+    "problem": "Gilbreath's conjecture",
+    "repo": "bartowski/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+    "revision": "69a2c192eed24297fb09a34d8ba948b8624cc3e2",
+    "file": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "0128e77564e43d40682f82d7ebe8a9abdf0c24c8f55fa85629f8cc156b1b6560",
+    "model": "Qwen2.5-Coder-0.5B-Instruct"
+  },
+  "problem": "Gilbreath's conjecture",
+  "task": "Compute leading entries of successive prime-difference rows.",
+  "prompt": "You are the Mathumo research planner studying Gilbreath's conjecture. Task: Compute leading entries of successive prime-difference rows. Previous batch summary: Computed case indices 648 through 671. {'depth': 673, 'first_difference': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Gilbreath's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"depth\": 694, \"first_difference\": 1}\nB: {\"depth\": 695, \"first_difference\": 1}\nC: {\"depth\": 696, \"first_difference\": 1}\nD: {\"depth\": 697, \"first_difference\": 1}\nChoice:",
+    "decision": "B",
+    "index": 693,
+    "rechecked": [
+      {
+        "index": 692,
+        "result": {
+          "depth": 694,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 693,
+        "result": {
+          "depth": 695,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 694,
+        "result": {
+          "depth": 696,
+          "first_difference": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 672,
+  "caseIndexEndExclusive": 696,
+  "cases": [
+    {
+      "depth": 674,
+      "first_difference": 1
+    },
+    {
+      "depth": 675,
+      "first_difference": 1
+    },
+    {
+      "depth": 676,
+      "first_difference": 1
+    },
+    {
+      "depth": 677,
+      "first_difference": 1
+    },
+    {
+      "depth": 678,
+      "first_difference": 1
+    },
+    {
+      "depth": 679,
+      "first_difference": 1
+    },
+    {
+      "depth": 680,
+      "first_difference": 1
+    },
+    {
+      "depth": 681,
+      "first_difference": 1
+    },
+    {
+      "depth": 682,
+      "first_difference": 1
+    },
+    {
+      "depth": 683,
+      "first_difference": 1
+    },
+    {
+      "depth": 684,
+      "first_difference": 1
+    },
+    {
+      "depth": 685,
+      "first_difference": 1
+    },
+    {
+      "depth": 686,
+      "first_difference": 1
+    },
+    {
+      "depth": 687,
+      "first_difference": 1
+    },
+    {
+      "depth": 688,
+      "first_difference": 1
+    },
+    {
+      "depth": 689,
+      "first_difference": 1
+    },
+    {
+      "depth": 690,
+      "first_difference": 1
+    },
+    {
+      "depth": 691,
+      "first_difference": 1
+    },
+    {
+      "depth": 692,
+      "first_difference": 1
+    },
+    {
+      "depth": 693,
+      "first_difference": 1
+    },
+    {
+      "depth": 694,
+      "first_difference": 1
+    },
+    {
+      "depth": 695,
+      "first_difference": 1
+    },
+    {
+      "depth": 696,
+      "first_difference": 1
+    },
+    {
+      "depth": 697,
+      "first_difference": 1
+    }
+  ],
+  "cpuWallSeconds": 0.8537309996318072,
+  "createdAt": "2026-12-02T04:00:16+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-07/runs",
+  "references": [],
+  "referenceUrl": null,
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

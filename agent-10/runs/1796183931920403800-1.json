@@ -1,0 +1,164 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T03:58:56.572393+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture"
+    },
+    {
+      "at": "2026-12-02T03:59:12.865011+00:00",
+      "kind": "open",
+      "text": "number theory",
+      "url": "https://en.wikipedia.org/wiki/Number_theory"
+    },
+    {
+      "at": "2026-12-02T03:59:22.301294+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:59:45.263000+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 138 through 143.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:00:00.298802+00:00",
+      "kind": "check",
+      "text": "Repeated case 143 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "abc conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Search coprime a + b = c triples for small radicals.",
+      "The model selected case 143 for closer inspection. Its recorded output was {\"c\": 146, \"min_radical_witness\": [25, 121, 8030]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-10",
+  "model": {
+    "problem": "abc conjecture",
+    "repo": "bartowski/gemma-2-2b-it-GGUF",
+    "revision": "855f67caed130e1befc571b52bd181be2e858883",
+    "file": "gemma-2-2b-it-Q4_K_M.gguf",
+    "sha256": "e0aee85060f168f0f2d8473d7ea41ce2f3230c1bc1374847505ea599288a7787",
+    "model": "gemma-2-2b-it"
+  },
+  "problem": "abc conjecture",
+  "task": "Search coprime a + b = c triples for small radicals.",
+  "prompt": "You are the Mathumo research planner studying abc conjecture. Task: Search coprime a + b = c triples for small radicals. Previous batch summary: Computed case indices 132 through 137. {'c': 140, 'min_radical_witness': [1, 139, 9730]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): The abc conjecture implies that c can be bounded above by a near-linear function of the radical of abc. Bounds are known that are exponential. Specifically, the following bounds have been proven: Elementary number theory deals with the topics in number theory by means of basic methods in arithmetic.[4] Its primary subjects of study are divisibility, factorization, and primality, as well as congruences in modular arithmetic.[71][12] Other topics in elementary number theory include Diophantine equations, continued fractions, integer partition",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying abc conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"c\": 143, \"min_radical_witness\": [8, 135, 4290]}\nB: {\"c\": 144, \"min_radical_witness\": [19, 125, 570]}\nC: {\"c\": 145, \"min_radical_witness\": [1, 144, 870]}\nD: {\"c\": 146, \"min_radical_witness\": [25, 121, 8030]}\nChoice:",
+    "decision": "D",
+    "index": 143,
+    "rechecked": [
+      {
+        "index": 142,
+        "result": {
+          "c": 145,
+          "min_radical_witness": [
+            1,
+            144,
+            870
+          ]
+        }
+      },
+      {
+        "index": 143,
+        "result": {
+          "c": 146,
+          "min_radical_witness": [
+            25,
+            121,
+            8030
+          ]
+        }
+      },
+      {
+        "index": 144,
+        "result": {
+          "c": 147,
+          "min_radical_witness": [
+            19,
+            128,
+            798
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 138,
+  "caseIndexEndExclusive": 144,
+  "cases": [
+    {
+      "c": 141,
+      "min_radical_witness": [
+        16,
+        125,
+        1410
+      ]
+    },
+    {
+      "c": 142,
+      "min_radical_witness": [
+        17,
+        125,
+        12070
+      ]
+    },
+    {
+      "c": 143,
+      "min_radical_witness": [
+        8,
+        135,
+        4290
+      ]
+    },
+    {
+      "c": 144,
+      "min_radical_witness": [
+        19,
+        125,
+        570
+      ]
+    },
+    {
+      "c": 145,
+      "min_radical_witness": [
+        1,
+        144,
+        870
+      ]
+    },
+    {
+      "c": 146,
+      "min_radical_witness": [
+        25,
+        121,
+        8030
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.001490600174292922,
+  "createdAt": "2026-12-02T04:00:00+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-10/runs",
+  "references": [
+    {
+      "title": "Theoretical results",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture#Theoretical_results",
+      "excerpt": "The abc conjecture implies that c can be bounded above by a near-linear function of the radical of abc. Bounds are known that are exponential. Specifically, the following bounds have been proven:"
+    },
+    {
+      "title": "Elementary number theory",
+      "url": "https://en.wikipedia.org/wiki/Number_theory#Elementary_number_theory",
+      "excerpt": "Elementary number theory deals with the topics in number theory by means of basic methods in arithmetic.[4] Its primary subjects of study are divisibility, factorization, and primality, as well as congruences in modular arithmetic.[71][12] Other topics in elementary number theory include Diophantine equations, continued fractions, integer partitions, and Diophantine approximations.[72]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Number_theory",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

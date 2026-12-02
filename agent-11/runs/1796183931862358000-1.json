@@ -1,0 +1,389 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T03:58:56.572456+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture"
+    },
+    {
+      "at": "2026-12-02T03:59:07.822544+00:00",
+      "kind": "open",
+      "text": "number theory",
+      "url": "https://en.wikipedia.org/wiki/Number_theory"
+    },
+    {
+      "at": "2026-12-02T03:59:13.711981+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:59:35.877163+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 630 through 653.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:59:46.243922+00:00",
+      "kind": "check",
+      "text": "Repeated case 651 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Lonely runner / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Construct rational separation times for a three-runner subfamily.",
+      "The model selected case 651 for closer inspection. Its recorded output was {\"speeds\": [0, 1, 653], \"witness\": [1306, 3918]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-11",
+  "model": {
+    "problem": "Lonely runner",
+    "repo": "bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
+    "revision": "9cc28b17e86fa2415fcb070f8ee5ec27c965aa61",
+    "file": "DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf",
+    "sha256": "1741e5b2d062b07acf048bf0d2c514dadf2a48f94e2b4aa0cfe069af3838ee2f",
+    "model": "DeepSeek-R1-Distill-Qwen-1.5B"
+  },
+  "problem": "Lonely runner",
+  "task": "Construct rational separation times for a three-runner subfamily.",
+  "prompt": "You are the Mathumo research planner studying Lonely runner. Task: Construct rational separation times for a three-runner subfamily. Previous batch summary: Computed case indices 606 through 629. {'speeds': [0, 1, 629], 'witness': [1258, 3774]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For a given setup of runners, let \n𝛿\n denote the smallest of the runners' maximum distances of loneliness, and the gap of loneliness[11] \n𝛿\n𝑛\n denote the minimum \n𝛿\n across all setups with \n𝑛\n runners. In this notation, the conjecture asserts that \n𝛿\n𝑛\n≥\n1\n/\n𝑛\n, a bound which, if correct, cannot be improved. For example, if the runner to be lonely  In recorded history, knowledge of numbers existed in the ancient civilisations of Mesopotamia, Egypt, China, and India.[19] The earliest historical find of an arithmetical nature is the Plimpton 322, dated c. 1800 BC. It is a broken clay tablet that contains a list of Pythagorean triples, that is, integers \n(\n𝑎\n,\n𝑏\n,\n𝑐\n)\n such that \n𝑎\n2\n+\n𝑏\n2\n=\n𝑐\n2",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Lonely runner. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"speeds\": [0, 1, 652], \"witness\": [1304, 3912]}\nB: {\"speeds\": [0, 1, 653], \"witness\": [1306, 3918]}\nC: {\"speeds\": [0, 1, 654], \"witness\": [1310, 3924]}\nD: {\"speeds\": [0, 1, 655], \"witness\": [1310, 3930]}\nChoice:",
+    "decision": "B",
+    "index": 651,
+    "rechecked": [
+      {
+        "index": 650,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            652
+          ],
+          "witness": [
+            1304,
+            3912
+          ]
+        }
+      },
+      {
+        "index": 651,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            653
+          ],
+          "witness": [
+            1306,
+            3918
+          ]
+        }
+      },
+      {
+        "index": 652,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            654
+          ],
+          "witness": [
+            1310,
+            3924
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 630,
+  "caseIndexEndExclusive": 654,
+  "cases": [
+    {
+      "speeds": [
+        0,
+        1,
+        632
+      ],
+      "witness": [
+        1264,
+        3792
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        633
+      ],
+      "witness": [
+        1268,
+        3798
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        634
+      ],
+      "witness": [
+        1268,
+        3804
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        635
+      ],
+      "witness": [
+        1270,
+        3810
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        636
+      ],
+      "witness": [
+        1274,
+        3816
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        637
+      ],
+      "witness": [
+        1274,
+        3822
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        638
+      ],
+      "witness": [
+        1276,
+        3828
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        639
+      ],
+      "witness": [
+        1280,
+        3834
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        640
+      ],
+      "witness": [
+        1280,
+        3840
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        641
+      ],
+      "witness": [
+        1282,
+        3846
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        642
+      ],
+      "witness": [
+        1286,
+        3852
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        643
+      ],
+      "witness": [
+        1286,
+        3858
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        644
+      ],
+      "witness": [
+        1288,
+        3864
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        645
+      ],
+      "witness": [
+        1292,
+        3870
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        646
+      ],
+      "witness": [
+        1292,
+        3876
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        647
+      ],
+      "witness": [
+        1294,
+        3882
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        648
+      ],
+      "witness": [
+        1298,
+        3888
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        649
+      ],
+      "witness": [
+        1298,
+        3894
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        650
+      ],
+      "witness": [
+        1300,
+        3900
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        651
+      ],
+      "witness": [
+        1304,
+        3906
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        652
+      ],
+      "witness": [
+        1304,
+        3912
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        653
+      ],
+      "witness": [
+        1306,
+        3918
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        654
+      ],
+      "witness": [
+        1310,
+        3924
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        655
+      ],
+      "witness": [
+        1310,
+        3930
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.028219299856573343,
+  "createdAt": "2026-12-02T03:59:46+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-11/runs",
+  "references": [
+    {
+      "title": "Known results",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture#Known_results",
+      "excerpt": "For a given setup of runners, let \n𝛿\n denote the smallest of the runners' maximum distances of loneliness, and the gap of loneliness[11] \n𝛿\n𝑛\n denote the minimum \n𝛿\n across all setups with \n𝑛\n runners. In this notation, the conjecture asserts that \n𝛿\n𝑛\n≥\n1\n/\n𝑛\n, a bound which, if correct, cannot be improved. For example, if the runner to be lonely is stationary and speeds \n𝑣\n𝑖\n=\n𝑖\n are chosen, then there is no time a"
+    },
+    {
+      "title": "History",
+      "url": "https://en.wikipedia.org/wiki/Number_theory#History",
+      "excerpt": "In recorded history, knowledge of numbers existed in the ancient civilisations of Mesopotamia, Egypt, China, and India.[19] The earliest historical find of an arithmetical nature is the Plimpton 322, dated c. 1800 BC. It is a broken clay tablet that contains a list of Pythagorean triples, that is, integers \n(\n𝑎\n,\n𝑏\n,\n𝑐\n)\n such that \n𝑎\n2\n+\n𝑏\n2\n=\n𝑐\n2\n. The triples are too numerous and too large to have been obtained by"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Number_theory",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

@@ -1,0 +1,227 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T03:58:56.482030+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Euler_brick"
+    },
+    {
+      "at": "2026-12-02T03:59:08.074406+00:00",
+      "kind": "open",
+      "text": "Saunderson",
+      "url": "https://en.wikipedia.org/wiki/Nicholas_Saunderson"
+    },
+    {
+      "at": "2026-12-02T03:59:13.605964+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:59:28.488370+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 600 through 623.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:59:38.578038+00:00",
+      "kind": "check",
+      "text": "Repeated case 622 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Perfect cuboid / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Search integer cuboids by largest edge and test all four diagonals.",
+      "The model selected case 622 for closer inspection. Its recorded output was {\"largest_edge\": 623, \"euler_bricks\": 0, \"perfect_cuboids\": []}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-09",
+  "model": {
+    "problem": "Perfect cuboid",
+    "repo": "bartowski/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "revision": "1af47f78b1f9b0c242fabe43f7a365d5a67f3207",
+    "file": "Qwen2.5-Coder-1.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "f530705d447660a4336c329981af164b471b60b974b1d808d57e8ec9fe23b239",
+    "model": "Qwen2.5-Coder-1.5B-Instruct"
+  },
+  "problem": "Perfect cuboid",
+  "task": "Search integer cuboids by largest edge and test all four diagonals.",
+  "prompt": "You are the Mathumo research planner studying Perfect cuboid. Task: Search integer cuboids by largest edge and test all four diagonals. Previous batch summary: Computed case indices 576 through 599. {'largest_edge': 599, 'euler_bricks': 0, 'perfect_cuboids': []}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Euler found at least two parametric solutions to the problem, but neither gives all solutions.[3] His importance was as a charismatic and skilled teacher at exactly the time when mathematics started to become important at University of Cambridge. Part of Saunderson's role as the Lucasian professor was to disseminate the Principia Mathematica so that it was accessible to undergraduates and college tutors. Ultimately through his teaching during h",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Perfect cuboid. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"largest_edge\": 621, \"euler_bricks\": 0, \"perfect_cuboids\": []}\nB: {\"largest_edge\": 622, \"euler_bricks\": 0, \"perfect_cuboids\": []}\nC: {\"largest_edge\": 623, \"euler_bricks\": 0, \"perfect_cuboids\": []}\nD: {\"largest_edge\": 624, \"euler_bricks\": 0, \"perfect_cuboids\": []}\nChoice:",
+    "decision": "C",
+    "index": 622,
+    "rechecked": [
+      {
+        "index": 621,
+        "result": {
+          "largest_edge": 622,
+          "euler_bricks": 0,
+          "perfect_cuboids": []
+        }
+      },
+      {
+        "index": 622,
+        "result": {
+          "largest_edge": 623,
+          "euler_bricks": 0,
+          "perfect_cuboids": []
+        }
+      },
+      {
+        "index": 623,
+        "result": {
+          "largest_edge": 624,
+          "euler_bricks": 0,
+          "perfect_cuboids": []
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 600,
+  "caseIndexEndExclusive": 624,
+  "cases": [
+    {
+      "largest_edge": 601,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 602,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 603,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 604,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 605,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 606,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 607,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 608,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 609,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 610,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 611,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 612,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 613,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 614,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 615,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 616,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 617,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 618,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 619,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 620,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 621,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 622,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 623,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 624,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    }
+  ],
+  "cpuWallSeconds": 0.0068916999734938145,
+  "createdAt": "2026-12-02T03:59:38+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-09/runs",
+  "references": [
+    {
+      "title": "Generating formula",
+      "url": "https://en.wikipedia.org/wiki/Euler_brick#Generating_formula",
+      "excerpt": "Euler found at least two parametric solutions to the problem, but neither gives all solutions.[3]"
+    },
+    {
+      "title": "Mathematics",
+      "url": "https://en.wikipedia.org/wiki/Nicholas_Saunderson#Mathematics",
+      "excerpt": "His importance was as a charismatic and skilled teacher at exactly the time when mathematics started to become important at University of Cambridge. Part of Saunderson's role as the Lucasian professor was to disseminate the Principia Mathematica so that it was accessible to undergraduates and college tutors. Ultimately through his teaching during his term in office, he reformed the decaying, traditional curriculum of"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Nicholas_Saunderson",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
