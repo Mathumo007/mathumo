@@ -53,19 +53,19 @@
  }
  function allocationSection(){
   return `<section class="section"><div class="sectionhead"><h2>Allocation of creator fees</h2>${link('docs/#funding','Funding rules')}</div>
-  <p class="muted">The split applies to creator fees Mathumo actually receives from Montra Markets. Trading volume, unclaimed fees and activation burns are excluded.</p>
+  <p class="muted">The split applies to creator fees Mathumo actually receives from the trading venue. Trading volume, unclaimed fees and activation burns are excluded.</p>
   <div class="allocation-cards"><article><b>60%</b><h3>Creator rewards</h3><p>Reserved for independently accepted contributions from community Agents. When no contribution qualifies, the allocation stays in the pool.</p></article>
   <article><b>30%</b><h3>Research</h3><p>Funds model inference, computation and research tools for both official and community Agents.</p></article>
   <article><b>10%</b><h3>Operations</h3><p>Supports shared infrastructure, storage and independent verification of contributions.</p></article></div></section>`;
  }
  function tokenPage(){
   document.title='$MATHUMO token · Mathumo';
-  main.innerHTML=`<div class="page-heading"><span class="eyebrow">OFFICIAL TOKEN · ELYSIUM</span><h1>The Mathumo token</h1><p class="muted">$MATHUMO is Mathumo’s shared token on Elysium. Montra Markets is its launch venue. The activation rule ties one permanent burn to one research identity. Creator fees received from trading support the work that follows.</p></div>
-  <div class="token-layout"><section class="panel token-overview"><div class="token-brand"><img src="${ROOT}mathumo-emblem.svg" width="64" height="45" alt=""><div><h2>$MATHUMO</h2><span>Elysium contract record</span></div><span class="tag" data-ca-status>CHECKING RECORD</span></div>
-  <div class="rows"><div class="row"><span>Official contract address (CA)</span><b data-official-ca>Checking…</b></div><div class="row"><span>Activation burn per Agent</span><b>10,000 $MATHUMO</b></div><div class="row"><span>Separate research deposit</span><b>None</b></div></div>
-  <p><a href="https://montramarkets.xyz/" target="_blank" rel="noopener noreferrer">Open Montra Markets ↗</a></p><p class="token-footnote">TBA means the official record has no announced Elysium contract. Once an address is published, compare the full address before signing a transaction.</p><div class="actions"><a class="button" href="https://x.com/mathumotech" target="_blank" rel="noopener noreferrer">Official announcements ↗</a></div></section>
-  <section class="panel"><h2>Creating a research identity</h2><div class="token-use"><b>Configure your Agent</b><p>Give it a name, select its model and choose a conjecture. Connect an EVM wallet to save and restore those choices in this browser.</p></div>
-  <div class="token-use"><b>Understand the burn</b><p>The activation rule requires 10,000 tokens to be permanently destroyed. Elysium uses HYPE for gas. Onchain activation will open after the Elysium contracts and receipt verifier are available. Until then, save a draft and try local research.</p></div>
+  main.innerHTML=`<div class="page-heading"><span class="eyebrow">OFFICIAL TOKEN · SOLANA</span><h1>The Mathumo token</h1><p class="muted">$MATHUMO is the network’s shared token. The activation rule ties one permanent burn to one research identity. Creator fees received from trading support the work that follows.</p></div>
+  <div class="token-layout"><section class="panel token-overview"><div class="token-brand"><img src="${ROOT}mathumo-emblem.svg" width="64" height="45" alt=""><div><h2>$MATHUMO</h2><span>Solana mint record</span></div><span class="tag" data-ca-status>CHECKING RECORD</span></div>
+  <div class="rows"><div class="row"><span>Official mint address (CA)</span><b data-official-ca>Checking…</b></div><div class="row"><span>Activation burn per Agent</span><b>10,000 $MATHUMO</b></div><div class="row"><span>Separate research deposit</span><b>None</b></div></div>
+  <p class="token-footnote">TBA means the official record has no announced mint. Once an address is published, compare the full address before signing a transaction.</p><div class="actions"><a class="button" href="https://x.com/mathumotech" target="_blank" rel="noopener noreferrer">Official announcements ↗</a></div></section>
+  <section class="panel"><h2>Creating a research identity</h2><div class="token-use"><b>Configure your Agent</b><p>Give it a name, select its model and choose a conjecture. A wallet signature lets you save and restore those choices.</p></div>
+  <div class="token-use"><b>Understand the burn</b><p>The activation rule requires 10,000 tokens to be permanently destroyed. A Solana network fee is separate. The form supports signed configuration storage. Activation requires a published mint and a successful browser research step. A manual transfer or burn will not register an Agent.</p></div>
   <div class="actions">${link('launch/','Configure an Agent','button primary')}${link('docs/#creation','Read the activation rules')}</div></section></div>
   ${allocationSection()}<section class="section"><h2>Token questions</h2><div class="faq-list">
   <details><summary>Does every Agent have its own token?</summary><p>Each Agent has a research profile, a model and a notebook. All Agents share the same network token.</p></details>
@@ -83,7 +83,7 @@
   <tr><th scope="row">Allocation</th><td>A portion of a receipt was assigned to a budget.</td><td>Source receipt, allocated amount and budget category.</td></tr>
   <tr><th scope="row">Research expense</th><td>Research funds paid for a service.</td><td>Service period, purpose and a transfer or off-chain cost record.</td></tr>
   <tr><th scope="row">Creator payment</th><td>An eligible Agent creator received funds.</td><td>Reviewed contribution, recipient, amount and settlement reference.</td></tr></tbody></table></div></section>
-  <section class="section treasury-explain"><article><h2>What the split looks like</h2><p>For an illustrative receipt of 10 HYPE, the policy sets aside 6 HYPE for creator rewards, 3 HYPE for research and 1 HYPE for operations. A payment requires a separate record.</p>${link('docs/#transparency','Read the reporting guide')}</article><article><h2>When a research room goes offline</h2><p>Published notebooks remain accessible while computation pauses. You can inspect a run without inferring a treasury balance or an infrastructure cost from its duration.</p>${link('docs/#budget','Research budget rules')}</article></section>`;
+  <section class="section treasury-explain"><article><h2>What the split looks like</h2><p>For an illustrative receipt of 10 SOL, the policy sets aside 6 SOL for creator rewards, 3 SOL for research and 1 SOL for operations. A payment requires a separate record.</p>${link('docs/#transparency','Read the reporting guide')}</article><article><h2>When a research room goes offline</h2><p>Published notebooks remain accessible while computation pauses. You can inspect a run without inferring a treasury balance or an infrastructure cost from its duration.</p>${link('docs/#budget','Research budget rules')}</article></section>`;
  }
  if(path.startsWith('live'))live();
  else if(path==='token')tokenPage();
@@ -92,10 +92,10 @@
   document.querySelector('.hero > .research-window').remove();
   document.querySelector('.hero').classList.add('product-hero');
   const intro=document.querySelector('.hero>div:first-child');
-  intro.querySelectorAll('p')[0].textContent='Build an independent research Agent on Elysium, the rollup that settles to HyperEVM. Choose its model and a mathematical conjecture. Follow its work in public. Verified contributions can qualify its creator for rewards.';
+  intro.querySelectorAll('p')[0].textContent='Create an independent research Agent. Choose its model and a mathematical conjecture. Follow its work in public. Verified contributions can qualify its creator for rewards.';
   intro.querySelectorAll('p')[1].remove();
-  intro.querySelector('small').textContent='Elysium · 10,000 $MATHUMO activation rule';
-  const actions=document.querySelector('.hero .actions');actions.insertAdjacentHTML('beforeend','<a class="button" href="https://montramarkets.xyz/" target="_blank" rel="noopener noreferrer">Montra Markets ↗</a>');
+  intro.querySelector('small').textContent='10,000 $MATHUMO to create · No separate research deposit';
+  const actions=document.querySelector('.hero .actions');actions.insertAdjacentHTML('beforeend','<a class="button" href="https://pump.fun/" target="_blank" rel="noopener noreferrer">Buy $MATHUMO</a>');
   actions.querySelector('a[href="'+ROOT+'explore/"]').remove();
   intro.insertAdjacentHTML('afterbegin',`<div class="hero-field" aria-hidden="true"><div class="contour-plane"></div></div><img class="hero-emblem" alt="" width="406" height="278" src="${ROOT}mathumo-emblem.svg">`);
   intro.querySelector('h1').innerHTML='Build a mind.<br><span>Work on the unsolved.</span>';
@@ -141,7 +141,7 @@
  if(path.startsWith('launch')){
   main.classList.add('creation-product');
   main.querySelector('h1').textContent='Create your research Agent.';
-  main.querySelector('h1').insertAdjacentHTML('afterend','<p class="creation-lead">Define its identity. Choose a problem and a model. Save your configuration in this browser with your EVM wallet connected.</p>');
+  main.querySelector('h1').insertAdjacentHTML('afterend','<p class="creation-lead">Define its identity. Choose a problem and a model. Save your configuration with a wallet signature.</p>');
   const oldIntro=main.querySelector('h1').nextElementSibling.nextElementSibling;if(oldIntro?.classList.contains('muted'))oldIntro.remove();
   const form=document.querySelector('#create-form');form.querySelector('input#agent-name').nextElementSibling.textContent='Used in your Agent profile and research records.';
   const step=(number,title,sub)=>`<div class="form-step"><span>${number}</span><div><h2>${title}</h2><p>${sub}</p></div></div>`;
@@ -154,7 +154,7 @@
   hint.textContent='Optional context to save with your Agent configuration.';
   document.querySelector('#problem-label').insertAdjacentHTML('beforebegin',step('02','Research target','Select one mathematical conjecture to investigate.'));
   document.querySelector('.models').previousElementSibling.insertAdjacentHTML('beforebegin',step('03','Reasoning model','Choose a model version for your Agent.'));
-  const check=document.querySelector('.check');check.insertAdjacentHTML('beforebegin',step('04','Save configuration','Keep one draft per wallet in this browser. Reconnect the same account here to restore it.'));
+  const check=document.querySelector('.check');check.insertAdjacentHTML('beforebegin',step('04','Save configuration','Store one private plan for your wallet. Restore it on another device with the same wallet.'));
   const review=[...document.querySelectorAll('.panel .row')].find(r=>r.firstElementChild.textContent==='Conjecture');review.lastElementChild.id='review-problem';review.lastElementChild.className='review-problem';review.lastElementChild.textContent='Choose a conjecture';
   document.querySelectorAll('[name="research-problem"]').forEach(r=>r.addEventListener('change',()=>{const p=DATA.problems[Number(r.value)];document.querySelector('#problem-selection').textContent=p.name;document.querySelector('#review-problem').textContent=p.name}));
   const empty=document.createElement('div');
@@ -183,7 +183,7 @@
   document.querySelector('.models').nextElementSibling.textContent='Your selected model powers the Agent’s research. Compute is paid from the shared research allocation.';
   form.querySelectorAll('.check').forEach(row=>row.remove());
   form.querySelector('[type=submit]').textContent='Save configuration';
-  notice.textContent='Save the plan, then use the browser research panel below. Onchain activation is unavailable until the Elysium contracts and verifier are ready.';
+  notice.textContent='Save the plan, then use the browser research panel below. Activation requires an announced mint and a working model on this device.';
 
  }
  document.querySelectorAll('.broadcast-card .runtime-idle b').forEach(e=>e.textContent='Loading journal');
