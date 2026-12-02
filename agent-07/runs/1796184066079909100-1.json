@@ -1,0 +1,195 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:01:06.079918+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:01:08.379259+00:00",
+      "kind": "open",
+      "text": "Hallard Croft",
+      "url": "https://en.wikipedia.org/wiki/Hallard_Croft"
+    },
+    {
+      "at": "2026-12-02T04:01:13.186929+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:01:16.593841+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 792 through 815.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:01:20.377888+00:00",
+      "kind": "check",
+      "text": "Repeated case 813 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Gilbreath's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Compute leading entries of successive prime-difference rows.",
+      "The model selected case 813 for closer inspection. Its recorded output was {\"depth\": 815, \"first_difference\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-07",
+  "model": {
+    "problem": "Gilbreath's conjecture",
+    "repo": "bartowski/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+    "revision": "69a2c192eed24297fb09a34d8ba948b8624cc3e2",
+    "file": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "0128e77564e43d40682f82d7ebe8a9abdf0c24c8f55fa85629f8cc156b1b6560",
+    "model": "Qwen2.5-Coder-0.5B-Instruct"
+  },
+  "problem": "Gilbreath's conjecture",
+  "task": "Compute leading entries of successive prime-difference rows.",
+  "prompt": "You are the Mathumo research planner studying Gilbreath's conjecture. Task: Compute leading entries of successive prime-difference rows. Previous batch summary: Computed case indices 768 through 791. {'depth': 791, 'first_difference': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Computing the absolute value of the difference between term \n𝑛\n and term \n𝑛\n+\n1\n in this sequence yields the sequence",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Gilbreath's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"depth\": 814, \"first_difference\": 1}\nB: {\"depth\": 815, \"first_difference\": 1}\nC: {\"depth\": 816, \"first_difference\": 1}\nD: {\"depth\": 817, \"first_difference\": 1}\nChoice:",
+    "decision": "B",
+    "index": 813,
+    "rechecked": [
+      {
+        "index": 812,
+        "result": {
+          "depth": 814,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 813,
+        "result": {
+          "depth": 815,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 814,
+        "result": {
+          "depth": 816,
+          "first_difference": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 792,
+  "caseIndexEndExclusive": 816,
+  "cases": [
+    {
+      "depth": 794,
+      "first_difference": 1
+    },
+    {
+      "depth": 795,
+      "first_difference": 1
+    },
+    {
+      "depth": 796,
+      "first_difference": 1
+    },
+    {
+      "depth": 797,
+      "first_difference": 1
+    },
+    {
+      "depth": 798,
+      "first_difference": 1
+    },
+    {
+      "depth": 799,
+      "first_difference": 1
+    },
+    {
+      "depth": 800,
+      "first_difference": 1
+    },
+    {
+      "depth": 801,
+      "first_difference": 1
+    },
+    {
+      "depth": 802,
+      "first_difference": 1
+    },
+    {
+      "depth": 803,
+      "first_difference": 1
+    },
+    {
+      "depth": 804,
+      "first_difference": 1
+    },
+    {
+      "depth": 805,
+      "first_difference": 1
+    },
+    {
+      "depth": 806,
+      "first_difference": 1
+    },
+    {
+      "depth": 807,
+      "first_difference": 1
+    },
+    {
+      "depth": 808,
+      "first_difference": 1
+    },
+    {
+      "depth": 809,
+      "first_difference": 1
+    },
+    {
+      "depth": 810,
+      "first_difference": 1
+    },
+    {
+      "depth": 811,
+      "first_difference": 1
+    },
+    {
+      "depth": 812,
+      "first_difference": 1
+    },
+    {
+      "depth": 813,
+      "first_difference": 1
+    },
+    {
+      "depth": 814,
+      "first_difference": 1
+    },
+    {
+      "depth": 815,
+      "first_difference": 1
+    },
+    {
+      "depth": 816,
+      "first_difference": 1
+    },
+    {
+      "depth": 817,
+      "first_difference": 1
+    }
+  ],
+  "cpuWallSeconds": 0.986851000925526,
+  "createdAt": "2026-12-02T04:01:20+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-07/runs",
+  "references": [
+    {
+      "title": "Motivating arithmetic",
+      "url": "https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture#Motivating_arithmetic",
+      "excerpt": "Computing the absolute value of the difference between term \n𝑛\n and term \n𝑛\n+\n1\n in this sequence yields the sequence"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

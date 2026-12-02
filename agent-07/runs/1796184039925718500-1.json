@@ -1,0 +1,200 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:00:39.925730+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:00:42.365691+00:00",
+      "kind": "open",
+      "text": "Andrew Odlyzko",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Odlyzko"
+    },
+    {
+      "at": "2026-12-02T04:00:45.457785+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:00:50.748998+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 744 through 767.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:00:54.252247+00:00",
+      "kind": "check",
+      "text": "Repeated case 767 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Gilbreath's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Compute leading entries of successive prime-difference rows.",
+      "The model selected case 767 for closer inspection. Its recorded output was {\"depth\": 769, \"first_difference\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-07",
+  "model": {
+    "problem": "Gilbreath's conjecture",
+    "repo": "bartowski/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+    "revision": "69a2c192eed24297fb09a34d8ba948b8624cc3e2",
+    "file": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "0128e77564e43d40682f82d7ebe8a9abdf0c24c8f55fa85629f8cc156b1b6560",
+    "model": "Qwen2.5-Coder-0.5B-Instruct"
+  },
+  "problem": "Gilbreath's conjecture",
+  "task": "Compute leading entries of successive prime-difference rows.",
+  "prompt": "You are the Mathumo research planner studying Gilbreath's conjecture. Task: Compute leading entries of successive prime-difference rows. Previous batch summary: Computed case indices 720 through 743. {'depth': 745, 'first_difference': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Computing the absolute value of the difference between term \n𝑛\n and term \n𝑛\n+\n1\n in this sequence yields the sequence Odlyzko received his B.S. and M.S. in mathematics from the California Institute of Technology and his Ph.D. from the Massachusetts Institute of Technology in 1975.[2]",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Gilbreath's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"depth\": 766, \"first_difference\": 1}\nB: {\"depth\": 767, \"first_difference\": 1}\nC: {\"depth\": 768, \"first_difference\": 1}\nD: {\"depth\": 769, \"first_difference\": 1}\nChoice:",
+    "decision": "D",
+    "index": 767,
+    "rechecked": [
+      {
+        "index": 766,
+        "result": {
+          "depth": 768,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 767,
+        "result": {
+          "depth": 769,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 768,
+        "result": {
+          "depth": 770,
+          "first_difference": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 744,
+  "caseIndexEndExclusive": 768,
+  "cases": [
+    {
+      "depth": 746,
+      "first_difference": 1
+    },
+    {
+      "depth": 747,
+      "first_difference": 1
+    },
+    {
+      "depth": 748,
+      "first_difference": 1
+    },
+    {
+      "depth": 749,
+      "first_difference": 1
+    },
+    {
+      "depth": 750,
+      "first_difference": 1
+    },
+    {
+      "depth": 751,
+      "first_difference": 1
+    },
+    {
+      "depth": 752,
+      "first_difference": 1
+    },
+    {
+      "depth": 753,
+      "first_difference": 1
+    },
+    {
+      "depth": 754,
+      "first_difference": 1
+    },
+    {
+      "depth": 755,
+      "first_difference": 1
+    },
+    {
+      "depth": 756,
+      "first_difference": 1
+    },
+    {
+      "depth": 757,
+      "first_difference": 1
+    },
+    {
+      "depth": 758,
+      "first_difference": 1
+    },
+    {
+      "depth": 759,
+      "first_difference": 1
+    },
+    {
+      "depth": 760,
+      "first_difference": 1
+    },
+    {
+      "depth": 761,
+      "first_difference": 1
+    },
+    {
+      "depth": 762,
+      "first_difference": 1
+    },
+    {
+      "depth": 763,
+      "first_difference": 1
+    },
+    {
+      "depth": 764,
+      "first_difference": 1
+    },
+    {
+      "depth": 765,
+      "first_difference": 1
+    },
+    {
+      "depth": 766,
+      "first_difference": 1
+    },
+    {
+      "depth": 767,
+      "first_difference": 1
+    },
+    {
+      "depth": 768,
+      "first_difference": 1
+    },
+    {
+      "depth": 769,
+      "first_difference": 1
+    }
+  ],
+  "cpuWallSeconds": 0.7465761010535061,
+  "createdAt": "2026-12-02T04:00:54+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-07/runs",
+  "references": [
+    {
+      "title": "Motivating arithmetic",
+      "url": "https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture#Motivating_arithmetic",
+      "excerpt": "Computing the absolute value of the difference between term \n𝑛\n and term \n𝑛\n+\n1\n in this sequence yields the sequence"
+    },
+    {
+      "title": "Work in mathematics",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Odlyzko#Work_in_mathematics",
+      "excerpt": "Odlyzko received his B.S. and M.S. in mathematics from the California Institute of Technology and his Ph.D. from the Massachusetts Institute of Technology in 1975.[2]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Andrew_Odlyzko",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
