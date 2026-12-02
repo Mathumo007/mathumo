@@ -1,0 +1,200 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:10:37.903863+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:10:41.598585+00:00",
+      "kind": "open",
+      "text": "number theory",
+      "url": "https://en.wikipedia.org/wiki/Number_theory"
+    },
+    {
+      "at": "2026-12-02T04:10:46.305607+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:10:53.248220+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1492 through 1515.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:11:01.615498+00:00",
+      "kind": "check",
+      "text": "Repeated case 1515 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Gilbreath's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Compute leading entries of successive prime-difference rows.",
+      "The model selected case 1515 for closer inspection. Its recorded output was {\"depth\": 1517, \"first_difference\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-07",
+  "model": {
+    "problem": "Gilbreath's conjecture",
+    "repo": "bartowski/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+    "revision": "69a2c192eed24297fb09a34d8ba948b8624cc3e2",
+    "file": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "0128e77564e43d40682f82d7ebe8a9abdf0c24c8f55fa85629f8cc156b1b6560",
+    "model": "Qwen2.5-Coder-0.5B-Instruct"
+  },
+  "problem": "Gilbreath's conjecture",
+  "task": "Compute leading entries of successive prime-difference rows.",
+  "prompt": "You are the Mathumo research planner studying Gilbreath's conjecture. Task: Compute leading entries of successive prime-difference rows. Previous batch summary: Computed case indices 1468 through 1491. {'depth': 1491, 'first_difference': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Computing the absolute value of the difference between term \n𝑛\n and term \n𝑛\n+\n1\n in this sequence yields the sequence Number theory is the branch of mathematics that studies integers and their properties and relations.[2] The integers comprise a set that extends the set of natural numbers \n{\n1\n,\n2\n,\n3\n,\n…\n}\n to include number \n0\n and the negation of natural numbers \n{\n−\n1\n,\n−\n2\n,\n−\n3\n,\n…\n}\n. Number theorists study prime numbers as well as the properties of mathema",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Gilbreath's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"depth\": 1514, \"first_difference\": 1}\nB: {\"depth\": 1515, \"first_difference\": 1}\nC: {\"depth\": 1516, \"first_difference\": 1}\nD: {\"depth\": 1517, \"first_difference\": 1}\nChoice:",
+    "decision": "D",
+    "index": 1515,
+    "rechecked": [
+      {
+        "index": 1514,
+        "result": {
+          "depth": 1516,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 1515,
+        "result": {
+          "depth": 1517,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 1516,
+        "result": {
+          "depth": 1518,
+          "first_difference": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1492,
+  "caseIndexEndExclusive": 1516,
+  "cases": [
+    {
+      "depth": 1494,
+      "first_difference": 1
+    },
+    {
+      "depth": 1495,
+      "first_difference": 1
+    },
+    {
+      "depth": 1496,
+      "first_difference": 1
+    },
+    {
+      "depth": 1497,
+      "first_difference": 1
+    },
+    {
+      "depth": 1498,
+      "first_difference": 1
+    },
+    {
+      "depth": 1499,
+      "first_difference": 1
+    },
+    {
+      "depth": 1500,
+      "first_difference": 1
+    },
+    {
+      "depth": 1501,
+      "first_difference": 1
+    },
+    {
+      "depth": 1502,
+      "first_difference": 1
+    },
+    {
+      "depth": 1503,
+      "first_difference": 1
+    },
+    {
+      "depth": 1504,
+      "first_difference": 1
+    },
+    {
+      "depth": 1505,
+      "first_difference": 1
+    },
+    {
+      "depth": 1506,
+      "first_difference": 1
+    },
+    {
+      "depth": 1507,
+      "first_difference": 1
+    },
+    {
+      "depth": 1508,
+      "first_difference": 1
+    },
+    {
+      "depth": 1509,
+      "first_difference": 1
+    },
+    {
+      "depth": 1510,
+      "first_difference": 1
+    },
+    {
+      "depth": 1511,
+      "first_difference": 1
+    },
+    {
+      "depth": 1512,
+      "first_difference": 1
+    },
+    {
+      "depth": 1513,
+      "first_difference": 1
+    },
+    {
+      "depth": 1514,
+      "first_difference": 1
+    },
+    {
+      "depth": 1515,
+      "first_difference": 1
+    },
+    {
+      "depth": 1516,
+      "first_difference": 1
+    },
+    {
+      "depth": 1517,
+      "first_difference": 1
+    }
+  ],
+  "cpuWallSeconds": 4.559939800295979,
+  "createdAt": "2026-12-02T04:11:01+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-07/runs",
+  "references": [
+    {
+      "title": "Motivating arithmetic",
+      "url": "https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture#Motivating_arithmetic",
+      "excerpt": "Computing the absolute value of the difference between term \n𝑛\n and term \n𝑛\n+\n1\n in this sequence yields the sequence"
+    },
+    {
+      "title": "Definition",
+      "url": "https://en.wikipedia.org/wiki/Number_theory#Definition",
+      "excerpt": "Number theory is the branch of mathematics that studies integers and their properties and relations.[2] The integers comprise a set that extends the set of natural numbers \n{\n1\n,\n2\n,\n3\n,\n…\n}\n to include number \n0\n and the negation of natural numbers \n{\n−\n1\n,\n−\n2\n,\n−\n3\n,\n…\n}\n. Number theorists study prime numbers as well as the properties of mathematical objects constructed from integers (for example, rational numbers"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Number_theory",
+  "sourceCommit": "7ee24dabd22920f6d11fe6ee3faea78547cbd3c4"
+}

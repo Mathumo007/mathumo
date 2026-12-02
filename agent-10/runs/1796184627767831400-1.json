@@ -1,0 +1,147 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:10:27.767845+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:10:32.664263+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:10:44.935365+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 234 through 239.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:11:02.987636+00:00",
+      "kind": "check",
+      "text": "Repeated case 239 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "abc conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Search coprime a + b = c triples for small radicals.",
+      "The model selected case 239 for closer inspection. Its recorded output was {\"c\": 242, \"min_radical_witness\": [117, 125, 4290]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-10",
+  "model": {
+    "problem": "abc conjecture",
+    "repo": "bartowski/gemma-2-2b-it-GGUF",
+    "revision": "855f67caed130e1befc571b52bd181be2e858883",
+    "file": "gemma-2-2b-it-Q4_K_M.gguf",
+    "sha256": "e0aee85060f168f0f2d8473d7ea41ce2f3230c1bc1374847505ea599288a7787",
+    "model": "gemma-2-2b-it"
+  },
+  "problem": "abc conjecture",
+  "task": "Search coprime a + b = c triples for small radicals.",
+  "prompt": "You are the Mathumo research planner studying abc conjecture. Task: Search coprime a + b = c triples for small radicals. Previous batch summary: Computed case indices 228 through 233. {'c': 236, 'min_radical_witness': [11, 225, 19470]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying abc conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"c\": 239, \"min_radical_witness\": [64, 175, 16730]}\nB: {\"c\": 240, \"min_radical_witness\": [1, 239, 7170]}\nC: {\"c\": 241, \"min_radical_witness\": [1, 240, 7230]}\nD: {\"c\": 242, \"min_radical_witness\": [117, 125, 4290]}\nChoice:",
+    "decision": "D",
+    "index": 239,
+    "rechecked": [
+      {
+        "index": 238,
+        "result": {
+          "c": 241,
+          "min_radical_witness": [
+            1,
+            240,
+            7230
+          ]
+        }
+      },
+      {
+        "index": 239,
+        "result": {
+          "c": 242,
+          "min_radical_witness": [
+            117,
+            125,
+            4290
+          ]
+        }
+      },
+      {
+        "index": 240,
+        "result": {
+          "c": 243,
+          "min_radical_witness": [
+            1,
+            242,
+            66
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 234,
+  "caseIndexEndExclusive": 240,
+  "cases": [
+    {
+      "c": 237,
+      "min_radical_witness": [
+        112,
+        125,
+        16590
+      ]
+    },
+    {
+      "c": 238,
+      "min_radical_witness": [
+        13,
+        225,
+        46410
+      ]
+    },
+    {
+      "c": 239,
+      "min_radical_witness": [
+        64,
+        175,
+        16730
+      ]
+    },
+    {
+      "c": 240,
+      "min_radical_witness": [
+        1,
+        239,
+        7170
+      ]
+    },
+    {
+      "c": 241,
+      "min_radical_witness": [
+        1,
+        240,
+        7230
+      ]
+    },
+    {
+      "c": 242,
+      "min_radical_witness": [
+        117,
+        125,
+        4290
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.00386150018312037,
+  "createdAt": "2026-12-02T04:11:02+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-10/runs",
+  "references": [],
+  "referenceUrl": null,
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
