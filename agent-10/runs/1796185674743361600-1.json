@@ -1,0 +1,147 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:27:54.743373+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:28:10.976533+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:28:20.383891+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 384 through 389.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:28:32.215264+00:00",
+      "kind": "check",
+      "text": "Repeated case 389 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "abc conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Search coprime a + b = c triples for small radicals.",
+      "The model selected case 389 for closer inspection. Its recorded output was {\"c\": 392, \"min_radical_witness\": [17, 375, 3570]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-10",
+  "model": {
+    "problem": "abc conjecture",
+    "repo": "bartowski/gemma-2-2b-it-GGUF",
+    "revision": "855f67caed130e1befc571b52bd181be2e858883",
+    "file": "gemma-2-2b-it-Q4_K_M.gguf",
+    "sha256": "e0aee85060f168f0f2d8473d7ea41ce2f3230c1bc1374847505ea599288a7787",
+    "model": "gemma-2-2b-it"
+  },
+  "problem": "abc conjecture",
+  "task": "Search coprime a + b = c triples for small radicals.",
+  "prompt": "You are the Mathumo research planner studying abc conjecture. Task: Search coprime a + b = c triples for small radicals. Previous batch summary: Computed case indices 378 through 383. {'c': 386, 'min_radical_witness': [25, 361, 36670]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying abc conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"c\": 389, \"min_radical_witness\": [5, 384, 11670]}\nB: {\"c\": 390, \"min_radical_witness\": [47, 343, 128310]}\nC: {\"c\": 391, \"min_radical_witness\": [16, 375, 11730]}\nD: {\"c\": 392, \"min_radical_witness\": [17, 375, 3570]}\nChoice:",
+    "decision": "D",
+    "index": 389,
+    "rechecked": [
+      {
+        "index": 388,
+        "result": {
+          "c": 391,
+          "min_radical_witness": [
+            16,
+            375,
+            11730
+          ]
+        }
+      },
+      {
+        "index": 389,
+        "result": {
+          "c": 392,
+          "min_radical_witness": [
+            17,
+            375,
+            3570
+          ]
+        }
+      },
+      {
+        "index": 390,
+        "result": {
+          "c": 393,
+          "min_radical_witness": [
+            1,
+            392,
+            5502
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 384,
+  "caseIndexEndExclusive": 390,
+  "cases": [
+    {
+      "c": 387,
+      "min_radical_witness": [
+        44,
+        343,
+        19866
+      ]
+    },
+    {
+      "c": 388,
+      "min_radical_witness": [
+        27,
+        361,
+        11058
+      ]
+    },
+    {
+      "c": 389,
+      "min_radical_witness": [
+        5,
+        384,
+        11670
+      ]
+    },
+    {
+      "c": 390,
+      "min_radical_witness": [
+        47,
+        343,
+        128310
+      ]
+    },
+    {
+      "c": 391,
+      "min_radical_witness": [
+        16,
+        375,
+        11730
+      ]
+    },
+    {
+      "c": 392,
+      "min_radical_witness": [
+        17,
+        375,
+        3570
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.0048962002620100975,
+  "createdAt": "2026-12-02T04:28:32+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-10/runs",
+  "references": [],
+  "referenceUrl": null,
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

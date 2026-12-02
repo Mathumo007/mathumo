@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:28:48.451948+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:28:51.518081+00:00",
+      "kind": "open",
+      "text": "unsolved problems in mathematics",
+      "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics"
+    },
+    {
+      "at": "2026-12-02T04:28:57.803673+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:29:02.689815+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 2106 through 2111.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:29:11.589785+00:00",
+      "kind": "check",
+      "text": "Repeated case 2111 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 2111 for closer inspection. Its recorded output was {\"n\": 2113, \"steps\": 81, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 2082 through 2105. {'n': 2105, 'steps': 125, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . Of the original seven Millennium Prize Problems listed by the Clay Mathematics Institute in 2000, six remain officially unsolved as of November 2026:[6][13]",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 2110, \"steps\": 169, \"terminal\": 1}\nB: {\"n\": 2111, \"steps\": 169, \"terminal\": 1}\nC: {\"n\": 2112, \"steps\": 32, \"terminal\": 1}\nD: {\"n\": 2113, \"steps\": 81, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 2111,
+    "rechecked": [
+      {
+        "index": 2110,
+        "result": {
+          "n": 2112,
+          "steps": 32,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 2111,
+        "result": {
+          "n": 2113,
+          "steps": 81,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 2112,
+        "result": {
+          "n": 2114,
+          "steps": 81,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 2106,
+  "caseIndexEndExclusive": 2112,
+  "cases": [
+    {
+      "n": 2108,
+      "steps": 81,
+      "terminal": 1
+    },
+    {
+      "n": 2109,
+      "steps": 81,
+      "terminal": 1
+    },
+    {
+      "n": 2110,
+      "steps": 169,
+      "terminal": 1
+    },
+    {
+      "n": 2111,
+      "steps": 169,
+      "terminal": 1
+    },
+    {
+      "n": 2112,
+      "steps": 32,
+      "terminal": 1
+    },
+    {
+      "n": 2113,
+      "steps": 81,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.0001838000025600195,
+  "createdAt": "2026-12-02T04:29:11+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Millennium Prize Problems",
+      "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics#Millennium_Prize_Problems",
+      "excerpt": "Of the original seven Millennium Prize Problems listed by the Clay Mathematics Institute in 2000, six remain officially unsolved as of November 2026:[6][13]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
