@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:22:40.040813+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:22:42.333430+00:00",
+      "kind": "open",
+      "text": "Turing machine",
+      "url": "https://en.wikipedia.org/wiki/Turing_machine"
+    },
+    {
+      "at": "2026-12-02T15:22:45.406290+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:22:50.633146+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 3516 through 3521.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:22:53.211345+00:00",
+      "kind": "check",
+      "text": "Repeated case 3521 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 3521 for closer inspection. Its recorded output was {\"n\": 3523, \"steps\": 105, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 3492 through 3515. {'n': 3517, 'steps': 149, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . ...an unlimited memory capacity obtained in the form of an infinite tape marked out into squares, on each of which a symbol could be printed. At any moment there is one symbol in the machine; it is called the scanned symbol. The machine can alter the scanned symbol, and its behavior is in part determined by that symbol, but the symbols on the tape",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 3520, \"steps\": 118, \"terminal\": 1}\nB: {\"n\": 3521, \"steps\": 105, \"terminal\": 1}\nC: {\"n\": 3522, \"steps\": 105, \"terminal\": 1}\nD: {\"n\": 3523, \"steps\": 105, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 3521,
+    "rechecked": [
+      {
+        "index": 3520,
+        "result": {
+          "n": 3522,
+          "steps": 105,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 3521,
+        "result": {
+          "n": 3523,
+          "steps": 105,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 3522,
+        "result": {
+          "n": 3524,
+          "steps": 118,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 3516,
+  "caseIndexEndExclusive": 3522,
+  "cases": [
+    {
+      "n": 3518,
+      "steps": 149,
+      "terminal": 1
+    },
+    {
+      "n": 3519,
+      "steps": 79,
+      "terminal": 1
+    },
+    {
+      "n": 3520,
+      "steps": 118,
+      "terminal": 1
+    },
+    {
+      "n": 3521,
+      "steps": 105,
+      "terminal": 1
+    },
+    {
+      "n": 3522,
+      "steps": 105,
+      "terminal": 1
+    },
+    {
+      "n": 3523,
+      "steps": 105,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.00013870024122297764,
+  "createdAt": "2026-12-02T15:22:53+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Physical description",
+      "url": "https://en.wikipedia.org/wiki/Turing_machine#Physical_description",
+      "excerpt": "...an unlimited memory capacity obtained in the form of an infinite tape marked out into squares, on each of which a symbol could be printed. At any moment there is one symbol in the machine; it is called the scanned symbol. The machine can alter the scanned symbol, and its behavior is in part determined by that symbol, but the symbols on the tape elsewhere do not affect the behavior of the machine. However, the tape"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Turing_machine",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
