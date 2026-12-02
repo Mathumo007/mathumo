@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:04:32.888976+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:04:35.152627+00:00",
+      "kind": "open",
+      "text": "Terence Tao",
+      "url": "https://en.wikipedia.org/wiki/Terence_Tao"
+    },
+    {
+      "at": "2026-12-02T15:04:38.250546+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:04:45.205907+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 2556 through 2561.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:04:48.061763+00:00",
+      "kind": "check",
+      "text": "Repeated case 2561 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 2561 for closer inspection. Its recorded output was {\"n\": 2563, \"steps\": 53, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 2550 through 2555. {'n': 2557, 'steps': 133, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . A child prodigy, Tao was found at age two teaching five-year-old children to spell and add numbers; asked how he had learned, he said he had been watching Sesame Street, which he later credited with teaching him to count.[6][4][9] He was briefly enrolled in school at three and a half before being withdrawn and resuming at age five.[6] By the age of",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 2560, \"steps\": 14, \"terminal\": 1}\nB: {\"n\": 2561, \"steps\": 146, \"terminal\": 1}\nC: {\"n\": 2562, \"steps\": 53, \"terminal\": 1}\nD: {\"n\": 2563, \"steps\": 53, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 2561,
+    "rechecked": [
+      {
+        "index": 2560,
+        "result": {
+          "n": 2562,
+          "steps": 53,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 2561,
+        "result": {
+          "n": 2563,
+          "steps": 53,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 2562,
+        "result": {
+          "n": 2564,
+          "steps": 53,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 2556,
+  "caseIndexEndExclusive": 2562,
+  "cases": [
+    {
+      "n": 2558,
+      "steps": 133,
+      "terminal": 1
+    },
+    {
+      "n": 2559,
+      "steps": 115,
+      "terminal": 1
+    },
+    {
+      "n": 2560,
+      "steps": 14,
+      "terminal": 1
+    },
+    {
+      "n": 2561,
+      "steps": 146,
+      "terminal": 1
+    },
+    {
+      "n": 2562,
+      "steps": 53,
+      "terminal": 1
+    },
+    {
+      "n": 2563,
+      "steps": 53,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.00021290010772645473,
+  "createdAt": "2026-12-02T15:04:48+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Mathematics prodigy",
+      "url": "https://en.wikipedia.org/wiki/Terence_Tao#Mathematics_prodigy",
+      "excerpt": "A child prodigy, Tao was found at age two teaching five-year-old children to spell and add numbers; asked how he had learned, he said he had been watching Sesame Street, which he later credited with teaching him to count.[6][4][9] He was briefly enrolled in school at three and a half before being withdrawn and resuming at age five.[6] By the age of six, he had taught himself BASIC and written computer programs involv"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Terence_Tao",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
