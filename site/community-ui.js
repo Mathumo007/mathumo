@@ -92,7 +92,7 @@ export function builder({form,account,snapshot,saved,signed,restore}){
   publish.hidden=!profile||!journal||profile.model!==draft.model||profile.problem!==draft.problem;publish.disabled=busy;
   link.hidden=!profile;if(profile)link.href=room(profile.id);
  }
- async function action(fn){if(busy)return;busy=true;message.textContent='';redraw();try{await fn();}catch(e){message.textContent=e.message||'The operation did not complete.';}finally{busy=false;redraw();}}
+ async function action(fn){if(busy)return;busy=true;message.textContent='';redraw();try{await fn();}catch(e){message.textContent=e.message||'The operation did not complete.';if(e instanceof TypeError && /fetch/i.test(e.message))message.textContent='A download or service request was interrupted. Check your connection and retry. Your saved configuration is still available.';}finally{busy=false;redraw();}}
  run.onclick=()=>action(async()=>{
   if(!form.reportValidity())throw Error('Name the Agent and select a conjecture.');
   const cfg=fingerprint(),d=snapshot(),model=available.models[d.model];
@@ -100,7 +100,7 @@ export function builder({form,account,snapshot,saved,signed,restore}){
   if(loaded!==model||!engine){
    if(engine)await engine.unload();engine=null;loaded='';
    const ml=await import('./community-lib/inference.js');
-   engine=await ml.CreateMLCEngine(model,{initProgressCallback:p=>{message.textContent=p.text;}});loaded=model;
+   engine=await ml.CreateMLCEngine(model,{initProgressCallback:p=>{message.textContent=p.text;}},{context_window_size:1024});loaded=model;
   }
   const previous=journal?.text;
   message.textContent='Generating a research note on this device…';
