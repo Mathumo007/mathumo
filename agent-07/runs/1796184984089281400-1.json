@@ -1,0 +1,200 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:16:24.089302+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:16:27.569077+00:00",
+      "kind": "open",
+      "text": "prime numbers",
+      "url": "https://en.wikipedia.org/wiki/Prime_number"
+    },
+    {
+      "at": "2026-12-02T04:16:32.249037+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:16:39.781394+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1930 through 1953.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:16:50.160152+00:00",
+      "kind": "check",
+      "text": "Repeated case 1951 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Gilbreath's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Compute leading entries of successive prime-difference rows.",
+      "The model selected case 1951 for closer inspection. Its recorded output was {\"depth\": 1953, \"first_difference\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-07",
+  "model": {
+    "problem": "Gilbreath's conjecture",
+    "repo": "bartowski/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+    "revision": "69a2c192eed24297fb09a34d8ba948b8624cc3e2",
+    "file": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "0128e77564e43d40682f82d7ebe8a9abdf0c24c8f55fa85629f8cc156b1b6560",
+    "model": "Qwen2.5-Coder-0.5B-Instruct"
+  },
+  "problem": "Gilbreath's conjecture",
+  "task": "Compute leading entries of successive prime-difference rows.",
+  "prompt": "You are the Mathumo research planner studying Gilbreath's conjecture. Task: Compute leading entries of successive prime-difference rows. Previous batch summary: Computed case indices 1906 through 1929. {'depth': 1931, 'first_difference': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Computing the absolute value of the difference between term \n𝑛\n and term \n𝑛\n+\n1\n in this sequence yields the sequence A natural number (1, 2, 3, 4, 5, 6, etc.) is called a prime number (or a prime) if it is greater than 1 and cannot be written as the product of two smaller natural numbers. The numbers greater than 1 that are not prime are called composite numbers.[1] In other words, ⁠\n𝑛\n⁠ is prime if ⁠\n𝑛\n⁠ items cannot be divided up into smaller equal-size groups",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Gilbreath's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"depth\": 1952, \"first_difference\": 1}\nB: {\"depth\": 1953, \"first_difference\": 1}\nC: {\"depth\": 1954, \"first_difference\": 1}\nD: {\"depth\": 1955, \"first_difference\": 1}\nChoice:",
+    "decision": "B",
+    "index": 1951,
+    "rechecked": [
+      {
+        "index": 1950,
+        "result": {
+          "depth": 1952,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 1951,
+        "result": {
+          "depth": 1953,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 1952,
+        "result": {
+          "depth": 1954,
+          "first_difference": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1930,
+  "caseIndexEndExclusive": 1954,
+  "cases": [
+    {
+      "depth": 1932,
+      "first_difference": 1
+    },
+    {
+      "depth": 1933,
+      "first_difference": 1
+    },
+    {
+      "depth": 1934,
+      "first_difference": 1
+    },
+    {
+      "depth": 1935,
+      "first_difference": 1
+    },
+    {
+      "depth": 1936,
+      "first_difference": 1
+    },
+    {
+      "depth": 1937,
+      "first_difference": 1
+    },
+    {
+      "depth": 1938,
+      "first_difference": 1
+    },
+    {
+      "depth": 1939,
+      "first_difference": 1
+    },
+    {
+      "depth": 1940,
+      "first_difference": 1
+    },
+    {
+      "depth": 1941,
+      "first_difference": 1
+    },
+    {
+      "depth": 1942,
+      "first_difference": 1
+    },
+    {
+      "depth": 1943,
+      "first_difference": 1
+    },
+    {
+      "depth": 1944,
+      "first_difference": 1
+    },
+    {
+      "depth": 1945,
+      "first_difference": 1
+    },
+    {
+      "depth": 1946,
+      "first_difference": 1
+    },
+    {
+      "depth": 1947,
+      "first_difference": 1
+    },
+    {
+      "depth": 1948,
+      "first_difference": 1
+    },
+    {
+      "depth": 1949,
+      "first_difference": 1
+    },
+    {
+      "depth": 1950,
+      "first_difference": 1
+    },
+    {
+      "depth": 1951,
+      "first_difference": 1
+    },
+    {
+      "depth": 1952,
+      "first_difference": 1
+    },
+    {
+      "depth": 1953,
+      "first_difference": 1
+    },
+    {
+      "depth": 1954,
+      "first_difference": 1
+    },
+    {
+      "depth": 1955,
+      "first_difference": 1
+    }
+  ],
+  "cpuWallSeconds": 6.462532899575308,
+  "createdAt": "2026-12-02T04:16:50+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-07/runs",
+  "references": [
+    {
+      "title": "Motivating arithmetic",
+      "url": "https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture#Motivating_arithmetic",
+      "excerpt": "Computing the absolute value of the difference between term \n𝑛\n and term \n𝑛\n+\n1\n in this sequence yields the sequence"
+    },
+    {
+      "title": "Definition and examples",
+      "url": "https://en.wikipedia.org/wiki/Prime_number#Definition_and_examples",
+      "excerpt": "A natural number (1, 2, 3, 4, 5, 6, etc.) is called a prime number (or a prime) if it is greater than 1 and cannot be written as the product of two smaller natural numbers. The numbers greater than 1 that are not prime are called composite numbers.[1] In other words, ⁠\n𝑛\n⁠ is prime if ⁠\n𝑛\n⁠ items cannot be divided up into smaller equal-size groups of more than one item,[2] or if it is not possible to arrange ⁠\n𝑛\n⁠ do"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Prime_number",
+  "sourceCommit": "7ee24dabd22920f6d11fe6ee3faea78547cbd3c4"
+}
