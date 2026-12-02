@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:48:48.556481+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:48:50.478856+00:00",
+      "kind": "open",
+      "text": "repetends",
+      "url": "https://en.wikipedia.org/wiki/Repeating_decimal"
+    },
+    {
+      "at": "2026-12-02T15:48:53.516337+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:48:57.774537+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 5328 through 5333.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:49:00.362004+00:00",
+      "kind": "check",
+      "text": "Repeated case 5333 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 5333 for closer inspection. Its recorded output was {\"n\": 5335, \"steps\": 46, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 5304 through 5327. {'n': 5329, 'steps': 54, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . Any textual representation is necessarily finite, which is why special non-decimal notation is required to represent repeating decimals. Below are several notational conventions. None of them are accepted universally.",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 5332, \"steps\": 116, \"terminal\": 1}\nB: {\"n\": 5333, \"steps\": 116, \"terminal\": 1}\nC: {\"n\": 5334, \"steps\": 46, \"terminal\": 1}\nD: {\"n\": 5335, \"steps\": 46, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 5333,
+    "rechecked": [
+      {
+        "index": 5332,
+        "result": {
+          "n": 5334,
+          "steps": 46,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 5333,
+        "result": {
+          "n": 5335,
+          "steps": 46,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 5334,
+        "result": {
+          "n": 5336,
+          "steps": 147,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 5328,
+  "caseIndexEndExclusive": 5334,
+  "cases": [
+    {
+      "n": 5330,
+      "steps": 54,
+      "terminal": 1
+    },
+    {
+      "n": 5331,
+      "steps": 54,
+      "terminal": 1
+    },
+    {
+      "n": 5332,
+      "steps": 116,
+      "terminal": 1
+    },
+    {
+      "n": 5333,
+      "steps": 116,
+      "terminal": 1
+    },
+    {
+      "n": 5334,
+      "steps": 46,
+      "terminal": 1
+    },
+    {
+      "n": 5335,
+      "steps": 46,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.00010769977234303951,
+  "createdAt": "2026-12-02T15:49:00+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Notation",
+      "url": "https://en.wikipedia.org/wiki/Repeating_decimal#Notation",
+      "excerpt": "Any textual representation is necessarily finite, which is why special non-decimal notation is required to represent repeating decimals. Below are several notational conventions. None of them are accepted universally."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Repeating_decimal",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}

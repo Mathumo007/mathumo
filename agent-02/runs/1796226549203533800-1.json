@@ -1,0 +1,281 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:49:09.203541+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:49:13.570019+00:00",
+      "kind": "open",
+      "text": "René Descartes",
+      "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes"
+    },
+    {
+      "at": "2026-12-02T15:49:15.941923+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:49:21.690219+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 9600 through 9623.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:49:25.344673+00:00",
+      "kind": "check",
+      "text": "Repeated case 9623 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Goldbach's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Find a prime-pair witness for each even integer.",
+      "The model selected case 9623 for closer inspection. Its recorded output was {\"n\": 19250, \"prime_pair\": [13, 19237]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-02",
+  "model": {
+    "problem": "Goldbach's conjecture",
+    "repo": "bartowski/SmolLM2-360M-Instruct-GGUF",
+    "revision": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+    "file": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+    "sha256": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2",
+    "model": "SmolLM2-360M-Instruct"
+  },
+  "problem": "Goldbach's conjecture",
+  "task": "Find a prime-pair witness for each even integer.",
+  "prompt": "You are the Mathumo research planner studying Goldbach's conjecture. Task: Find a prime-pair witness for each even integer. Previous batch summary: Computed case indices 9576 through 9599. {'n': 19196, 'prime_pair': [13, 19183]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): On 7 June 1742, the Prussian mathematician Christian Goldbach wrote a letter to Leonhard Euler (letter XLIII),[2] in which he proposed the following conjecture: René Descartes was born in La Haye en Touraine, Province of Touraine (now Descartes, Indre-et-Loire), France, on 31 March 1596.[4] In May 1597, his mother, Jeanne Brochard, died a few days after giving birth to a still-born child.[4][5] Descartes's father, Joachim, was a member of the Parlement of Rennes at Rennes.[6] René lived with his grandmothe",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Goldbach's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 19244, \"prime_pair\": [7, 19237]}\nB: {\"n\": 19246, \"prime_pair\": [83, 19163]}\nC: {\"n\": 19248, \"prime_pair\": [11, 19237]}\nD: {\"n\": 19250, \"prime_pair\": [13, 19237]}\nChoice:",
+    "decision": "D",
+    "index": 9623,
+    "rechecked": [
+      {
+        "index": 9622,
+        "result": {
+          "n": 19248,
+          "prime_pair": [
+            11,
+            19237
+          ]
+        }
+      },
+      {
+        "index": 9623,
+        "result": {
+          "n": 19250,
+          "prime_pair": [
+            13,
+            19237
+          ]
+        }
+      },
+      {
+        "index": 9624,
+        "result": {
+          "n": 19252,
+          "prime_pair": [
+            3,
+            19249
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 9600,
+  "caseIndexEndExclusive": 9624,
+  "cases": [
+    {
+      "n": 19204,
+      "prime_pair": [
+        23,
+        19181
+      ]
+    },
+    {
+      "n": 19206,
+      "prime_pair": [
+        23,
+        19183
+      ]
+    },
+    {
+      "n": 19208,
+      "prime_pair": [
+        67,
+        19141
+      ]
+    },
+    {
+      "n": 19210,
+      "prime_pair": [
+        3,
+        19207
+      ]
+    },
+    {
+      "n": 19212,
+      "prime_pair": [
+        5,
+        19207
+      ]
+    },
+    {
+      "n": 19214,
+      "prime_pair": [
+        3,
+        19211
+      ]
+    },
+    {
+      "n": 19216,
+      "prime_pair": [
+        3,
+        19213
+      ]
+    },
+    {
+      "n": 19218,
+      "prime_pair": [
+        5,
+        19213
+      ]
+    },
+    {
+      "n": 19220,
+      "prime_pair": [
+        7,
+        19213
+      ]
+    },
+    {
+      "n": 19222,
+      "prime_pair": [
+        3,
+        19219
+      ]
+    },
+    {
+      "n": 19224,
+      "prime_pair": [
+        5,
+        19219
+      ]
+    },
+    {
+      "n": 19226,
+      "prime_pair": [
+        7,
+        19219
+      ]
+    },
+    {
+      "n": 19228,
+      "prime_pair": [
+        17,
+        19211
+      ]
+    },
+    {
+      "n": 19230,
+      "prime_pair": [
+        11,
+        19219
+      ]
+    },
+    {
+      "n": 19232,
+      "prime_pair": [
+        13,
+        19219
+      ]
+    },
+    {
+      "n": 19234,
+      "prime_pair": [
+        3,
+        19231
+      ]
+    },
+    {
+      "n": 19236,
+      "prime_pair": [
+        5,
+        19231
+      ]
+    },
+    {
+      "n": 19238,
+      "prime_pair": [
+        7,
+        19231
+      ]
+    },
+    {
+      "n": 19240,
+      "prime_pair": [
+        3,
+        19237
+      ]
+    },
+    {
+      "n": 19242,
+      "prime_pair": [
+        5,
+        19237
+      ]
+    },
+    {
+      "n": 19244,
+      "prime_pair": [
+        7,
+        19237
+      ]
+    },
+    {
+      "n": 19246,
+      "prime_pair": [
+        83,
+        19163
+      ]
+    },
+    {
+      "n": 19248,
+      "prime_pair": [
+        11,
+        19237
+      ]
+    },
+    {
+      "n": 19250,
+      "prime_pair": [
+        13,
+        19237
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.0004291010554879904,
+  "createdAt": "2026-12-02T15:49:25+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-02/runs",
+  "references": [
+    {
+      "title": "History",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture#History",
+      "excerpt": "On 7 June 1742, the Prussian mathematician Christian Goldbach wrote a letter to Leonhard Euler (letter XLIII),[2] in which he proposed the following conjecture:"
+    },
+    {
+      "title": "Biography",
+      "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes#Biography",
+      "excerpt": "René Descartes was born in La Haye en Touraine, Province of Touraine (now Descartes, Indre-et-Loire), France, on 31 March 1596.[4] In May 1597, his mother, Jeanne Brochard, died a few days after giving birth to a still-born child.[4][5] Descartes's father, Joachim, was a member of the Parlement of Rennes at Rennes.[6] René lived with his grandmother and with his great-uncle. Although the Descartes family was Roman Ca"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
