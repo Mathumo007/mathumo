@@ -1,0 +1,281 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:10:37.334546+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:10:39.147482+00:00",
+      "kind": "open",
+      "text": "unsolved problems",
+      "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics"
+    },
+    {
+      "at": "2026-12-02T15:10:49.312564+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:10:54.394317+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 5088 through 5111.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:10:57.850292+00:00",
+      "kind": "check",
+      "text": "Repeated case 5111 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Goldbach's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Find a prime-pair witness for each even integer.",
+      "The model selected case 5111 for closer inspection. Its recorded output was {\"n\": 10226, \"prime_pair\": [3, 10223]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-02",
+  "model": {
+    "problem": "Goldbach's conjecture",
+    "repo": "bartowski/SmolLM2-360M-Instruct-GGUF",
+    "revision": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+    "file": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+    "sha256": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2",
+    "model": "SmolLM2-360M-Instruct"
+  },
+  "problem": "Goldbach's conjecture",
+  "task": "Find a prime-pair witness for each even integer.",
+  "prompt": "You are the Mathumo research planner studying Goldbach's conjecture. Task: Find a prime-pair witness for each even integer. Previous batch summary: Computed case indices 5064 through 5087. {'n': 10178, 'prime_pair': [19, 10159]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): On 7 June 1742, the Prussian mathematician Christian Goldbach wrote a letter to Leonhard Euler (letter XLIII),[2] in which he proposed the following conjecture: For over a century, various mathematicians and organizations have published and promoted lists of unsolved mathematical problems. In some cases, the lists have been associated with prizes for the discoverers of solutions, with the Millennium Prize Problems each containing a reward of one million dollars.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Goldbach's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 10220, \"prime_pair\": [43, 10177]}\nB: {\"n\": 10222, \"prime_pair\": [11, 10211]}\nC: {\"n\": 10224, \"prime_pair\": [13, 10211]}\nD: {\"n\": 10226, \"prime_pair\": [3, 10223]}\nChoice:",
+    "decision": "D",
+    "index": 5111,
+    "rechecked": [
+      {
+        "index": 5110,
+        "result": {
+          "n": 10224,
+          "prime_pair": [
+            13,
+            10211
+          ]
+        }
+      },
+      {
+        "index": 5111,
+        "result": {
+          "n": 10226,
+          "prime_pair": [
+            3,
+            10223
+          ]
+        }
+      },
+      {
+        "index": 5112,
+        "result": {
+          "n": 10228,
+          "prime_pair": [
+            5,
+            10223
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 5088,
+  "caseIndexEndExclusive": 5112,
+  "cases": [
+    {
+      "n": 10180,
+      "prime_pair": [
+        3,
+        10177
+      ]
+    },
+    {
+      "n": 10182,
+      "prime_pair": [
+        5,
+        10177
+      ]
+    },
+    {
+      "n": 10184,
+      "prime_pair": [
+        3,
+        10181
+      ]
+    },
+    {
+      "n": 10186,
+      "prime_pair": [
+        5,
+        10181
+      ]
+    },
+    {
+      "n": 10188,
+      "prime_pair": [
+        7,
+        10181
+      ]
+    },
+    {
+      "n": 10190,
+      "prime_pair": [
+        13,
+        10177
+      ]
+    },
+    {
+      "n": 10192,
+      "prime_pair": [
+        11,
+        10181
+      ]
+    },
+    {
+      "n": 10194,
+      "prime_pair": [
+        13,
+        10181
+      ]
+    },
+    {
+      "n": 10196,
+      "prime_pair": [
+        3,
+        10193
+      ]
+    },
+    {
+      "n": 10198,
+      "prime_pair": [
+        5,
+        10193
+      ]
+    },
+    {
+      "n": 10200,
+      "prime_pair": [
+        7,
+        10193
+      ]
+    },
+    {
+      "n": 10202,
+      "prime_pair": [
+        43,
+        10159
+      ]
+    },
+    {
+      "n": 10204,
+      "prime_pair": [
+        11,
+        10193
+      ]
+    },
+    {
+      "n": 10206,
+      "prime_pair": [
+        13,
+        10193
+      ]
+    },
+    {
+      "n": 10208,
+      "prime_pair": [
+        31,
+        10177
+      ]
+    },
+    {
+      "n": 10210,
+      "prime_pair": [
+        17,
+        10193
+      ]
+    },
+    {
+      "n": 10212,
+      "prime_pair": [
+        19,
+        10193
+      ]
+    },
+    {
+      "n": 10214,
+      "prime_pair": [
+        3,
+        10211
+      ]
+    },
+    {
+      "n": 10216,
+      "prime_pair": [
+        5,
+        10211
+      ]
+    },
+    {
+      "n": 10218,
+      "prime_pair": [
+        7,
+        10211
+      ]
+    },
+    {
+      "n": 10220,
+      "prime_pair": [
+        43,
+        10177
+      ]
+    },
+    {
+      "n": 10222,
+      "prime_pair": [
+        11,
+        10211
+      ]
+    },
+    {
+      "n": 10224,
+      "prime_pair": [
+        13,
+        10211
+      ]
+    },
+    {
+      "n": 10226,
+      "prime_pair": [
+        3,
+        10223
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.00023289979435503483,
+  "createdAt": "2026-12-02T15:10:57+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-02/runs",
+  "references": [
+    {
+      "title": "History",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture#History",
+      "excerpt": "On 7 June 1742, the Prussian mathematician Christian Goldbach wrote a letter to Leonhard Euler (letter XLIII),[2] in which he proposed the following conjecture:"
+    },
+    {
+      "title": "Notable lists",
+      "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics#Notable_lists",
+      "excerpt": "For over a century, various mathematicians and organizations have published and promoted lists of unsolved mathematical problems. In some cases, the lists have been associated with prizes for the discoverers of solutions, with the Millennium Prize Problems each containing a reward of one million dollars."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
