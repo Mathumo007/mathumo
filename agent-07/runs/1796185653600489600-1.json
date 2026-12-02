@@ -1,0 +1,200 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:27:33.600502+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:27:37.215028+00:00",
+      "kind": "open",
+      "text": "Simon Plouffe",
+      "url": "https://en.wikipedia.org/wiki/Simon_Plouffe"
+    },
+    {
+      "at": "2026-12-02T04:27:40.439418+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:27:46.601436+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 2596 through 2619.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:27:59.371100+00:00",
+      "kind": "check",
+      "text": "Repeated case 2619 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Gilbreath's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Compute leading entries of successive prime-difference rows.",
+      "The model selected case 2619 for closer inspection. Its recorded output was {\"depth\": 2621, \"first_difference\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-07",
+  "model": {
+    "problem": "Gilbreath's conjecture",
+    "repo": "bartowski/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+    "revision": "69a2c192eed24297fb09a34d8ba948b8624cc3e2",
+    "file": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "0128e77564e43d40682f82d7ebe8a9abdf0c24c8f55fa85629f8cc156b1b6560",
+    "model": "Qwen2.5-Coder-0.5B-Instruct"
+  },
+  "problem": "Gilbreath's conjecture",
+  "task": "Compute leading entries of successive prime-difference rows.",
+  "prompt": "You are the Mathumo research planner studying Gilbreath's conjecture. Task: Compute leading entries of successive prime-difference rows. Previous batch summary: Computed case indices 2572 through 2595. {'depth': 2597, 'first_difference': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Computing the absolute value of the difference between term \n𝑛\n and term \n𝑛\n+\n1\n in this sequence yields the sequence He co-authored The Encyclopedia of Integer Sequences, made into the website On-Line Encyclopedia of Integer Sequences dedicated to integer sequences later in 1995. In 1975, Plouffe broke the world record for memorizing digits of π by reciting 4096 digits, a record which stood until 1977.[5]",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Gilbreath's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"depth\": 2618, \"first_difference\": 1}\nB: {\"depth\": 2619, \"first_difference\": 1}\nC: {\"depth\": 2620, \"first_difference\": 1}\nD: {\"depth\": 2621, \"first_difference\": 1}\nChoice:",
+    "decision": "D",
+    "index": 2619,
+    "rechecked": [
+      {
+        "index": 2618,
+        "result": {
+          "depth": 2620,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 2619,
+        "result": {
+          "depth": 2621,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 2620,
+        "result": {
+          "depth": 2622,
+          "first_difference": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 2596,
+  "caseIndexEndExclusive": 2620,
+  "cases": [
+    {
+      "depth": 2598,
+      "first_difference": 1
+    },
+    {
+      "depth": 2599,
+      "first_difference": 1
+    },
+    {
+      "depth": 2600,
+      "first_difference": 1
+    },
+    {
+      "depth": 2601,
+      "first_difference": 1
+    },
+    {
+      "depth": 2602,
+      "first_difference": 1
+    },
+    {
+      "depth": 2603,
+      "first_difference": 1
+    },
+    {
+      "depth": 2604,
+      "first_difference": 1
+    },
+    {
+      "depth": 2605,
+      "first_difference": 1
+    },
+    {
+      "depth": 2606,
+      "first_difference": 1
+    },
+    {
+      "depth": 2607,
+      "first_difference": 1
+    },
+    {
+      "depth": 2608,
+      "first_difference": 1
+    },
+    {
+      "depth": 2609,
+      "first_difference": 1
+    },
+    {
+      "depth": 2610,
+      "first_difference": 1
+    },
+    {
+      "depth": 2611,
+      "first_difference": 1
+    },
+    {
+      "depth": 2612,
+      "first_difference": 1
+    },
+    {
+      "depth": 2613,
+      "first_difference": 1
+    },
+    {
+      "depth": 2614,
+      "first_difference": 1
+    },
+    {
+      "depth": 2615,
+      "first_difference": 1
+    },
+    {
+      "depth": 2616,
+      "first_difference": 1
+    },
+    {
+      "depth": 2617,
+      "first_difference": 1
+    },
+    {
+      "depth": 2618,
+      "first_difference": 1
+    },
+    {
+      "depth": 2619,
+      "first_difference": 1
+    },
+    {
+      "depth": 2620,
+      "first_difference": 1
+    },
+    {
+      "depth": 2621,
+      "first_difference": 1
+    }
+  ],
+  "cpuWallSeconds": 7.976810600375757,
+  "createdAt": "2026-12-02T04:27:59+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-07/runs",
+  "references": [
+    {
+      "title": "Motivating arithmetic",
+      "url": "https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture#Motivating_arithmetic",
+      "excerpt": "Computing the absolute value of the difference between term \n𝑛\n and term \n𝑛\n+\n1\n in this sequence yields the sequence"
+    },
+    {
+      "title": "Simon Plouffe - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Simon_Plouffe",
+      "excerpt": "He co-authored The Encyclopedia of Integer Sequences, made into the website On-Line Encyclopedia of Integer Sequences dedicated to integer sequences later in 1995. In 1975, Plouffe broke the world record for memorizing digits of π by reciting 4096 digits, a record which stood until 1977.[5]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Simon_Plouffe",
+  "sourceCommit": "7ee24dabd22920f6d11fe6ee3faea78547cbd3c4"
+}

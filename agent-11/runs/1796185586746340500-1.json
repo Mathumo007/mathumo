@@ -1,0 +1,389 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:26:26.746368+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:26:33.039303+00:00",
+      "kind": "open",
+      "text": "nowhere-zero flow",
+      "url": "https://en.wikipedia.org/wiki/Nowhere-zero_flow"
+    },
+    {
+      "at": "2026-12-02T04:26:35.265245+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:26:52.201649+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1848 through 1871.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:27:05.015393+00:00",
+      "kind": "check",
+      "text": "Repeated case 1869 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Lonely runner / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Construct rational separation times for a three-runner subfamily.",
+      "The model selected case 1869 for closer inspection. Its recorded output was {\"speeds\": [0, 1, 1871], \"witness\": [3742, 11226]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-11",
+  "model": {
+    "problem": "Lonely runner",
+    "repo": "bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
+    "revision": "9cc28b17e86fa2415fcb070f8ee5ec27c965aa61",
+    "file": "DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf",
+    "sha256": "1741e5b2d062b07acf048bf0d2c514dadf2a48f94e2b4aa0cfe069af3838ee2f",
+    "model": "DeepSeek-R1-Distill-Qwen-1.5B"
+  },
+  "problem": "Lonely runner",
+  "task": "Construct rational separation times for a three-runner subfamily.",
+  "prompt": "You are the Mathumo research planner studying Lonely runner. Task: Construct rational separation times for a three-runner subfamily. Previous batch summary: Computed case indices 1824 through 1847. {'speeds': [0, 1, 1847], 'witness': [3694, 11082]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For a given setup of runners, let \n𝛿\n denote the smallest of the runners' maximum distances of loneliness, and the gap of loneliness[11] \n𝛿\n𝑛\n denote the minimum \n𝛿\n across all setups with \n𝑛\n runners. In this notation, the conjecture asserts that \n𝛿\n𝑛\n≥\n1\n/\n𝑛\n, a bound which, if correct, cannot be improved. For example, if the runner to be lonely  Combining this with induction we can show \n𝑁\n𝑀\n(\n𝐺\n)\n is a polynomial in \n|\n𝑀\n|\n−\n1\n where \n|\n𝑀\n|\n is the order of the group M. We call \n𝑁\n𝑀\n(\n𝐺\n)\n the flow polynomial of G and abelian group M.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Lonely runner. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"speeds\": [0, 1, 1870], \"witness\": [3740, 11220]}\nB: {\"speeds\": [0, 1, 1871], \"witness\": [3742, 11226]}\nC: {\"speeds\": [0, 1, 1872], \"witness\": [3746, 11232]}\nD: {\"speeds\": [0, 1, 1873], \"witness\": [3746, 11238]}\nChoice:",
+    "decision": "B",
+    "index": 1869,
+    "rechecked": [
+      {
+        "index": 1868,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1870
+          ],
+          "witness": [
+            3740,
+            11220
+          ]
+        }
+      },
+      {
+        "index": 1869,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1871
+          ],
+          "witness": [
+            3742,
+            11226
+          ]
+        }
+      },
+      {
+        "index": 1870,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1872
+          ],
+          "witness": [
+            3746,
+            11232
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1848,
+  "caseIndexEndExclusive": 1872,
+  "cases": [
+    {
+      "speeds": [
+        0,
+        1,
+        1850
+      ],
+      "witness": [
+        3700,
+        11100
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1851
+      ],
+      "witness": [
+        3704,
+        11106
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1852
+      ],
+      "witness": [
+        3704,
+        11112
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1853
+      ],
+      "witness": [
+        3706,
+        11118
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1854
+      ],
+      "witness": [
+        3710,
+        11124
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1855
+      ],
+      "witness": [
+        3710,
+        11130
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1856
+      ],
+      "witness": [
+        3712,
+        11136
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1857
+      ],
+      "witness": [
+        3716,
+        11142
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1858
+      ],
+      "witness": [
+        3716,
+        11148
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1859
+      ],
+      "witness": [
+        3718,
+        11154
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1860
+      ],
+      "witness": [
+        3722,
+        11160
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1861
+      ],
+      "witness": [
+        3722,
+        11166
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1862
+      ],
+      "witness": [
+        3724,
+        11172
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1863
+      ],
+      "witness": [
+        3728,
+        11178
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1864
+      ],
+      "witness": [
+        3728,
+        11184
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1865
+      ],
+      "witness": [
+        3730,
+        11190
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1866
+      ],
+      "witness": [
+        3734,
+        11196
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1867
+      ],
+      "witness": [
+        3734,
+        11202
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1868
+      ],
+      "witness": [
+        3736,
+        11208
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1869
+      ],
+      "witness": [
+        3740,
+        11214
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1870
+      ],
+      "witness": [
+        3740,
+        11220
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1871
+      ],
+      "witness": [
+        3742,
+        11226
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1872
+      ],
+      "witness": [
+        3746,
+        11232
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1873
+      ],
+      "witness": [
+        3746,
+        11238
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.11470930022187531,
+  "createdAt": "2026-12-02T04:27:05+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-11/runs",
+  "references": [
+    {
+      "title": "Known results",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture#Known_results",
+      "excerpt": "For a given setup of runners, let \n𝛿\n denote the smallest of the runners' maximum distances of loneliness, and the gap of loneliness[11] \n𝛿\n𝑛\n denote the minimum \n𝛿\n across all setups with \n𝑛\n runners. In this notation, the conjecture asserts that \n𝛿\n𝑛\n≥\n1\n/\n𝑛\n, a bound which, if correct, cannot be improved. For example, if the runner to be lonely is stationary and speeds \n𝑣\n𝑖\n=\n𝑖\n are chosen, then there is no time a"
+    },
+    {
+      "title": "Properties",
+      "url": "https://en.wikipedia.org/wiki/Nowhere-zero_flow#Properties",
+      "excerpt": "Combining this with induction we can show \n𝑁\n𝑀\n(\n𝐺\n)\n is a polynomial in \n|\n𝑀\n|\n−\n1\n where \n|\n𝑀\n|\n is the order of the group M. We call \n𝑁\n𝑀\n(\n𝐺\n)\n the flow polynomial of G and abelian group M."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Nowhere-zero_flow",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
