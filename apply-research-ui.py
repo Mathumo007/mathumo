@@ -25,6 +25,13 @@ for folder in ['docs','site']:
         text=page.read_text(encoding='utf8')
         if relative.startswith('agents/'):
             text=text.replace('</head>','<script defer src="/mathumo/agent-report.js?v=3"></script></head>')
+        public_pages={'token': ('The Mathumo token', 'Check the official Solana mint record, understand the activation burn and follow the allocation of creator fees.'), 'treasury': ('Research treasury', 'Read the Mathumo treasury disclosure, funding allocation policy and the evidence required for receipts and payments.'), 'chalk': ('Mathumo Chalk', 'Explore the research records, review process and open release plan for the Mathumo Chalk model.')}
+        if relative in public_pages:
+            heading,description=public_pages[relative]
+            text=re.sub(r'(<meta name="description" content=")[^"]*',lambda m:m[1]+description,text)
+            for field,value in [('title',heading),('description',description),('image','https://dellmodrun.github.io/mathumo/mathumo-logo.png')]:
+                text=re.sub(r'(<meta property="og:'+field+r'" content=")[^"]*',lambda m:m[1]+value,text)
+            text=text.replace('research-ui.js?v=20','research-ui.js?v=public2')
         if relative=='docs':
             description='Read the Mathumo handbook for Agent configuration, live research rooms, reproducible experiments, Chalk and the creator-fee allocation policy.'
             text=re.sub(r'(<meta name="description" content=")[^"]*',lambda m:m[1]+description,text)
