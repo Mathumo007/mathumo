@@ -2,8 +2,8 @@
 (() => {
   const origin='https://mathumo-screens.zaunmanx.chatgpt.site';
   for(const surface of document.querySelectorAll('[data-runtime]')){
-    const root=origin+'/'+surface.dataset.runtime;
-    const playlist=root+'/live.m3u8';
+    const root=origin+'/event/'+surface.dataset.runtime;
+    let activeRoot=root,playlist=root+'/live.m3u8';
     const card=surface.closest('.live-broadcast-grid .broadcast-card');
     function announce(onAir){
       if(!card)return;
@@ -58,8 +58,14 @@
       if((!visible&&!card)||document.hidden||pending)return;
       pending=true;const current=version;
       try{
-        const head=await fetch(playlist,{method:'HEAD',cache:'no-store',signal:AbortSignal.timeout(6000)});
+        let head=await fetch(root+'/live.m3u8',{method:'HEAD',cache:'no-store',signal:AbortSignal.timeout(6000)});
+        let nextRoot=root;
+        if(head.status===404 || head.headers.get('X-Video')==='ended'){
+          nextRoot=origin+'/'+surface.dataset.runtime;
+          head=await fetch(nextRoot+'/live.m3u8',{method:'HEAD',cache:'no-store',signal:AbortSignal.timeout(6000)});
+        }
         if(version!==current||document.hidden)return;
+        if(activeRoot!==nextRoot){if(attached)detach();activeRoot=nextRoot;playlist=nextRoot+'/live.m3u8';}
         if(head.status===404 || (head.ok && head.headers.get('X-Video')==='ended')){
           announce(false);
           const buffered=attached && !video.paused && video.buffered.length &&
@@ -70,7 +76,7 @@
           announce(true);
           if(!visible)return;
           if(!attached)connect();
-          const phase=await fetch(root+'/screen',{method:'HEAD',cache:'no-store',signal:AbortSignal.timeout(3000)});
+          const phase=await fetch(activeRoot+'/screen',{method:'HEAD',cache:'no-store',signal:AbortSignal.timeout(3000)});
           const at=phase.headers.get('X-Captured');
           if(phase.ok && at && at!==lastStamp && phase.headers.get('X-Live')==='1'){
             lastStamp=at;document.dispatchEvent(new CustomEvent('mathumo-frame',{detail:{agent:surface.dataset.runtime,kind:'screen',at,text:phase.headers.get('X-Phase')}}));

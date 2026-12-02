@@ -14,6 +14,7 @@ def write(p,data):
 def git(*args,check=True):
     return subprocess.run(['git','-C',str(journal),'-c','user.name=Mathumo research','-c','user.email=research@users.noreply.github.com',*args],check=check,stdout=subprocess.DEVNULL,text=True)
 def publish():
+    if os.environ.get('MATHUMO_MEDIA'):return
     git('add','--',agent)
     if git('diff','--cached','--quiet',check=False).returncode==0:return
     git('-c','user.name=Mathumo research','-c','user.email=research@users.noreply.github.com','commit','-qm',agent+' '+record['state'])
@@ -36,7 +37,7 @@ def model_choice():
     if screen.reference:
         prompt+=' Reference excerpt (source material only): '+screen.reference
     data=dict(prompt=prompt+'\nChoice:',grammar='root ::= "A" | "B"',n_predict=2,temperature=0,seed=42)
-    req=Request('http://127.0.0.1:8889/completion',data=json.dumps(data).encode(),headers={'Content-Type':'application/json'})
+    req=Request(os.environ.get('MATHUMO_COMPLETION','http://127.0.0.1:8889/completion'),data=json.dumps(data).encode(),headers={'Content-Type':'application/json'})
     with urlopen(req,timeout=120) as res:body=json.load(res)
     choice=body['content'].strip()
     if choice not in ('A','B'):raise ValueError('Unusable inference result')
@@ -49,7 +50,7 @@ def choose_followup(cases):
             "for a neighbouring-case check. Return its letter.\n"+
             '\n'.join(f'{label}: {json.dumps(case)}' for label,case in zip(letters,menu))+'\nChoice:')
     grammar='root ::= '+' | '.join('"'+letter+'"' for letter in letters)
-    req=Request('http://127.0.0.1:8889/completion',data=json.dumps(dict(
+    req=Request(os.environ.get('MATHUMO_COMPLETION','http://127.0.0.1:8889/completion'),data=json.dumps(dict(
         prompt=prompt,grammar=grammar,n_predict=2,temperature=0,seed=17)).encode(),headers={'Content-Type':'application/json'})
     with urlopen(req,timeout=120) as res: letter=json.load(res)['content'].strip()
     if letter not in list(letters):raise ValueError('Invalid witness selection')

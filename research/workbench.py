@@ -34,11 +34,14 @@ class Workbench:
         self.phase='Opening workbook'
         self.tmp=tempfile.TemporaryDirectory()
         self.pw=sync_playwright().start()
-        self.browser=self.pw.chromium.launch(channel=os.environ.get('MATHUMO_BROWSER','chrome'),headless=False,args=['--kiosk','--window-position=0,0','--window-size=1000,600','--no-first-run','--disable-session-crashed-bubble'])
+        self.browser=self.pw.chromium.launch(channel=os.environ.get('MATHUMO_BROWSER','chrome'),headless=bool(os.environ.get('MATHUMO_MEDIA')),args=['--kiosk','--window-position=0,0','--window-size=1000,600','--no-first-run','--disable-session-crashed-bubble'])
         self.context=self.browser.new_context(viewport={'width':1000,'height':600},
             reduced_motion='reduce')
         self.page=self.context.new_page()
-        from broadcast import Broadcast
+        if os.environ.get('MATHUMO_MEDIA'):
+            from browser_broadcast import BrowserBroadcast as Broadcast
+        else:
+            from broadcast import Broadcast
         self.broadcast=Broadcast(self)
         self.preview_pool=ThreadPoolExecutor(max_workers=1)
         self.preview_job=None
@@ -65,7 +68,16 @@ class Workbench:
         try:
             self.discover(spec['problem'],task)
         except Exception as error:print('Reference page unavailable:',type(error).__name__,flush=True)
-        self.page.goto(Path(__file__).with_name('workbench.html').resolve().as_uri())
+        if os.environ.get('MATHUMO_MEDIA'):
+            self.broadcast.session.send('Page.stopLoading')
+        workbook=Path(__file__).with_name('workbench.html').resolve().as_uri()
+        for attempt in range(3):
+            try:
+                self.page.goto(workbook,wait_until='domcontentloaded')
+                break
+            except Exception:
+                if attempt==2:raise
+                self.page.wait_for_timeout(350)
         self.page.evaluate('init',dict(identity=self.agent.upper()+' / Mathumo',problem=spec['problem'],
             task=task,model=spec['model'],source='Reference: '+self.source if self.reference else 'Source: Mathumo conjecture library'))
         self.start=0;self.cases=[]
@@ -76,7 +88,7 @@ class Workbench:
     def infer(self,prompt,grammar,tokens):
         from urllib.request import Request,urlopen
         body=dict(prompt=prompt,grammar=grammar,n_predict=tokens,temperature=0)
-        req=Request('http://127.0.0.1:8889/completion',data=json.dumps(body).encode(),headers={'Content-Type':'application/json'})
+        req=Request(os.environ.get('MATHUMO_COMPLETION','http://127.0.0.1:8889/completion'),data=json.dumps(body).encode(),headers={'Content-Type':'application/json'})
         with urlopen(req,timeout=45) as response:
             return json.load(response)['content'].strip()
 
@@ -175,7 +187,7 @@ class Workbench:
             prompt='Choose a section for investigating '+self.page.title()+'. '+menu+' Return one letter.'
             payload=dict(prompt=prompt,grammar='root ::= '+' | '.join('"'+c+'"' for c in letters),n_predict=2,temperature=0)
             self.frame('Choosing a reference section')
-            with urlopen(Request('http://127.0.0.1:8889/completion',data=json.dumps(payload).encode(),headers={'Content-Type':'application/json'}),timeout=90) as res:
+            with urlopen(Request(os.environ.get('MATHUMO_COMPLETION','http://127.0.0.1:8889/completion'),data=json.dumps(payload).encode(),headers={'Content-Type':'application/json'}),timeout=90) as res:
                 decision=json.load(res)['content'].strip()
             if decision in list(letters):
                 i,title=options[letters.index(decision)]
@@ -230,6 +242,9 @@ class Workbench:
         print('Skipped frame after repeated transport errors', flush=True)
     def frame(self,phase,live=True):
         self.phase=phase
+        if os.environ.get('MATHUMO_MEDIA'):
+            (self.broadcast.folder/'status.json').write_text(json.dumps(dict(phase=phase,run=self.run_id,captured=datetime.now(timezone.utc).isoformat())),encoding='utf8')
+            return
         if self.preview_job:
             if live and not self.preview_job.done():return
             self.preview_job.result()
