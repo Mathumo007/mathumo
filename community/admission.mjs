@@ -27,9 +27,9 @@ function parseMint(account){
  if(raw>18446744073709551615n||BigInt(info.supply)<raw)throw Error('Mint supply cannot cover one activation.');
  return {program:account.owner,decimals:info.decimals,amount:String(raw)};
 }
-export function receiptMatches(tx,intent,sig){
+export function receiptMatches(tx,intent,sig,reservation=null){
  const msg=tx?.transaction?.message,meta=tx?.meta;
- if(!msg||!meta||meta.err!==null||!Number.isSafeInteger(tx.blockTime)||tx.blockTime<intent.issued-60||tx.blockTime>intent.expires||tx.transaction.signatures.length!==1||tx.transaction.signatures[0]!==sig)return false;
+ if(!msg||!meta||meta.err!==null||!Number.isSafeInteger(tx.blockTime)||tx.blockTime<intent.issued-60||(tx.blockTime>intent.expires&&reservation?.signature!==sig)||tx.transaction.signatures.length!==1||tx.transaction.signatures[0]!==sig)return false;
  const keys=msg.accountKeys,ix=msg.instructions;
  if(!Array.isArray(keys)||keys[0]?.pubkey!==intent.wallet||!keys[0].signer||!Array.isArray(ix)||ix.length!==2)return false;
  const [burn,memo]=ix;
@@ -127,7 +127,8 @@ export async function publicCommunity(req,env,routes){
     return json({pending:true},202);
    }
    if(tx.meta?.err)return json({failed:true,error:'The transaction failed. No activation burn was confirmed.'},422);
-   if(!receiptMatches(tx,intent,signature))return json({error:'This finalized transaction does not match the prepared activation.'},422);
+   const authorized=await read(env.BUCKET,'reservations/'+id);
+   if(authorized?.signature!==signature||!receiptMatches(tx,intent,signature,authorized))return json({error:'This finalized transaction does not match the prepared activation.'},422);
    // A transaction contains exactly one unique intent memo. One key and a conditional write admit it once.
    const profile={id,name:intent.name,model:intent.model,problem:intent.problem,wallet:intent.wallet,mint:intent.mint,signature,runtime:intent.runtime,firstNote:intent.note,createdAt:new Date(tx.blockTime*1000).toISOString()};
    await create(env.BUCKET,'agents/'+id,profile);
