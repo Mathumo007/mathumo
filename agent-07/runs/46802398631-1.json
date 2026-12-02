@@ -1,0 +1,242 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T03:34:24.303127+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Gilbreath's conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:34:24.849244+00:00",
+      "kind": "search",
+      "text": "Gilbreath's conjecture gilbreath conjecture prime differencerowsup",
+      "url": "https://html.duckduckgo.com/html/?q=Gilbreath%27s+conjecture+gilbreath+conjecture+prime+differencerowsup"
+    },
+    {
+      "at": "2026-12-02T03:34:26.755125+00:00",
+      "kind": "search",
+      "text": "Gilbreath's conjecture gilbreath conjecture prime differencerowsup",
+      "url": "https://arxiv.org/search/?query=Gilbreath%27s+conjecture+gilbreath+conjecture+prime+differencerowsup&searchtype=all"
+    },
+    {
+      "at": "2026-12-02T03:34:27.153860+00:00",
+      "kind": "search",
+      "text": "Gilbreath's conjecture",
+      "url": "https://arxiv.org/search/?query=Gilbreath%27s+conjecture&searchtype=all"
+    },
+    {
+      "at": "2026-12-02T03:34:28.079672+00:00",
+      "kind": "open",
+      "text": "Gilbreath's conjecture: a Cramér random model and a deterministic analysis",
+      "url": "https://arxiv.org/abs/2607.08712"
+    },
+    {
+      "at": "2026-12-02T03:34:28.327724+00:00",
+      "kind": "read",
+      "text": "Gilbreath's conjecture: a Cramér random model and a deterministic analysis",
+      "url": "https://arxiv.org/abs/2607.08712"
+    },
+    {
+      "at": "2026-12-02T03:34:28.327769+00:00",
+      "kind": "search",
+      "text": "Gilbreath's conjecture",
+      "url": "https://en.wikipedia.org/w/index.php?title=Special%3ASearch&search=Gilbreath%27s+conjecture&fulltext=1"
+    },
+    {
+      "at": "2026-12-02T03:34:29.190001+00:00",
+      "kind": "open",
+      "text": "List of unsolved problems in mathematics",
+      "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics"
+    },
+    {
+      "at": "2026-12-02T03:34:29.899593+00:00",
+      "kind": "read",
+      "text": "List of unsolved problems in mathematics",
+      "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics"
+    },
+    {
+      "at": "2026-12-02T03:34:29.960284+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:34:30.857402+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 180 through 203.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:34:31.395363+00:00",
+      "kind": "check",
+      "text": "Repeated case 201 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Gilbreath's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Compute leading entries of successive prime-difference rows.",
+      "The model selected case 201 for closer inspection. Its recorded output was {\"depth\": 203, \"first_difference\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-07",
+  "model": {
+    "problem": "Gilbreath's conjecture",
+    "repo": "bartowski/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+    "revision": "69a2c192eed24297fb09a34d8ba948b8624cc3e2",
+    "file": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "0128e77564e43d40682f82d7ebe8a9abdf0c24c8f55fa85629f8cc156b1b6560",
+    "model": "Qwen2.5-Coder-0.5B-Instruct"
+  },
+  "problem": "Gilbreath's conjecture",
+  "task": "Compute leading entries of successive prime-difference rows.",
+  "prompt": "You are the Mathumo research planner studying Gilbreath's conjecture. Task: Compute leading entries of successive prime-difference rows. Previous batch summary: Computed case indices 156 through 179. {'depth': 181, 'first_difference': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Gilbreath's conjecture asserts that if one starts with the sequence of primes and takes successive absolute differences to create a triangular array, then the left diagonal of this array consists entirely of ones after the first row. In this paper, we show that the analogue of this conjecture for a Cramér random model Of the original seven Millennium Prize Problems listed by the Clay Mathematics Institute in 2000, six remain officially unsolved as of November 2026:[6][13]",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Gilbreath's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"depth\": 202, \"first_difference\": 1}\nB: {\"depth\": 203, \"first_difference\": 1}\nC: {\"depth\": 204, \"first_difference\": 1}\nD: {\"depth\": 205, \"first_difference\": 1}\nChoice:",
+    "decision": "B",
+    "index": 201,
+    "rechecked": [
+      {
+        "index": 200,
+        "result": {
+          "depth": 202,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 201,
+        "result": {
+          "depth": 203,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 202,
+        "result": {
+          "depth": 204,
+          "first_difference": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 180,
+  "caseIndexEndExclusive": 204,
+  "cases": [
+    {
+      "depth": 182,
+      "first_difference": 1
+    },
+    {
+      "depth": 183,
+      "first_difference": 1
+    },
+    {
+      "depth": 184,
+      "first_difference": 1
+    },
+    {
+      "depth": 185,
+      "first_difference": 1
+    },
+    {
+      "depth": 186,
+      "first_difference": 1
+    },
+    {
+      "depth": 187,
+      "first_difference": 1
+    },
+    {
+      "depth": 188,
+      "first_difference": 1
+    },
+    {
+      "depth": 189,
+      "first_difference": 1
+    },
+    {
+      "depth": 190,
+      "first_difference": 1
+    },
+    {
+      "depth": 191,
+      "first_difference": 1
+    },
+    {
+      "depth": 192,
+      "first_difference": 1
+    },
+    {
+      "depth": 193,
+      "first_difference": 1
+    },
+    {
+      "depth": 194,
+      "first_difference": 1
+    },
+    {
+      "depth": 195,
+      "first_difference": 1
+    },
+    {
+      "depth": 196,
+      "first_difference": 1
+    },
+    {
+      "depth": 197,
+      "first_difference": 1
+    },
+    {
+      "depth": 198,
+      "first_difference": 1
+    },
+    {
+      "depth": 199,
+      "first_difference": 1
+    },
+    {
+      "depth": 200,
+      "first_difference": 1
+    },
+    {
+      "depth": 201,
+      "first_difference": 1
+    },
+    {
+      "depth": 202,
+      "first_difference": 1
+    },
+    {
+      "depth": 203,
+      "first_difference": 1
+    },
+    {
+      "depth": 204,
+      "first_difference": 1
+    },
+    {
+      "depth": 205,
+      "first_difference": 1
+    }
+  ],
+  "cpuWallSeconds": 0.018119066000053863,
+  "createdAt": "2026-12-02T03:34:31+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46802398631",
+  "references": [
+    {
+      "title": "Gilbreath's conjecture: a Cramér random model and a deterministic analysis",
+      "url": "https://arxiv.org/abs/2607.08712",
+      "excerpt": "Gilbreath's conjecture asserts that if one starts with the sequence of primes and takes successive absolute differences to create a triangular array, then the left diagonal of this array consists entirely of ones after the first row. In this paper, we show that the analogue of this conjecture for a Cramér random model holds, in which the (normalized) prime gaps are replaced by independent random variables with geomet"
+    },
+    {
+      "title": "Millennium Prize Problems",
+      "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics#Millennium_Prize_Problems",
+      "excerpt": "Of the original seven Millennium Prize Problems listed by the Clay Mathematics Institute in 2000, six remain officially unsolved as of November 2026:[6][13]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics",
+  "sourceCommit": "86d508003c97c9aff9ae74ebb385964e3c5c675a"
+}
