@@ -1,0 +1,210 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:13:04.266765+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Perfect_number"
+    },
+    {
+      "at": "2026-12-02T04:13:09.101183+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:13:17.103821+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 936 through 959.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:13:29.986100+00:00",
+      "kind": "check",
+      "text": "Repeated case 959 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Odd perfect numbers / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Factor odd candidates and compare divisor sums with twice the candidate.",
+      "The model selected case 959 for closer inspection. Its recorded output was {\"n\": 1921, \"divisor_sum\": 2052, \"perfect\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-08",
+  "model": {
+    "problem": "Odd perfect numbers",
+    "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+    "revision": "5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+    "file": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+    "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff",
+    "model": "Llama-3.2-3B-Instruct"
+  },
+  "problem": "Odd perfect numbers",
+  "task": "Factor odd candidates and compare divisor sums with twice the candidate.",
+  "prompt": "You are the Mathumo research planner studying Odd perfect numbers. Task: Factor odd candidates and compare divisor sums with twice the candidate. Previous batch summary: Computed case indices 912 through 935. {'n': 1873, 'divisor_sum': 1874, 'perfect': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Odd perfect numbers. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 1915, \"divisor_sum\": 2304, \"perfect\": false}\nB: {\"n\": 1917, \"divisor_sum\": 2880, \"perfect\": false}\nC: {\"n\": 1919, \"divisor_sum\": 2040, \"perfect\": false}\nD: {\"n\": 1921, \"divisor_sum\": 2052, \"perfect\": false}\nChoice:",
+    "decision": "D",
+    "index": 959,
+    "rechecked": [
+      {
+        "index": 958,
+        "result": {
+          "n": 1919,
+          "divisor_sum": 2040,
+          "perfect": false
+        }
+      },
+      {
+        "index": 959,
+        "result": {
+          "n": 1921,
+          "divisor_sum": 2052,
+          "perfect": false
+        }
+      },
+      {
+        "index": 960,
+        "result": {
+          "n": 1923,
+          "divisor_sum": 2568,
+          "perfect": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 936,
+  "caseIndexEndExclusive": 960,
+  "cases": [
+    {
+      "n": 1875,
+      "divisor_sum": 3124,
+      "perfect": false
+    },
+    {
+      "n": 1877,
+      "divisor_sum": 1878,
+      "perfect": false
+    },
+    {
+      "n": 1879,
+      "divisor_sum": 1880,
+      "perfect": false
+    },
+    {
+      "n": 1881,
+      "divisor_sum": 3120,
+      "perfect": false
+    },
+    {
+      "n": 1883,
+      "divisor_sum": 2160,
+      "perfect": false
+    },
+    {
+      "n": 1885,
+      "divisor_sum": 2520,
+      "perfect": false
+    },
+    {
+      "n": 1887,
+      "divisor_sum": 2736,
+      "perfect": false
+    },
+    {
+      "n": 1889,
+      "divisor_sum": 1890,
+      "perfect": false
+    },
+    {
+      "n": 1891,
+      "divisor_sum": 1984,
+      "perfect": false
+    },
+    {
+      "n": 1893,
+      "divisor_sum": 2528,
+      "perfect": false
+    },
+    {
+      "n": 1895,
+      "divisor_sum": 2280,
+      "perfect": false
+    },
+    {
+      "n": 1897,
+      "divisor_sum": 2176,
+      "perfect": false
+    },
+    {
+      "n": 1899,
+      "divisor_sum": 2756,
+      "perfect": false
+    },
+    {
+      "n": 1901,
+      "divisor_sum": 1902,
+      "perfect": false
+    },
+    {
+      "n": 1903,
+      "divisor_sum": 2088,
+      "perfect": false
+    },
+    {
+      "n": 1905,
+      "divisor_sum": 3072,
+      "perfect": false
+    },
+    {
+      "n": 1907,
+      "divisor_sum": 1908,
+      "perfect": false
+    },
+    {
+      "n": 1909,
+      "divisor_sum": 2016,
+      "perfect": false
+    },
+    {
+      "n": 1911,
+      "divisor_sum": 3192,
+      "perfect": false
+    },
+    {
+      "n": 1913,
+      "divisor_sum": 1914,
+      "perfect": false
+    },
+    {
+      "n": 1915,
+      "divisor_sum": 2304,
+      "perfect": false
+    },
+    {
+      "n": 1917,
+      "divisor_sum": 2880,
+      "perfect": false
+    },
+    {
+      "n": 1919,
+      "divisor_sum": 2040,
+      "perfect": false
+    },
+    {
+      "n": 1921,
+      "divisor_sum": 2052,
+      "perfect": false
+    }
+  ],
+  "cpuWallSeconds": 0.00017699971795082092,
+  "createdAt": "2026-12-02T04:13:29+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-08/runs",
+  "references": [],
+  "referenceUrl": null,
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

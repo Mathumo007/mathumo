@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:13:26.403318+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:13:30.801550+00:00",
+      "kind": "open",
+      "text": "counterexamples",
+      "url": "https://en.wikipedia.org/wiki/Counterexamples"
+    },
+    {
+      "at": "2026-12-02T04:13:35.353560+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:13:42.928044+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1446 through 1451.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:13:46.865505+00:00",
+      "kind": "check",
+      "text": "Repeated case 1451 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 1451 for closer inspection. Its recorded output was {\"n\": 1453, \"steps\": 47, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 1440 through 1445. {'n': 1447, 'steps': 52, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . Suppose that a mathematician is studying geometry and shapes, and she wishes to prove certain theorems about them. She conjectures that \"All rectangles are squares\", and she is interested in knowing whether this statement is true or false.",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 1450, \"steps\": 21, \"terminal\": 1}\nB: {\"n\": 1451, \"steps\": 140, \"terminal\": 1}\nC: {\"n\": 1452, \"steps\": 47, \"terminal\": 1}\nD: {\"n\": 1453, \"steps\": 47, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 1451,
+    "rechecked": [
+      {
+        "index": 1450,
+        "result": {
+          "n": 1452,
+          "steps": 47,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 1451,
+        "result": {
+          "n": 1453,
+          "steps": 47,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 1452,
+        "result": {
+          "n": 1454,
+          "steps": 47,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1446,
+  "caseIndexEndExclusive": 1452,
+  "cases": [
+    {
+      "n": 1448,
+      "steps": 21,
+      "terminal": 1
+    },
+    {
+      "n": 1449,
+      "steps": 140,
+      "terminal": 1
+    },
+    {
+      "n": 1450,
+      "steps": 21,
+      "terminal": 1
+    },
+    {
+      "n": 1451,
+      "steps": 140,
+      "terminal": 1
+    },
+    {
+      "n": 1452,
+      "steps": 47,
+      "terminal": 1
+    },
+    {
+      "n": 1453,
+      "steps": 47,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.000390700064599514,
+  "createdAt": "2026-12-02T04:13:46+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Rectangle example",
+      "url": "https://en.wikipedia.org/wiki/Counterexamples#Rectangle_example",
+      "excerpt": "Suppose that a mathematician is studying geometry and shapes, and she wishes to prove certain theorems about them. She conjectures that \"All rectangles are squares\", and she is interested in knowing whether this statement is true or false."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Counterexamples",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
