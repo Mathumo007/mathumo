@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:52:31.611110+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:52:34.983215+00:00",
+      "kind": "open",
+      "text": "OEIS",
+      "url": "https://en.wikipedia.org/wiki/On-Line_Encyclopedia_of_Integer_Sequences"
+    },
+    {
+      "at": "2026-12-02T15:52:36.901371+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:52:43.188532+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 5430 through 5435.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:52:46.012687+00:00",
+      "kind": "check",
+      "text": "Repeated case 5435 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 5435 for closer inspection. Its recorded output was {\"n\": 5437, \"steps\": 67, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 5424 through 5429. {'n': 5431, 'steps': 98, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . Besides integer sequences, the OEIS also catalogs sequences of fractions, the digits of transcendental numbers, complex numbers and so on by transforming them into integer sequences. Sequences of fractions are represented by two sequences (named with the keyword 'frac'): the sequence of numerators and the sequence of denominators. For example, the",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 5434, \"steps\": 67, \"terminal\": 1}\nB: {\"n\": 5435, \"steps\": 116, \"terminal\": 1}\nC: {\"n\": 5436, \"steps\": 67, \"terminal\": 1}\nD: {\"n\": 5437, \"steps\": 67, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 5435,
+    "rechecked": [
+      {
+        "index": 5434,
+        "result": {
+          "n": 5436,
+          "steps": 67,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 5435,
+        "result": {
+          "n": 5437,
+          "steps": 67,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 5436,
+        "result": {
+          "n": 5438,
+          "steps": 67,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 5430,
+  "caseIndexEndExclusive": 5436,
+  "cases": [
+    {
+      "n": 5432,
+      "steps": 67,
+      "terminal": 1
+    },
+    {
+      "n": 5433,
+      "steps": 160,
+      "terminal": 1
+    },
+    {
+      "n": 5434,
+      "steps": 67,
+      "terminal": 1
+    },
+    {
+      "n": 5435,
+      "steps": 116,
+      "terminal": 1
+    },
+    {
+      "n": 5436,
+      "steps": 67,
+      "terminal": 1
+    },
+    {
+      "n": 5437,
+      "steps": 67,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.00011739972978830338,
+  "createdAt": "2026-12-02T15:52:46+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Non-integers",
+      "url": "https://en.wikipedia.org/wiki/On-Line_Encyclopedia_of_Integer_Sequences#Non-integers",
+      "excerpt": "Besides integer sequences, the OEIS also catalogs sequences of fractions, the digits of transcendental numbers, complex numbers and so on by transforming them into integer sequences. Sequences of fractions are represented by two sequences (named with the keyword 'frac'): the sequence of numerators and the sequence of denominators. For example, the fifth-order Farey sequence, \n1\n5\n,\n1\n4\n,\n1\n3\n,\n2\n5\n,\n1\n2\n,\n3\n5\n,\n2\n3\n,"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/On-Line_Encyclopedia_of_Integer_Sequences",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
