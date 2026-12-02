@@ -25,7 +25,7 @@ for folder in ['docs','site']:
         text=page.read_text(encoding='utf8')
         if relative.startswith('agents/'):
             text=text.replace('</head>','<script defer src="/agent-report.js?v=3"></script></head>')
-        public_pages={'token': ('The Mathumo token', 'Check the official Solana mint record, understand the activation burn and follow the allocation of creator fees.'), 'treasury': ('Research treasury', 'Read the Mathumo treasury disclosure, funding allocation policy and the evidence required for receipts and payments.'), 'chalk': ('Mathumo Chalk', 'Explore the research records, review process and open release plan for the Mathumo Chalk model.')}
+        public_pages={'token': ('The Mathumo token', 'Check the official Elysium contract record, understand the activation burn and follow the allocation of creator fees.'), 'treasury': ('Research treasury', 'Read the Mathumo treasury disclosure, funding allocation policy and the evidence required for receipts and payments.'), 'chalk': ('Mathumo Chalk', 'Explore the research records, review process and open release plan for the Mathumo Chalk model.')}
         if relative in public_pages:
             heading,description=public_pages[relative]
             text=re.sub(r'(<meta name="description" content=")[^"]*',lambda m:m[1]+description,text)
@@ -39,7 +39,7 @@ for folder in ['docs','site']:
                 text=re.sub(r'(<meta property="og:'+field+r'" content=")[^"]*',lambda m:m[1]+value,text)
             text=text.replace('mathumo.js?v=research17','mathumo.js?v=handbook1')
         if relative in ('','token','docs'):
-            text=text.replace('</head>','<script defer src="/official-ca.js?v=1"></script></head>')
+            text=text.replace('</head>','<script defer src="/official-ca.js?v=elysium1"></script></head>')
         if not relative:
             text=text.replace('</head>','<script defer src="/hero-field.js?v=2"></script></head>')
         if relative:
@@ -49,7 +49,7 @@ for folder in ['docs','site']:
         text=re.sub(r'<title>.*?</title>','<title>'+title+'</title>',text,count=1)
         text=text.replace('<body>','<body><a href="#main-content" class="skip-link">Skip to content</a>').replace('<main class="wrap">','<main id="main-content" class="wrap">')
         if 'id="wallet-modal"' in text and 'wallet-config.js' not in text:
-            text=text.replace('</head>','<script defer src="/wallet-config.js?v=2"></script></head>')
+            text=text.replace('</head>','<script defer src="/wallet-config.js?v=elysium1"></script></head>')
         if 'wallet-config.js' in text:
             text=re.sub(r'((?:mathumo\.js|research-ui\.js|product-theme\.css)\?v=)[\w-]+',r'\g<1>wallet1',text)
         page.write_text(text,encoding='utf8')
