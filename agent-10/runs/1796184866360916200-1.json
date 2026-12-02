@@ -1,0 +1,147 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:14:26.360929+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:14:31.091590+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:14:42.626070+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 264 through 269.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:14:59.834407+00:00",
+      "kind": "check",
+      "text": "Repeated case 269 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "abc conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Search coprime a + b = c triples for small radicals.",
+      "The model selected case 269 for closer inspection. Its recorded output was {\"c\": 272, \"min_radical_witness\": [29, 243, 2958]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-10",
+  "model": {
+    "problem": "abc conjecture",
+    "repo": "bartowski/gemma-2-2b-it-GGUF",
+    "revision": "855f67caed130e1befc571b52bd181be2e858883",
+    "file": "gemma-2-2b-it-Q4_K_M.gguf",
+    "sha256": "e0aee85060f168f0f2d8473d7ea41ce2f3230c1bc1374847505ea599288a7787",
+    "model": "gemma-2-2b-it"
+  },
+  "problem": "abc conjecture",
+  "task": "Search coprime a + b = c triples for small radicals.",
+  "prompt": "You are the Mathumo research planner studying abc conjecture. Task: Search coprime a + b = c triples for small radicals. Previous batch summary: Computed case indices 258 through 263. {'c': 266, 'min_radical_witness': [23, 243, 18354]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying abc conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"c\": 269, \"min_radical_witness\": [13, 256, 6994]}\nB: {\"c\": 270, \"min_radical_witness\": [1, 269, 8070]}\nC: {\"c\": 271, \"min_radical_witness\": [1, 270, 8130]}\nD: {\"c\": 272, \"min_radical_witness\": [29, 243, 2958]}\nChoice:",
+    "decision": "D",
+    "index": 269,
+    "rechecked": [
+      {
+        "index": 268,
+        "result": {
+          "c": 271,
+          "min_radical_witness": [
+            1,
+            270,
+            8130
+          ]
+        }
+      },
+      {
+        "index": 269,
+        "result": {
+          "c": 272,
+          "min_radical_witness": [
+            29,
+            243,
+            2958
+          ]
+        }
+      },
+      {
+        "index": 270,
+        "result": {
+          "c": 273,
+          "min_radical_witness": [
+            1,
+            272,
+            9282
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 264,
+  "caseIndexEndExclusive": 270,
+  "cases": [
+    {
+      "c": 267,
+      "min_radical_witness": [
+        11,
+        256,
+        5874
+      ]
+    },
+    {
+      "c": 268,
+      "min_radical_witness": [
+        25,
+        243,
+        2010
+      ]
+    },
+    {
+      "c": 269,
+      "min_radical_witness": [
+        13,
+        256,
+        6994
+      ]
+    },
+    {
+      "c": 270,
+      "min_radical_witness": [
+        1,
+        269,
+        8070
+      ]
+    },
+    {
+      "c": 271,
+      "min_radical_witness": [
+        1,
+        270,
+        8130
+      ]
+    },
+    {
+      "c": 272,
+      "min_radical_witness": [
+        29,
+        243,
+        2958
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.002871599979698658,
+  "createdAt": "2026-12-02T04:14:59+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-10/runs",
+  "references": [],
+  "referenceUrl": null,
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
