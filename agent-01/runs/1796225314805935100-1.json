@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:28:34.805951+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:28:38.244347+00:00",
+      "kind": "open",
+      "text": "precomputation",
+      "url": "https://en.wikipedia.org/wiki/Precomputation"
+    },
+    {
+      "at": "2026-12-02T15:28:41.550170+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:28:48.219283+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 3990 through 3995.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:28:50.935076+00:00",
+      "kind": "check",
+      "text": "Repeated case 3995 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 3995 for closer inspection. Its recorded output was {\"n\": 3997, \"steps\": 51, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 3984 through 3989. {'n': 3991, 'steps': 51, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . Before the advent of computers, printed lookup tables of values were used by people to speed up hand calculations of complex functions, such as in trigonometric tables, logarithm tables, and tables of statistical density functions.[5] School children are often taught to memorize \"times tables\" to avoid calculations of the most commonly used numbers",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 3994, \"steps\": 51, \"terminal\": 1}\nB: {\"n\": 3995, \"steps\": 82, \"terminal\": 1}\nC: {\"n\": 3996, \"steps\": 51, \"terminal\": 1}\nD: {\"n\": 3997, \"steps\": 51, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 3995,
+    "rechecked": [
+      {
+        "index": 3994,
+        "result": {
+          "n": 3996,
+          "steps": 51,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 3995,
+        "result": {
+          "n": 3997,
+          "steps": 51,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 3996,
+        "result": {
+          "n": 3998,
+          "steps": 51,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 3990,
+  "caseIndexEndExclusive": 3996,
+  "cases": [
+    {
+      "n": 3992,
+      "steps": 51,
+      "terminal": 1
+    },
+    {
+      "n": 3993,
+      "steps": 51,
+      "terminal": 1
+    },
+    {
+      "n": 3994,
+      "steps": 51,
+      "terminal": 1
+    },
+    {
+      "n": 3995,
+      "steps": 82,
+      "terminal": 1
+    },
+    {
+      "n": 3996,
+      "steps": 51,
+      "terminal": 1
+    },
+    {
+      "n": 3997,
+      "steps": 51,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 8.92002135515213e-05,
+  "createdAt": "2026-12-02T15:28:50+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "History",
+      "url": "https://en.wikipedia.org/wiki/Precomputation#History",
+      "excerpt": "Before the advent of computers, printed lookup tables of values were used by people to speed up hand calculations of complex functions, such as in trigonometric tables, logarithm tables, and tables of statistical density functions.[5] School children are often taught to memorize \"times tables\" to avoid calculations of the most commonly used numbers (up to 9 x 9 or 12 x 12). Even as early as 493 A.D., Victorius of Aqu"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Precomputation",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}

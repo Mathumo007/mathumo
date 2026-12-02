@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:28:22.697677+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:28:24.925235+00:00",
+      "kind": "open",
+      "text": "interpolating",
+      "url": "https://en.wikipedia.org/wiki/Interpolating"
+    },
+    {
+      "at": "2026-12-02T15:28:26.573901+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:28:32.021928+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 3984 through 3989.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:28:34.794783+00:00",
+      "kind": "check",
+      "text": "Repeated case 3989 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 3989 for closer inspection. Its recorded output was {\"n\": 3991, \"steps\": 51, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 3960 through 3983. {'n': 3985, 'steps': 51, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . The simplest interpolation method is to locate the nearest data value, and assign the same value. In simple problems, this method is unlikely to be used, as linear interpolation (see below) is almost as easy, but in higher-dimensional multivariate interpolation, this could be a favourable choice for its speed and simplicity.",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 3988, \"steps\": 51, \"terminal\": 1}\nB: {\"n\": 3989, \"steps\": 51, \"terminal\": 1}\nC: {\"n\": 3990, \"steps\": 51, \"terminal\": 1}\nD: {\"n\": 3991, \"steps\": 51, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 3989,
+    "rechecked": [
+      {
+        "index": 3988,
+        "result": {
+          "n": 3990,
+          "steps": 51,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 3989,
+        "result": {
+          "n": 3991,
+          "steps": 51,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 3990,
+        "result": {
+          "n": 3992,
+          "steps": 51,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 3984,
+  "caseIndexEndExclusive": 3990,
+  "cases": [
+    {
+      "n": 3986,
+      "steps": 51,
+      "terminal": 1
+    },
+    {
+      "n": 3987,
+      "steps": 51,
+      "terminal": 1
+    },
+    {
+      "n": 3988,
+      "steps": 51,
+      "terminal": 1
+    },
+    {
+      "n": 3989,
+      "steps": 51,
+      "terminal": 1
+    },
+    {
+      "n": 3990,
+      "steps": 51,
+      "terminal": 1
+    },
+    {
+      "n": 3991,
+      "steps": 51,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 7.970002479851246e-05,
+  "createdAt": "2026-12-02T15:28:34+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Piecewise constant interpolation",
+      "url": "https://en.wikipedia.org/wiki/Interpolating#Piecewise_constant_interpolation",
+      "excerpt": "The simplest interpolation method is to locate the nearest data value, and assign the same value. In simple problems, this method is unlikely to be used, as linear interpolation (see below) is almost as easy, but in higher-dimensional multivariate interpolation, this could be a favourable choice for its speed and simplicity."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Interpolating",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}

@@ -1,0 +1,281 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:28:17.730707+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:28:19.783733+00:00",
+      "kind": "open",
+      "text": "Harald Helfgott",
+      "url": "https://en.wikipedia.org/wiki/Harald_Helfgott"
+    },
+    {
+      "at": "2026-12-02T15:28:21.059232+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:28:27.429815+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 7080 through 7103.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:28:31.407638+00:00",
+      "kind": "check",
+      "text": "Repeated case 7103 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Goldbach's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Find a prime-pair witness for each even integer.",
+      "The model selected case 7103 for closer inspection. Its recorded output was {\"n\": 14210, \"prime_pair\": [3, 14207]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-02",
+  "model": {
+    "problem": "Goldbach's conjecture",
+    "repo": "bartowski/SmolLM2-360M-Instruct-GGUF",
+    "revision": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+    "file": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+    "sha256": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2",
+    "model": "SmolLM2-360M-Instruct"
+  },
+  "problem": "Goldbach's conjecture",
+  "task": "Find a prime-pair witness for each even integer.",
+  "prompt": "You are the Mathumo research planner studying Goldbach's conjecture. Task: Find a prime-pair witness for each even integer. Previous batch summary: Computed case indices 7056 through 7079. {'n': 14160, 'prime_pair': [7, 14153]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): On 7 June 1742, the Prussian mathematician Christian Goldbach wrote a letter to Leonhard Euler (letter XLIII),[2] in which he proposed the following conjecture: Helfgott was born on 25 November 1977 in Lima, Peru.[1][5] He graduated from Brandeis University in 1998 (BA, summa cum laude).[1] He received his Ph.D. from Princeton University in 2003 under the direction of Henryk Iwaniec and Peter Sarnak,[1][2] with the thesis Root numbers and the parity problem.[6]",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Goldbach's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 14204, \"prime_pair\": [7, 14197]}\nB: {\"n\": 14206, \"prime_pair\": [29, 14177]}\nC: {\"n\": 14208, \"prime_pair\": [11, 14197]}\nD: {\"n\": 14210, \"prime_pair\": [3, 14207]}\nChoice:",
+    "decision": "D",
+    "index": 7103,
+    "rechecked": [
+      {
+        "index": 7102,
+        "result": {
+          "n": 14208,
+          "prime_pair": [
+            11,
+            14197
+          ]
+        }
+      },
+      {
+        "index": 7103,
+        "result": {
+          "n": 14210,
+          "prime_pair": [
+            3,
+            14207
+          ]
+        }
+      },
+      {
+        "index": 7104,
+        "result": {
+          "n": 14212,
+          "prime_pair": [
+            5,
+            14207
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 7080,
+  "caseIndexEndExclusive": 7104,
+  "cases": [
+    {
+      "n": 14164,
+      "prime_pair": [
+        5,
+        14159
+      ]
+    },
+    {
+      "n": 14166,
+      "prime_pair": [
+        7,
+        14159
+      ]
+    },
+    {
+      "n": 14168,
+      "prime_pair": [
+        19,
+        14149
+      ]
+    },
+    {
+      "n": 14170,
+      "prime_pair": [
+        11,
+        14159
+      ]
+    },
+    {
+      "n": 14172,
+      "prime_pair": [
+        13,
+        14159
+      ]
+    },
+    {
+      "n": 14174,
+      "prime_pair": [
+        31,
+        14143
+      ]
+    },
+    {
+      "n": 14176,
+      "prime_pair": [
+        3,
+        14173
+      ]
+    },
+    {
+      "n": 14178,
+      "prime_pair": [
+        5,
+        14173
+      ]
+    },
+    {
+      "n": 14180,
+      "prime_pair": [
+        3,
+        14177
+      ]
+    },
+    {
+      "n": 14182,
+      "prime_pair": [
+        5,
+        14177
+      ]
+    },
+    {
+      "n": 14184,
+      "prime_pair": [
+        7,
+        14177
+      ]
+    },
+    {
+      "n": 14186,
+      "prime_pair": [
+        13,
+        14173
+      ]
+    },
+    {
+      "n": 14188,
+      "prime_pair": [
+        11,
+        14177
+      ]
+    },
+    {
+      "n": 14190,
+      "prime_pair": [
+        13,
+        14177
+      ]
+    },
+    {
+      "n": 14192,
+      "prime_pair": [
+        19,
+        14173
+      ]
+    },
+    {
+      "n": 14194,
+      "prime_pair": [
+        17,
+        14177
+      ]
+    },
+    {
+      "n": 14196,
+      "prime_pair": [
+        19,
+        14177
+      ]
+    },
+    {
+      "n": 14198,
+      "prime_pair": [
+        127,
+        14071
+      ]
+    },
+    {
+      "n": 14200,
+      "prime_pair": [
+        3,
+        14197
+      ]
+    },
+    {
+      "n": 14202,
+      "prime_pair": [
+        5,
+        14197
+      ]
+    },
+    {
+      "n": 14204,
+      "prime_pair": [
+        7,
+        14197
+      ]
+    },
+    {
+      "n": 14206,
+      "prime_pair": [
+        29,
+        14177
+      ]
+    },
+    {
+      "n": 14208,
+      "prime_pair": [
+        11,
+        14197
+      ]
+    },
+    {
+      "n": 14210,
+      "prime_pair": [
+        3,
+        14207
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.0003093997947871685,
+  "createdAt": "2026-12-02T15:28:31+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-02/runs",
+  "references": [
+    {
+      "title": "History",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture#History",
+      "excerpt": "On 7 June 1742, the Prussian mathematician Christian Goldbach wrote a letter to Leonhard Euler (letter XLIII),[2] in which he proposed the following conjecture:"
+    },
+    {
+      "title": "Early life and education",
+      "url": "https://en.wikipedia.org/wiki/Harald_Helfgott#Early_life_and_education",
+      "excerpt": "Helfgott was born on 25 November 1977 in Lima, Peru.[1][5] He graduated from Brandeis University in 1998 (BA, summa cum laude).[1] He received his Ph.D. from Princeton University in 2003 under the direction of Henryk Iwaniec and Peter Sarnak,[1][2] with the thesis Root numbers and the parity problem.[6]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Harald_Helfgott",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
