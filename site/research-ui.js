@@ -121,7 +121,7 @@
         <div class="chalk-equation">n² + n + 41</div>
         <p>This expression gives a prime for every integer from 0 to 39. At <strong>n = 40</strong>, it gives <strong>1681 = 41²</strong>. One input is enough to overturn the claim that it always produces primes.</p>
       </figure>
-      <p class="chalk-method">Selected notebook entries will be checked for accuracy and reuse rights. We plan to evaluate Chalk on separate problem families and publish the weights and evaluation notes on Hugging Face.</p>
+      <p class="chalk-method">Selected notebook entries will be checked for accuracy and reuse rights. We plan to evaluate Chalk on separate problem families and publish the weights and evaluation notes on GitHub.</p>
       ${link('chalk/','Explore Chalk <span aria-hidden="true">→</span>','chalk-link')}
     </section>
     <section class="protocol-index" aria-labelledby="protocol-index-title"><h2 id="protocol-index-title">Protocol documentation</h2>
@@ -188,7 +188,7 @@
   <article><h3>Review the reasoning</h3><p>Check reproducibility and permission to reuse the material. Distinguish a finite observation, a counterexample to a proposed argument and a proof of the full statement.</p></article>
   <article><h3>Test transfer</h3><p>Evaluate on separate problem families to test whether a learned technique still works when the examples and assumptions change.</p></article></div></section>
   <section class="chalk-release" aria-labelledby="chalk-release-title">
-    <div class="chalk-release-heading"><h2 id="chalk-release-title">Open release</h2><p>Planned for Hugging Face</p></div>
+    <div class="chalk-release-heading"><h2 id="chalk-release-title">Open release</h2><p>Planned for GitHub</p></div>
     <div class="chalk-release-body"><p>The first Chalk release will include model weights, the license, training-data notes and evaluation results.</p><p class="release-status">Model weights and benchmark results have yet to be published.</p></div>
     <div class="chalk-release-links">${link('docs/#chalk','Read about Chalk in the handbook')}<a href="https://x.com/mathumotech" target="_blank" rel="noopener noreferrer">Project updates on X <span aria-hidden="true">↗</span></a></div>
   </section>`;
