@@ -1,0 +1,227 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:39:02.188089+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Legendre%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:39:04.959426+00:00",
+      "kind": "open",
+      "text": "prime number",
+      "url": "https://en.wikipedia.org/wiki/Prime_number"
+    },
+    {
+      "at": "2026-12-02T15:39:07.229619+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:39:21.197963+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 4776 through 4799.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:39:28.491011+00:00",
+      "kind": "check",
+      "text": "Repeated case 4799 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Legendre's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Find a prime strictly between consecutive squares.",
+      "The model selected case 4799 for closer inspection. Its recorded output was {\"n\": 4800, \"first_prime\": 23040023, \"inside\": true}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-04",
+  "model": {
+    "problem": "Legendre's conjecture",
+    "repo": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "9eadc66189c7641e1ddd226b8267a9119b2ce2d4",
+    "file": "Qwen2.5-1.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+    "model": "Qwen2.5-1.5B-Instruct"
+  },
+  "problem": "Legendre's conjecture",
+  "task": "Find a prime strictly between consecutive squares.",
+  "prompt": "You are the Mathumo research planner studying Legendre's conjecture. Task: Find a prime strictly between consecutive squares. Previous batch summary: Computed case indices 4752 through 4775. {'n': 4776, 'first_prime': 22810189, 'inside': True}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): It follows from a result by Ingham that for all sufficiently large \n𝑛\n, there is a prime between the consecutive cubes \n𝑛\n3\n and \n(\n𝑛\n+\n1\n)\n3\n.[7][8] Dudek proved that this holds for all \n𝑛\n≥\n𝑒\n𝑒\n33.217\n≈\n1.01\n⋅\n1\n0\n115809466034000\n.[9] From around 1550 BC, the Rhind Mathematical Papyrus has Egyptian fraction expansions of different forms for fractions with prime and composite denominators.[a][12] However, the earliest surviving records of the study of prime numbers come from the ancient Greek mathematicians, who called them prōtos arithmòs (πρῶτος ἀριθμὸς). Euclid's Elements (c.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Legendre's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 4797, \"first_prime\": 23011211, \"inside\": true}\nB: {\"n\": 4798, \"first_prime\": 23020831, \"inside\": true}\nC: {\"n\": 4799, \"first_prime\": 23030407, \"inside\": true}\nD: {\"n\": 4800, \"first_prime\": 23040023, \"inside\": true}\nChoice:",
+    "decision": "D",
+    "index": 4799,
+    "rechecked": [
+      {
+        "index": 4798,
+        "result": {
+          "n": 4799,
+          "first_prime": 23030407,
+          "inside": true
+        }
+      },
+      {
+        "index": 4799,
+        "result": {
+          "n": 4800,
+          "first_prime": 23040023,
+          "inside": true
+        }
+      },
+      {
+        "index": 4800,
+        "result": {
+          "n": 4801,
+          "first_prime": 23049613,
+          "inside": true
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 4776,
+  "caseIndexEndExclusive": 4800,
+  "cases": [
+    {
+      "n": 4777,
+      "first_prime": 22819777,
+      "inside": true
+    },
+    {
+      "n": 4778,
+      "first_prime": 22829297,
+      "inside": true
+    },
+    {
+      "n": 4779,
+      "first_prime": 22838843,
+      "inside": true
+    },
+    {
+      "n": 4780,
+      "first_prime": 22848401,
+      "inside": true
+    },
+    {
+      "n": 4781,
+      "first_prime": 22857973,
+      "inside": true
+    },
+    {
+      "n": 4782,
+      "first_prime": 22867531,
+      "inside": true
+    },
+    {
+      "n": 4783,
+      "first_prime": 22877093,
+      "inside": true
+    },
+    {
+      "n": 4784,
+      "first_prime": 22886657,
+      "inside": true
+    },
+    {
+      "n": 4785,
+      "first_prime": 22896233,
+      "inside": true
+    },
+    {
+      "n": 4786,
+      "first_prime": 22905797,
+      "inside": true
+    },
+    {
+      "n": 4787,
+      "first_prime": 22915381,
+      "inside": true
+    },
+    {
+      "n": 4788,
+      "first_prime": 22924949,
+      "inside": true
+    },
+    {
+      "n": 4789,
+      "first_prime": 22934533,
+      "inside": true
+    },
+    {
+      "n": 4790,
+      "first_prime": 22944121,
+      "inside": true
+    },
+    {
+      "n": 4791,
+      "first_prime": 22953709,
+      "inside": true
+    },
+    {
+      "n": 4792,
+      "first_prime": 22963279,
+      "inside": true
+    },
+    {
+      "n": 4793,
+      "first_prime": 22972853,
+      "inside": true
+    },
+    {
+      "n": 4794,
+      "first_prime": 22982437,
+      "inside": true
+    },
+    {
+      "n": 4795,
+      "first_prime": 22992043,
+      "inside": true
+    },
+    {
+      "n": 4796,
+      "first_prime": 23001617,
+      "inside": true
+    },
+    {
+      "n": 4797,
+      "first_prime": 23011211,
+      "inside": true
+    },
+    {
+      "n": 4798,
+      "first_prime": 23020831,
+      "inside": true
+    },
+    {
+      "n": 4799,
+      "first_prime": 23030407,
+      "inside": true
+    },
+    {
+      "n": 4800,
+      "first_prime": 23040023,
+      "inside": true
+    }
+  ],
+  "cpuWallSeconds": 0.012819299474358559,
+  "createdAt": "2026-12-02T15:39:28+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-04/runs",
+  "references": [
+    {
+      "title": "Partial results",
+      "url": "https://en.wikipedia.org/wiki/Legendre%27s_conjecture#Partial_results",
+      "excerpt": "It follows from a result by Ingham that for all sufficiently large \n𝑛\n, there is a prime between the consecutive cubes \n𝑛\n3\n and \n(\n𝑛\n+\n1\n)\n3\n.[7][8] Dudek proved that this holds for all \n𝑛\n≥\n𝑒\n𝑒\n33.217\n≈\n1.01\n⋅\n1\n0\n115809466034000\n.[9]"
+    },
+    {
+      "title": "History",
+      "url": "https://en.wikipedia.org/wiki/Prime_number#History",
+      "excerpt": "From around 1550 BC, the Rhind Mathematical Papyrus has Egyptian fraction expansions of different forms for fractions with prime and composite denominators.[a][12] However, the earliest surviving records of the study of prime numbers come from the ancient Greek mathematicians, who called them prōtos arithmòs (πρῶτος ἀριθμὸς). Euclid's Elements (c. 300 BC) proves the infinitude of primes and the fundamental theorem of"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Prime_number",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
