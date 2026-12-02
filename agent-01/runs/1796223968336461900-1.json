@@ -1,0 +1,132 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:06:08.336470+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:06:10.595817+00:00",
+      "kind": "open",
+      "text": "graph",
+      "url": "https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)"
+    },
+    {
+      "at": "2026-12-02T15:06:15.251729+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:06:18.695582+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 2694 through 2699.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:06:21.436771+00:00",
+      "kind": "check",
+      "text": "Repeated case 2699 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 2699 for closer inspection. Its recorded output was {\"n\": 2701, \"steps\": 115, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 2670 through 2693. {'n': 2695, 'steps': 27, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 .",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 2698, \"steps\": 115, \"terminal\": 1}\nB: {\"n\": 2699, \"steps\": 66, \"terminal\": 1}\nC: {\"n\": 2700, \"steps\": 115, \"terminal\": 1}\nD: {\"n\": 2701, \"steps\": 115, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 2699,
+    "rechecked": [
+      {
+        "index": 2698,
+        "result": {
+          "n": 2700,
+          "steps": 115,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 2699,
+        "result": {
+          "n": 2701,
+          "steps": 115,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 2700,
+        "result": {
+          "n": 2702,
+          "steps": 159,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 2694,
+  "caseIndexEndExclusive": 2700,
+  "cases": [
+    {
+      "n": 2696,
+      "steps": 115,
+      "terminal": 1
+    },
+    {
+      "n": 2697,
+      "steps": 159,
+      "terminal": 1
+    },
+    {
+      "n": 2698,
+      "steps": 115,
+      "terminal": 1
+    },
+    {
+      "n": 2699,
+      "steps": 66,
+      "terminal": 1
+    },
+    {
+      "n": 2700,
+      "steps": 115,
+      "terminal": 1
+    },
+    {
+      "n": 2701,
+      "steps": 115,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.0001449005212634802,
+  "createdAt": "2026-12-02T15:06:21+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Collatz_conjecture",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}

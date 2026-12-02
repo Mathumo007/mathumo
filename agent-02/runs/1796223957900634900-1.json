@@ -1,0 +1,276 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:05:57.900644+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:05:59.820236+00:00",
+      "kind": "open",
+      "text": "constraints",
+      "url": "https://en.wikipedia.org/wiki/Constraint_(mathematics)"
+    },
+    {
+      "at": "2026-12-02T15:06:04.458494+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:06:07.394206+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 4560 through 4583.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:06:10.227161+00:00",
+      "kind": "check",
+      "text": "Repeated case 4582 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Goldbach's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Find a prime-pair witness for each even integer.",
+      "The model selected case 4582 for closer inspection. Its recorded output was {\"n\": 9168, \"prime_pair\": [7, 9161]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-02",
+  "model": {
+    "problem": "Goldbach's conjecture",
+    "repo": "bartowski/SmolLM2-360M-Instruct-GGUF",
+    "revision": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+    "file": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+    "sha256": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2",
+    "model": "SmolLM2-360M-Instruct"
+  },
+  "problem": "Goldbach's conjecture",
+  "task": "Find a prime-pair witness for each even integer.",
+  "prompt": "You are the Mathumo research planner studying Goldbach's conjecture. Task: Find a prime-pair witness for each even integer. Previous batch summary: Computed case indices 4536 through 4559. {'n': 9120, 'prime_pair': [11, 9109]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): On 7 June 1742, the Prussian mathematician Christian Goldbach wrote a letter to Leonhard Euler (letter XLIII),[2] in which he proposed the following conjecture:",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Goldbach's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 9164, \"prime_pair\": [3, 9161]}\nB: {\"n\": 9166, \"prime_pair\": [5, 9161]}\nC: {\"n\": 9168, \"prime_pair\": [7, 9161]}\nD: {\"n\": 9170, \"prime_pair\": [13, 9157]}\nChoice:",
+    "decision": "C",
+    "index": 4582,
+    "rechecked": [
+      {
+        "index": 4581,
+        "result": {
+          "n": 9166,
+          "prime_pair": [
+            5,
+            9161
+          ]
+        }
+      },
+      {
+        "index": 4582,
+        "result": {
+          "n": 9168,
+          "prime_pair": [
+            7,
+            9161
+          ]
+        }
+      },
+      {
+        "index": 4583,
+        "result": {
+          "n": 9170,
+          "prime_pair": [
+            13,
+            9157
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 4560,
+  "caseIndexEndExclusive": 4584,
+  "cases": [
+    {
+      "n": 9124,
+      "prime_pair": [
+        83,
+        9041
+      ]
+    },
+    {
+      "n": 9126,
+      "prime_pair": [
+        17,
+        9109
+      ]
+    },
+    {
+      "n": 9128,
+      "prime_pair": [
+        19,
+        9109
+      ]
+    },
+    {
+      "n": 9130,
+      "prime_pair": [
+        3,
+        9127
+      ]
+    },
+    {
+      "n": 9132,
+      "prime_pair": [
+        5,
+        9127
+      ]
+    },
+    {
+      "n": 9134,
+      "prime_pair": [
+        7,
+        9127
+      ]
+    },
+    {
+      "n": 9136,
+      "prime_pair": [
+        3,
+        9133
+      ]
+    },
+    {
+      "n": 9138,
+      "prime_pair": [
+        5,
+        9133
+      ]
+    },
+    {
+      "n": 9140,
+      "prime_pair": [
+        3,
+        9137
+      ]
+    },
+    {
+      "n": 9142,
+      "prime_pair": [
+        5,
+        9137
+      ]
+    },
+    {
+      "n": 9144,
+      "prime_pair": [
+        7,
+        9137
+      ]
+    },
+    {
+      "n": 9146,
+      "prime_pair": [
+        13,
+        9133
+      ]
+    },
+    {
+      "n": 9148,
+      "prime_pair": [
+        11,
+        9137
+      ]
+    },
+    {
+      "n": 9150,
+      "prime_pair": [
+        13,
+        9137
+      ]
+    },
+    {
+      "n": 9152,
+      "prime_pair": [
+        19,
+        9133
+      ]
+    },
+    {
+      "n": 9154,
+      "prime_pair": [
+        3,
+        9151
+      ]
+    },
+    {
+      "n": 9156,
+      "prime_pair": [
+        5,
+        9151
+      ]
+    },
+    {
+      "n": 9158,
+      "prime_pair": [
+        7,
+        9151
+      ]
+    },
+    {
+      "n": 9160,
+      "prime_pair": [
+        3,
+        9157
+      ]
+    },
+    {
+      "n": 9162,
+      "prime_pair": [
+        5,
+        9157
+      ]
+    },
+    {
+      "n": 9164,
+      "prime_pair": [
+        3,
+        9161
+      ]
+    },
+    {
+      "n": 9166,
+      "prime_pair": [
+        5,
+        9161
+      ]
+    },
+    {
+      "n": 9168,
+      "prime_pair": [
+        7,
+        9161
+      ]
+    },
+    {
+      "n": 9170,
+      "prime_pair": [
+        13,
+        9157
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.000299699604511261,
+  "createdAt": "2026-12-02T15:06:10+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-02/runs",
+  "references": [
+    {
+      "title": "History",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture#History",
+      "excerpt": "On 7 June 1742, the Prussian mathematician Christian Goldbach wrote a letter to Leonhard Euler (letter XLIII),[2] in which he proposed the following conjecture:"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}

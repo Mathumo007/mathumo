@@ -1,0 +1,200 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:06:26.295983+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Twin_prime"
+    },
+    {
+      "at": "2026-12-02T15:06:30.339930+00:00",
+      "kind": "open",
+      "text": "Viggo Brun",
+      "url": "https://en.wikipedia.org/wiki/Viggo_Brun"
+    },
+    {
+      "at": "2026-12-02T15:06:33.031475+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:06:39.037059+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 2970 through 2993.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:06:41.476664+00:00",
+      "kind": "check",
+      "text": "Repeated case 2991 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Twin prime conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Scan consecutive odd starting points for twin-prime pairs.",
+      "The model selected case 2991 for closer inspection. Its recorded output was {\"start\": 5985, \"twin\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-03",
+  "model": {
+    "problem": "Twin prime conjecture",
+    "repo": "bartowski/Llama-3.2-1B-Instruct-GGUF",
+    "revision": "067b946cf014b7c697f3654f621d577a3e3afd1c",
+    "file": "Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+    "sha256": "6f85a640a97cf2bf5b8e764087b1e83da0fdb51d7c9fab7d0fece9385611df83",
+    "model": "Llama-3.2-1B-Instruct"
+  },
+  "problem": "Twin prime conjecture",
+  "task": "Scan consecutive odd starting points for twin-prime pairs.",
+  "prompt": "You are the Mathumo research planner studying Twin prime conjecture. Task: Scan consecutive odd starting points for twin-prime pairs. Previous batch summary: Computed case indices 2964 through 2969. {'start': 5937, 'twin': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Usually the pair (2, 3) is not considered to be a pair of twin primes.[6] Since 2 is the only even prime, this pair is the only pair of prime numbers that differ by one; thus twin primes are as closely spaced as possible for any other two primes. Brun was born at Lier in Buskerud, Norway. He studied at the University of Oslo and began research at the University of Göttingen in 1910.  In 1923, Brun became a professor at the  Technical University in Trondheim and in 1946 a professor at the University of Oslo.[2]",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Twin prime conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"start\": 5983, \"twin\": false}\nB: {\"start\": 5985, \"twin\": false}\nC: {\"start\": 5987, \"twin\": false}\nD: {\"start\": 5989, \"twin\": false}\nChoice:",
+    "decision": "B",
+    "index": 2991,
+    "rechecked": [
+      {
+        "index": 2990,
+        "result": {
+          "start": 5983,
+          "twin": false
+        }
+      },
+      {
+        "index": 2991,
+        "result": {
+          "start": 5985,
+          "twin": false
+        }
+      },
+      {
+        "index": 2992,
+        "result": {
+          "start": 5987,
+          "twin": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 2970,
+  "caseIndexEndExclusive": 2994,
+  "cases": [
+    {
+      "start": 5943,
+      "twin": false
+    },
+    {
+      "start": 5945,
+      "twin": false
+    },
+    {
+      "start": 5947,
+      "twin": false
+    },
+    {
+      "start": 5949,
+      "twin": false
+    },
+    {
+      "start": 5951,
+      "twin": false
+    },
+    {
+      "start": 5953,
+      "twin": false
+    },
+    {
+      "start": 5955,
+      "twin": false
+    },
+    {
+      "start": 5957,
+      "twin": false
+    },
+    {
+      "start": 5959,
+      "twin": false
+    },
+    {
+      "start": 5961,
+      "twin": false
+    },
+    {
+      "start": 5963,
+      "twin": false
+    },
+    {
+      "start": 5965,
+      "twin": false
+    },
+    {
+      "start": 5967,
+      "twin": false
+    },
+    {
+      "start": 5969,
+      "twin": false
+    },
+    {
+      "start": 5971,
+      "twin": false
+    },
+    {
+      "start": 5973,
+      "twin": false
+    },
+    {
+      "start": 5975,
+      "twin": false
+    },
+    {
+      "start": 5977,
+      "twin": false
+    },
+    {
+      "start": 5979,
+      "twin": false
+    },
+    {
+      "start": 5981,
+      "twin": false
+    },
+    {
+      "start": 5983,
+      "twin": false
+    },
+    {
+      "start": 5985,
+      "twin": false
+    },
+    {
+      "start": 5987,
+      "twin": false
+    },
+    {
+      "start": 5989,
+      "twin": false
+    }
+  ],
+  "cpuWallSeconds": 0.00013729953207075596,
+  "createdAt": "2026-12-02T15:06:41+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-03/runs",
+  "references": [
+    {
+      "title": "Properties",
+      "url": "https://en.wikipedia.org/wiki/Twin_prime#Properties",
+      "excerpt": "Usually the pair (2, 3) is not considered to be a pair of twin primes.[6] Since 2 is the only even prime, this pair is the only pair of prime numbers that differ by one; thus twin primes are as closely spaced as possible for any other two primes."
+    },
+    {
+      "title": "Viggo Brun - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Viggo_Brun",
+      "excerpt": "Brun was born at Lier in Buskerud, Norway. He studied at the University of Oslo and began research at the University of Göttingen in 1910.  In 1923, Brun became a professor at the  Technical University in Trondheim and in 1946 a professor at the University of Oslo.[2]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Viggo_Brun",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
