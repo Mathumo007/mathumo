@@ -1,0 +1,236 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T03:18:54.826514+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Twin prime conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:18:55.383200+00:00",
+      "kind": "search",
+      "text": "Twin prime conjecture prime numbers twin primesconcurrent",
+      "url": "https://html.duckduckgo.com/html/?q=Twin+prime+conjecture+prime+numbers+twin+primesconcurrent"
+    },
+    {
+      "at": "2026-12-02T03:18:57.043537+00:00",
+      "kind": "open",
+      "text": "Twin prime - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Twin_prime"
+    },
+    {
+      "at": "2026-12-02T03:18:57.692337+00:00",
+      "kind": "read",
+      "text": "Twin prime - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Twin_prime"
+    },
+    {
+      "at": "2026-12-02T03:18:57.692369+00:00",
+      "kind": "search",
+      "text": "Twin prime conjecture prime numbers twin primesconcurrent",
+      "url": "https://arxiv.org/search/?query=Twin+prime+conjecture+prime+numbers+twin+primesconcurrent&searchtype=all"
+    },
+    {
+      "at": "2026-12-02T03:18:58.028680+00:00",
+      "kind": "search",
+      "text": "Twin prime conjecture",
+      "url": "https://arxiv.org/search/?query=Twin+prime+conjecture&searchtype=all"
+    },
+    {
+      "at": "2026-12-02T03:18:59.280696+00:00",
+      "kind": "open",
+      "text": "Landau's problems through ratios of $L$-functions",
+      "url": "https://arxiv.org/abs/2611.18825"
+    },
+    {
+      "at": "2026-12-02T03:18:59.601807+00:00",
+      "kind": "read",
+      "text": "Landau's problems through ratios of $L$-functions",
+      "url": "https://arxiv.org/abs/2611.18825"
+    },
+    {
+      "at": "2026-12-02T03:18:59.723988+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:19:01.403240+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 150 through 173.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:19:02.148939+00:00",
+      "kind": "check",
+      "text": "Repeated case 172 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Twin prime conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Scan consecutive odd starting points for twin-prime pairs.",
+      "The model selected case 172 for closer inspection. Its recorded output was {\"start\": 347, \"twin\": true}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-03",
+  "model": {
+    "problem": "Twin prime conjecture",
+    "repo": "bartowski/Llama-3.2-1B-Instruct-GGUF",
+    "revision": "067b946cf014b7c697f3654f621d577a3e3afd1c",
+    "file": "Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+    "sha256": "6f85a640a97cf2bf5b8e764087b1e83da0fdb51d7c9fab7d0fece9385611df83",
+    "model": "Llama-3.2-1B-Instruct"
+  },
+  "problem": "Twin prime conjecture",
+  "task": "Scan consecutive odd starting points for twin-prime pairs.",
+  "prompt": "You are the Mathumo research planner studying Twin prime conjecture. Task: Scan consecutive odd starting points for twin-prime pairs. Previous batch summary: Computed case indices 126 through 149. {'start': 297, 'twin': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): A twin prime is a prime number that is either 2 less or 2 more than another prime number—for example, either member of the twin prime pair (17, 19) or (41, 43). In other words, a twin prime is a prime that has a prime gap of two. Sometimes the term twin prime is used for a pair of twin primes; an alternative name for t Very recently, Lee announced a proof of the Twin Prime Conjecture assuming the Ratios Conjecture for the Riemann zeta function. We obtain conditional asymptotic formulas with power-saving errors for each of Landau's four prime problems. In the function field setting, using Sawin's estimates for factorization functions",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Twin prime conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"start\": 343, \"twin\": false}\nB: {\"start\": 345, \"twin\": false}\nC: {\"start\": 347, \"twin\": true}\nD: {\"start\": 349, \"twin\": false}\nChoice:",
+    "decision": "C",
+    "index": 172,
+    "rechecked": [
+      {
+        "index": 171,
+        "result": {
+          "start": 345,
+          "twin": false
+        }
+      },
+      {
+        "index": 172,
+        "result": {
+          "start": 347,
+          "twin": true
+        }
+      },
+      {
+        "index": 173,
+        "result": {
+          "start": 349,
+          "twin": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 150,
+  "caseIndexEndExclusive": 174,
+  "cases": [
+    {
+      "start": 303,
+      "twin": false
+    },
+    {
+      "start": 305,
+      "twin": false
+    },
+    {
+      "start": 307,
+      "twin": false
+    },
+    {
+      "start": 309,
+      "twin": false
+    },
+    {
+      "start": 311,
+      "twin": true
+    },
+    {
+      "start": 313,
+      "twin": false
+    },
+    {
+      "start": 315,
+      "twin": false
+    },
+    {
+      "start": 317,
+      "twin": false
+    },
+    {
+      "start": 319,
+      "twin": false
+    },
+    {
+      "start": 321,
+      "twin": false
+    },
+    {
+      "start": 323,
+      "twin": false
+    },
+    {
+      "start": 325,
+      "twin": false
+    },
+    {
+      "start": 327,
+      "twin": false
+    },
+    {
+      "start": 329,
+      "twin": false
+    },
+    {
+      "start": 331,
+      "twin": false
+    },
+    {
+      "start": 333,
+      "twin": false
+    },
+    {
+      "start": 335,
+      "twin": false
+    },
+    {
+      "start": 337,
+      "twin": false
+    },
+    {
+      "start": 339,
+      "twin": false
+    },
+    {
+      "start": 341,
+      "twin": false
+    },
+    {
+      "start": 343,
+      "twin": false
+    },
+    {
+      "start": 345,
+      "twin": false
+    },
+    {
+      "start": 347,
+      "twin": true
+    },
+    {
+      "start": 349,
+      "twin": false
+    }
+  ],
+  "cpuWallSeconds": 7.455099996889203e-05,
+  "createdAt": "2026-12-02T03:19:02+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46801546219",
+  "references": [
+    {
+      "title": "Twin prime - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Twin_prime",
+      "excerpt": "A twin prime is a prime number that is either 2 less or 2 more than another prime number—for example, either member of the twin prime pair (17, 19) or (41, 43). In other words, a twin prime is a prime that has a prime gap of two. Sometimes the term twin prime is used for a pair of twin primes; an alternative name for this is prime twin or prime pair.[1][2][3]"
+    },
+    {
+      "title": "Landau's problems through ratios of $L$-functions",
+      "url": "https://arxiv.org/abs/2611.18825",
+      "excerpt": "Very recently, Lee announced a proof of the Twin Prime Conjecture assuming the Ratios Conjecture for the Riemann zeta function. We obtain conditional asymptotic formulas with power-saving errors for each of Landau's four prime problems. In the function field setting, using Sawin's estimates for factorization functions in squarefree progressions and a discriminant cohomology argument, we obtain unconditional Goldbach "
+    }
+  ],
+  "referenceUrl": "https://arxiv.org/abs/2611.18825",
+  "sourceCommit": "2f85313f986d63dbdd3325377349820835ae2691"
+}
