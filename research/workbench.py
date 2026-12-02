@@ -34,7 +34,14 @@ class Workbench:
         self.phase='Opening workbook'
         self.tmp=tempfile.TemporaryDirectory()
         self.pw=sync_playwright().start()
-        self.browser=self.pw.chromium.launch(channel=os.environ.get('MATHUMO_BROWSER','chrome'),headless=bool(os.environ.get('MATHUMO_MEDIA')),args=['--kiosk','--window-position=0,0','--window-size=1000,600','--no-first-run','--disable-session-crashed-bubble'])
+        local_browser=os.environ.get('MATHUMO_BROWSER_ENDPOINT')
+        if os.environ.get('MATHUMO_MEDIA') and (Path(os.environ['MATHUMO_MEDIA']).parent/'shared-browser').exists():
+            local_browser='http://127.0.0.1:18840'
+        self.shared_browser=bool(local_browser)
+        if local_browser:
+            self.browser=self.pw.chromium.connect_over_cdp(local_browser)
+        else:
+            self.browser=self.pw.chromium.launch(channel=os.environ.get('MATHUMO_BROWSER','chrome'),headless=bool(os.environ.get('MATHUMO_MEDIA')),args=['--kiosk','--window-position=0,0','--window-size=1000,600','--no-first-run','--disable-session-crashed-bubble'])
         self.context=self.browser.new_context(viewport={'width':1000,'height':600},
             reduced_motion='reduce')
         self.page=self.context.new_page()
@@ -56,6 +63,17 @@ class Workbench:
             host=urlsplit(route.request.url).hostname or ''
             if route.request.resource_type=='script' or not (host in SCHOLAR_HOSTS or host=='html.duckduckgo.com' or host.endswith('.wikimedia.org')):
                 route.abort()
+            elif os.environ.get('MATHUMO_MEDIA') and route.request.resource_type=='document':
+                result=subprocess.run(['curl.exe','--silent','--show-error','--proto','=https','--connect-timeout','4','--max-time','11','--max-filesize','6500000','--write-out','\n%{http_code}\n%{redirect_url}',route.request.url],capture_output=True)
+                if result.returncode:
+                    route.abort()
+                    return
+                body,status,redirect=result.stdout.rsplit(b'\n',2)
+                headers={'Content-Type':'text/html; charset=utf-8','Content-Security-Policy':"script-src 'none'; object-src 'none'; frame-src 'none'; form-action 'none'"}
+                if redirect:headers['Location']=redirect.decode('utf8')
+                route.fulfill(status=int(status),headers=headers,body=body)
+            elif os.environ.get('MATHUMO_MEDIA') and route.request.resource_type in {'stylesheet','image','font','media'}:
+                route.abort()
             else:route.continue_()
         self.page.route('https://**/*',allowed)
     def research_topic(self,spec,task,run_id):
@@ -66,10 +84,10 @@ class Workbench:
         self.references=[]
         self.reading_frame=None
         try:
-            self.discover(spec['problem'],task)
-        except Exception as error:print('Reference page unavailable:',type(error).__name__,flush=True)
-        if os.environ.get('MATHUMO_MEDIA'):
-            self.broadcast.session.send('Page.stopLoading')
+            if os.environ.get('MATHUMO_MEDIA'):
+                self.follow_sources(task,run_id)
+            else:self.discover(spec['problem'],task)
+        except Exception as error:print('Reference page unavailable:',type(error).__name__,str(error)[:330],flush=True)
         workbook=Path(__file__).with_name('workbench.html').resolve().as_uri()
         for attempt in range(3):
             try:
@@ -91,6 +109,27 @@ class Workbench:
         req=Request(os.environ.get('MATHUMO_COMPLETION','http://127.0.0.1:8889/completion'),data=json.dumps(body).encode(),headers={'Content-Type':'application/json'})
         with urlopen(req,timeout=45) as response:
             return json.load(response)['content'].strip()
+
+    def follow_sources(self,task,run_id):
+        self.event('open','Open the conjecture reference',self.source)
+        response=self.page.goto(self.source,wait_until='domcontentloaded',timeout=25000)
+        if not response or not response.ok:return
+        self.reference=self.read_page('Reading conjecture reference')
+        links=self.page.locator('main p a[href], .mw-parser-output p a[href], section p a[href]').evaluate_all("""els=>els.map(a=>[a.innerText.trim(),a.href]).filter(([t,u])=>t.length>3&&t.length<64&&u.startsWith('https://en.wikipedia.org/wiki/')&&!u.includes('#')&&!u.includes(':',9))""")
+        unique=list(dict((url,title) for title,url in links if url!=self.page.url).items())
+        if not unique:return
+        start=int(run_id.split('-')[0])%len(unique)
+        options=(unique[start:]+unique[:start])[:5]
+        letters='ABCDE'[:len(options)]
+        menu=' '.join(k+' '+title for k,(_,title) in zip(letters,options))
+        decision=self.infer('Choose one linked reference relevant to this task: '+task+'. '+menu+'. Return one letter.','root ::= '+' | '.join('"'+k+'"' for k in letters),2)
+        if decision not in letters or len(decision)!=1:return
+        url,title=options[letters.index(decision)]
+        self.event('open',title,url)
+        response=self.page.goto(url,wait_until='domcontentloaded',timeout=25000)
+        if response and response.ok:
+            self.reference=(self.reference+' '+self.read_page('Reading '+title)).strip()
+            self.source=self.page.url
 
     def discover(self,problem,task):
         import re
@@ -177,7 +216,7 @@ class Workbench:
         if response and response.ok:self.reference=self.read_page('Reading fallback reference')
 
     def read_page(self,phase):
-        paragraphs=self.page.locator('.mw-parser-output p')
+        paragraphs=self.page.locator('.mw-parser-output p, main p, section p')
         headings=self.page.locator('.mw-parser-output h2[id], .mw-parser-output h3[id]')
         options=[(i,title.strip()) for i,title in enumerate(headings.all_text_contents()) if title.strip().lower() not in ('see also','notes','references','external links','contents','further reading')][:4]
         if len(options)>1:
@@ -268,4 +307,5 @@ class Workbench:
             self.context.close()
         finally:
             self.preview_pool.shutdown(wait=True)
-            self.browser.close();self.pw.stop();self.tmp.cleanup()
+            if not self.shared_browser:self.browser.close()
+            self.pw.stop();self.tmp.cleanup()
