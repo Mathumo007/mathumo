@@ -1,0 +1,120 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:17:05.271402+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Lemoine%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:17:06.796758+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:17:07.849236+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 7926 through 7931.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:17:09.289711+00:00",
+      "kind": "check",
+      "text": "Repeated case 7928 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Lemoine's conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Represent odd integers as p + 2q with p and q prime.",
+      "The model selected case 7928 for closer inspection. Its recorded output was {\"n\": 15863, \"p\": 15859, \"q\": 2}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-06",
+  "model": {
+    "problem": "Lemoine's conjecture",
+    "repo": "bartowski/SmolLM2-135M-Instruct-GGUF",
+    "revision": "09816acd5d99df7be770d85ea30822623dab342c",
+    "file": "SmolLM2-135M-Instruct-Q4_K_M.gguf",
+    "sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+    "model": "SmolLM2-135M-Instruct"
+  },
+  "problem": "Lemoine's conjecture",
+  "task": "Represent odd integers as p + 2q with p and q prime.",
+  "prompt": "You are the Mathumo research planner studying Lemoine's conjecture. Task: Represent odd integers as p + 2q with p and q prime. Previous batch summary: Computed case indices 7902 through 7925. {'n': 15851, 'p': 15817, 'q': 17}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Lemoine's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 15863, \"p\": 15859, \"q\": 2}\nB: {\"n\": 15865, \"p\": 15859, \"q\": 3}\nC: {\"n\": 15867, \"p\": 15809, \"q\": 29}\nD: {\"n\": 15869, \"p\": 15859, \"q\": 5}\nChoice:",
+    "decision": "A",
+    "index": 7928,
+    "rechecked": [
+      {
+        "index": 7927,
+        "result": {
+          "n": 15861,
+          "p": 15823,
+          "q": 19
+        }
+      },
+      {
+        "index": 7928,
+        "result": {
+          "n": 15863,
+          "p": 15859,
+          "q": 2
+        }
+      },
+      {
+        "index": 7929,
+        "result": {
+          "n": 15865,
+          "p": 15859,
+          "q": 3
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 7926,
+  "caseIndexEndExclusive": 7932,
+  "cases": [
+    {
+      "n": 15859,
+      "p": 15797,
+      "q": 31
+    },
+    {
+      "n": 15861,
+      "p": 15823,
+      "q": 19
+    },
+    {
+      "n": 15863,
+      "p": 15859,
+      "q": 2
+    },
+    {
+      "n": 15865,
+      "p": 15859,
+      "q": 3
+    },
+    {
+      "n": 15867,
+      "p": 15809,
+      "q": 29
+    },
+    {
+      "n": 15869,
+      "p": 15859,
+      "q": 5
+    }
+  ],
+  "cpuWallSeconds": 0.0001838000025600195,
+  "createdAt": "2026-12-02T15:17:09+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-06/runs",
+  "references": [],
+  "referenceUrl": null,
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
