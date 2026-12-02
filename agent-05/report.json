@@ -1,23 +1,7 @@
 {
-  "cursor": 1080,
-  "steps": 45,
+  "cursor": 1128,
+  "steps": 47,
   "notes": [
-    {
-      "text": "After observing the outputs, the model chose case 933 for a local recheck: {\"n\": 935, \"prime\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/1796184245084625000-1.json"
-    },
-    {
-      "text": "SmolLM2-1.7B-Instruct selected range scan: 24 cases. Check consecutive prime gaps using exact integer arithmetic.",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/1796184275739875600-1.json"
-    },
-    {
-      "text": "After observing the outputs, the model chose case 957 for a local recheck: {\"n\": 959, \"prime\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/1796184275739875600-1.json"
-    },
-    {
-      "text": "SmolLM2-1.7B-Instruct selected range scan: 24 cases. Check consecutive prime gaps using exact integer arithmetic.",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/1796184304539709600-1.json"
-    },
     {
       "text": "After observing the outputs, the model chose case 981 for a local recheck: {\"p\": 983, \"q\": 991, \"gap_test\": true}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/1796184304539709600-1.json"
@@ -53,16 +37,32 @@
     {
       "text": "After observing the outputs, the model chose case 1077 for a local recheck: {\"n\": 1079, \"prime\": false}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/1796184399117775400-1.json"
+    },
+    {
+      "text": "SmolLM2-1.7B-Instruct selected range scan: 24 cases. Check consecutive prime gaps using exact integer arithmetic.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/1796184429081018600-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 1101 for a local recheck: {\"p\": 1103, \"q\": 1109, \"gap_test\": true}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/1796184429081018600-1.json"
+    },
+    {
+      "text": "SmolLM2-1.7B-Instruct selected range scan: 24 cases. Check consecutive prime gaps using exact integer arithmetic.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/1796184445661077400-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 1125 for a local recheck: {\"n\": 1127, \"prime\": false}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/1796184445661077400-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"n\": 1080, \"prime\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/1796184399117775400-1.json"
+      "text": "{\"n\": 1128, \"prime\": false}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/1796184445661077400-1.json"
     },
     {
-      "text": "{\"n\": 1081, \"prime\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/1796184399117775400-1.json"
+      "text": "{\"p\": 1129, \"q\": 1151, \"gap_test\": true}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/1796184445661077400-1.json"
     }
   ],
   "verified": [],
@@ -71,66 +71,67 @@
   "model": "SmolLM2-1.7B-Instruct",
   "task": "Check consecutive prime gaps using exact integer arithmetic.",
   "state": "Researching",
-  "updatedAt": "2026-12-02T04:07:09+00:00",
+  "updatedAt": "2026-12-02T04:08:02+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-05/runs",
-  "lastStepAt": "2026-12-02T04:07:09+00:00",
-  "summary": "Computed case indices 1056 through 1079.",
+  "lastStepAt": "2026-12-02T04:08:02+00:00",
+  "summary": "Computed case indices 1104 through 1127.",
   "lastCases": [
     {
-      "n": 1077,
+      "n": 1125,
       "prime": false
     },
     {
-      "n": 1078,
+      "n": 1126,
       "prime": false
     },
     {
-      "n": 1079,
+      "n": 1127,
       "prime": false
     },
     {
-      "n": 1080,
+      "n": 1128,
       "prime": false
     },
     {
-      "n": 1081,
-      "prime": false
+      "p": 1129,
+      "q": 1151,
+      "gap_test": true
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/1796184399117775400-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-05/runs/1796184445661077400-1.json",
   "lastFocus": {
-    "index": 1077,
+    "index": 1125,
     "observed": {
-      "n": 1079,
+      "n": 1127,
       "prime": false
     },
     "neighbours": [
       {
-        "index": 1076,
+        "index": 1124,
         "result": {
-          "n": 1078,
+          "n": 1126,
           "prime": false
         }
       },
       {
-        "index": 1077,
+        "index": 1125,
         "result": {
-          "n": 1079,
+          "n": 1127,
           "prime": false
         }
       },
       {
-        "index": 1078,
+        "index": 1126,
         "result": {
-          "n": 1080,
+          "n": 1128,
           "prime": false
         }
       }
     ]
   },
   "lastReading": {
-    "title": "Notation",
-    "run": "1796184399117775400-1",
-    "captured": "2026-12-02T04:06:45.514559+00:00"
+    "title": "Special meaning of zero",
+    "run": "1796184445661077400-1",
+    "captured": "2026-12-02T04:07:32.655706+00:00"
   }
 }

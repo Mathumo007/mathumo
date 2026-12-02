@@ -1,0 +1,389 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:06:50.123776+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:06:55.334101+00:00",
+      "kind": "open",
+      "text": "Dirichlet approximation theorem",
+      "url": "https://en.wikipedia.org/wiki/Dirichlet_approximation_theorem"
+    },
+    {
+      "at": "2026-12-02T04:06:57.800955+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:07:17.297375+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1038 through 1061.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:07:29.295481+00:00",
+      "kind": "check",
+      "text": "Repeated case 1059 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Lonely runner / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Construct rational separation times for a three-runner subfamily.",
+      "The model selected case 1059 for closer inspection. Its recorded output was {\"speeds\": [0, 1, 1061], \"witness\": [2122, 6366]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-11",
+  "model": {
+    "problem": "Lonely runner",
+    "repo": "bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
+    "revision": "9cc28b17e86fa2415fcb070f8ee5ec27c965aa61",
+    "file": "DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf",
+    "sha256": "1741e5b2d062b07acf048bf0d2c514dadf2a48f94e2b4aa0cfe069af3838ee2f",
+    "model": "DeepSeek-R1-Distill-Qwen-1.5B"
+  },
+  "problem": "Lonely runner",
+  "task": "Construct rational separation times for a three-runner subfamily.",
+  "prompt": "You are the Mathumo research planner studying Lonely runner. Task: Construct rational separation times for a three-runner subfamily. Previous batch summary: Computed case indices 1014 through 1037. {'speeds': [0, 1, 1037], 'witness': [2074, 6222]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For a given setup of runners, let \n𝛿\n denote the smallest of the runners' maximum distances of loneliness, and the gap of loneliness[11] \n𝛿\n𝑛\n denote the minimum \n𝛿\n across all setups with \n𝑛\n runners. In this notation, the conjecture asserts that \n𝛿\n𝑛\n≥\n1\n/\n𝑛\n, a bound which, if correct, cannot be improved. For example, if the runner to be lonely  The simultaneous version of the Dirichlet's approximation theorem states that given real numbers \n𝛼\n1\n,\n…\n,\n𝛼\n𝑑\n and a natural number \n𝑁\n then there are integers \n𝑝\n1\n,\n…\n,\n𝑝\n𝑑\n,\n𝑞\n∈\nℤ\n,\n1\n≤\n𝑞\n≤\n𝑁\n such that \n|\n𝛼\n𝑖\n−\n𝑝\n𝑖\n𝑞\n|\n≤\n1\n𝑞\n𝑁\n1\n/\n𝑑\n.\n[1]",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Lonely runner. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"speeds\": [0, 1, 1060], \"witness\": [2120, 6360]}\nB: {\"speeds\": [0, 1, 1061], \"witness\": [2122, 6366]}\nC: {\"speeds\": [0, 1, 1062], \"witness\": [2126, 6372]}\nD: {\"speeds\": [0, 1, 1063], \"witness\": [2126, 6378]}\nChoice:",
+    "decision": "B",
+    "index": 1059,
+    "rechecked": [
+      {
+        "index": 1058,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1060
+          ],
+          "witness": [
+            2120,
+            6360
+          ]
+        }
+      },
+      {
+        "index": 1059,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1061
+          ],
+          "witness": [
+            2122,
+            6366
+          ]
+        }
+      },
+      {
+        "index": 1060,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1062
+          ],
+          "witness": [
+            2126,
+            6372
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1038,
+  "caseIndexEndExclusive": 1062,
+  "cases": [
+    {
+      "speeds": [
+        0,
+        1,
+        1040
+      ],
+      "witness": [
+        2080,
+        6240
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1041
+      ],
+      "witness": [
+        2084,
+        6246
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1042
+      ],
+      "witness": [
+        2084,
+        6252
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1043
+      ],
+      "witness": [
+        2086,
+        6258
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1044
+      ],
+      "witness": [
+        2090,
+        6264
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1045
+      ],
+      "witness": [
+        2090,
+        6270
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1046
+      ],
+      "witness": [
+        2092,
+        6276
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1047
+      ],
+      "witness": [
+        2096,
+        6282
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1048
+      ],
+      "witness": [
+        2096,
+        6288
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1049
+      ],
+      "witness": [
+        2098,
+        6294
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1050
+      ],
+      "witness": [
+        2102,
+        6300
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1051
+      ],
+      "witness": [
+        2102,
+        6306
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1052
+      ],
+      "witness": [
+        2104,
+        6312
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1053
+      ],
+      "witness": [
+        2108,
+        6318
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1054
+      ],
+      "witness": [
+        2108,
+        6324
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1055
+      ],
+      "witness": [
+        2110,
+        6330
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1056
+      ],
+      "witness": [
+        2114,
+        6336
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1057
+      ],
+      "witness": [
+        2114,
+        6342
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1058
+      ],
+      "witness": [
+        2116,
+        6348
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1059
+      ],
+      "witness": [
+        2120,
+        6354
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1060
+      ],
+      "witness": [
+        2120,
+        6360
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1061
+      ],
+      "witness": [
+        2122,
+        6366
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1062
+      ],
+      "witness": [
+        2126,
+        6372
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1063
+      ],
+      "witness": [
+        2126,
+        6378
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.050981699489057064,
+  "createdAt": "2026-12-02T04:07:29+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-11/runs",
+  "references": [
+    {
+      "title": "Known results",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture#Known_results",
+      "excerpt": "For a given setup of runners, let \n𝛿\n denote the smallest of the runners' maximum distances of loneliness, and the gap of loneliness[11] \n𝛿\n𝑛\n denote the minimum \n𝛿\n across all setups with \n𝑛\n runners. In this notation, the conjecture asserts that \n𝛿\n𝑛\n≥\n1\n/\n𝑛\n, a bound which, if correct, cannot be improved. For example, if the runner to be lonely is stationary and speeds \n𝑣\n𝑖\n=\n𝑖\n are chosen, then there is no time a"
+    },
+    {
+      "title": "Simultaneous version",
+      "url": "https://en.wikipedia.org/wiki/Dirichlet_approximation_theorem#Simultaneous_version",
+      "excerpt": "The simultaneous version of the Dirichlet's approximation theorem states that given real numbers \n𝛼\n1\n,\n…\n,\n𝛼\n𝑑\n and a natural number \n𝑁\n then there are integers \n𝑝\n1\n,\n…\n,\n𝑝\n𝑑\n,\n𝑞\n∈\nℤ\n,\n1\n≤\n𝑞\n≤\n𝑁\n such that \n|\n𝛼\n𝑖\n−\n𝑝\n𝑖\n𝑞\n|\n≤\n1\n𝑞\n𝑁\n1\n/\n𝑑\n.\n[1]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Dirichlet_approximation_theorem",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

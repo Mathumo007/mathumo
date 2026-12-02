@@ -1,0 +1,164 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:06:50.495812+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:07:00.805385+00:00",
+      "kind": "open",
+      "text": "Andrew Granville",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Granville"
+    },
+    {
+      "at": "2026-12-02T04:07:07.711223+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:07:32.695694+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 204 through 209.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:07:49.748812+00:00",
+      "kind": "check",
+      "text": "Repeated case 209 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "abc conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Search coprime a + b = c triples for small radicals.",
+      "The model selected case 209 for closer inspection. Its recorded output was {\"c\": 212, \"min_radical_witness\": [1, 211, 22366]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-10",
+  "model": {
+    "problem": "abc conjecture",
+    "repo": "bartowski/gemma-2-2b-it-GGUF",
+    "revision": "855f67caed130e1befc571b52bd181be2e858883",
+    "file": "gemma-2-2b-it-Q4_K_M.gguf",
+    "sha256": "e0aee85060f168f0f2d8473d7ea41ce2f3230c1bc1374847505ea599288a7787",
+    "model": "gemma-2-2b-it"
+  },
+  "problem": "abc conjecture",
+  "task": "Search coprime a + b = c triples for small radicals.",
+  "prompt": "You are the Mathumo research planner studying abc conjecture. Task: Search coprime a + b = c triples for small radicals. Previous batch summary: Computed case indices 198 through 203. {'c': 206, 'min_radical_witness': [81, 125, 3090]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): The abc conjecture implies that c can be bounded above by a near-linear function of the radical of abc. Bounds are known that are exponential. Specifically, the following bounds have been proven: Granville received his Bachelor of Arts (Honours) (1983) and his Certificate of Advanced Studies (Distinction) (1984) from Trinity College, Cambridge University. He received his PhD from Queen's University in 1987[1] and was inducted into the Royal Society of Canada in 2006.",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying abc conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"c\": 209, \"min_radical_witness\": [81, 128, 1254]}\nB: {\"c\": 210, \"min_radical_witness\": [1, 209, 43890]}\nC: {\"c\": 211, \"min_radical_witness\": [49, 162, 8862]}\nD: {\"c\": 212, \"min_radical_witness\": [1, 211, 22366]}\nChoice:",
+    "decision": "D",
+    "index": 209,
+    "rechecked": [
+      {
+        "index": 208,
+        "result": {
+          "c": 211,
+          "min_radical_witness": [
+            49,
+            162,
+            8862
+          ]
+        }
+      },
+      {
+        "index": 209,
+        "result": {
+          "c": 212,
+          "min_radical_witness": [
+            1,
+            211,
+            22366
+          ]
+        }
+      },
+      {
+        "index": 210,
+        "result": {
+          "c": 213,
+          "min_radical_witness": [
+            1,
+            212,
+            22578
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 204,
+  "caseIndexEndExclusive": 210,
+  "cases": [
+    {
+      "c": 207,
+      "min_radical_witness": [
+        7,
+        200,
+        4830
+      ]
+    },
+    {
+      "c": 208,
+      "min_radical_witness": [
+        1,
+        207,
+        1794
+      ]
+    },
+    {
+      "c": 209,
+      "min_radical_witness": [
+        81,
+        128,
+        1254
+      ]
+    },
+    {
+      "c": 210,
+      "min_radical_witness": [
+        1,
+        209,
+        43890
+      ]
+    },
+    {
+      "c": 211,
+      "min_radical_witness": [
+        49,
+        162,
+        8862
+      ]
+    },
+    {
+      "c": 212,
+      "min_radical_witness": [
+        1,
+        211,
+        22366
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.0028339996933937073,
+  "createdAt": "2026-12-02T04:07:49+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-10/runs",
+  "references": [
+    {
+      "title": "Theoretical results",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture#Theoretical_results",
+      "excerpt": "The abc conjecture implies that c can be bounded above by a near-linear function of the radical of abc. Bounds are known that are exponential. Specifically, the following bounds have been proven:"
+    },
+    {
+      "title": "Education",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Granville#Education",
+      "excerpt": "Granville received his Bachelor of Arts (Honours) (1983) and his Certificate of Advanced Studies (Distinction) (1984) from Trinity College, Cambridge University. He received his PhD from Queen's University in 1987[1] and was inducted into the Royal Society of Canada in 2006."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Andrew_Granville",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

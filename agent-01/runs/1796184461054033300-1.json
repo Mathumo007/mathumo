@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:07:41.054048+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:07:43.751570+00:00",
+      "kind": "open",
+      "text": "remainder",
+      "url": "https://en.wikipedia.org/wiki/Remainder"
+    },
+    {
+      "at": "2026-12-02T04:07:46.710363+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:07:53.653876+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1050 through 1055.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:07:57.687278+00:00",
+      "kind": "check",
+      "text": "Repeated case 1053 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 1053 for closer inspection. Its recorded output was {\"n\": 1055, \"steps\": 168, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 1044 through 1049. {'n': 1051, 'steps': 93, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . These definitions are also valid if d is negative, for example, in the division of 43 by −5,",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 1054, \"steps\": 80, \"terminal\": 1}\nB: {\"n\": 1055, \"steps\": 168, \"terminal\": 1}\nC: {\"n\": 1056, \"steps\": 31, \"terminal\": 1}\nD: {\"n\": 1057, \"steps\": 80, \"terminal\": 1}\nChoice:",
+    "decision": "B",
+    "index": 1053,
+    "rechecked": [
+      {
+        "index": 1052,
+        "result": {
+          "n": 1054,
+          "steps": 80,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 1053,
+        "result": {
+          "n": 1055,
+          "steps": 168,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 1054,
+        "result": {
+          "n": 1056,
+          "steps": 31,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1050,
+  "caseIndexEndExclusive": 1056,
+  "cases": [
+    {
+      "n": 1052,
+      "steps": 80,
+      "terminal": 1
+    },
+    {
+      "n": 1053,
+      "steps": 80,
+      "terminal": 1
+    },
+    {
+      "n": 1054,
+      "steps": 80,
+      "terminal": 1
+    },
+    {
+      "n": 1055,
+      "steps": 168,
+      "terminal": 1
+    },
+    {
+      "n": 1056,
+      "steps": 31,
+      "terminal": 1
+    },
+    {
+      "n": 1057,
+      "steps": 80,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.0001379998866468668,
+  "createdAt": "2026-12-02T04:07:57+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Examples",
+      "url": "https://en.wikipedia.org/wiki/Remainder#Examples",
+      "excerpt": "These definitions are also valid if d is negative, for example, in the division of 43 by −5,"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Remainder",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

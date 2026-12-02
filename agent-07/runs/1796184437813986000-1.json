@@ -1,0 +1,200 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:07:17.814006+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:07:20.864039+00:00",
+      "kind": "open",
+      "text": "forward difference operator",
+      "url": "https://en.wikipedia.org/wiki/Forward_difference_operator"
+    },
+    {
+      "at": "2026-12-02T04:07:23.151672+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:07:29.390842+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1222 through 1245.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:07:35.615836+00:00",
+      "kind": "check",
+      "text": "Repeated case 1245 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Gilbreath's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Compute leading entries of successive prime-difference rows.",
+      "The model selected case 1245 for closer inspection. Its recorded output was {\"depth\": 1247, \"first_difference\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-07",
+  "model": {
+    "problem": "Gilbreath's conjecture",
+    "repo": "bartowski/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+    "revision": "69a2c192eed24297fb09a34d8ba948b8624cc3e2",
+    "file": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "0128e77564e43d40682f82d7ebe8a9abdf0c24c8f55fa85629f8cc156b1b6560",
+    "model": "Qwen2.5-Coder-0.5B-Instruct"
+  },
+  "problem": "Gilbreath's conjecture",
+  "task": "Compute leading entries of successive prime-difference rows.",
+  "prompt": "You are the Mathumo research planner studying Gilbreath's conjecture. Task: Compute leading entries of successive prime-difference rows. Previous batch summary: Computed case indices 1198 through 1221. {'depth': 1223, 'first_difference': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Computing the absolute value of the difference between term \n𝑛\n and term \n𝑛\n+\n1\n in this sequence yields the sequence Three basic types are commonly considered: forward, backward, and central finite differences.[1][2][3]",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Gilbreath's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"depth\": 1244, \"first_difference\": 1}\nB: {\"depth\": 1245, \"first_difference\": 1}\nC: {\"depth\": 1246, \"first_difference\": 1}\nD: {\"depth\": 1247, \"first_difference\": 1}\nChoice:",
+    "decision": "D",
+    "index": 1245,
+    "rechecked": [
+      {
+        "index": 1244,
+        "result": {
+          "depth": 1246,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 1245,
+        "result": {
+          "depth": 1247,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 1246,
+        "result": {
+          "depth": 1248,
+          "first_difference": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1222,
+  "caseIndexEndExclusive": 1246,
+  "cases": [
+    {
+      "depth": 1224,
+      "first_difference": 1
+    },
+    {
+      "depth": 1225,
+      "first_difference": 1
+    },
+    {
+      "depth": 1226,
+      "first_difference": 1
+    },
+    {
+      "depth": 1227,
+      "first_difference": 1
+    },
+    {
+      "depth": 1228,
+      "first_difference": 1
+    },
+    {
+      "depth": 1229,
+      "first_difference": 1
+    },
+    {
+      "depth": 1230,
+      "first_difference": 1
+    },
+    {
+      "depth": 1231,
+      "first_difference": 1
+    },
+    {
+      "depth": 1232,
+      "first_difference": 1
+    },
+    {
+      "depth": 1233,
+      "first_difference": 1
+    },
+    {
+      "depth": 1234,
+      "first_difference": 1
+    },
+    {
+      "depth": 1235,
+      "first_difference": 1
+    },
+    {
+      "depth": 1236,
+      "first_difference": 1
+    },
+    {
+      "depth": 1237,
+      "first_difference": 1
+    },
+    {
+      "depth": 1238,
+      "first_difference": 1
+    },
+    {
+      "depth": 1239,
+      "first_difference": 1
+    },
+    {
+      "depth": 1240,
+      "first_difference": 1
+    },
+    {
+      "depth": 1241,
+      "first_difference": 1
+    },
+    {
+      "depth": 1242,
+      "first_difference": 1
+    },
+    {
+      "depth": 1243,
+      "first_difference": 1
+    },
+    {
+      "depth": 1244,
+      "first_difference": 1
+    },
+    {
+      "depth": 1245,
+      "first_difference": 1
+    },
+    {
+      "depth": 1246,
+      "first_difference": 1
+    },
+    {
+      "depth": 1247,
+      "first_difference": 1
+    }
+  ],
+  "cpuWallSeconds": 2.8319709997158498,
+  "createdAt": "2026-12-02T04:07:35+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-07/runs",
+  "references": [
+    {
+      "title": "Motivating arithmetic",
+      "url": "https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture#Motivating_arithmetic",
+      "excerpt": "Computing the absolute value of the difference between term \n𝑛\n and term \n𝑛\n+\n1\n in this sequence yields the sequence"
+    },
+    {
+      "title": "Basic types",
+      "url": "https://en.wikipedia.org/wiki/Forward_difference_operator#Basic_types",
+      "excerpt": "Three basic types are commonly considered: forward, backward, and central finite differences.[1][2][3]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Forward_difference_operator",
+  "sourceCommit": "7ee24dabd22920f6d11fe6ee3faea78547cbd3c4"
+}
