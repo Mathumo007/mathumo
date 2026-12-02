@@ -1,15 +1,7 @@
 {
-  "cursor": 174,
-  "steps": 8,
+  "cursor": 198,
+  "steps": 9,
   "notes": [
-    {
-      "text": "After observing the outputs, the model chose case 27 for a local recheck: {\"start\": 57, \"twin\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46688387474-1.json"
-    },
-    {
-      "text": "Llama-3.2-1B-Instruct selected range scan: 24 cases. Scan consecutive odd starting points for twin-prime pairs.",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46695591364-1.json"
-    },
     {
       "text": "After observing the outputs, the model chose case 51 for a local recheck: {\"start\": 105, \"twin\": false}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46695591364-1.json"
@@ -53,16 +45,24 @@
     {
       "text": "After observing the outputs, the model chose case 172 for a local recheck: {\"start\": 347, \"twin\": true}",
       "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46801546219-1.json"
+    },
+    {
+      "text": "Llama-3.2-1B-Instruct selected range scan: 24 cases. Scan consecutive odd starting points for twin-prime pairs.",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46802398631-1.json"
+    },
+    {
+      "text": "After observing the outputs, the model chose case 195 for a local recheck: {\"start\": 393, \"twin\": false}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46802398631-1.json"
     }
   ],
   "findings": [
     {
-      "text": "{\"start\": 347, \"twin\": true}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46801546219-1.json"
+      "text": "{\"start\": 395, \"twin\": false}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46802398631-1.json"
     },
     {
-      "text": "{\"start\": 349, \"twin\": false}",
-      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46801546219-1.json"
+      "text": "{\"start\": 397, \"twin\": false}",
+      "source": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46802398631-1.json"
     }
   ],
   "verified": [],
@@ -70,59 +70,59 @@
   "conjecture": "Twin prime conjecture",
   "model": "Llama-3.2-1B-Instruct",
   "task": "Scan consecutive odd starting points for twin-prime pairs.",
-  "state": "Preparing model",
-  "updatedAt": "2026-12-02T03:25:56+00:00",
+  "state": "Batch complete",
+  "updatedAt": "2026-12-02T03:26:51+00:00",
   "runUrl": "https://github.com/dellmodrun/mathumo/actions/runs/46802398631",
-  "lastStepAt": "2026-12-02T03:19:02+00:00",
-  "summary": "Computed case indices 150 through 173.",
+  "lastStepAt": "2026-12-02T03:26:51+00:00",
+  "summary": "Computed case indices 174 through 197.",
   "lastCases": [
     {
-      "start": 341,
+      "start": 389,
       "twin": false
     },
     {
-      "start": 343,
+      "start": 391,
       "twin": false
     },
     {
-      "start": 345,
+      "start": 393,
       "twin": false
     },
     {
-      "start": 347,
-      "twin": true
+      "start": 395,
+      "twin": false
     },
     {
-      "start": 349,
+      "start": 397,
       "twin": false
     }
   ],
-  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46801546219-1.json",
+  "evidence": "https://github.com/dellmodrun/mathumo/blob/research-data/agent-03/runs/46802398631-1.json",
   "lastFocus": {
-    "index": 172,
+    "index": 195,
     "observed": {
-      "start": 347,
-      "twin": true
+      "start": 393,
+      "twin": false
     },
     "neighbours": [
       {
-        "index": 171,
+        "index": 194,
         "result": {
-          "start": 345,
+          "start": 391,
           "twin": false
         }
       },
       {
-        "index": 172,
+        "index": 195,
         "result": {
-          "start": 347,
-          "twin": true
+          "start": 393,
+          "twin": false
         }
       },
       {
-        "index": 173,
+        "index": 196,
         "result": {
-          "start": 349,
+          "start": 395,
           "twin": false
         }
       }
@@ -130,7 +130,7 @@
   },
   "lastReading": {
     "title": "Landau's problems through ratios of $L$-functions",
-    "run": "46801546219-1",
-    "captured": "2026-12-02T03:18:59.601772+00:00"
+    "run": "46802398631-1",
+    "captured": "2026-12-02T03:26:48.760996+00:00"
   }
 }
