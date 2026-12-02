@@ -1,0 +1,443 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:08:18.483228+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:08:22.368235+00:00",
+      "kind": "open",
+      "text": "conjecture",
+      "url": "https://en.wikipedia.org/wiki/Conjecture"
+    },
+    {
+      "at": "2026-12-02T04:08:24.440386+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:08:34.738178+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1176 through 1199.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:08:44.610745+00:00",
+      "kind": "check",
+      "text": "Repeated case 1197 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Singmaster's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Count occurrences of specific values in Pascal rows.",
+      "The model selected case 1197 for closer inspection. Its recorded output was {\"value\": 1200, \"positions\": [[1200, 1], [1200, 1199]]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-12",
+  "model": {
+    "problem": "Singmaster's conjecture",
+    "repo": "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
+    "revision": "52e7645ba7c309695bec7ac98f4f005b139cf465",
+    "file": "tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+    "sha256": "9fecc3b3cd76bba89d504f29b616eedf7da85b96540e490ca5824d3f7d2776a0",
+    "model": "TinyLlama-1.1B-Chat-v1.0"
+  },
+  "problem": "Singmaster's conjecture",
+  "task": "Count occurrences of specific values in Pascal rows.",
+  "prompt": "You are the Mathumo research planner studying Singmaster's conjecture. Task: Count occurrences of specific values in Pascal rows. Previous batch summary: Computed case indices 1152 through 1175. {'value': 1176, 'positions': [[49, 2], [49, 47], [1176, 1], [1176, 1175]]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Let N(a) be the number of times the number a > 1 appears in Pascal's triangle. In big O notation, the conjecture is: Formal mathematics is based on provable truth. In mathematics, any number of cases supporting a universally quantified conjecture, no matter how large, is insufficient for establishing the conjecture's veracity, since a single counterexample could immediately bring down the conjecture. Mathematical journals sometimes publish the minor results of re",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Singmaster's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"value\": 1199, \"positions\": [[1199, 1], [1199, 1198]]}\nB: {\"value\": 1200, \"positions\": [[1200, 1], [1200, 1199]]}\nC: {\"value\": 1201, \"positions\": [[1201, 1], [1201, 1200]]}\nD: {\"value\": 1202, \"positions\": [[1202, 1], [1202, 1201]]}\nChoice:",
+    "decision": "B",
+    "index": 1197,
+    "rechecked": [
+      {
+        "index": 1196,
+        "result": {
+          "value": 1199,
+          "positions": [
+            [
+              1199,
+              1
+            ],
+            [
+              1199,
+              1198
+            ]
+          ]
+        }
+      },
+      {
+        "index": 1197,
+        "result": {
+          "value": 1200,
+          "positions": [
+            [
+              1200,
+              1
+            ],
+            [
+              1200,
+              1199
+            ]
+          ]
+        }
+      },
+      {
+        "index": 1198,
+        "result": {
+          "value": 1201,
+          "positions": [
+            [
+              1201,
+              1
+            ],
+            [
+              1201,
+              1200
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1176,
+  "caseIndexEndExclusive": 1200,
+  "cases": [
+    {
+      "value": 1179,
+      "positions": [
+        [
+          1179,
+          1
+        ],
+        [
+          1179,
+          1178
+        ]
+      ]
+    },
+    {
+      "value": 1180,
+      "positions": [
+        [
+          1180,
+          1
+        ],
+        [
+          1180,
+          1179
+        ]
+      ]
+    },
+    {
+      "value": 1181,
+      "positions": [
+        [
+          1181,
+          1
+        ],
+        [
+          1181,
+          1180
+        ]
+      ]
+    },
+    {
+      "value": 1182,
+      "positions": [
+        [
+          1182,
+          1
+        ],
+        [
+          1182,
+          1181
+        ]
+      ]
+    },
+    {
+      "value": 1183,
+      "positions": [
+        [
+          1183,
+          1
+        ],
+        [
+          1183,
+          1182
+        ]
+      ]
+    },
+    {
+      "value": 1184,
+      "positions": [
+        [
+          1184,
+          1
+        ],
+        [
+          1184,
+          1183
+        ]
+      ]
+    },
+    {
+      "value": 1185,
+      "positions": [
+        [
+          1185,
+          1
+        ],
+        [
+          1185,
+          1184
+        ]
+      ]
+    },
+    {
+      "value": 1186,
+      "positions": [
+        [
+          1186,
+          1
+        ],
+        [
+          1186,
+          1185
+        ]
+      ]
+    },
+    {
+      "value": 1187,
+      "positions": [
+        [
+          1187,
+          1
+        ],
+        [
+          1187,
+          1186
+        ]
+      ]
+    },
+    {
+      "value": 1188,
+      "positions": [
+        [
+          1188,
+          1
+        ],
+        [
+          1188,
+          1187
+        ]
+      ]
+    },
+    {
+      "value": 1189,
+      "positions": [
+        [
+          1189,
+          1
+        ],
+        [
+          1189,
+          1188
+        ]
+      ]
+    },
+    {
+      "value": 1190,
+      "positions": [
+        [
+          1190,
+          1
+        ],
+        [
+          1190,
+          1189
+        ]
+      ]
+    },
+    {
+      "value": 1191,
+      "positions": [
+        [
+          1191,
+          1
+        ],
+        [
+          1191,
+          1190
+        ]
+      ]
+    },
+    {
+      "value": 1192,
+      "positions": [
+        [
+          1192,
+          1
+        ],
+        [
+          1192,
+          1191
+        ]
+      ]
+    },
+    {
+      "value": 1193,
+      "positions": [
+        [
+          1193,
+          1
+        ],
+        [
+          1193,
+          1192
+        ]
+      ]
+    },
+    {
+      "value": 1194,
+      "positions": [
+        [
+          1194,
+          1
+        ],
+        [
+          1194,
+          1193
+        ]
+      ]
+    },
+    {
+      "value": 1195,
+      "positions": [
+        [
+          1195,
+          1
+        ],
+        [
+          1195,
+          1194
+        ]
+      ]
+    },
+    {
+      "value": 1196,
+      "positions": [
+        [
+          1196,
+          1
+        ],
+        [
+          1196,
+          1195
+        ]
+      ]
+    },
+    {
+      "value": 1197,
+      "positions": [
+        [
+          1197,
+          1
+        ],
+        [
+          1197,
+          1196
+        ]
+      ]
+    },
+    {
+      "value": 1198,
+      "positions": [
+        [
+          1198,
+          1
+        ],
+        [
+          1198,
+          1197
+        ]
+      ]
+    },
+    {
+      "value": 1199,
+      "positions": [
+        [
+          1199,
+          1
+        ],
+        [
+          1199,
+          1198
+        ]
+      ]
+    },
+    {
+      "value": 1200,
+      "positions": [
+        [
+          1200,
+          1
+        ],
+        [
+          1200,
+          1199
+        ]
+      ]
+    },
+    {
+      "value": 1201,
+      "positions": [
+        [
+          1201,
+          1
+        ],
+        [
+          1201,
+          1200
+        ]
+      ]
+    },
+    {
+      "value": 1202,
+      "positions": [
+        [
+          1202,
+          1
+        ],
+        [
+          1202,
+          1201
+        ]
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.019259799970313907,
+  "createdAt": "2026-12-02T04:08:44+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-12/runs",
+  "references": [
+    {
+      "title": "Statement",
+      "url": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture#Statement",
+      "excerpt": "Let N(a) be the number of times the number a > 1 appears in Pascal's triangle. In big O notation, the conjecture is:"
+    },
+    {
+      "title": "Resolution of conjectures",
+      "url": "https://en.wikipedia.org/wiki/Conjecture#Resolution_of_conjectures",
+      "excerpt": "Formal mathematics is based on provable truth. In mathematics, any number of cases supporting a universally quantified conjecture, no matter how large, is insufficient for establishing the conjecture's veracity, since a single counterexample could immediately bring down the conjecture. Mathematical journals sometimes publish the minor results of research teams having extended the search for a counterexample farther t"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Conjecture",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

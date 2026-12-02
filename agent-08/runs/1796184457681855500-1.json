@@ -1,0 +1,227 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:07:37.681865+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Perfect_number"
+    },
+    {
+      "at": "2026-12-02T04:07:47.284756+00:00",
+      "kind": "open",
+      "text": "Augustine of Hippo",
+      "url": "https://en.wikipedia.org/wiki/Augustine_of_Hippo"
+    },
+    {
+      "at": "2026-12-02T04:07:58.217542+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:08:32.690694+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 768 through 791.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:08:47.200247+00:00",
+      "kind": "check",
+      "text": "Repeated case 791 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Odd perfect numbers / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Factor odd candidates and compare divisor sums with twice the candidate.",
+      "The model selected case 791 for closer inspection. Its recorded output was {\"n\": 1585, \"divisor_sum\": 1908, \"perfect\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-08",
+  "model": {
+    "problem": "Odd perfect numbers",
+    "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+    "revision": "5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+    "file": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+    "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff",
+    "model": "Llama-3.2-3B-Instruct"
+  },
+  "problem": "Odd perfect numbers",
+  "task": "Factor odd candidates and compare divisor sums with twice the candidate.",
+  "prompt": "You are the Mathumo research planner studying Odd perfect numbers. Task: Factor odd candidates and compare divisor sums with twice the candidate. Previous batch summary: Computed case indices 744 through 767. {'n': 1537, 'divisor_sum': 1620, 'perfect': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): The sum of proper divisors gives various other kinds of numbers. Numbers where the sum is less than the number itself are called deficient, and where it is greater than the number, abundant. These terms, together with perfect itself, come from Greek numerology. A pair of numbers which are the sum of each other's proper divisors are called amicable, Augustine was born in 354 in the municipium of Thagaste (now Souk Ahras, Algeria) in the Roman province of Numidia.[37][38][39][40][41] His mother, Monica or Monnica,[a] was a devout Christian; his father Patricius was a pagan who converted to Christianity on his deathbed.[42] He had a brother named Navigius and a sister whose name is lost but is c",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Odd perfect numbers. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 1579, \"divisor_sum\": 1580, \"perfect\": false}\nB: {\"n\": 1581, \"divisor_sum\": 2304, \"perfect\": false}\nC: {\"n\": 1583, \"divisor_sum\": 1584, \"perfect\": false}\nD: {\"n\": 1585, \"divisor_sum\": 1908, \"perfect\": false}\nChoice:",
+    "decision": "D",
+    "index": 791,
+    "rechecked": [
+      {
+        "index": 790,
+        "result": {
+          "n": 1583,
+          "divisor_sum": 1584,
+          "perfect": false
+        }
+      },
+      {
+        "index": 791,
+        "result": {
+          "n": 1585,
+          "divisor_sum": 1908,
+          "perfect": false
+        }
+      },
+      {
+        "index": 792,
+        "result": {
+          "n": 1587,
+          "divisor_sum": 2212,
+          "perfect": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 768,
+  "caseIndexEndExclusive": 792,
+  "cases": [
+    {
+      "n": 1539,
+      "divisor_sum": 2420,
+      "perfect": false
+    },
+    {
+      "n": 1541,
+      "divisor_sum": 1632,
+      "perfect": false
+    },
+    {
+      "n": 1543,
+      "divisor_sum": 1544,
+      "perfect": false
+    },
+    {
+      "n": 1545,
+      "divisor_sum": 2496,
+      "perfect": false
+    },
+    {
+      "n": 1547,
+      "divisor_sum": 2016,
+      "perfect": false
+    },
+    {
+      "n": 1549,
+      "divisor_sum": 1550,
+      "perfect": false
+    },
+    {
+      "n": 1551,
+      "divisor_sum": 2304,
+      "perfect": false
+    },
+    {
+      "n": 1553,
+      "divisor_sum": 1554,
+      "perfect": false
+    },
+    {
+      "n": 1555,
+      "divisor_sum": 1872,
+      "perfect": false
+    },
+    {
+      "n": 1557,
+      "divisor_sum": 2262,
+      "perfect": false
+    },
+    {
+      "n": 1559,
+      "divisor_sum": 1560,
+      "perfect": false
+    },
+    {
+      "n": 1561,
+      "divisor_sum": 1792,
+      "perfect": false
+    },
+    {
+      "n": 1563,
+      "divisor_sum": 2088,
+      "perfect": false
+    },
+    {
+      "n": 1565,
+      "divisor_sum": 1884,
+      "perfect": false
+    },
+    {
+      "n": 1567,
+      "divisor_sum": 1568,
+      "perfect": false
+    },
+    {
+      "n": 1569,
+      "divisor_sum": 2096,
+      "perfect": false
+    },
+    {
+      "n": 1571,
+      "divisor_sum": 1572,
+      "perfect": false
+    },
+    {
+      "n": 1573,
+      "divisor_sum": 1862,
+      "perfect": false
+    },
+    {
+      "n": 1575,
+      "divisor_sum": 3224,
+      "perfect": false
+    },
+    {
+      "n": 1577,
+      "divisor_sum": 1680,
+      "perfect": false
+    },
+    {
+      "n": 1579,
+      "divisor_sum": 1580,
+      "perfect": false
+    },
+    {
+      "n": 1581,
+      "divisor_sum": 2304,
+      "perfect": false
+    },
+    {
+      "n": 1583,
+      "divisor_sum": 1584,
+      "perfect": false
+    },
+    {
+      "n": 1585,
+      "divisor_sum": 1908,
+      "perfect": false
+    }
+  ],
+  "cpuWallSeconds": 0.0002678993623703718,
+  "createdAt": "2026-12-02T04:08:47+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-08/runs",
+  "references": [
+    {
+      "title": "Minor results",
+      "url": "https://en.wikipedia.org/wiki/Perfect_number#Minor_results",
+      "excerpt": "The sum of proper divisors gives various other kinds of numbers. Numbers where the sum is less than the number itself are called deficient, and where it is greater than the number, abundant. These terms, together with perfect itself, come from Greek numerology. A pair of numbers which are the sum of each other's proper divisors are called amicable, and larger cycles of numbers are called sociable. A positive integer "
+    },
+    {
+      "title": "Childhood and education",
+      "url": "https://en.wikipedia.org/wiki/Augustine_of_Hippo#Childhood_and_education",
+      "excerpt": "Augustine was born in 354 in the municipium of Thagaste (now Souk Ahras, Algeria) in the Roman province of Numidia.[37][38][39][40][41] His mother, Monica or Monnica,[a] was a devout Christian; his father Patricius was a pagan who converted to Christianity on his deathbed.[42] He had a brother named Navigius and a sister whose name is lost but is conventionally remembered as Perpetua.[43]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

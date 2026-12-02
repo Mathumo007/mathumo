@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:08:29.052160+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:08:32.192215+00:00",
+      "kind": "open",
+      "text": "FRACTRAN",
+      "url": "https://en.wikipedia.org/wiki/FRACTRAN"
+    },
+    {
+      "at": "2026-12-02T04:08:37.061134+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:08:47.800605+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1110 through 1115.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:08:51.779435+00:00",
+      "kind": "check",
+      "text": "Repeated case 1115 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 1115 for closer inspection. Its recorded output was {\"n\": 1117, \"steps\": 44, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 1104 through 1109. {'n': 1111, 'steps': 31, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . Given an initial input of the form 2a × 3b, this program will compute the sequence 2a − 1 × 3b + 1, 2a − 2 × 3b + 2, and so on, until eventually, after a steps, no factors of 2 remain and the product with ⁠\n3\n/\n2\n⁠ no longer yields an integer; the program then stops with a final output of 3a + b. It therefore adds the two integers a and b together.",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 1114, \"steps\": 44, \"terminal\": 1}\nB: {\"n\": 1115, \"steps\": 93, \"terminal\": 1}\nC: {\"n\": 1116, \"steps\": 44, \"terminal\": 1}\nD: {\"n\": 1117, \"steps\": 44, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 1115,
+    "rechecked": [
+      {
+        "index": 1114,
+        "result": {
+          "n": 1116,
+          "steps": 44,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 1115,
+        "result": {
+          "n": 1117,
+          "steps": 44,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 1116,
+        "result": {
+          "n": 1118,
+          "steps": 88,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1110,
+  "caseIndexEndExclusive": 1116,
+  "cases": [
+    {
+      "n": 1112,
+      "steps": 44,
+      "terminal": 1
+    },
+    {
+      "n": 1113,
+      "steps": 137,
+      "terminal": 1
+    },
+    {
+      "n": 1114,
+      "steps": 44,
+      "terminal": 1
+    },
+    {
+      "n": 1115,
+      "steps": 93,
+      "terminal": 1
+    },
+    {
+      "n": 1116,
+      "steps": 44,
+      "terminal": 1
+    },
+    {
+      "n": 1117,
+      "steps": 44,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.00015289965085685253,
+  "createdAt": "2026-12-02T04:08:51+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Creating simple programs",
+      "url": "https://en.wikipedia.org/wiki/FRACTRAN#Creating_simple_programs",
+      "excerpt": "Given an initial input of the form 2a × 3b, this program will compute the sequence 2a − 1 × 3b + 1, 2a − 2 × 3b + 2, and so on, until eventually, after a steps, no factors of 2 remain and the product with ⁠\n3\n/\n2\n⁠ no longer yields an integer; the program then stops with a final output of 3a + b. It therefore adds the two integers a and b together."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/FRACTRAN",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
