@@ -1,0 +1,264 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T03:56:20.820066+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Collatz conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:56:21.498118+00:00",
+      "kind": "search",
+      "text": "Collatz conjecture Collatz conjecture mathematics paper",
+      "url": "https://html.duckduckgo.com/html/?q=Collatz+conjecture+Collatz+conjecture+mathematics+paper"
+    },
+    {
+      "at": "2026-12-02T03:56:37.508461+00:00",
+      "kind": "retry",
+      "text": "Web search interrupted (TimeoutError)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:56:37.508500+00:00",
+      "kind": "search",
+      "text": "Collatz conjecture Collatz conjecture mathematics paper",
+      "url": "https://arxiv.org/search/?query=Collatz+conjecture+Collatz+conjecture+mathematics+paper&searchtype=all"
+    },
+    {
+      "at": "2026-12-02T03:56:41.362878+00:00",
+      "kind": "retry",
+      "text": "arXiv search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:56:41.362919+00:00",
+      "kind": "search",
+      "text": "Collatz conjecture",
+      "url": "https://arxiv.org/search/?query=Collatz+conjecture&searchtype=all"
+    },
+    {
+      "at": "2026-12-02T03:56:41.697592+00:00",
+      "kind": "retry",
+      "text": "arXiv search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:56:41.697682+00:00",
+      "kind": "search",
+      "text": "Collatz conjecture",
+      "url": "https://en.wikipedia.org/w/index.php?title=Special%3ASearch&search=Collatz+conjecture&fulltext=1"
+    },
+    {
+      "at": "2026-12-02T03:56:43.460342+00:00",
+      "kind": "retry",
+      "text": "Wikipedia search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:56:43.460360+00:00",
+      "kind": "fallback",
+      "text": "Search produced no usable source. Open the conjecture reference.",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T03:56:44.453171+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:56:46.380611+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 426 through 449.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:56:48.955153+00:00",
+      "kind": "check",
+      "text": "Repeated case 449 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 449 for closer inspection. Its recorded output was {\"n\": 451, \"steps\": 53, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 402 through 425. {'n': 425, 'steps': 58, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 448, \"steps\": 22, \"terminal\": 1}\nB: {\"n\": 449, \"steps\": 115, \"terminal\": 1}\nC: {\"n\": 450, \"steps\": 53, \"terminal\": 1}\nD: {\"n\": 451, \"steps\": 53, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 449,
+    "rechecked": [
+      {
+        "index": 448,
+        "result": {
+          "n": 450,
+          "steps": 53,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 449,
+        "result": {
+          "n": 451,
+          "steps": 53,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 450,
+        "result": {
+          "n": 452,
+          "steps": 14,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 426,
+  "caseIndexEndExclusive": 450,
+  "cases": [
+    {
+      "n": 428,
+      "steps": 102,
+      "terminal": 1
+    },
+    {
+      "n": 429,
+      "steps": 102,
+      "terminal": 1
+    },
+    {
+      "n": 430,
+      "steps": 102,
+      "terminal": 1
+    },
+    {
+      "n": 431,
+      "steps": 40,
+      "terminal": 1
+    },
+    {
+      "n": 432,
+      "steps": 115,
+      "terminal": 1
+    },
+    {
+      "n": 433,
+      "steps": 27,
+      "terminal": 1
+    },
+    {
+      "n": 434,
+      "steps": 27,
+      "terminal": 1
+    },
+    {
+      "n": 435,
+      "steps": 27,
+      "terminal": 1
+    },
+    {
+      "n": 436,
+      "steps": 115,
+      "terminal": 1
+    },
+    {
+      "n": 437,
+      "steps": 115,
+      "terminal": 1
+    },
+    {
+      "n": 438,
+      "steps": 53,
+      "terminal": 1
+    },
+    {
+      "n": 439,
+      "steps": 53,
+      "terminal": 1
+    },
+    {
+      "n": 440,
+      "steps": 115,
+      "terminal": 1
+    },
+    {
+      "n": 441,
+      "steps": 27,
+      "terminal": 1
+    },
+    {
+      "n": 442,
+      "steps": 115,
+      "terminal": 1
+    },
+    {
+      "n": 443,
+      "steps": 53,
+      "terminal": 1
+    },
+    {
+      "n": 444,
+      "steps": 71,
+      "terminal": 1
+    },
+    {
+      "n": 445,
+      "steps": 71,
+      "terminal": 1
+    },
+    {
+      "n": 446,
+      "steps": 71,
+      "terminal": 1
+    },
+    {
+      "n": 447,
+      "steps": 97,
+      "terminal": 1
+    },
+    {
+      "n": 448,
+      "steps": 22,
+      "terminal": 1
+    },
+    {
+      "n": 449,
+      "steps": 115,
+      "terminal": 1
+    },
+    {
+      "n": 450,
+      "steps": 53,
+      "terminal": 1
+    },
+    {
+      "n": 451,
+      "steps": 53,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.00028569973073899746,
+  "createdAt": "2026-12-02T03:56:48+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-01/runs",
+  "references": [],
+  "referenceUrl": null,
+  "sourceCommit": "86d508003c97c9aff9ae74ebb385964e3c5c675a"
+}

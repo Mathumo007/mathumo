@@ -1,0 +1,264 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T03:55:54.355110+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Perfect cuboid",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:55:55.673409+00:00",
+      "kind": "search",
+      "text": "Perfect cuboid Perfect cuboid search integer",
+      "url": "https://html.duckduckgo.com/html/?q=Perfect+cuboid+Perfect+cuboid+search+integer"
+    },
+    {
+      "at": "2026-12-02T03:56:10.930581+00:00",
+      "kind": "retry",
+      "text": "Web search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:56:10.930619+00:00",
+      "kind": "search",
+      "text": "Perfect cuboid Perfect cuboid search integer",
+      "url": "https://arxiv.org/search/?query=Perfect+cuboid+Perfect+cuboid+search+integer&searchtype=all"
+    },
+    {
+      "at": "2026-12-02T03:56:11.241588+00:00",
+      "kind": "retry",
+      "text": "arXiv search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:56:11.241626+00:00",
+      "kind": "search",
+      "text": "Perfect cuboid",
+      "url": "https://arxiv.org/search/?query=Perfect+cuboid&searchtype=all"
+    },
+    {
+      "at": "2026-12-02T03:56:11.601062+00:00",
+      "kind": "retry",
+      "text": "arXiv search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:56:11.601110+00:00",
+      "kind": "search",
+      "text": "Perfect cuboid",
+      "url": "https://en.wikipedia.org/w/index.php?title=Special%3ASearch&search=Perfect+cuboid&fulltext=1"
+    },
+    {
+      "at": "2026-12-02T03:56:12.627505+00:00",
+      "kind": "retry",
+      "text": "Wikipedia search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:56:12.627534+00:00",
+      "kind": "fallback",
+      "text": "Search produced no usable source. Open the conjecture reference.",
+      "url": "https://en.wikipedia.org/wiki/Euler_brick"
+    },
+    {
+      "at": "2026-12-02T03:56:13.563450+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:56:17.316569+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 480 through 503.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:56:23.745380+00:00",
+      "kind": "check",
+      "text": "Repeated case 502 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Perfect cuboid / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Search integer cuboids by largest edge and test all four diagonals.",
+      "The model selected case 502 for closer inspection. Its recorded output was {\"largest_edge\": 503, \"euler_bricks\": 0, \"perfect_cuboids\": []}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-09",
+  "model": {
+    "problem": "Perfect cuboid",
+    "repo": "bartowski/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "revision": "1af47f78b1f9b0c242fabe43f7a365d5a67f3207",
+    "file": "Qwen2.5-Coder-1.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "f530705d447660a4336c329981af164b471b60b974b1d808d57e8ec9fe23b239",
+    "model": "Qwen2.5-Coder-1.5B-Instruct"
+  },
+  "problem": "Perfect cuboid",
+  "task": "Search integer cuboids by largest edge and test all four diagonals.",
+  "prompt": "You are the Mathumo research planner studying Perfect cuboid. Task: Search integer cuboids by largest edge and test all four diagonals. Previous batch summary: Computed case indices 456 through 479. {'largest_edge': 479, 'euler_bricks': 0, 'perfect_cuboids': []}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Perfect cuboid. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"largest_edge\": 501, \"euler_bricks\": 0, \"perfect_cuboids\": []}\nB: {\"largest_edge\": 502, \"euler_bricks\": 0, \"perfect_cuboids\": []}\nC: {\"largest_edge\": 503, \"euler_bricks\": 0, \"perfect_cuboids\": []}\nD: {\"largest_edge\": 504, \"euler_bricks\": 0, \"perfect_cuboids\": []}\nChoice:",
+    "decision": "C",
+    "index": 502,
+    "rechecked": [
+      {
+        "index": 501,
+        "result": {
+          "largest_edge": 502,
+          "euler_bricks": 0,
+          "perfect_cuboids": []
+        }
+      },
+      {
+        "index": 502,
+        "result": {
+          "largest_edge": 503,
+          "euler_bricks": 0,
+          "perfect_cuboids": []
+        }
+      },
+      {
+        "index": 503,
+        "result": {
+          "largest_edge": 504,
+          "euler_bricks": 0,
+          "perfect_cuboids": []
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 480,
+  "caseIndexEndExclusive": 504,
+  "cases": [
+    {
+      "largest_edge": 481,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 482,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 483,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 484,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 485,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 486,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 487,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 488,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 489,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 490,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 491,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 492,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 493,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 494,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 495,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 496,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 497,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 498,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 499,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 500,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 501,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 502,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 503,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    },
+    {
+      "largest_edge": 504,
+      "euler_bricks": 0,
+      "perfect_cuboids": []
+    }
+  ],
+  "cpuWallSeconds": 0.0038192998617887497,
+  "createdAt": "2026-12-02T03:56:23+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-09/runs",
+  "references": [],
+  "referenceUrl": null,
+  "sourceCommit": "86d508003c97c9aff9ae74ebb385964e3c5c675a"
+}

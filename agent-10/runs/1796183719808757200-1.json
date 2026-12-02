@@ -1,0 +1,201 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T03:55:19.808777+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for abc conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:55:22.859241+00:00",
+      "kind": "search",
+      "text": "abc conjecture abc conjecture abc conjecture-small",
+      "url": "https://html.duckduckgo.com/html/?q=abc+conjecture+abc+conjecture+abc+conjecture-small"
+    },
+    {
+      "at": "2026-12-02T03:55:33.118665+00:00",
+      "kind": "retry",
+      "text": "Web search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:55:33.118744+00:00",
+      "kind": "search",
+      "text": "abc conjecture abc conjecture abc conjecture-small",
+      "url": "https://arxiv.org/search/?query=abc+conjecture+abc+conjecture+abc+conjecture-small&searchtype=all"
+    },
+    {
+      "at": "2026-12-02T03:55:33.473884+00:00",
+      "kind": "retry",
+      "text": "arXiv search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:55:33.473937+00:00",
+      "kind": "search",
+      "text": "abc conjecture",
+      "url": "https://arxiv.org/search/?query=abc+conjecture&searchtype=all"
+    },
+    {
+      "at": "2026-12-02T03:55:33.865666+00:00",
+      "kind": "retry",
+      "text": "arXiv search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:55:33.865735+00:00",
+      "kind": "search",
+      "text": "abc conjecture",
+      "url": "https://en.wikipedia.org/w/index.php?title=Special%3ASearch&search=abc+conjecture&fulltext=1"
+    },
+    {
+      "at": "2026-12-02T03:55:34.863499+00:00",
+      "kind": "retry",
+      "text": "Wikipedia search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:55:34.863524+00:00",
+      "kind": "fallback",
+      "text": "Search produced no usable source. Open the conjecture reference.",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture"
+    },
+    {
+      "at": "2026-12-02T03:55:35.759720+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:55:44.268676+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 114 through 119.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:55:59.040694+00:00",
+      "kind": "check",
+      "text": "Repeated case 119 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "abc conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Search coprime a + b = c triples for small radicals.",
+      "The model selected case 119 for closer inspection. Its recorded output was {\"c\": 122, \"min_radical_witness\": [1, 121, 1342]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-10",
+  "model": {
+    "problem": "abc conjecture",
+    "repo": "bartowski/gemma-2-2b-it-GGUF",
+    "revision": "855f67caed130e1befc571b52bd181be2e858883",
+    "file": "gemma-2-2b-it-Q4_K_M.gguf",
+    "sha256": "e0aee85060f168f0f2d8473d7ea41ce2f3230c1bc1374847505ea599288a7787",
+    "model": "gemma-2-2b-it"
+  },
+  "problem": "abc conjecture",
+  "task": "Search coprime a + b = c triples for small radicals.",
+  "prompt": "You are the Mathumo research planner studying abc conjecture. Task: Search coprime a + b = c triples for small radicals. Previous batch summary: Computed case indices 108 through 113. {'c': 116, 'min_radical_witness': [35, 81, 6090]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying abc conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"c\": 119, \"min_radical_witness\": [11, 108, 7854]}\nB: {\"c\": 120, \"min_radical_witness\": [1, 119, 3570]}\nC: {\"c\": 121, \"min_radical_witness\": [1, 120, 330]}\nD: {\"c\": 122, \"min_radical_witness\": [1, 121, 1342]}\nChoice:",
+    "decision": "D",
+    "index": 119,
+    "rechecked": [
+      {
+        "index": 118,
+        "result": {
+          "c": 121,
+          "min_radical_witness": [
+            1,
+            120,
+            330
+          ]
+        }
+      },
+      {
+        "index": 119,
+        "result": {
+          "c": 122,
+          "min_radical_witness": [
+            1,
+            121,
+            1342
+          ]
+        }
+      },
+      {
+        "index": 120,
+        "result": {
+          "c": 123,
+          "min_radical_witness": [
+            2,
+            121,
+            2706
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 114,
+  "caseIndexEndExclusive": 120,
+  "cases": [
+    {
+      "c": 117,
+      "min_radical_witness": [
+        1,
+        116,
+        2262
+      ]
+    },
+    {
+      "c": 118,
+      "min_radical_witness": [
+        1,
+        117,
+        4602
+      ]
+    },
+    {
+      "c": 119,
+      "min_radical_witness": [
+        11,
+        108,
+        7854
+      ]
+    },
+    {
+      "c": 120,
+      "min_radical_witness": [
+        1,
+        119,
+        3570
+      ]
+    },
+    {
+      "c": 121,
+      "min_radical_witness": [
+        1,
+        120,
+        330
+      ]
+    },
+    {
+      "c": 122,
+      "min_radical_witness": [
+        1,
+        121,
+        1342
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.001384499715641141,
+  "createdAt": "2026-12-02T03:55:59+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-10/runs",
+  "references": [],
+  "referenceUrl": null,
+  "sourceCommit": "86d508003c97c9aff9ae74ebb385964e3c5c675a"
+}

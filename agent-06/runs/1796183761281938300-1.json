@@ -1,0 +1,264 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T03:56:01.281970+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Lemoine's conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:56:01.694850+00:00",
+      "kind": "search",
+      "text": "Lemoine's conjecture prime number ieve ieveprimelemoine",
+      "url": "https://html.duckduckgo.com/html/?q=Lemoine%27s+conjecture+prime+number+ieve+ieveprimelemoine"
+    },
+    {
+      "at": "2026-12-02T03:56:14.449151+00:00",
+      "kind": "retry",
+      "text": "Web search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:56:14.449218+00:00",
+      "kind": "search",
+      "text": "Lemoine's conjecture prime number ieve ieveprimelemoine",
+      "url": "https://arxiv.org/search/?query=Lemoine%27s+conjecture+prime+number+ieve+ieveprimelemoine&searchtype=all"
+    },
+    {
+      "at": "2026-12-02T03:56:14.796556+00:00",
+      "kind": "retry",
+      "text": "arXiv search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:56:14.796619+00:00",
+      "kind": "search",
+      "text": "Lemoine's conjecture",
+      "url": "https://arxiv.org/search/?query=Lemoine%27s+conjecture&searchtype=all"
+    },
+    {
+      "at": "2026-12-02T03:56:15.239149+00:00",
+      "kind": "retry",
+      "text": "arXiv search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:56:15.239251+00:00",
+      "kind": "search",
+      "text": "Lemoine's conjecture",
+      "url": "https://en.wikipedia.org/w/index.php?title=Special%3ASearch&search=Lemoine%27s+conjecture&fulltext=1"
+    },
+    {
+      "at": "2026-12-02T03:56:16.081763+00:00",
+      "kind": "retry",
+      "text": "Wikipedia search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:56:16.081783+00:00",
+      "kind": "fallback",
+      "text": "Search produced no usable source. Open the conjecture reference.",
+      "url": "https://en.wikipedia.org/wiki/Lemoine%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T03:56:16.952492+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:56:17.799712+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 522 through 545.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:56:19.379745+00:00",
+      "kind": "check",
+      "text": "Repeated case 542 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Lemoine's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Represent odd integers as p + 2q with p and q prime.",
+      "The model selected case 542 for closer inspection. Its recorded output was {\"n\": 1091, \"p\": 1087, \"q\": 2}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-06",
+  "model": {
+    "problem": "Lemoine's conjecture",
+    "repo": "bartowski/SmolLM2-135M-Instruct-GGUF",
+    "revision": "09816acd5d99df7be770d85ea30822623dab342c",
+    "file": "SmolLM2-135M-Instruct-Q4_K_M.gguf",
+    "sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+    "model": "SmolLM2-135M-Instruct"
+  },
+  "problem": "Lemoine's conjecture",
+  "task": "Represent odd integers as p + 2q with p and q prime.",
+  "prompt": "You are the Mathumo research planner studying Lemoine's conjecture. Task: Represent odd integers as p + 2q with p and q prime. Previous batch summary: Computed case indices 516 through 521. {'n': 1043, 'p': 1039, 'q': 2}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Lemoine's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 1091, \"p\": 1087, \"q\": 2}\nB: {\"n\": 1093, \"p\": 1087, \"q\": 3}\nC: {\"n\": 1095, \"p\": 1091, \"q\": 2}\nD: {\"n\": 1097, \"p\": 1093, \"q\": 2}\nChoice:",
+    "decision": "A",
+    "index": 542,
+    "rechecked": [
+      {
+        "index": 541,
+        "result": {
+          "n": 1089,
+          "p": 1063,
+          "q": 13
+        }
+      },
+      {
+        "index": 542,
+        "result": {
+          "n": 1091,
+          "p": 1087,
+          "q": 2
+        }
+      },
+      {
+        "index": 543,
+        "result": {
+          "n": 1093,
+          "p": 1087,
+          "q": 3
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 522,
+  "caseIndexEndExclusive": 546,
+  "cases": [
+    {
+      "n": 1051,
+      "p": 1013,
+      "q": 19
+    },
+    {
+      "n": 1053,
+      "p": 1049,
+      "q": 2
+    },
+    {
+      "n": 1055,
+      "p": 1051,
+      "q": 2
+    },
+    {
+      "n": 1057,
+      "p": 1051,
+      "q": 3
+    },
+    {
+      "n": 1059,
+      "p": 1049,
+      "q": 5
+    },
+    {
+      "n": 1061,
+      "p": 1051,
+      "q": 5
+    },
+    {
+      "n": 1063,
+      "p": 1049,
+      "q": 7
+    },
+    {
+      "n": 1065,
+      "p": 1061,
+      "q": 2
+    },
+    {
+      "n": 1067,
+      "p": 1063,
+      "q": 2
+    },
+    {
+      "n": 1069,
+      "p": 1063,
+      "q": 3
+    },
+    {
+      "n": 1071,
+      "p": 1061,
+      "q": 5
+    },
+    {
+      "n": 1073,
+      "p": 1069,
+      "q": 2
+    },
+    {
+      "n": 1075,
+      "p": 1069,
+      "q": 3
+    },
+    {
+      "n": 1077,
+      "p": 1063,
+      "q": 7
+    },
+    {
+      "n": 1079,
+      "p": 1069,
+      "q": 5
+    },
+    {
+      "n": 1081,
+      "p": 1019,
+      "q": 31
+    },
+    {
+      "n": 1083,
+      "p": 1069,
+      "q": 7
+    },
+    {
+      "n": 1085,
+      "p": 1063,
+      "q": 11
+    },
+    {
+      "n": 1087,
+      "p": 1061,
+      "q": 13
+    },
+    {
+      "n": 1089,
+      "p": 1063,
+      "q": 13
+    },
+    {
+      "n": 1091,
+      "p": 1087,
+      "q": 2
+    },
+    {
+      "n": 1093,
+      "p": 1087,
+      "q": 3
+    },
+    {
+      "n": 1095,
+      "p": 1091,
+      "q": 2
+    },
+    {
+      "n": 1097,
+      "p": 1093,
+      "q": 2
+    }
+  ],
+  "cpuWallSeconds": 0.00021209986880421638,
+  "createdAt": "2026-12-02T03:56:19+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-06/runs",
+  "references": [],
+  "referenceUrl": null,
+  "sourceCommit": "86d508003c97c9aff9ae74ebb385964e3c5c675a"
+}

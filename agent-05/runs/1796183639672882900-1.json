@@ -1,0 +1,241 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T03:53:59.672910+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Andrica's conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:54:02.740796+00:00",
+      "kind": "search",
+      "text": "Andrica's conjecture Andrica conjectureprime gapconsecutive primegapexactar-",
+      "url": "https://html.duckduckgo.com/html/?q=Andrica%27s+conjecture+Andrica+conjectureprime+gapconsecutive+primegapexactar-"
+    },
+    {
+      "at": "2026-12-02T03:54:12.963862+00:00",
+      "kind": "retry",
+      "text": "Web search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:54:12.963943+00:00",
+      "kind": "search",
+      "text": "Andrica's conjecture Andrica conjectureprime gapconsecutive primegapexactar-",
+      "url": "https://arxiv.org/search/?query=Andrica%27s+conjecture+Andrica+conjectureprime+gapconsecutive+primegapexactar-&searchtype=all"
+    },
+    {
+      "at": "2026-12-02T03:54:13.293563+00:00",
+      "kind": "retry",
+      "text": "arXiv search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:54:13.293643+00:00",
+      "kind": "search",
+      "text": "Andrica's conjecture",
+      "url": "https://arxiv.org/search/?query=Andrica%27s+conjecture&searchtype=all"
+    },
+    {
+      "at": "2026-12-02T03:54:13.608824+00:00",
+      "kind": "retry",
+      "text": "arXiv search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:54:13.608883+00:00",
+      "kind": "search",
+      "text": "Andrica's conjecture",
+      "url": "https://en.wikipedia.org/w/index.php?title=Special%3ASearch&search=Andrica%27s+conjecture&fulltext=1"
+    },
+    {
+      "at": "2026-12-02T03:54:14.466459+00:00",
+      "kind": "retry",
+      "text": "Wikipedia search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:54:14.466499+00:00",
+      "kind": "fallback",
+      "text": "Search produced no usable source. Open the conjecture reference.",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T03:54:15.041021+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:54:19.079352+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 384 through 407.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:54:23.525228+00:00",
+      "kind": "check",
+      "text": "Repeated case 405 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Andrica's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Check consecutive prime gaps using exact integer arithmetic.",
+      "The model selected case 405 for closer inspection. Its recorded output was {\"n\": 407, \"prime\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-05",
+  "model": {
+    "problem": "Andrica's conjecture",
+    "repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+    "revision": "1f03464768bfcc0319fc50da8ff5fb20b6417ba2",
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "model": "SmolLM2-1.7B-Instruct"
+  },
+  "problem": "Andrica's conjecture",
+  "task": "Check consecutive prime gaps using exact integer arithmetic.",
+  "prompt": "You are the Mathumo research planner studying Andrica's conjecture. Task: Check consecutive prime gaps using exact integer arithmetic. Previous batch summary: Computed case indices 360 through 383. {'p': 383, 'q': 389, 'gap_test': True}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Andrica's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 406, \"prime\": false}\nB: {\"n\": 407, \"prime\": false}\nC: {\"n\": 408, \"prime\": false}\nD: {\"p\": 409, \"q\": 419, \"gap_test\": true}\nChoice:",
+    "decision": "B",
+    "index": 405,
+    "rechecked": [
+      {
+        "index": 404,
+        "result": {
+          "n": 406,
+          "prime": false
+        }
+      },
+      {
+        "index": 405,
+        "result": {
+          "n": 407,
+          "prime": false
+        }
+      },
+      {
+        "index": 406,
+        "result": {
+          "n": 408,
+          "prime": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 384,
+  "caseIndexEndExclusive": 408,
+  "cases": [
+    {
+      "n": 386,
+      "prime": false
+    },
+    {
+      "n": 387,
+      "prime": false
+    },
+    {
+      "n": 388,
+      "prime": false
+    },
+    {
+      "p": 389,
+      "q": 397,
+      "gap_test": true
+    },
+    {
+      "n": 390,
+      "prime": false
+    },
+    {
+      "n": 391,
+      "prime": false
+    },
+    {
+      "n": 392,
+      "prime": false
+    },
+    {
+      "n": 393,
+      "prime": false
+    },
+    {
+      "n": 394,
+      "prime": false
+    },
+    {
+      "n": 395,
+      "prime": false
+    },
+    {
+      "n": 396,
+      "prime": false
+    },
+    {
+      "p": 397,
+      "q": 401,
+      "gap_test": true
+    },
+    {
+      "n": 398,
+      "prime": false
+    },
+    {
+      "n": 399,
+      "prime": false
+    },
+    {
+      "n": 400,
+      "prime": false
+    },
+    {
+      "p": 401,
+      "q": 409,
+      "gap_test": true
+    },
+    {
+      "n": 402,
+      "prime": false
+    },
+    {
+      "n": 403,
+      "prime": false
+    },
+    {
+      "n": 404,
+      "prime": false
+    },
+    {
+      "n": 405,
+      "prime": false
+    },
+    {
+      "n": 406,
+      "prime": false
+    },
+    {
+      "n": 407,
+      "prime": false
+    },
+    {
+      "n": 408,
+      "prime": false
+    },
+    {
+      "p": 409,
+      "q": 419,
+      "gap_test": true
+    }
+  ],
+  "cpuWallSeconds": 0.00016579986549913883,
+  "createdAt": "2026-12-02T03:54:23+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-05/runs",
+  "references": [],
+  "referenceUrl": null,
+  "sourceCommit": "86d508003c97c9aff9ae74ebb385964e3c5c675a"
+}
