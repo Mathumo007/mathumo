@@ -1,0 +1,264 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T03:57:06.048676+00:00",
+      "kind": "plan",
+      "text": "Choose literature search terms for Legendre's conjecture",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:57:07.440510+00:00",
+      "kind": "search",
+      "text": "Legendre's conjecture Legendre conjecture prime between",
+      "url": "https://html.duckduckgo.com/html/?q=Legendre%27s+conjecture+Legendre+conjecture+prime+between"
+    },
+    {
+      "at": "2026-12-02T03:57:17.649680+00:00",
+      "kind": "retry",
+      "text": "Web search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:57:17.649752+00:00",
+      "kind": "search",
+      "text": "Legendre's conjecture Legendre conjecture prime between",
+      "url": "https://arxiv.org/search/?query=Legendre%27s+conjecture+Legendre+conjecture+prime+between&searchtype=all"
+    },
+    {
+      "at": "2026-12-02T03:57:17.958800+00:00",
+      "kind": "retry",
+      "text": "arXiv search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:57:17.958849+00:00",
+      "kind": "search",
+      "text": "Legendre's conjecture",
+      "url": "https://arxiv.org/search/?query=Legendre%27s+conjecture&searchtype=all"
+    },
+    {
+      "at": "2026-12-02T03:57:18.341081+00:00",
+      "kind": "retry",
+      "text": "arXiv search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:57:18.341133+00:00",
+      "kind": "search",
+      "text": "Legendre's conjecture",
+      "url": "https://en.wikipedia.org/w/index.php?title=Special%3ASearch&search=Legendre%27s+conjecture&fulltext=1"
+    },
+    {
+      "at": "2026-12-02T03:57:19.374840+00:00",
+      "kind": "retry",
+      "text": "Wikipedia search interrupted (Error)",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:57:19.374869+00:00",
+      "kind": "fallback",
+      "text": "Search produced no usable source. Open the conjecture reference.",
+      "url": "https://en.wikipedia.org/wiki/Legendre%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T03:57:20.306349+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:57:24.984445+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 480 through 503.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T03:57:31.685948+00:00",
+      "kind": "check",
+      "text": "Repeated case 503 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Legendre's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Find a prime strictly between consecutive squares.",
+      "The model selected case 503 for closer inspection. Its recorded output was {\"n\": 504, \"first_prime\": 254021, \"inside\": true}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-04",
+  "model": {
+    "problem": "Legendre's conjecture",
+    "repo": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "9eadc66189c7641e1ddd226b8267a9119b2ce2d4",
+    "file": "Qwen2.5-1.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+    "model": "Qwen2.5-1.5B-Instruct"
+  },
+  "problem": "Legendre's conjecture",
+  "task": "Find a prime strictly between consecutive squares.",
+  "prompt": "You are the Mathumo research planner studying Legendre's conjecture. Task: Find a prime strictly between consecutive squares. Previous batch summary: Computed case indices 456 through 479. {'n': 480, 'first_prime': 230431, 'inside': True}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Legendre's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 501, \"first_prime\": 251003, \"inside\": true}\nB: {\"n\": 502, \"first_prime\": 252013, \"inside\": true}\nC: {\"n\": 503, \"first_prime\": 253013, \"inside\": true}\nD: {\"n\": 504, \"first_prime\": 254021, \"inside\": true}\nChoice:",
+    "decision": "D",
+    "index": 503,
+    "rechecked": [
+      {
+        "index": 502,
+        "result": {
+          "n": 503,
+          "first_prime": 253013,
+          "inside": true
+        }
+      },
+      {
+        "index": 503,
+        "result": {
+          "n": 504,
+          "first_prime": 254021,
+          "inside": true
+        }
+      },
+      {
+        "index": 504,
+        "result": {
+          "n": 505,
+          "first_prime": 255043,
+          "inside": true
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 480,
+  "caseIndexEndExclusive": 504,
+  "cases": [
+    {
+      "n": 481,
+      "first_prime": 231367,
+      "inside": true
+    },
+    {
+      "n": 482,
+      "first_prime": 232333,
+      "inside": true
+    },
+    {
+      "n": 483,
+      "first_prime": 233293,
+      "inside": true
+    },
+    {
+      "n": 484,
+      "first_prime": 234259,
+      "inside": true
+    },
+    {
+      "n": 485,
+      "first_prime": 235231,
+      "inside": true
+    },
+    {
+      "n": 486,
+      "first_prime": 236207,
+      "inside": true
+    },
+    {
+      "n": 487,
+      "first_prime": 237173,
+      "inside": true
+    },
+    {
+      "n": 488,
+      "first_prime": 238151,
+      "inside": true
+    },
+    {
+      "n": 489,
+      "first_prime": 239137,
+      "inside": true
+    },
+    {
+      "n": 490,
+      "first_prime": 240101,
+      "inside": true
+    },
+    {
+      "n": 491,
+      "first_prime": 241093,
+      "inside": true
+    },
+    {
+      "n": 492,
+      "first_prime": 242069,
+      "inside": true
+    },
+    {
+      "n": 493,
+      "first_prime": 243073,
+      "inside": true
+    },
+    {
+      "n": 494,
+      "first_prime": 244043,
+      "inside": true
+    },
+    {
+      "n": 495,
+      "first_prime": 245029,
+      "inside": true
+    },
+    {
+      "n": 496,
+      "first_prime": 246017,
+      "inside": true
+    },
+    {
+      "n": 497,
+      "first_prime": 247031,
+      "inside": true
+    },
+    {
+      "n": 498,
+      "first_prime": 248021,
+      "inside": true
+    },
+    {
+      "n": 499,
+      "first_prime": 249017,
+      "inside": true
+    },
+    {
+      "n": 500,
+      "first_prime": 250007,
+      "inside": true
+    },
+    {
+      "n": 501,
+      "first_prime": 251003,
+      "inside": true
+    },
+    {
+      "n": 502,
+      "first_prime": 252013,
+      "inside": true
+    },
+    {
+      "n": 503,
+      "first_prime": 253013,
+      "inside": true
+    },
+    {
+      "n": 504,
+      "first_prime": 254021,
+      "inside": true
+    }
+  ],
+  "cpuWallSeconds": 0.001305100042372942,
+  "createdAt": "2026-12-02T03:57:31+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-04/runs",
+  "references": [],
+  "referenceUrl": null,
+  "sourceCommit": "86d508003c97c9aff9ae74ebb385964e3c5c675a"
+}
