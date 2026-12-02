@@ -1,0 +1,426 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:03:49.902712+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:03:54.705651+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:03:58.146405+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 864 through 887.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:04:05.325436+00:00",
+      "kind": "check",
+      "text": "Repeated case 885 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Singmaster's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Count occurrences of specific values in Pascal rows.",
+      "The model selected case 885 for closer inspection. Its recorded output was {\"value\": 888, \"positions\": [[888, 1], [888, 887]]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-12",
+  "model": {
+    "problem": "Singmaster's conjecture",
+    "repo": "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
+    "revision": "52e7645ba7c309695bec7ac98f4f005b139cf465",
+    "file": "tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+    "sha256": "9fecc3b3cd76bba89d504f29b616eedf7da85b96540e490ca5824d3f7d2776a0",
+    "model": "TinyLlama-1.1B-Chat-v1.0"
+  },
+  "problem": "Singmaster's conjecture",
+  "task": "Count occurrences of specific values in Pascal rows.",
+  "prompt": "You are the Mathumo research planner studying Singmaster's conjecture. Task: Count occurrences of specific values in Pascal rows. Previous batch summary: Computed case indices 840 through 863. {'value': 864, 'positions': [[864, 1], [864, 863]]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Singmaster's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"value\": 887, \"positions\": [[887, 1], [887, 886]]}\nB: {\"value\": 888, \"positions\": [[888, 1], [888, 887]]}\nC: {\"value\": 889, \"positions\": [[889, 1], [889, 888]]}\nD: {\"value\": 890, \"positions\": [[890, 1], [890, 889]]}\nChoice:",
+    "decision": "B",
+    "index": 885,
+    "rechecked": [
+      {
+        "index": 884,
+        "result": {
+          "value": 887,
+          "positions": [
+            [
+              887,
+              1
+            ],
+            [
+              887,
+              886
+            ]
+          ]
+        }
+      },
+      {
+        "index": 885,
+        "result": {
+          "value": 888,
+          "positions": [
+            [
+              888,
+              1
+            ],
+            [
+              888,
+              887
+            ]
+          ]
+        }
+      },
+      {
+        "index": 886,
+        "result": {
+          "value": 889,
+          "positions": [
+            [
+              889,
+              1
+            ],
+            [
+              889,
+              888
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 864,
+  "caseIndexEndExclusive": 888,
+  "cases": [
+    {
+      "value": 867,
+      "positions": [
+        [
+          867,
+          1
+        ],
+        [
+          867,
+          866
+        ]
+      ]
+    },
+    {
+      "value": 868,
+      "positions": [
+        [
+          868,
+          1
+        ],
+        [
+          868,
+          867
+        ]
+      ]
+    },
+    {
+      "value": 869,
+      "positions": [
+        [
+          869,
+          1
+        ],
+        [
+          869,
+          868
+        ]
+      ]
+    },
+    {
+      "value": 870,
+      "positions": [
+        [
+          870,
+          1
+        ],
+        [
+          870,
+          869
+        ]
+      ]
+    },
+    {
+      "value": 871,
+      "positions": [
+        [
+          871,
+          1
+        ],
+        [
+          871,
+          870
+        ]
+      ]
+    },
+    {
+      "value": 872,
+      "positions": [
+        [
+          872,
+          1
+        ],
+        [
+          872,
+          871
+        ]
+      ]
+    },
+    {
+      "value": 873,
+      "positions": [
+        [
+          873,
+          1
+        ],
+        [
+          873,
+          872
+        ]
+      ]
+    },
+    {
+      "value": 874,
+      "positions": [
+        [
+          874,
+          1
+        ],
+        [
+          874,
+          873
+        ]
+      ]
+    },
+    {
+      "value": 875,
+      "positions": [
+        [
+          875,
+          1
+        ],
+        [
+          875,
+          874
+        ]
+      ]
+    },
+    {
+      "value": 876,
+      "positions": [
+        [
+          876,
+          1
+        ],
+        [
+          876,
+          875
+        ]
+      ]
+    },
+    {
+      "value": 877,
+      "positions": [
+        [
+          877,
+          1
+        ],
+        [
+          877,
+          876
+        ]
+      ]
+    },
+    {
+      "value": 878,
+      "positions": [
+        [
+          878,
+          1
+        ],
+        [
+          878,
+          877
+        ]
+      ]
+    },
+    {
+      "value": 879,
+      "positions": [
+        [
+          879,
+          1
+        ],
+        [
+          879,
+          878
+        ]
+      ]
+    },
+    {
+      "value": 880,
+      "positions": [
+        [
+          880,
+          1
+        ],
+        [
+          880,
+          879
+        ]
+      ]
+    },
+    {
+      "value": 881,
+      "positions": [
+        [
+          881,
+          1
+        ],
+        [
+          881,
+          880
+        ]
+      ]
+    },
+    {
+      "value": 882,
+      "positions": [
+        [
+          882,
+          1
+        ],
+        [
+          882,
+          881
+        ]
+      ]
+    },
+    {
+      "value": 883,
+      "positions": [
+        [
+          883,
+          1
+        ],
+        [
+          883,
+          882
+        ]
+      ]
+    },
+    {
+      "value": 884,
+      "positions": [
+        [
+          884,
+          1
+        ],
+        [
+          884,
+          883
+        ]
+      ]
+    },
+    {
+      "value": 885,
+      "positions": [
+        [
+          885,
+          1
+        ],
+        [
+          885,
+          884
+        ]
+      ]
+    },
+    {
+      "value": 886,
+      "positions": [
+        [
+          886,
+          1
+        ],
+        [
+          886,
+          885
+        ]
+      ]
+    },
+    {
+      "value": 887,
+      "positions": [
+        [
+          887,
+          1
+        ],
+        [
+          887,
+          886
+        ]
+      ]
+    },
+    {
+      "value": 888,
+      "positions": [
+        [
+          888,
+          1
+        ],
+        [
+          888,
+          887
+        ]
+      ]
+    },
+    {
+      "value": 889,
+      "positions": [
+        [
+          889,
+          1
+        ],
+        [
+          889,
+          888
+        ]
+      ]
+    },
+    {
+      "value": 890,
+      "positions": [
+        [
+          890,
+          1
+        ],
+        [
+          890,
+          889
+        ]
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.0142729002982378,
+  "createdAt": "2026-12-02T04:04:05+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-12/runs",
+  "references": [],
+  "referenceUrl": null,
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

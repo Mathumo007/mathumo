@@ -1,0 +1,159 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:03:38.664598+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:03:48.094080+00:00",
+      "kind": "open",
+      "text": "ABC@Home",
+      "url": "https://en.wikipedia.org/wiki/ABC@Home"
+    },
+    {
+      "at": "2026-12-02T04:03:52.820474+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:04:07.012830+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 180 through 185.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:04:21.853897+00:00",
+      "kind": "check",
+      "text": "Repeated case 185 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "abc conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Search coprime a + b = c triples for small radicals.",
+      "The model selected case 185 for closer inspection. Its recorded output was {\"c\": 188, \"min_radical_witness\": [63, 125, 9870]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-10",
+  "model": {
+    "problem": "abc conjecture",
+    "repo": "bartowski/gemma-2-2b-it-GGUF",
+    "revision": "855f67caed130e1befc571b52bd181be2e858883",
+    "file": "gemma-2-2b-it-Q4_K_M.gguf",
+    "sha256": "e0aee85060f168f0f2d8473d7ea41ce2f3230c1bc1374847505ea599288a7787",
+    "model": "gemma-2-2b-it"
+  },
+  "problem": "abc conjecture",
+  "task": "Search coprime a + b = c triples for small radicals.",
+  "prompt": "You are the Mathumo research planner studying abc conjecture. Task: Search coprime a + b = c triples for small radicals. Previous batch summary: Computed case indices 174 through 179. {'c': 182, 'min_radical_witness': [1, 181, 32942]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): The abc conjecture implies that c can be bounded above by a near-linear function of the radical of abc. Bounds are known that are exponential. Specifically, the following bounds have been proven:",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying abc conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"c\": 185, \"min_radical_witness\": [64, 121, 4070]}\nB: {\"c\": 186, \"min_radical_witness\": [1, 185, 34410]}\nC: {\"c\": 187, \"min_radical_witness\": [25, 162, 5610]}\nD: {\"c\": 188, \"min_radical_witness\": [63, 125, 9870]}\nChoice:",
+    "decision": "D",
+    "index": 185,
+    "rechecked": [
+      {
+        "index": 184,
+        "result": {
+          "c": 187,
+          "min_radical_witness": [
+            25,
+            162,
+            5610
+          ]
+        }
+      },
+      {
+        "index": 185,
+        "result": {
+          "c": 188,
+          "min_radical_witness": [
+            63,
+            125,
+            9870
+          ]
+        }
+      },
+      {
+        "index": 186,
+        "result": {
+          "c": 189,
+          "min_radical_witness": [
+            64,
+            125,
+            210
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 180,
+  "caseIndexEndExclusive": 186,
+  "cases": [
+    {
+      "c": 183,
+      "min_radical_witness": [
+        8,
+        175,
+        12810
+      ]
+    },
+    {
+      "c": 184,
+      "min_radical_witness": [
+        9,
+        175,
+        4830
+      ]
+    },
+    {
+      "c": 185,
+      "min_radical_witness": [
+        64,
+        121,
+        4070
+      ]
+    },
+    {
+      "c": 186,
+      "min_radical_witness": [
+        1,
+        185,
+        34410
+      ]
+    },
+    {
+      "c": 187,
+      "min_radical_witness": [
+        25,
+        162,
+        5610
+      ]
+    },
+    {
+      "c": 188,
+      "min_radical_witness": [
+        63,
+        125,
+        9870
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.0017785001546144485,
+  "createdAt": "2026-12-02T04:04:21+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-10/runs",
+  "references": [
+    {
+      "title": "Theoretical results",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture#Theoretical_results",
+      "excerpt": "The abc conjecture implies that c can be bounded above by a near-linear function of the radical of abc. Bounds are known that are exponential. Specifically, the following bounds have been proven:"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Abc_conjecture",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
