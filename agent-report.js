@@ -68,7 +68,7 @@
   async function showSources(report){
     if(!report.evidence||report.evidence===evidenceURL)return;
     const path=new URL(report.evidence).pathname;
-    const prefix='/dellmodrun/mathumo/blob/research-data/'+agentId+'/runs/';
+    const prefix='/Mathumo007/mathumo/blob/research-data/'+agentId+'/runs/';
     if(!path.startsWith(prefix)||!/^\d+-\d+\.json$/.test(path.slice(prefix.length)))return;
     const key=report.evidence;evidenceURL=key;
     try{
@@ -99,7 +99,7 @@
     render(report);void showSources(report);
     receipt.replaceChildren(document.createTextNode('Report updated '+report.updatedAt+' '));
     const link=document.createElement('a');
-    link.href='https://github.com/dellmodrun/mathumo/tree/research-data/'+agentId+'/runs';
+    link.href='https://github.com/Mathumo007/mathumo/tree/research-data/'+agentId+'/runs';
     link.textContent='Execution archive';receipt.append(link);
   });
 })();

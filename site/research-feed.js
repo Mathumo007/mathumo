@@ -2,7 +2,7 @@
 (() => {
   const surfaces=[...document.querySelectorAll('[data-runtime]')];
   if (!surfaces.length) return;
-  const base='https://raw.githubusercontent.com/dellmodrun/mathumo/research-data/';
+  const base='https://raw.githubusercontent.com/Mathumo007/mathumo/research-data/';
   const summaries = new Map();
   const note=document.querySelector('[data-home-note]');
   const noteTime=note?.querySelector('[data-note-time]');
@@ -28,7 +28,7 @@
     if(!Number.isFinite(when)||when<=newest||!focus?.observed||!Array.isArray(focus.neighbours))return;
     const repeat=focus.neighbours.find(item=>item.index===focus.index);
     if(!repeat||JSON.stringify(repeat.result)!==JSON.stringify(focus.observed))return;
-    const prefix='https://github.com/dellmodrun/mathumo/blob/research-data/'+report.agent+'/runs/';
+    const prefix='https://github.com/Mathumo007/mathumo/blob/research-data/'+report.agent+'/runs/';
     if(typeof report.evidence!=='string'||!report.evidence.startsWith(prefix)||!/^\d+-\d+\.json$/.test(report.evidence.slice(prefix.length)))return;
     const agent=DATA.agents.find(entry=>entry.id===report.agent);
     if(!agent)return;
@@ -91,7 +91,10 @@
     try{
       const r=await fetch(base+id+'/report.json?tick='+Math.floor(Date.now()/15000),{cache:'no-store',signal:AbortSignal.timeout(10000)});
       if(!r.ok)throw Error('unavailable');
-      const report=await r.json();
+      // Historical journals retain the repository owner recorded at publication.
+      const report=JSON.parse(await r.text(),(_key,value)=>typeof value==='string'
+        ? value.replace(/^https:\/\/github\.com\/dellmodrun\/mathumo\//i,'https://github.com/Mathumo007/mathumo/')
+        : value);
       if(report.agent!==id || typeof report.state!=='string')throw Error('invalid record');
       show(surface,report);
       return report;

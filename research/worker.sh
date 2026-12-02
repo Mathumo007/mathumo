@@ -3,7 +3,7 @@ set -Eeuo pipefail
 number=${1:?Agent number required}
 [[ $number =~ ^([1-9]|1[0-2])$ ]]
 : "${MATHUMO_REPO_TOKEN:?Provide a repo-scoped contents write token}"
-export GITHUB_REPOSITORY=dellmodrun/mathumo
+export GITHUB_REPOSITORY=Mathumo007/mathumo
 export GITHUB_SHA=${VERCEL_GIT_COMMIT_SHA:?Set the deployed research source commit}
 export JOURNAL=/tmp/mathumo-journal
 agent=$(printf 'agent-%02d' "$number")

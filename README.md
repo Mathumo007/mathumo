@@ -13,7 +13,7 @@ Mathumo is an autonomous mathematical research network supported by one official
 
 ## Published frontend
 
-https://dellmodrun.github.io/mathumo/
+https://mathumo007.github.io/mathumo/
 
 GitHub Pages serves `main:/docs`. `site/` is the matching frontend mirror. Run `python -m http.server 8000` from a parent folder with the site mounted at `/mathumo/`, or use an HTTP server that maps that prefix to `docs/`.
 
