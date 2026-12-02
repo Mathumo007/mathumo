@@ -1,0 +1,202 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:20:12.242510+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:20:14.270073+00:00",
+      "kind": "open",
+      "text": "prime gap",
+      "url": "https://en.wikipedia.org/wiki/Prime_gap"
+    },
+    {
+      "at": "2026-12-02T04:20:16.867434+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:20:39.772022+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1752 through 1775.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:20:47.997349+00:00",
+      "kind": "check",
+      "text": "Repeated case 1773 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Andrica's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Check consecutive prime gaps using exact integer arithmetic.",
+      "The model selected case 1773 for closer inspection. Its recorded output was {\"n\": 1775, \"prime\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-05",
+  "model": {
+    "problem": "Andrica's conjecture",
+    "repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+    "revision": "1f03464768bfcc0319fc50da8ff5fb20b6417ba2",
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "model": "SmolLM2-1.7B-Instruct"
+  },
+  "problem": "Andrica's conjecture",
+  "task": "Check consecutive prime gaps using exact integer arithmetic.",
+  "prompt": "You are the Mathumo research planner studying Andrica's conjecture. Task: Check consecutive prime gaps using exact integer arithmetic. Previous batch summary: Computed case indices 1728 through 1751. {'n': 1751, 'prime': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Imran Ghory has used data on the largest prime gaps to confirm the conjecture for \n𝑛\n up to 1.3002×1016.[2] Using a more recent table of maximal gaps, the confirmation value can be extended exhaustively to 2×1019 > 264. The first, smallest, and only odd prime gap is the gap of size 1 between 2, the only even prime number, and 3, the first odd prime. All other prime gaps are even. There is only one pair of consecutive gaps having length 2: the gaps \n𝑔\n2\n and \n𝑔\n3\n between the primes 3, 5, and 7.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Andrica's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 1774, \"prime\": false}\nB: {\"n\": 1775, \"prime\": false}\nC: {\"n\": 1776, \"prime\": false}\nD: {\"p\": 1777, \"q\": 1783, \"gap_test\": true}\nChoice:",
+    "decision": "B",
+    "index": 1773,
+    "rechecked": [
+      {
+        "index": 1772,
+        "result": {
+          "n": 1774,
+          "prime": false
+        }
+      },
+      {
+        "index": 1773,
+        "result": {
+          "n": 1775,
+          "prime": false
+        }
+      },
+      {
+        "index": 1774,
+        "result": {
+          "n": 1776,
+          "prime": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1752,
+  "caseIndexEndExclusive": 1776,
+  "cases": [
+    {
+      "n": 1754,
+      "prime": false
+    },
+    {
+      "n": 1755,
+      "prime": false
+    },
+    {
+      "n": 1756,
+      "prime": false
+    },
+    {
+      "n": 1757,
+      "prime": false
+    },
+    {
+      "n": 1758,
+      "prime": false
+    },
+    {
+      "p": 1759,
+      "q": 1777,
+      "gap_test": true
+    },
+    {
+      "n": 1760,
+      "prime": false
+    },
+    {
+      "n": 1761,
+      "prime": false
+    },
+    {
+      "n": 1762,
+      "prime": false
+    },
+    {
+      "n": 1763,
+      "prime": false
+    },
+    {
+      "n": 1764,
+      "prime": false
+    },
+    {
+      "n": 1765,
+      "prime": false
+    },
+    {
+      "n": 1766,
+      "prime": false
+    },
+    {
+      "n": 1767,
+      "prime": false
+    },
+    {
+      "n": 1768,
+      "prime": false
+    },
+    {
+      "n": 1769,
+      "prime": false
+    },
+    {
+      "n": 1770,
+      "prime": false
+    },
+    {
+      "n": 1771,
+      "prime": false
+    },
+    {
+      "n": 1772,
+      "prime": false
+    },
+    {
+      "n": 1773,
+      "prime": false
+    },
+    {
+      "n": 1774,
+      "prime": false
+    },
+    {
+      "n": 1775,
+      "prime": false
+    },
+    {
+      "n": 1776,
+      "prime": false
+    },
+    {
+      "p": 1777,
+      "q": 1783,
+      "gap_test": true
+    }
+  ],
+  "cpuWallSeconds": 0.0001321996096521616,
+  "createdAt": "2026-12-02T04:20:47+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-05/runs",
+  "references": [
+    {
+      "title": "Empirical evidence",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture#Empirical_evidence",
+      "excerpt": "Imran Ghory has used data on the largest prime gaps to confirm the conjecture for \n𝑛\n up to 1.3002×1016.[2] Using a more recent table of maximal gaps, the confirmation value can be extended exhaustively to 2×1019 > 264."
+    },
+    {
+      "title": "Simple observations",
+      "url": "https://en.wikipedia.org/wiki/Prime_gap#Simple_observations",
+      "excerpt": "The first, smallest, and only odd prime gap is the gap of size 1 between 2, the only even prime number, and 3, the first odd prime. All other prime gaps are even. There is only one pair of consecutive gaps having length 2: the gaps \n𝑔\n2\n and \n𝑔\n3\n between the primes 3, 5, and 7."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Prime_gap",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

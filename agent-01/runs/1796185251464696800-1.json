@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:20:51.464717+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:20:54.929256+00:00",
+      "kind": "open",
+      "text": "Fatou components",
+      "url": "https://en.wikipedia.org/wiki/Classification_of_Fatou_components"
+    },
+    {
+      "at": "2026-12-02T04:20:58.859009+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:21:07.525950+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1788 through 1793.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:21:11.641351+00:00",
+      "kind": "check",
+      "text": "Repeated case 1793 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 1793 for closer inspection. Its recorded output was {\"n\": 1795, \"steps\": 68, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 1764 through 1787. {'n': 1789, 'steps': 99, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . The components of the map \n𝑓\n(\n𝑧\n)\n=\n𝑧\n−\n(\n𝑧\n3\n−\n1\n)\n/\n3\n𝑧\n2\n contain the attracting points that are the solutions to \n𝑧\n3\n=\n1\n. This is because the map is the one to use for finding solutions to the equation \n𝑧\n3\n=\n1\n by Newton–Raphson formula. The solutions must naturally be attracting fixed points.",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 1792, \"steps\": 24, \"terminal\": 1}\nB: {\"n\": 1793, \"steps\": 117, \"terminal\": 1}\nC: {\"n\": 1794, \"steps\": 68, \"terminal\": 1}\nD: {\"n\": 1795, \"steps\": 68, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 1793,
+    "rechecked": [
+      {
+        "index": 1792,
+        "result": {
+          "n": 1794,
+          "steps": 68,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 1793,
+        "result": {
+          "n": 1795,
+          "steps": 68,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 1794,
+        "result": {
+          "n": 1796,
+          "steps": 117,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1788,
+  "caseIndexEndExclusive": 1794,
+  "cases": [
+    {
+      "n": 1790,
+      "steps": 99,
+      "terminal": 1
+    },
+    {
+      "n": 1791,
+      "steps": 99,
+      "terminal": 1
+    },
+    {
+      "n": 1792,
+      "steps": 24,
+      "terminal": 1
+    },
+    {
+      "n": 1793,
+      "steps": 117,
+      "terminal": 1
+    },
+    {
+      "n": 1794,
+      "steps": 68,
+      "terminal": 1
+    },
+    {
+      "n": 1795,
+      "steps": 68,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.0002505001612007618,
+  "createdAt": "2026-12-02T04:21:11+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Attracting periodic point",
+      "url": "https://en.wikipedia.org/wiki/Classification_of_Fatou_components#Attracting_periodic_point",
+      "excerpt": "The components of the map \n𝑓\n(\n𝑧\n)\n=\n𝑧\n−\n(\n𝑧\n3\n−\n1\n)\n/\n3\n𝑧\n2\n contain the attracting points that are the solutions to \n𝑧\n3\n=\n1\n. This is because the map is the one to use for finding solutions to the equation \n𝑧\n3\n=\n1\n by Newton–Raphson formula. The solutions must naturally be attracting fixed points."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Classification_of_Fatou_components",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

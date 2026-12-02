@@ -1,0 +1,227 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:19:44.897601+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Perfect_number"
+    },
+    {
+      "at": "2026-12-02T04:19:54.102713+00:00",
+      "kind": "open",
+      "text": "abundant",
+      "url": "https://en.wikipedia.org/wiki/Abundant_number"
+    },
+    {
+      "at": "2026-12-02T04:20:02.778497+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:20:45.044704+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1104 through 1127.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:21:01.380288+00:00",
+      "kind": "check",
+      "text": "Repeated case 1127 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Odd perfect numbers / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Factor odd candidates and compare divisor sums with twice the candidate.",
+      "The model selected case 1127 for closer inspection. Its recorded output was {\"n\": 2257, \"divisor_sum\": 2356, \"perfect\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-08",
+  "model": {
+    "problem": "Odd perfect numbers",
+    "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+    "revision": "5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+    "file": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+    "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff",
+    "model": "Llama-3.2-3B-Instruct"
+  },
+  "problem": "Odd perfect numbers",
+  "task": "Factor odd candidates and compare divisor sums with twice the candidate.",
+  "prompt": "You are the Mathumo research planner studying Odd perfect numbers. Task: Factor odd candidates and compare divisor sums with twice the candidate. Previous batch summary: Computed case indices 1080 through 1103. {'n': 2209, 'divisor_sum': 2257, 'perfect': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): The sum of proper divisors gives various other kinds of numbers. Numbers where the sum is less than the number itself are called deficient, and where it is greater than the number, abundant. These terms, together with perfect itself, come from Greek numerology. A pair of numbers which are the sum of each other's proper divisors are called amicable, An abundant number is a natural number n for which the sum of divisors σ(n) satisfies σ(n) > 2n, or, equivalently, the sum of proper divisors (or aliquot sum) s(n) satisfies s(n) > n.[1]: 84 [2]: 693 [3]: 273 [4]: 185  The abundance of a natural number is the integer σ(n) − 2n (equivalently, s(n) − n).[5]",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Odd perfect numbers. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 2251, \"divisor_sum\": 2252, \"perfect\": false}\nB: {\"n\": 2253, \"divisor_sum\": 3008, \"perfect\": false}\nC: {\"n\": 2255, \"divisor_sum\": 3024, \"perfect\": false}\nD: {\"n\": 2257, \"divisor_sum\": 2356, \"perfect\": false}\nChoice:",
+    "decision": "D",
+    "index": 1127,
+    "rechecked": [
+      {
+        "index": 1126,
+        "result": {
+          "n": 2255,
+          "divisor_sum": 3024,
+          "perfect": false
+        }
+      },
+      {
+        "index": 1127,
+        "result": {
+          "n": 2257,
+          "divisor_sum": 2356,
+          "perfect": false
+        }
+      },
+      {
+        "index": 1128,
+        "result": {
+          "n": 2259,
+          "divisor_sum": 3276,
+          "perfect": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1104,
+  "caseIndexEndExclusive": 1128,
+  "cases": [
+    {
+      "n": 2211,
+      "divisor_sum": 3264,
+      "perfect": false
+    },
+    {
+      "n": 2213,
+      "divisor_sum": 2214,
+      "perfect": false
+    },
+    {
+      "n": 2215,
+      "divisor_sum": 2664,
+      "perfect": false
+    },
+    {
+      "n": 2217,
+      "divisor_sum": 2960,
+      "perfect": false
+    },
+    {
+      "n": 2219,
+      "divisor_sum": 2544,
+      "perfect": false
+    },
+    {
+      "n": 2221,
+      "divisor_sum": 2222,
+      "perfect": false
+    },
+    {
+      "n": 2223,
+      "divisor_sum": 3640,
+      "perfect": false
+    },
+    {
+      "n": 2225,
+      "divisor_sum": 2790,
+      "perfect": false
+    },
+    {
+      "n": 2227,
+      "divisor_sum": 2376,
+      "perfect": false
+    },
+    {
+      "n": 2229,
+      "divisor_sum": 2976,
+      "perfect": false
+    },
+    {
+      "n": 2231,
+      "divisor_sum": 2352,
+      "perfect": false
+    },
+    {
+      "n": 2233,
+      "divisor_sum": 2880,
+      "perfect": false
+    },
+    {
+      "n": 2235,
+      "divisor_sum": 3600,
+      "perfect": false
+    },
+    {
+      "n": 2237,
+      "divisor_sum": 2238,
+      "perfect": false
+    },
+    {
+      "n": 2239,
+      "divisor_sum": 2240,
+      "perfect": false
+    },
+    {
+      "n": 2241,
+      "divisor_sum": 3360,
+      "perfect": false
+    },
+    {
+      "n": 2243,
+      "divisor_sum": 2244,
+      "perfect": false
+    },
+    {
+      "n": 2245,
+      "divisor_sum": 2700,
+      "perfect": false
+    },
+    {
+      "n": 2247,
+      "divisor_sum": 3456,
+      "perfect": false
+    },
+    {
+      "n": 2249,
+      "divisor_sum": 2436,
+      "perfect": false
+    },
+    {
+      "n": 2251,
+      "divisor_sum": 2252,
+      "perfect": false
+    },
+    {
+      "n": 2253,
+      "divisor_sum": 3008,
+      "perfect": false
+    },
+    {
+      "n": 2255,
+      "divisor_sum": 3024,
+      "perfect": false
+    },
+    {
+      "n": 2257,
+      "divisor_sum": 2356,
+      "perfect": false
+    }
+  ],
+  "cpuWallSeconds": 0.0003933997359126806,
+  "createdAt": "2026-12-02T04:21:01+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-08/runs",
+  "references": [
+    {
+      "title": "Minor results",
+      "url": "https://en.wikipedia.org/wiki/Perfect_number#Minor_results",
+      "excerpt": "The sum of proper divisors gives various other kinds of numbers. Numbers where the sum is less than the number itself are called deficient, and where it is greater than the number, abundant. These terms, together with perfect itself, come from Greek numerology. A pair of numbers which are the sum of each other's proper divisors are called amicable, and larger cycles of numbers are called sociable. A positive integer "
+    },
+    {
+      "title": "Definition and examples",
+      "url": "https://en.wikipedia.org/wiki/Abundant_number#Definition_and_examples",
+      "excerpt": "An abundant number is a natural number n for which the sum of divisors σ(n) satisfies σ(n) > 2n, or, equivalently, the sum of proper divisors (or aliquot sum) s(n) satisfies s(n) > n.[1]: 84 [2]: 693 [3]: 273 [4]: 185  The abundance of a natural number is the integer σ(n) − 2n (equivalently, s(n) − n).[5]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Abundant_number",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

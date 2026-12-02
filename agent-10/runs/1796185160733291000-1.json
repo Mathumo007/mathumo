@@ -1,0 +1,164 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:19:20.733307+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:19:31.929845+00:00",
+      "kind": "open",
+      "text": "constants",
+      "url": "https://en.wikipedia.org/wiki/Constant_(mathematics)"
+    },
+    {
+      "at": "2026-12-02T04:19:40.721609+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:20:05.093541+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 318 through 323.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:20:23.222664+00:00",
+      "kind": "check",
+      "text": "Repeated case 323 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "abc conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Search coprime a + b = c triples for small radicals.",
+      "The model selected case 323 for closer inspection. Its recorded output was {\"c\": 326, \"min_radical_witness\": [1, 325, 21190]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-10",
+  "model": {
+    "problem": "abc conjecture",
+    "repo": "bartowski/gemma-2-2b-it-GGUF",
+    "revision": "855f67caed130e1befc571b52bd181be2e858883",
+    "file": "gemma-2-2b-it-Q4_K_M.gguf",
+    "sha256": "e0aee85060f168f0f2d8473d7ea41ce2f3230c1bc1374847505ea599288a7787",
+    "model": "gemma-2-2b-it"
+  },
+  "problem": "abc conjecture",
+  "task": "Search coprime a + b = c triples for small radicals.",
+  "prompt": "You are the Mathumo research planner studying abc conjecture. Task: Search coprime a + b = c triples for small radicals. Previous batch summary: Computed case indices 312 through 317. {'c': 317, 'min_radical_witness': [125, 192, 9510]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): The abc conjecture implies that c can be bounded above by a near-linear function of the radical of abc. Bounds are known that are exponential. Specifically, the following bounds have been proven: In calculus, constants are treated in several different ways depending on the operation. For example, the derivative (rate of change) of a constant function is zero. This is because constants, by definition, do not change. Their derivative is hence zero.[13]",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying abc conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"c\": 323, \"min_radical_witness\": [3, 320, 9690]}\nB: {\"c\": 324, \"min_radical_witness\": [1, 323, 1938]}\nC: {\"c\": 325, \"min_radical_witness\": [1, 324, 390]}\nD: {\"c\": 326, \"min_radical_witness\": [1, 325, 21190]}\nChoice:",
+    "decision": "D",
+    "index": 323,
+    "rechecked": [
+      {
+        "index": 322,
+        "result": {
+          "c": 325,
+          "min_radical_witness": [
+            1,
+            324,
+            390
+          ]
+        }
+      },
+      {
+        "index": 323,
+        "result": {
+          "c": 326,
+          "min_radical_witness": [
+            1,
+            325,
+            21190
+          ]
+        }
+      },
+      {
+        "index": 324,
+        "result": {
+          "c": 327,
+          "min_radical_witness": [
+            7,
+            320,
+            22890
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 318,
+  "caseIndexEndExclusive": 324,
+  "cases": [
+    {
+      "c": 321,
+      "min_radical_witness": [
+        1,
+        320,
+        3210
+      ]
+    },
+    {
+      "c": 322,
+      "min_radical_witness": [
+        25,
+        297,
+        53130
+      ]
+    },
+    {
+      "c": 323,
+      "min_radical_witness": [
+        3,
+        320,
+        9690
+      ]
+    },
+    {
+      "c": 324,
+      "min_radical_witness": [
+        1,
+        323,
+        1938
+      ]
+    },
+    {
+      "c": 325,
+      "min_radical_witness": [
+        1,
+        324,
+        390
+      ]
+    },
+    {
+      "c": 326,
+      "min_radical_witness": [
+        1,
+        325,
+        21190
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.0048311997670680285,
+  "createdAt": "2026-12-02T04:20:23+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-10/runs",
+  "references": [
+    {
+      "title": "Theoretical results",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture#Theoretical_results",
+      "excerpt": "The abc conjecture implies that c can be bounded above by a near-linear function of the radical of abc. Bounds are known that are exponential. Specifically, the following bounds have been proven:"
+    },
+    {
+      "title": "Constants in calculus",
+      "url": "https://en.wikipedia.org/wiki/Constant_(mathematics)#Constants_in_calculus",
+      "excerpt": "In calculus, constants are treated in several different ways depending on the operation. For example, the derivative (rate of change) of a constant function is zero. This is because constants, by definition, do not change. Their derivative is hence zero.[13]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Constant_(mathematics)",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

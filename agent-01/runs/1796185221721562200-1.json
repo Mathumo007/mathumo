@@ -1,0 +1,227 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:20:21.721580+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:20:24.737734+00:00",
+      "kind": "open",
+      "text": "hailstones",
+      "url": "https://en.wikipedia.org/wiki/Hailstones"
+    },
+    {
+      "at": "2026-12-02T04:20:27.166069+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:20:36.615929+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1740 through 1763.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:20:40.608984+00:00",
+      "kind": "check",
+      "text": "Repeated case 1763 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 1763 for closer inspection. Its recorded output was {\"n\": 1765, \"steps\": 29, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 1734 through 1739. {'n': 1741, 'steps': 29, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . Hail forms in strong thunderstorm clouds, particularly those with intense updrafts, high liquid-water content, great vertical extent, large water droplets, and where a good portion of the cloud layer is below freezing (0 °C; 32 °F).[4] These types of strong updrafts can also indicate the presence of a tornado.[11] The growth rate of hailstones is i",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 1762, \"steps\": 117, \"terminal\": 1}\nB: {\"n\": 1763, \"steps\": 117, \"terminal\": 1}\nC: {\"n\": 1764, \"steps\": 29, \"terminal\": 1}\nD: {\"n\": 1765, \"steps\": 29, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 1763,
+    "rechecked": [
+      {
+        "index": 1762,
+        "result": {
+          "n": 1764,
+          "steps": 29,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 1763,
+        "result": {
+          "n": 1765,
+          "steps": 29,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 1764,
+        "result": {
+          "n": 1766,
+          "steps": 29,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1740,
+  "caseIndexEndExclusive": 1764,
+  "cases": [
+    {
+      "n": 1742,
+      "steps": 179,
+      "terminal": 1
+    },
+    {
+      "n": 1743,
+      "steps": 179,
+      "terminal": 1
+    },
+    {
+      "n": 1744,
+      "steps": 117,
+      "terminal": 1
+    },
+    {
+      "n": 1745,
+      "steps": 148,
+      "terminal": 1
+    },
+    {
+      "n": 1746,
+      "steps": 148,
+      "terminal": 1
+    },
+    {
+      "n": 1747,
+      "steps": 148,
+      "terminal": 1
+    },
+    {
+      "n": 1748,
+      "steps": 117,
+      "terminal": 1
+    },
+    {
+      "n": 1749,
+      "steps": 117,
+      "terminal": 1
+    },
+    {
+      "n": 1750,
+      "steps": 29,
+      "terminal": 1
+    },
+    {
+      "n": 1751,
+      "steps": 29,
+      "terminal": 1
+    },
+    {
+      "n": 1752,
+      "steps": 55,
+      "terminal": 1
+    },
+    {
+      "n": 1753,
+      "steps": 55,
+      "terminal": 1
+    },
+    {
+      "n": 1754,
+      "steps": 55,
+      "terminal": 1
+    },
+    {
+      "n": 1755,
+      "steps": 42,
+      "terminal": 1
+    },
+    {
+      "n": 1756,
+      "steps": 55,
+      "terminal": 1
+    },
+    {
+      "n": 1757,
+      "steps": 55,
+      "terminal": 1
+    },
+    {
+      "n": 1758,
+      "steps": 148,
+      "terminal": 1
+    },
+    {
+      "n": 1759,
+      "steps": 148,
+      "terminal": 1
+    },
+    {
+      "n": 1760,
+      "steps": 117,
+      "terminal": 1
+    },
+    {
+      "n": 1761,
+      "steps": 104,
+      "terminal": 1
+    },
+    {
+      "n": 1762,
+      "steps": 117,
+      "terminal": 1
+    },
+    {
+      "n": 1763,
+      "steps": 117,
+      "terminal": 1
+    },
+    {
+      "n": 1764,
+      "steps": 29,
+      "terminal": 1
+    },
+    {
+      "n": 1765,
+      "steps": 29,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.0005388997960835695,
+  "createdAt": "2026-12-02T04:20:40+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Formation",
+      "url": "https://en.wikipedia.org/wiki/Hailstones#Formation",
+      "excerpt": "Hail forms in strong thunderstorm clouds, particularly those with intense updrafts, high liquid-water content, great vertical extent, large water droplets, and where a good portion of the cloud layer is below freezing (0 °C; 32 °F).[4] These types of strong updrafts can also indicate the presence of a tornado.[11] The growth rate of hailstones is impacted by factors such as higher elevation, lower freezing zones, and"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Hailstones",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
