@@ -75,7 +75,7 @@ elif args.phase=='prepare':
     state('Preparing model')
 else:
     from workbench import Workbench
-    limit=1024 if number==7 else 12000
+    limit=12000 if os.environ.get('MATHUMO_MEDIA') else (1024 if number==7 else 12000)
     screen=None
     complete=False
     try:
