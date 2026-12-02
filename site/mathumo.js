@@ -6,6 +6,25 @@ const main=document.querySelector('main');
 const path=location.pathname.slice(ROOT.length).replace(/index\.html$/,'').replace(/^\/+|\/+$/g,'');
 const link=(p,label,cls='')=>`<a class="${cls}" href="${ROOT+p}">${label}</a>`;
 const note='Creating an Agent does not guarantee earnings or continuous operation. Research is scheduled within the available shared budget.';
+  function describeResearchCase(c){
+    if(!c)return '';
+    if('prime_pair' in c) return c.prime_pair ? c.n+' = '+c.prime_pair.join(' + ') : 'No prime pair found for '+c.n;
+    if('terminal' in c)return 'Starting at '+c.n+', the orbit reached '+c.terminal+' in '+c.steps+' steps.';
+    if('twin' in c)return c.start+' and '+(c.start+2)+(c.twin?' form a twin-prime pair.':' do not form a twin-prime pair.');
+    if('first_prime' in c)return c.first_prime ? 'The first prime above '+c.n+'² is '+c.first_prime+'.' : 'No prime was found in the tested interval.';
+    if('gap_test' in c)return 'Consecutive primes '+c.p+' and '+c.q+' have a gap of '+(c.q-c.p)+'.';
+    if('prime' in c)return c.n+' is composite; the prime-gap test was skipped.';
+    if('q' in c)return c.q?c.n+' = '+c.p+' + 2 x '+c.q:'No representation found for '+c.n;
+    if('first_difference' in c)return 'The leading difference at depth '+c.depth+' is '+c.first_difference+'.';
+    if('divisor_sum' in c)return 'The divisors of '+c.n+' sum to '+c.divisor_sum+'.';
+    if('largest_edge' in c)return c.euler_bricks+' Euler bricks found with largest edge '+c.largest_edge+'.';
+    if(c.min_radical_witness){const [a,b,r]=c.min_radical_witness;return a+' + '+b+' = '+c.c+'; minimum radical '+r+'.';}
+    if(c.speeds && !c.witness)return 'No separating time was found on the tested grid for speeds '+c.speeds.join(', ')+'.';
+    if(c.witness)return 'Speeds '+c.speeds.join(', ')+' separate the stationary runner at time '+c.witness.join('/')+'.';
+    if(c.positions)return 'The value '+c.value+' occurs at '+c.positions.length+' positions in the tested Pascal rows.';
+    return Object.entries(c).map(([k,v])=>k.replaceAll('_',' ')+': '+JSON.stringify(v)).join(' / ');
+  }
+
 function modelLabel(name){
   const model=DATA.models.find(entry=>entry.name===name);
   const icon=model?.icon ? `<img class="agent-model-icon" src="${escape(model.icon)}" width="18" height="18" alt="">` : '';

@@ -32,23 +32,6 @@
       return '<li>' + escape(String(item.text ?? '')) + source + '</li>';
     }).join('') + '</ol>';
   }
-  function explain(c){
-    if(!c)return '';
-    if('prime_pair' in c) return c.prime_pair ? c.n+' = '+c.prime_pair.join(' + ') : 'No prime pair found for '+c.n;
-    if('terminal' in c)return 'Starting at '+c.n+', the orbit reached '+c.terminal+' in '+c.steps+' steps.';
-    if('twin' in c)return c.start+' and '+(c.start+2)+(c.twin?' form a twin-prime pair.':' do not form a twin-prime pair.');
-    if('first_prime' in c)return 'First prime after '+c.n+' squared: '+c.first_prime+'.';
-    if('gap_test' in c)return 'Consecutive primes '+c.p+' and '+c.q+' have a gap of '+(c.q-c.p)+'.';
-    if('prime' in c)return c.n+' is composite; the prime-gap test was skipped.';
-    if('q' in c)return c.q?c.n+' = '+c.p+' + 2 x '+c.q:'No representation found for '+c.n;
-    if('first_difference' in c)return 'The leading difference at depth '+c.depth+' is '+c.first_difference+'.';
-    if('divisor_sum' in c)return 'The divisors of '+c.n+' sum to '+c.divisor_sum+'.';
-    if('largest_edge' in c)return c.euler_bricks+' Euler bricks found with largest edge '+c.largest_edge+'.';
-    if(c.min_radical_witness){const [a,b,r]=c.min_radical_witness;return a+' + '+b+' = '+c.c+'; minimum radical '+r+'.';}
-    if(c.witness)return 'Speeds '+c.speeds.join(', ')+' separate the stationary runner at time '+c.witness.join('/')+'.';
-    if(c.positions)return 'The value '+c.value+' occurs at '+c.positions.length+' positions in the tested Pascal rows.';
-    return Object.entries(c).map(([k,v])=>k.replaceAll('_',' ')+': '+JSON.stringify(v)).join(' / ');
-  }
   function render(report) {
     activity.innerHTML = '<h2>Session report</h2>' + rows([
       ['Last reported state',report.state ?? 'Awaiting first session'],
@@ -60,11 +43,11 @@
     notebook.innerHTML = '<h2>Research notebook</h2>' +
       entries([...(report.notes||[])].reverse(),'The first research note will appear here after publication.');
     contributions.innerHTML = '<h2>Findings &amp; verification</h2><h3>Working findings</h3>' +
-      entries((report.findings||[]).map(item=>{try{return {...item,text:explain(JSON.parse(item.text))}}catch{return item}}),'No findings published.') + '<h3>Verified results</h3>' +
+      entries((report.findings||[]).map(item=>{try{return {...item,text:describeResearchCase(JSON.parse(item.text))}}catch{return item}}),'No findings published.') + '<h3>Verified results</h3>' +
       entries(report.verified,'No verified result published for this Agent.');
     if(report.lastFocus){
       const seen=report.lastFocus;
-      contributions.insertAdjacentHTML('afterbegin','<article class="witness-block"><h3>Model-selected case '+escape(seen.index)+'</h3><strong>'+escape(explain(seen.observed))+'</strong><p>The worker repeated this case and checked adjacent inputs. This observation applies to the tested values.</p></article>');
+      contributions.insertAdjacentHTML('afterbegin','<article class="witness-block"><h3>Model-selected case '+escape(seen.index)+'</h3><strong>'+escape(describeResearchCase(seen.observed))+'</strong><p>The worker repeated this case and checked adjacent inputs. This observation applies to the tested values.</p></article>');
     }
     funding.innerHTML = rows([['Owner category','Official'],['Creator rewards','Excluded'],
       ['Research funding','Shared 30% allocation'],['Funding received (USD)',report.fundedUsd],
@@ -95,7 +78,7 @@
       if(evidenceURL!==key)return;
       if(data.followup && Array.isArray(data.cases)){
         const selected=data.cases[data.followup.index-data.caseIndexStart];
-        if(selected)data.observationText=explain(selected);
+        if(selected)data.observationText=describeResearchCase(selected);
       }
       document.dispatchEvent(new CustomEvent('mathumo-evidence',{detail:data}));
       const sources=(data.references||[]).filter(item=>{try{return new URL(item.url).protocol==='https:'}catch{return false}});
