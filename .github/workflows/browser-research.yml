@@ -1,0 +1,13 @@
+name: Browser research smoke test
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  research:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install playwright
+      - run: python community/checks/browser.py
