@@ -10,7 +10,7 @@ with sync_playwright() as pw:
     page = browser.new_page()
     page.on("console", lambda msg: print(msg.text[:220],flush=True) if msg.type in ["error","warning","info","log"] else None)
     page.on("requestfailed", lambda req: print(req.url.split("?")[0], req.failure, flush=True))
-    page.goto("https://mathumo007.github.io/mathumo/launch/", wait_until="domcontentloaded")
+    page.goto("https://mathumo.tech/launch/", wait_until="domcontentloaded")
     page.locator(".community-runtime").wait_for()
     result = page.evaluate("""async () => {
       const runtime = await import('../community-lib/inference.js');

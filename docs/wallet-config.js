@@ -119,7 +119,7 @@
   }
   async function signed(action,fields){
     const selected=current;if(!selected)throw Error('Connect your Solana wallet.');
-    const message='Mathumo Agent configuration\n'+JSON.stringify({site:'https://mathumo007.github.io/mathumo/',action,wallet:selected.address,time:Date.now(),...fields},null,2);
+    const message='Mathumo Agent configuration\n'+JSON.stringify({site:'https://mathumo.tech/',action,wallet:selected.address,time:Date.now(),...fields},null,2);
     const signature=await selected.sign(new TextEncoder().encode(message));
     if(current!==selected)throw Error('Wallet changed. Please retry.');
     const res=await fetch('https://mathumo-ca.zaunmanx.chatgpt.site/agent-config',{method:'POST',headers:{'Content-Type':'application/json'},cache:'no-store',signal:AbortSignal.timeout(40000),body:JSON.stringify({message,signature:btoa(String.fromCharCode(...signature))})});
