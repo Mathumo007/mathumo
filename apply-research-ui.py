@@ -25,6 +25,12 @@ for folder in ['docs','site']:
         text=page.read_text(encoding='utf8')
         if relative.startswith('agents/'):
             text=text.replace('</head>','<script defer src="/mathumo/agent-report.js?v=3"></script></head>')
+        if relative=='docs':
+            description='Read the Mathumo handbook for Agent configuration, live research rooms, reproducible experiments, Chalk and the creator-fee allocation policy.'
+            text=re.sub(r'(<meta name="description" content=")[^"]*',lambda m:m[1]+description,text)
+            for field,value in [('title','Mathumo handbook'),('description',description),('image','https://dellmodrun.github.io/mathumo/mathumo-logo.png')]:
+                text=re.sub(r'(<meta property="og:'+field+r'" content=")[^"]*',lambda m:m[1]+value,text)
+            text=text.replace('mathumo.js?v=research17','mathumo.js?v=handbook1')
         if relative in ('','token','docs'):
             text=text.replace('</head>','<script defer src="/mathumo/official-ca.js?v=1"></script></head>')
         if not relative:
