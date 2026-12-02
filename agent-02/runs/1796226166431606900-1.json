@@ -1,0 +1,281 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:42:46.431614+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:42:48.843319+00:00",
+      "kind": "open",
+      "text": "Xu Chi",
+      "url": "https://en.wikipedia.org/wiki/Xu_Chi"
+    },
+    {
+      "at": "2026-12-02T15:42:50.041012+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:42:54.821979+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 8808 through 8831.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:42:58.071761+00:00",
+      "kind": "check",
+      "text": "Repeated case 8830 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Goldbach's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Find a prime-pair witness for each even integer.",
+      "The model selected case 8830 for closer inspection. Its recorded output was {\"n\": 17664, \"prime_pair\": [5, 17659]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-02",
+  "model": {
+    "problem": "Goldbach's conjecture",
+    "repo": "bartowski/SmolLM2-360M-Instruct-GGUF",
+    "revision": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+    "file": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+    "sha256": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2",
+    "model": "SmolLM2-360M-Instruct"
+  },
+  "problem": "Goldbach's conjecture",
+  "task": "Find a prime-pair witness for each even integer.",
+  "prompt": "You are the Mathumo research planner studying Goldbach's conjecture. Task: Find a prime-pair witness for each even integer. Previous batch summary: Computed case indices 8784 through 8807. {'n': 17618, 'prime_pair': [19, 17599]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): On 7 June 1742, the Prussian mathematician Christian Goldbach wrote a letter to Leonhard Euler (letter XLIII),[2] in which he proposed the following conjecture: Xu was born on 15 October 1914[2] in Nanxun, Zhejiang, Republic of China.[3] His original name was Xu Shangshou (徐商寿). He chose the pen name Xu Chi (meaning \"late\") as he wanted to live an unhurried life, although he later said he did not succeed at that.[4]",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Goldbach's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 17660, \"prime_pair\": [3, 17657]}\nB: {\"n\": 17662, \"prime_pair\": [3, 17659]}\nC: {\"n\": 17664, \"prime_pair\": [5, 17659]}\nD: {\"n\": 17666, \"prime_pair\": [7, 17659]}\nChoice:",
+    "decision": "C",
+    "index": 8830,
+    "rechecked": [
+      {
+        "index": 8829,
+        "result": {
+          "n": 17662,
+          "prime_pair": [
+            3,
+            17659
+          ]
+        }
+      },
+      {
+        "index": 8830,
+        "result": {
+          "n": 17664,
+          "prime_pair": [
+            5,
+            17659
+          ]
+        }
+      },
+      {
+        "index": 8831,
+        "result": {
+          "n": 17666,
+          "prime_pair": [
+            7,
+            17659
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 8808,
+  "caseIndexEndExclusive": 8832,
+  "cases": [
+    {
+      "n": 17620,
+      "prime_pair": [
+        11,
+        17609
+      ]
+    },
+    {
+      "n": 17622,
+      "prime_pair": [
+        13,
+        17609
+      ]
+    },
+    {
+      "n": 17624,
+      "prime_pair": [
+        43,
+        17581
+      ]
+    },
+    {
+      "n": 17626,
+      "prime_pair": [
+        3,
+        17623
+      ]
+    },
+    {
+      "n": 17628,
+      "prime_pair": [
+        5,
+        17623
+      ]
+    },
+    {
+      "n": 17630,
+      "prime_pair": [
+        3,
+        17627
+      ]
+    },
+    {
+      "n": 17632,
+      "prime_pair": [
+        5,
+        17627
+      ]
+    },
+    {
+      "n": 17634,
+      "prime_pair": [
+        7,
+        17627
+      ]
+    },
+    {
+      "n": 17636,
+      "prime_pair": [
+        13,
+        17623
+      ]
+    },
+    {
+      "n": 17638,
+      "prime_pair": [
+        11,
+        17627
+      ]
+    },
+    {
+      "n": 17640,
+      "prime_pair": [
+        13,
+        17627
+      ]
+    },
+    {
+      "n": 17642,
+      "prime_pair": [
+        19,
+        17623
+      ]
+    },
+    {
+      "n": 17644,
+      "prime_pair": [
+        17,
+        17627
+      ]
+    },
+    {
+      "n": 17646,
+      "prime_pair": [
+        19,
+        17627
+      ]
+    },
+    {
+      "n": 17648,
+      "prime_pair": [
+        67,
+        17581
+      ]
+    },
+    {
+      "n": 17650,
+      "prime_pair": [
+        23,
+        17627
+      ]
+    },
+    {
+      "n": 17652,
+      "prime_pair": [
+        29,
+        17623
+      ]
+    },
+    {
+      "n": 17654,
+      "prime_pair": [
+        31,
+        17623
+      ]
+    },
+    {
+      "n": 17656,
+      "prime_pair": [
+        29,
+        17627
+      ]
+    },
+    {
+      "n": 17658,
+      "prime_pair": [
+        31,
+        17627
+      ]
+    },
+    {
+      "n": 17660,
+      "prime_pair": [
+        3,
+        17657
+      ]
+    },
+    {
+      "n": 17662,
+      "prime_pair": [
+        3,
+        17659
+      ]
+    },
+    {
+      "n": 17664,
+      "prime_pair": [
+        5,
+        17659
+      ]
+    },
+    {
+      "n": 17666,
+      "prime_pair": [
+        7,
+        17659
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.00038709957152605057,
+  "createdAt": "2026-12-02T15:42:58+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-02/runs",
+  "references": [
+    {
+      "title": "History",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture#History",
+      "excerpt": "On 7 June 1742, the Prussian mathematician Christian Goldbach wrote a letter to Leonhard Euler (letter XLIII),[2] in which he proposed the following conjecture:"
+    },
+    {
+      "title": "Early life and career",
+      "url": "https://en.wikipedia.org/wiki/Xu_Chi#Early_life_and_career",
+      "excerpt": "Xu was born on 15 October 1914[2] in Nanxun, Zhejiang, Republic of China.[3] His original name was Xu Shangshou (徐商寿). He chose the pen name Xu Chi (meaning \"late\") as he wanted to live an unhurried life, although he later said he did not succeed at that.[4]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Xu_Chi",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
