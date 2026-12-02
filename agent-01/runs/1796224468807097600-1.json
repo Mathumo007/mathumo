@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:14:28.807106+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:14:30.981022+00:00",
+      "kind": "open",
+      "text": "simple continued fraction",
+      "url": "https://en.wikipedia.org/wiki/Simple_continued_fraction"
+    },
+    {
+      "at": "2026-12-02T15:14:35.795110+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:14:44.872480+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 3060 through 3065.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:14:47.592353+00:00",
+      "kind": "check",
+      "text": "Repeated case 3065 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 3065 for closer inspection. Its recorded output was {\"n\": 3067, \"steps\": 61, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 3054 through 3059. {'n': 3061, 'steps': 48, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . Consider a real number ⁠\n𝑟\n⁠. Let \n𝑖\n=\n⌊\n𝑟\n⌋\n and let ⁠\n𝑓\n=\n𝑟\n−\n𝑖\n⁠. When ⁠\n𝑓\n≠\n0\n⁠, the continued fraction representation of \n𝑟\n is ⁠\n[\n𝑖\n;\n𝑎\n1\n,\n𝑎\n2\n,\n…\n]\n⁠, where \n[\n𝑎\n1\n;\n𝑎\n2\n,\n…\n]\n is the continued fraction representation of ⁠\n1\n/\n𝑓\n⁠. When ⁠\n𝑟\n≥\n0\n⁠, then \n𝑖\n is the integer part of \n𝑟\n, and \n𝑓\n is the fractional part of ⁠\n𝑟\n⁠.",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 3064, \"steps\": 48, \"terminal\": 1}\nB: {\"n\": 3065, \"steps\": 154, \"terminal\": 1}\nC: {\"n\": 3066, \"steps\": 48, \"terminal\": 1}\nD: {\"n\": 3067, \"steps\": 61, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 3065,
+    "rechecked": [
+      {
+        "index": 3064,
+        "result": {
+          "n": 3066,
+          "steps": 48,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 3065,
+        "result": {
+          "n": 3067,
+          "steps": 61,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 3066,
+        "result": {
+          "n": 3068,
+          "steps": 61,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 3060,
+  "caseIndexEndExclusive": 3066,
+  "cases": [
+    {
+      "n": 3062,
+      "steps": 61,
+      "terminal": 1
+    },
+    {
+      "n": 3063,
+      "steps": 61,
+      "terminal": 1
+    },
+    {
+      "n": 3064,
+      "steps": 48,
+      "terminal": 1
+    },
+    {
+      "n": 3065,
+      "steps": 154,
+      "terminal": 1
+    },
+    {
+      "n": 3066,
+      "steps": 48,
+      "terminal": 1
+    },
+    {
+      "n": 3067,
+      "steps": 61,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 9.739957749843597e-05,
+  "createdAt": "2026-12-02T15:14:47+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Calculating continued fraction representations",
+      "url": "https://en.wikipedia.org/wiki/Simple_continued_fraction#Calculating_continued_fraction_representations",
+      "excerpt": "Consider a real number ⁠\n𝑟\n⁠. Let \n𝑖\n=\n⌊\n𝑟\n⌋\n and let ⁠\n𝑓\n=\n𝑟\n−\n𝑖\n⁠. When ⁠\n𝑓\n≠\n0\n⁠, the continued fraction representation of \n𝑟\n is ⁠\n[\n𝑖\n;\n𝑎\n1\n,\n𝑎\n2\n,\n…\n]\n⁠, where \n[\n𝑎\n1\n;\n𝑎\n2\n,\n…\n]\n is the continued fraction representation of ⁠\n1\n/\n𝑓\n⁠. When ⁠\n𝑟\n≥\n0\n⁠, then \n𝑖\n is the integer part of \n𝑟\n, and \n𝑓\n is the fractional part of ⁠\n𝑟\n⁠."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Simple_continued_fraction",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}

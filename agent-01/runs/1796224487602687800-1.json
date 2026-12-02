@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:14:47.602700+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:14:50.067329+00:00",
+      "kind": "open",
+      "text": "John Horton Conway",
+      "url": "https://en.wikipedia.org/wiki/John_Horton_Conway"
+    },
+    {
+      "at": "2026-12-02T15:14:54.209778+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:15:00.686095+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 3066 through 3071.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:15:03.415841+00:00",
+      "kind": "check",
+      "text": "Repeated case 3069 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 3069 for closer inspection. Its recorded output was {\"n\": 3071, \"steps\": 154, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 3060 through 3065. {'n': 3067, 'steps': 61, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . Conway invented the Game of Life, one of the early examples of a cellular automaton. His initial experiments in that field were done with pen and paper, long before personal computers existed. Since Conway's game was popularized by Martin Gardner in Scientific American in 1970,[17] it has spawned hundreds of computer programs, web sites, and articl",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 3070, \"steps\": 61, \"terminal\": 1}\nB: {\"n\": 3071, \"steps\": 154, \"terminal\": 1}\nC: {\"n\": 3072, \"steps\": 17, \"terminal\": 1}\nD: {\"n\": 3073, \"steps\": 110, \"terminal\": 1}\nChoice:",
+    "decision": "B",
+    "index": 3069,
+    "rechecked": [
+      {
+        "index": 3068,
+        "result": {
+          "n": 3070,
+          "steps": 61,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 3069,
+        "result": {
+          "n": 3071,
+          "steps": 154,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 3070,
+        "result": {
+          "n": 3072,
+          "steps": 17,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 3066,
+  "caseIndexEndExclusive": 3072,
+  "cases": [
+    {
+      "n": 3068,
+      "steps": 61,
+      "terminal": 1
+    },
+    {
+      "n": 3069,
+      "steps": 61,
+      "terminal": 1
+    },
+    {
+      "n": 3070,
+      "steps": 61,
+      "terminal": 1
+    },
+    {
+      "n": 3071,
+      "steps": 154,
+      "terminal": 1
+    },
+    {
+      "n": 3072,
+      "steps": 17,
+      "terminal": 1
+    },
+    {
+      "n": 3073,
+      "steps": 110,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 9.96000599116087e-05,
+  "createdAt": "2026-12-02T15:15:03+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Recreational mathematics",
+      "url": "https://en.wikipedia.org/wiki/John_Horton_Conway#Recreational_mathematics",
+      "excerpt": "Conway invented the Game of Life, one of the early examples of a cellular automaton. His initial experiments in that field were done with pen and paper, long before personal computers existed. Since Conway's game was popularized by Martin Gardner in Scientific American in 1970,[17] it has spawned hundreds of computer programs, web sites, and articles.[18] It is a staple of recreational mathematics. The LifeWiki is de"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/John_Horton_Conway",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
