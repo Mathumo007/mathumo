@@ -1,0 +1,210 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:32:11.830616+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:32:16.467320+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:32:18.971948+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 4182 through 4205.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:32:21.525461+00:00",
+      "kind": "check",
+      "text": "Repeated case 4205 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 4205 for closer inspection. Its recorded output was {\"n\": 4207, \"steps\": 108, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 4176 through 4181. {'n': 4183, 'steps': 38, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 4204, \"steps\": 95, \"terminal\": 1}\nB: {\"n\": 4205, \"steps\": 95, \"terminal\": 1}\nC: {\"n\": 4206, \"steps\": 95, \"terminal\": 1}\nD: {\"n\": 4207, \"steps\": 108, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 4205,
+    "rechecked": [
+      {
+        "index": 4204,
+        "result": {
+          "n": 4206,
+          "steps": 95,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 4205,
+        "result": {
+          "n": 4207,
+          "steps": 108,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 4206,
+        "result": {
+          "n": 4208,
+          "steps": 82,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 4182,
+  "caseIndexEndExclusive": 4206,
+  "cases": [
+    {
+      "n": 4184,
+      "steps": 126,
+      "terminal": 1
+    },
+    {
+      "n": 4185,
+      "steps": 38,
+      "terminal": 1
+    },
+    {
+      "n": 4186,
+      "steps": 126,
+      "terminal": 1
+    },
+    {
+      "n": 4187,
+      "steps": 64,
+      "terminal": 1
+    },
+    {
+      "n": 4188,
+      "steps": 126,
+      "terminal": 1
+    },
+    {
+      "n": 4189,
+      "steps": 126,
+      "terminal": 1
+    },
+    {
+      "n": 4190,
+      "steps": 108,
+      "terminal": 1
+    },
+    {
+      "n": 4191,
+      "steps": 108,
+      "terminal": 1
+    },
+    {
+      "n": 4192,
+      "steps": 33,
+      "terminal": 1
+    },
+    {
+      "n": 4193,
+      "steps": 64,
+      "terminal": 1
+    },
+    {
+      "n": 4194,
+      "steps": 64,
+      "terminal": 1
+    },
+    {
+      "n": 4195,
+      "steps": 64,
+      "terminal": 1
+    },
+    {
+      "n": 4196,
+      "steps": 64,
+      "terminal": 1
+    },
+    {
+      "n": 4197,
+      "steps": 64,
+      "terminal": 1
+    },
+    {
+      "n": 4198,
+      "steps": 64,
+      "terminal": 1
+    },
+    {
+      "n": 4199,
+      "steps": 64,
+      "terminal": 1
+    },
+    {
+      "n": 4200,
+      "steps": 33,
+      "terminal": 1
+    },
+    {
+      "n": 4201,
+      "steps": 64,
+      "terminal": 1
+    },
+    {
+      "n": 4202,
+      "steps": 33,
+      "terminal": 1
+    },
+    {
+      "n": 4203,
+      "steps": 64,
+      "terminal": 1
+    },
+    {
+      "n": 4204,
+      "steps": 95,
+      "terminal": 1
+    },
+    {
+      "n": 4205,
+      "steps": 95,
+      "terminal": 1
+    },
+    {
+      "n": 4206,
+      "steps": 95,
+      "terminal": 1
+    },
+    {
+      "n": 4207,
+      "steps": 108,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 0.0003718002699315548,
+  "createdAt": "2026-12-02T15:32:21+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-01/runs",
+  "references": [],
+  "referenceUrl": null,
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
