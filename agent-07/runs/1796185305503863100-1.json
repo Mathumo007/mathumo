@@ -1,0 +1,128 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:21:45.503871+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:21:46.988784+00:00",
+      "kind": "open",
+      "text": "Hallard Croft",
+      "url": "https://en.wikipedia.org/wiki/Hallard_Croft"
+    },
+    {
+      "at": "2026-12-02T04:21:48.170964+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:21:55.514808+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 2272 through 2277.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:22:01.834511+00:00",
+      "kind": "check",
+      "text": "Repeated case 2275 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Gilbreath's conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Compute leading entries of successive prime-difference rows.",
+      "The model selected case 2275 for closer inspection. Its recorded output was {\"depth\": 2277, \"first_difference\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-07",
+  "model": {
+    "problem": "Gilbreath's conjecture",
+    "repo": "bartowski/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+    "revision": "69a2c192eed24297fb09a34d8ba948b8624cc3e2",
+    "file": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "0128e77564e43d40682f82d7ebe8a9abdf0c24c8f55fa85629f8cc156b1b6560",
+    "model": "Qwen2.5-Coder-0.5B-Instruct"
+  },
+  "problem": "Gilbreath's conjecture",
+  "task": "Compute leading entries of successive prime-difference rows.",
+  "prompt": "You are the Mathumo research planner studying Gilbreath's conjecture. Task: Compute leading entries of successive prime-difference rows. Previous batch summary: Computed case indices 2248 through 2271. {'depth': 2271, 'first_difference': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Computing the absolute value of the difference between term \n𝑛\n and term \n𝑛\n+\n1\n in this sequence yields the sequence Croft clashed with Hugh Trevor-Roper after the latter became Master of Peterhouse in 1980 when Croft was Director of Studies in mathematics and Senior Fellow;[2][5] Croft's conservatism led him to deeply dislike Trevor-Roper, and the upshot was that he was re-elected as a Fellow in 1983 without his seniority. Friends suggested that Trevor-Roper dis",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Gilbreath's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"depth\": 2276, \"first_difference\": 1}\nB: {\"depth\": 2277, \"first_difference\": 1}\nC: {\"depth\": 2278, \"first_difference\": 1}\nD: {\"depth\": 2279, \"first_difference\": 1}\nChoice:",
+    "decision": "B",
+    "index": 2275,
+    "rechecked": [
+      {
+        "index": 2274,
+        "result": {
+          "depth": 2276,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 2275,
+        "result": {
+          "depth": 2277,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 2276,
+        "result": {
+          "depth": 2278,
+          "first_difference": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 2272,
+  "caseIndexEndExclusive": 2278,
+  "cases": [
+    {
+      "depth": 2274,
+      "first_difference": 1
+    },
+    {
+      "depth": 2275,
+      "first_difference": 1
+    },
+    {
+      "depth": 2276,
+      "first_difference": 1
+    },
+    {
+      "depth": 2277,
+      "first_difference": 1
+    },
+    {
+      "depth": 2278,
+      "first_difference": 1
+    },
+    {
+      "depth": 2279,
+      "first_difference": 1
+    }
+  ],
+  "cpuWallSeconds": 2.118863800307736,
+  "createdAt": "2026-12-02T04:22:01+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-07/runs",
+  "references": [
+    {
+      "title": "Motivating arithmetic",
+      "url": "https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture#Motivating_arithmetic",
+      "excerpt": "Computing the absolute value of the difference between term \n𝑛\n and term \n𝑛\n+\n1\n in this sequence yields the sequence"
+    },
+    {
+      "title": "Hallard Croft - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hallard_Croft",
+      "excerpt": "Croft clashed with Hugh Trevor-Roper after the latter became Master of Peterhouse in 1980 when Croft was Director of Studies in mathematics and Senior Fellow;[2][5] Croft's conservatism led him to deeply dislike Trevor-Roper, and the upshot was that he was re-elected as a Fellow in 1983 without his seniority. Friends suggested that Trevor-Roper disliked Croft because of his homosexuality.[2][5]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Hallard_Croft",
+  "sourceCommit": "7ee24dabd22920f6d11fe6ee3faea78547cbd3c4"
+}

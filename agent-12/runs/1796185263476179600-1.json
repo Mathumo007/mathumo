@@ -1,0 +1,443 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:21:03.476201+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:21:05.141227+00:00",
+      "kind": "open",
+      "text": "Diophantine equation",
+      "url": "https://en.wikipedia.org/wiki/Diophantine_equation"
+    },
+    {
+      "at": "2026-12-02T04:21:08.188886+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:21:18.109577+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1920 through 1943.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:21:27.960160+00:00",
+      "kind": "check",
+      "text": "Repeated case 1941 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Singmaster's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Count occurrences of specific values in Pascal rows.",
+      "The model selected case 1941 for closer inspection. Its recorded output was {\"value\": 1944, \"positions\": [[1944, 1], [1944, 1943]]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-12",
+  "model": {
+    "problem": "Singmaster's conjecture",
+    "repo": "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
+    "revision": "52e7645ba7c309695bec7ac98f4f005b139cf465",
+    "file": "tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+    "sha256": "9fecc3b3cd76bba89d504f29b616eedf7da85b96540e490ca5824d3f7d2776a0",
+    "model": "TinyLlama-1.1B-Chat-v1.0"
+  },
+  "problem": "Singmaster's conjecture",
+  "task": "Count occurrences of specific values in Pascal rows.",
+  "prompt": "You are the Mathumo research planner studying Singmaster's conjecture. Task: Count occurrences of specific values in Pascal rows. Previous batch summary: Computed case indices 1896 through 1919. {'value': 1920, 'positions': [[1920, 1], [1920, 1919]]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Let N(a) be the number of times the number a > 1 appears in Pascal's triangle. In big O notation, the conjecture is: In the following Diophantine equations, w, x, y, and z are the unknowns and the other letters are given constants:",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Singmaster's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"value\": 1943, \"positions\": [[1943, 1], [1943, 1942]]}\nB: {\"value\": 1944, \"positions\": [[1944, 1], [1944, 1943]]}\nC: {\"value\": 1945, \"positions\": [[1945, 1], [1945, 1944]]}\nD: {\"value\": 1946, \"positions\": [[1946, 1], [1946, 1945]]}\nChoice:",
+    "decision": "B",
+    "index": 1941,
+    "rechecked": [
+      {
+        "index": 1940,
+        "result": {
+          "value": 1943,
+          "positions": [
+            [
+              1943,
+              1
+            ],
+            [
+              1943,
+              1942
+            ]
+          ]
+        }
+      },
+      {
+        "index": 1941,
+        "result": {
+          "value": 1944,
+          "positions": [
+            [
+              1944,
+              1
+            ],
+            [
+              1944,
+              1943
+            ]
+          ]
+        }
+      },
+      {
+        "index": 1942,
+        "result": {
+          "value": 1945,
+          "positions": [
+            [
+              1945,
+              1
+            ],
+            [
+              1945,
+              1944
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1920,
+  "caseIndexEndExclusive": 1944,
+  "cases": [
+    {
+      "value": 1923,
+      "positions": [
+        [
+          1923,
+          1
+        ],
+        [
+          1923,
+          1922
+        ]
+      ]
+    },
+    {
+      "value": 1924,
+      "positions": [
+        [
+          1924,
+          1
+        ],
+        [
+          1924,
+          1923
+        ]
+      ]
+    },
+    {
+      "value": 1925,
+      "positions": [
+        [
+          1925,
+          1
+        ],
+        [
+          1925,
+          1924
+        ]
+      ]
+    },
+    {
+      "value": 1926,
+      "positions": [
+        [
+          1926,
+          1
+        ],
+        [
+          1926,
+          1925
+        ]
+      ]
+    },
+    {
+      "value": 1927,
+      "positions": [
+        [
+          1927,
+          1
+        ],
+        [
+          1927,
+          1926
+        ]
+      ]
+    },
+    {
+      "value": 1928,
+      "positions": [
+        [
+          1928,
+          1
+        ],
+        [
+          1928,
+          1927
+        ]
+      ]
+    },
+    {
+      "value": 1929,
+      "positions": [
+        [
+          1929,
+          1
+        ],
+        [
+          1929,
+          1928
+        ]
+      ]
+    },
+    {
+      "value": 1930,
+      "positions": [
+        [
+          1930,
+          1
+        ],
+        [
+          1930,
+          1929
+        ]
+      ]
+    },
+    {
+      "value": 1931,
+      "positions": [
+        [
+          1931,
+          1
+        ],
+        [
+          1931,
+          1930
+        ]
+      ]
+    },
+    {
+      "value": 1932,
+      "positions": [
+        [
+          1932,
+          1
+        ],
+        [
+          1932,
+          1931
+        ]
+      ]
+    },
+    {
+      "value": 1933,
+      "positions": [
+        [
+          1933,
+          1
+        ],
+        [
+          1933,
+          1932
+        ]
+      ]
+    },
+    {
+      "value": 1934,
+      "positions": [
+        [
+          1934,
+          1
+        ],
+        [
+          1934,
+          1933
+        ]
+      ]
+    },
+    {
+      "value": 1935,
+      "positions": [
+        [
+          1935,
+          1
+        ],
+        [
+          1935,
+          1934
+        ]
+      ]
+    },
+    {
+      "value": 1936,
+      "positions": [
+        [
+          1936,
+          1
+        ],
+        [
+          1936,
+          1935
+        ]
+      ]
+    },
+    {
+      "value": 1937,
+      "positions": [
+        [
+          1937,
+          1
+        ],
+        [
+          1937,
+          1936
+        ]
+      ]
+    },
+    {
+      "value": 1938,
+      "positions": [
+        [
+          1938,
+          1
+        ],
+        [
+          1938,
+          1937
+        ]
+      ]
+    },
+    {
+      "value": 1939,
+      "positions": [
+        [
+          1939,
+          1
+        ],
+        [
+          1939,
+          1938
+        ]
+      ]
+    },
+    {
+      "value": 1940,
+      "positions": [
+        [
+          1940,
+          1
+        ],
+        [
+          1940,
+          1939
+        ]
+      ]
+    },
+    {
+      "value": 1941,
+      "positions": [
+        [
+          1941,
+          1
+        ],
+        [
+          1941,
+          1940
+        ]
+      ]
+    },
+    {
+      "value": 1942,
+      "positions": [
+        [
+          1942,
+          1
+        ],
+        [
+          1942,
+          1941
+        ]
+      ]
+    },
+    {
+      "value": 1943,
+      "positions": [
+        [
+          1943,
+          1
+        ],
+        [
+          1943,
+          1942
+        ]
+      ]
+    },
+    {
+      "value": 1944,
+      "positions": [
+        [
+          1944,
+          1
+        ],
+        [
+          1944,
+          1943
+        ]
+      ]
+    },
+    {
+      "value": 1945,
+      "positions": [
+        [
+          1945,
+          1
+        ],
+        [
+          1945,
+          1944
+        ]
+      ]
+    },
+    {
+      "value": 1946,
+      "positions": [
+        [
+          1946,
+          1
+        ],
+        [
+          1946,
+          1945
+        ]
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.04045990062877536,
+  "createdAt": "2026-12-02T04:21:27+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-12/runs",
+  "references": [
+    {
+      "title": "Statement",
+      "url": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture#Statement",
+      "excerpt": "Let N(a) be the number of times the number a > 1 appears in Pascal's triangle. In big O notation, the conjecture is:"
+    },
+    {
+      "title": "Examples",
+      "url": "https://en.wikipedia.org/wiki/Diophantine_equation#Examples",
+      "excerpt": "In the following Diophantine equations, w, x, y, and z are the unknowns and the other letters are given constants:"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Diophantine_equation",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

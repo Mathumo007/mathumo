@@ -1,0 +1,389 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:21:26.090827+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:21:30.547946+00:00",
+      "kind": "open",
+      "text": "directed graph",
+      "url": "https://en.wikipedia.org/wiki/Directed_graph"
+    },
+    {
+      "at": "2026-12-02T04:21:36.506847+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:21:56.557670+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1656 through 1679.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:22:09.321134+00:00",
+      "kind": "check",
+      "text": "Repeated case 1677 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Lonely runner / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Construct rational separation times for a three-runner subfamily.",
+      "The model selected case 1677 for closer inspection. Its recorded output was {\"speeds\": [0, 1, 1679], \"witness\": [3358, 10074]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-11",
+  "model": {
+    "problem": "Lonely runner",
+    "repo": "bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
+    "revision": "9cc28b17e86fa2415fcb070f8ee5ec27c965aa61",
+    "file": "DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf",
+    "sha256": "1741e5b2d062b07acf048bf0d2c514dadf2a48f94e2b4aa0cfe069af3838ee2f",
+    "model": "DeepSeek-R1-Distill-Qwen-1.5B"
+  },
+  "problem": "Lonely runner",
+  "task": "Construct rational separation times for a three-runner subfamily.",
+  "prompt": "You are the Mathumo research planner studying Lonely runner. Task: Construct rational separation times for a three-runner subfamily. Previous batch summary: Computed case indices 1632 through 1655. {'speeds': [0, 1, 1655], 'witness': [3310, 9930]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For a given setup of runners, let \n𝛿\n denote the smallest of the runners' maximum distances of loneliness, and the gap of loneliness[11] \n𝛿\n𝑛\n denote the minimum \n𝛿\n across all setups with \n𝑛\n runners. In this notation, the conjecture asserts that \n𝛿\n𝑛\n≥\n1\n/\n𝑛\n, a bound which, if correct, cannot be improved. For example, if the runner to be lonely  An arc (x, y) is considered to be directed from x to y; y is called the head and x is called the tail of the arc; y is said to be a direct successor of x and x is said to be a direct predecessor of y. If a path leads from x to y, then y is said to be a successor of x and reachable from x, and x is said to be a predecessor of y. The arc (y, x) is ca",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Lonely runner. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"speeds\": [0, 1, 1678], \"witness\": [3356, 10068]}\nB: {\"speeds\": [0, 1, 1679], \"witness\": [3358, 10074]}\nC: {\"speeds\": [0, 1, 1680], \"witness\": [3362, 10080]}\nD: {\"speeds\": [0, 1, 1681], \"witness\": [3362, 10086]}\nChoice:",
+    "decision": "B",
+    "index": 1677,
+    "rechecked": [
+      {
+        "index": 1676,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1678
+          ],
+          "witness": [
+            3356,
+            10068
+          ]
+        }
+      },
+      {
+        "index": 1677,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1679
+          ],
+          "witness": [
+            3358,
+            10074
+          ]
+        }
+      },
+      {
+        "index": 1678,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            1680
+          ],
+          "witness": [
+            3362,
+            10080
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1656,
+  "caseIndexEndExclusive": 1680,
+  "cases": [
+    {
+      "speeds": [
+        0,
+        1,
+        1658
+      ],
+      "witness": [
+        3316,
+        9948
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1659
+      ],
+      "witness": [
+        3320,
+        9954
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1660
+      ],
+      "witness": [
+        3320,
+        9960
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1661
+      ],
+      "witness": [
+        3322,
+        9966
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1662
+      ],
+      "witness": [
+        3326,
+        9972
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1663
+      ],
+      "witness": [
+        3326,
+        9978
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1664
+      ],
+      "witness": [
+        3328,
+        9984
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1665
+      ],
+      "witness": [
+        3332,
+        9990
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1666
+      ],
+      "witness": [
+        3332,
+        9996
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1667
+      ],
+      "witness": [
+        3334,
+        10002
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1668
+      ],
+      "witness": [
+        3338,
+        10008
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1669
+      ],
+      "witness": [
+        3338,
+        10014
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1670
+      ],
+      "witness": [
+        3340,
+        10020
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1671
+      ],
+      "witness": [
+        3344,
+        10026
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1672
+      ],
+      "witness": [
+        3344,
+        10032
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1673
+      ],
+      "witness": [
+        3346,
+        10038
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1674
+      ],
+      "witness": [
+        3350,
+        10044
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1675
+      ],
+      "witness": [
+        3350,
+        10050
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1676
+      ],
+      "witness": [
+        3352,
+        10056
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1677
+      ],
+      "witness": [
+        3356,
+        10062
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1678
+      ],
+      "witness": [
+        3356,
+        10068
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1679
+      ],
+      "witness": [
+        3358,
+        10074
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1680
+      ],
+      "witness": [
+        3362,
+        10080
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        1681
+      ],
+      "witness": [
+        3362,
+        10086
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.09626150014810264,
+  "createdAt": "2026-12-02T04:22:09+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-11/runs",
+  "references": [
+    {
+      "title": "Known results",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture#Known_results",
+      "excerpt": "For a given setup of runners, let \n𝛿\n denote the smallest of the runners' maximum distances of loneliness, and the gap of loneliness[11] \n𝛿\n𝑛\n denote the minimum \n𝛿\n across all setups with \n𝑛\n runners. In this notation, the conjecture asserts that \n𝛿\n𝑛\n≥\n1\n/\n𝑛\n, a bound which, if correct, cannot be improved. For example, if the runner to be lonely is stationary and speeds \n𝑣\n𝑖\n=\n𝑖\n are chosen, then there is no time a"
+    },
+    {
+      "title": "Subclasses",
+      "url": "https://en.wikipedia.org/wiki/Directed_graph#Subclasses",
+      "excerpt": "An arc (x, y) is considered to be directed from x to y; y is called the head and x is called the tail of the arc; y is said to be a direct successor of x and x is said to be a direct predecessor of y. If a path leads from x to y, then y is said to be a successor of x and reachable from x, and x is said to be a predecessor of y. The arc (y, x) is called the reversed arc of (x, y)."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Directed_graph",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
