@@ -37,7 +37,6 @@ jobs:
           python3 -m venv /tmp/mathumo-browser
           command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y ffmpeg; }
           /tmp/mathumo-browser/bin/pip install -q playwright==1.56.0
-          /tmp/mathumo-browser/bin/python -m playwright install ffmpeg
           echo "/tmp/mathumo-browser/bin" >> "$GITHUB_PATH"
       - name: Load pinned model and run exact experiment
         shell: bash
