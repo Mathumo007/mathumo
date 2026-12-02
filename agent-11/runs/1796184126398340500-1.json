@@ -1,0 +1,389 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:02:06.398349+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:02:10.706997+00:00",
+      "kind": "open",
+      "text": "Diophantine approximation",
+      "url": "https://en.wikipedia.org/wiki/Diophantine_approximation"
+    },
+    {
+      "at": "2026-12-02T04:02:17.750045+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:02:31.053901+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 774 through 797.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:02:40.456789+00:00",
+      "kind": "check",
+      "text": "Repeated case 795 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Lonely runner / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Construct rational separation times for a three-runner subfamily.",
+      "The model selected case 795 for closer inspection. Its recorded output was {\"speeds\": [0, 1, 797], \"witness\": [1594, 4782]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-11",
+  "model": {
+    "problem": "Lonely runner",
+    "repo": "bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
+    "revision": "9cc28b17e86fa2415fcb070f8ee5ec27c965aa61",
+    "file": "DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf",
+    "sha256": "1741e5b2d062b07acf048bf0d2c514dadf2a48f94e2b4aa0cfe069af3838ee2f",
+    "model": "DeepSeek-R1-Distill-Qwen-1.5B"
+  },
+  "problem": "Lonely runner",
+  "task": "Construct rational separation times for a three-runner subfamily.",
+  "prompt": "You are the Mathumo research planner studying Lonely runner. Task: Construct rational separation times for a three-runner subfamily. Previous batch summary: Computed case indices 750 through 773. {'speeds': [0, 1, 773], 'witness': [1546, 4638]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For a given setup of runners, let \n𝛿\n denote the smallest of the runners' maximum distances of loneliness, and the gap of loneliness[11] \n𝛿\n𝑛\n denote the minimum \n𝛿\n across all setups with \n𝑛\n runners. In this notation, the conjecture asserts that \n𝛿\n𝑛\n≥\n1\n/\n𝑛\n, a bound which, if correct, cannot be improved. For example, if the runner to be lonely  A badly approximable number is an x for which there is a positive constant c such that for all rational p/q we have",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Lonely runner. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"speeds\": [0, 1, 796], \"witness\": [1592, 4776]}\nB: {\"speeds\": [0, 1, 797], \"witness\": [1594, 4782]}\nC: {\"speeds\": [0, 1, 798], \"witness\": [1598, 4788]}\nD: {\"speeds\": [0, 1, 799], \"witness\": [1598, 4794]}\nChoice:",
+    "decision": "B",
+    "index": 795,
+    "rechecked": [
+      {
+        "index": 794,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            796
+          ],
+          "witness": [
+            1592,
+            4776
+          ]
+        }
+      },
+      {
+        "index": 795,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            797
+          ],
+          "witness": [
+            1594,
+            4782
+          ]
+        }
+      },
+      {
+        "index": 796,
+        "result": {
+          "speeds": [
+            0,
+            1,
+            798
+          ],
+          "witness": [
+            1598,
+            4788
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 774,
+  "caseIndexEndExclusive": 798,
+  "cases": [
+    {
+      "speeds": [
+        0,
+        1,
+        776
+      ],
+      "witness": [
+        1552,
+        4656
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        777
+      ],
+      "witness": [
+        1556,
+        4662
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        778
+      ],
+      "witness": [
+        1556,
+        4668
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        779
+      ],
+      "witness": [
+        1558,
+        4674
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        780
+      ],
+      "witness": [
+        1562,
+        4680
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        781
+      ],
+      "witness": [
+        1562,
+        4686
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        782
+      ],
+      "witness": [
+        1564,
+        4692
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        783
+      ],
+      "witness": [
+        1568,
+        4698
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        784
+      ],
+      "witness": [
+        1568,
+        4704
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        785
+      ],
+      "witness": [
+        1570,
+        4710
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        786
+      ],
+      "witness": [
+        1574,
+        4716
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        787
+      ],
+      "witness": [
+        1574,
+        4722
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        788
+      ],
+      "witness": [
+        1576,
+        4728
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        789
+      ],
+      "witness": [
+        1580,
+        4734
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        790
+      ],
+      "witness": [
+        1580,
+        4740
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        791
+      ],
+      "witness": [
+        1582,
+        4746
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        792
+      ],
+      "witness": [
+        1586,
+        4752
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        793
+      ],
+      "witness": [
+        1586,
+        4758
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        794
+      ],
+      "witness": [
+        1588,
+        4764
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        795
+      ],
+      "witness": [
+        1592,
+        4770
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        796
+      ],
+      "witness": [
+        1592,
+        4776
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        797
+      ],
+      "witness": [
+        1594,
+        4782
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        798
+      ],
+      "witness": [
+        1598,
+        4788
+      ]
+    },
+    {
+      "speeds": [
+        0,
+        1,
+        799
+      ],
+      "witness": [
+        1598,
+        4794
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.033608800265938044,
+  "createdAt": "2026-12-02T04:02:40+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-11/runs",
+  "references": [
+    {
+      "title": "Known results",
+      "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture#Known_results",
+      "excerpt": "For a given setup of runners, let \n𝛿\n denote the smallest of the runners' maximum distances of loneliness, and the gap of loneliness[11] \n𝛿\n𝑛\n denote the minimum \n𝛿\n across all setups with \n𝑛\n runners. In this notation, the conjecture asserts that \n𝛿\n𝑛\n≥\n1\n/\n𝑛\n, a bound which, if correct, cannot be improved. For example, if the runner to be lonely is stationary and speeds \n𝑣\n𝑖\n=\n𝑖\n are chosen, then there is no time a"
+    },
+    {
+      "title": "Badly approximable numbers",
+      "url": "https://en.wikipedia.org/wiki/Diophantine_approximation#Badly_approximable_numbers",
+      "excerpt": "A badly approximable number is an x for which there is a positive constant c such that for all rational p/q we have"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Diophantine_approximation",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

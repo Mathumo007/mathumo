@@ -1,0 +1,443 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:02:05.087457+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:02:07.715249+00:00",
+      "kind": "open",
+      "text": "Kane",
+      "url": "https://en.wikipedia.org/wiki/Daniel_Kane_(mathematician)"
+    },
+    {
+      "at": "2026-12-02T04:02:09.255482+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:02:16.821230+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 744 through 767.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:02:24.960298+00:00",
+      "kind": "check",
+      "text": "Repeated case 765 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Singmaster's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Count occurrences of specific values in Pascal rows.",
+      "The model selected case 765 for closer inspection. Its recorded output was {\"value\": 768, \"positions\": [[768, 1], [768, 767]]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-12",
+  "model": {
+    "problem": "Singmaster's conjecture",
+    "repo": "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
+    "revision": "52e7645ba7c309695bec7ac98f4f005b139cf465",
+    "file": "tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+    "sha256": "9fecc3b3cd76bba89d504f29b616eedf7da85b96540e490ca5824d3f7d2776a0",
+    "model": "TinyLlama-1.1B-Chat-v1.0"
+  },
+  "problem": "Singmaster's conjecture",
+  "task": "Count occurrences of specific values in Pascal rows.",
+  "prompt": "You are the Mathumo research planner studying Singmaster's conjecture. Task: Count occurrences of specific values in Pascal rows. Previous batch summary: Computed case indices 720 through 743. {'value': 744, 'positions': [[744, 1], [744, 743]]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Let N(a) be the number of times the number a > 1 appears in Pascal's triangle. In big O notation, the conjecture is: Kane was born in Madison, Wisconsin, to Janet E. Mertz and Jonathan M. Kane, professors of oncology and of mathematics and computer science, respectively.[2][3]",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Singmaster's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"value\": 767, \"positions\": [[767, 1], [767, 766]]}\nB: {\"value\": 768, \"positions\": [[768, 1], [768, 767]]}\nC: {\"value\": 769, \"positions\": [[769, 1], [769, 768]]}\nD: {\"value\": 770, \"positions\": [[770, 1], [770, 769]]}\nChoice:",
+    "decision": "B",
+    "index": 765,
+    "rechecked": [
+      {
+        "index": 764,
+        "result": {
+          "value": 767,
+          "positions": [
+            [
+              767,
+              1
+            ],
+            [
+              767,
+              766
+            ]
+          ]
+        }
+      },
+      {
+        "index": 765,
+        "result": {
+          "value": 768,
+          "positions": [
+            [
+              768,
+              1
+            ],
+            [
+              768,
+              767
+            ]
+          ]
+        }
+      },
+      {
+        "index": 766,
+        "result": {
+          "value": 769,
+          "positions": [
+            [
+              769,
+              1
+            ],
+            [
+              769,
+              768
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 744,
+  "caseIndexEndExclusive": 768,
+  "cases": [
+    {
+      "value": 747,
+      "positions": [
+        [
+          747,
+          1
+        ],
+        [
+          747,
+          746
+        ]
+      ]
+    },
+    {
+      "value": 748,
+      "positions": [
+        [
+          748,
+          1
+        ],
+        [
+          748,
+          747
+        ]
+      ]
+    },
+    {
+      "value": 749,
+      "positions": [
+        [
+          749,
+          1
+        ],
+        [
+          749,
+          748
+        ]
+      ]
+    },
+    {
+      "value": 750,
+      "positions": [
+        [
+          750,
+          1
+        ],
+        [
+          750,
+          749
+        ]
+      ]
+    },
+    {
+      "value": 751,
+      "positions": [
+        [
+          751,
+          1
+        ],
+        [
+          751,
+          750
+        ]
+      ]
+    },
+    {
+      "value": 752,
+      "positions": [
+        [
+          752,
+          1
+        ],
+        [
+          752,
+          751
+        ]
+      ]
+    },
+    {
+      "value": 753,
+      "positions": [
+        [
+          753,
+          1
+        ],
+        [
+          753,
+          752
+        ]
+      ]
+    },
+    {
+      "value": 754,
+      "positions": [
+        [
+          754,
+          1
+        ],
+        [
+          754,
+          753
+        ]
+      ]
+    },
+    {
+      "value": 755,
+      "positions": [
+        [
+          755,
+          1
+        ],
+        [
+          755,
+          754
+        ]
+      ]
+    },
+    {
+      "value": 756,
+      "positions": [
+        [
+          756,
+          1
+        ],
+        [
+          756,
+          755
+        ]
+      ]
+    },
+    {
+      "value": 757,
+      "positions": [
+        [
+          757,
+          1
+        ],
+        [
+          757,
+          756
+        ]
+      ]
+    },
+    {
+      "value": 758,
+      "positions": [
+        [
+          758,
+          1
+        ],
+        [
+          758,
+          757
+        ]
+      ]
+    },
+    {
+      "value": 759,
+      "positions": [
+        [
+          759,
+          1
+        ],
+        [
+          759,
+          758
+        ]
+      ]
+    },
+    {
+      "value": 760,
+      "positions": [
+        [
+          760,
+          1
+        ],
+        [
+          760,
+          759
+        ]
+      ]
+    },
+    {
+      "value": 761,
+      "positions": [
+        [
+          761,
+          1
+        ],
+        [
+          761,
+          760
+        ]
+      ]
+    },
+    {
+      "value": 762,
+      "positions": [
+        [
+          762,
+          1
+        ],
+        [
+          762,
+          761
+        ]
+      ]
+    },
+    {
+      "value": 763,
+      "positions": [
+        [
+          763,
+          1
+        ],
+        [
+          763,
+          762
+        ]
+      ]
+    },
+    {
+      "value": 764,
+      "positions": [
+        [
+          764,
+          1
+        ],
+        [
+          764,
+          763
+        ]
+      ]
+    },
+    {
+      "value": 765,
+      "positions": [
+        [
+          765,
+          1
+        ],
+        [
+          765,
+          764
+        ]
+      ]
+    },
+    {
+      "value": 766,
+      "positions": [
+        [
+          766,
+          1
+        ],
+        [
+          766,
+          765
+        ]
+      ]
+    },
+    {
+      "value": 767,
+      "positions": [
+        [
+          767,
+          1
+        ],
+        [
+          767,
+          766
+        ]
+      ]
+    },
+    {
+      "value": 768,
+      "positions": [
+        [
+          768,
+          1
+        ],
+        [
+          768,
+          767
+        ]
+      ]
+    },
+    {
+      "value": 769,
+      "positions": [
+        [
+          769,
+          1
+        ],
+        [
+          769,
+          768
+        ]
+      ]
+    },
+    {
+      "value": 770,
+      "positions": [
+        [
+          770,
+          1
+        ],
+        [
+          770,
+          769
+        ]
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.010930499760434031,
+  "createdAt": "2026-12-02T04:02:24+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-12/runs",
+  "references": [
+    {
+      "title": "Statement",
+      "url": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture#Statement",
+      "excerpt": "Let N(a) be the number of times the number a > 1 appears in Pascal's triangle. In big O notation, the conjecture is:"
+    },
+    {
+      "title": "Early life and education",
+      "url": "https://en.wikipedia.org/wiki/Daniel_Kane_(mathematician)#Early_life_and_education",
+      "excerpt": "Kane was born in Madison, Wisconsin, to Janet E. Mertz and Jonathan M. Kane, professors of oncology and of mathematics and computer science, respectively.[2][3]"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Daniel_Kane_(mathematician)",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

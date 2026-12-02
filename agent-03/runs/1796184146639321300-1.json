@@ -1,0 +1,195 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:02:26.639330+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Twin_prime"
+    },
+    {
+      "at": "2026-12-02T04:02:29.863184+00:00",
+      "kind": "open",
+      "text": "Helmut Maier",
+      "url": "https://en.wikipedia.org/wiki/Helmut_Maier"
+    },
+    {
+      "at": "2026-12-02T04:02:34.578360+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:02:41.393129+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 624 through 647.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:02:44.692448+00:00",
+      "kind": "check",
+      "text": "Repeated case 645 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Twin prime conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Scan consecutive odd starting points for twin-prime pairs.",
+      "The model selected case 645 for closer inspection. Its recorded output was {\"start\": 1293, \"twin\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-03",
+  "model": {
+    "problem": "Twin prime conjecture",
+    "repo": "bartowski/Llama-3.2-1B-Instruct-GGUF",
+    "revision": "067b946cf014b7c697f3654f621d577a3e3afd1c",
+    "file": "Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+    "sha256": "6f85a640a97cf2bf5b8e764087b1e83da0fdb51d7c9fab7d0fece9385611df83",
+    "model": "Llama-3.2-1B-Instruct"
+  },
+  "problem": "Twin prime conjecture",
+  "task": "Scan consecutive odd starting points for twin-prime pairs.",
+  "prompt": "You are the Mathumo research planner studying Twin prime conjecture. Task: Scan consecutive odd starting points for twin-prime pairs. Previous batch summary: Computed case indices 600 through 623. {'start': 1245, 'twin': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Usually the pair (2, 3) is not considered to be a pair of twin primes.[6] Since 2 is the only even prime, this pair is the only pair of prime numbers that differ by one; thus twin primes are as closely spaced as possible for any other two primes.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Twin prime conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"start\": 1291, \"twin\": false}\nB: {\"start\": 1293, \"twin\": false}\nC: {\"start\": 1295, \"twin\": false}\nD: {\"start\": 1297, \"twin\": false}\nChoice:",
+    "decision": "B",
+    "index": 645,
+    "rechecked": [
+      {
+        "index": 644,
+        "result": {
+          "start": 1291,
+          "twin": false
+        }
+      },
+      {
+        "index": 645,
+        "result": {
+          "start": 1293,
+          "twin": false
+        }
+      },
+      {
+        "index": 646,
+        "result": {
+          "start": 1295,
+          "twin": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 624,
+  "caseIndexEndExclusive": 648,
+  "cases": [
+    {
+      "start": 1251,
+      "twin": false
+    },
+    {
+      "start": 1253,
+      "twin": false
+    },
+    {
+      "start": 1255,
+      "twin": false
+    },
+    {
+      "start": 1257,
+      "twin": false
+    },
+    {
+      "start": 1259,
+      "twin": false
+    },
+    {
+      "start": 1261,
+      "twin": false
+    },
+    {
+      "start": 1263,
+      "twin": false
+    },
+    {
+      "start": 1265,
+      "twin": false
+    },
+    {
+      "start": 1267,
+      "twin": false
+    },
+    {
+      "start": 1269,
+      "twin": false
+    },
+    {
+      "start": 1271,
+      "twin": false
+    },
+    {
+      "start": 1273,
+      "twin": false
+    },
+    {
+      "start": 1275,
+      "twin": false
+    },
+    {
+      "start": 1277,
+      "twin": true
+    },
+    {
+      "start": 1279,
+      "twin": false
+    },
+    {
+      "start": 1281,
+      "twin": false
+    },
+    {
+      "start": 1283,
+      "twin": false
+    },
+    {
+      "start": 1285,
+      "twin": false
+    },
+    {
+      "start": 1287,
+      "twin": false
+    },
+    {
+      "start": 1289,
+      "twin": true
+    },
+    {
+      "start": 1291,
+      "twin": false
+    },
+    {
+      "start": 1293,
+      "twin": false
+    },
+    {
+      "start": 1295,
+      "twin": false
+    },
+    {
+      "start": 1297,
+      "twin": false
+    }
+  ],
+  "cpuWallSeconds": 0.00016449973918497562,
+  "createdAt": "2026-12-02T04:02:44+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-03/runs",
+  "references": [
+    {
+      "title": "Properties",
+      "url": "https://en.wikipedia.org/wiki/Twin_prime#Properties",
+      "excerpt": "Usually the pair (2, 3) is not considered to be a pair of twin primes.[6] Since 2 is the only even prime, this pair is the only pair of prime numbers that differ by one; thus twin primes are as closely spaced as possible for any other two primes."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Twin_prime",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

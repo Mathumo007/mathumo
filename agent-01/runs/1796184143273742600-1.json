@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:02:23.273779+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:02:25.823220+00:00",
+      "kind": "open",
+      "text": "Mertens conjecture",
+      "url": "https://en.wikipedia.org/wiki/Mertens_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:02:28.617494+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:02:35.294966+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 798 through 803.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:02:39.655848+00:00",
+      "kind": "check",
+      "text": "Repeated case 803 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 803 for closer inspection. Its recorded output was {\"n\": 805, \"steps\": 20, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 774 through 797. {'n': 799, 'steps': 72, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . Stieltjes claimed in 1885 to have proven a weaker result, namely that \n𝑚\n(\n𝑛\n)\n:=\n𝑀\n(\n𝑛\n)\n/\n𝑛\n was bounded, but did not publish a proof.[1] (In terms of \n𝑚\n(\n𝑛\n)\n, the Mertens conjecture is that \n−\n1\n<\n𝑚\n(\n𝑛\n)\n<\n1\n.)",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 802, \"steps\": 20, \"terminal\": 1}\nB: {\"n\": 803, \"steps\": 20, \"terminal\": 1}\nC: {\"n\": 804, \"steps\": 20, \"terminal\": 1}\nD: {\"n\": 805, \"steps\": 20, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 803,
+    "rechecked": [
+      {
+        "index": 802,
+        "result": {
+          "n": 804,
+          "steps": 20,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 803,
+        "result": {
+          "n": 805,
+          "steps": 20,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 804,
+        "result": {
+          "n": 806,
+          "steps": 20,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 798,
+  "caseIndexEndExclusive": 804,
+  "cases": [
+    {
+      "n": 800,
+      "steps": 28,
+      "terminal": 1
+    },
+    {
+      "n": 801,
+      "steps": 59,
+      "terminal": 1
+    },
+    {
+      "n": 802,
+      "steps": 20,
+      "terminal": 1
+    },
+    {
+      "n": 803,
+      "steps": 20,
+      "terminal": 1
+    },
+    {
+      "n": 804,
+      "steps": 20,
+      "terminal": 1
+    },
+    {
+      "n": 805,
+      "steps": 20,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 6.570015102624893e-05,
+  "createdAt": "2026-12-02T04:02:39+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Disproof of the conjecture",
+      "url": "https://en.wikipedia.org/wiki/Mertens_conjecture#Disproof_of_the_conjecture",
+      "excerpt": "Stieltjes claimed in 1885 to have proven a weaker result, namely that \n𝑚\n(\n𝑛\n)\n:=\n𝑀\n(\n𝑛\n)\n/\n𝑛\n was bounded, but did not publish a proof.[1] (In terms of \n𝑚\n(\n𝑛\n)\n, the Mertens conjecture is that \n−\n1\n<\n𝑚\n(\n𝑛\n)\n<\n1\n.)"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Mertens_conjecture",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
