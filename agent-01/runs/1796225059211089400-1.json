@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:24:19.211101+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:24:22.801680+00:00",
+      "kind": "open",
+      "text": "isometry",
+      "url": "https://en.wikipedia.org/wiki/Isometry"
+    },
+    {
+      "at": "2026-12-02T15:24:24.266387+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:24:29.393588+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 3660 through 3665.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:24:32.005812+00:00",
+      "kind": "check",
+      "text": "Repeated case 3665 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Collatz conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Count Collatz steps and record terminal values.",
+      "The model selected case 3665 for closer inspection. Its recorded output was {\"n\": 3667, \"steps\": 43, \"terminal\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-01",
+  "model": {
+    "problem": "Collatz conjecture",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "model": "Qwen2.5-0.5B-Instruct"
+  },
+  "problem": "Collatz conjecture",
+  "task": "Count Collatz steps and record terminal values.",
+  "prompt": "You are the Mathumo research planner studying Collatz conjecture. Task: Count Collatz steps and record terminal values. Previous batch summary: Computed case indices 3636 through 3659. {'n': 3661, 'steps': 131, 'terminal': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 . Let \n𝑋\n and \n𝑌\n be metric spaces with metrics (e.g., distances) \n𝑑\n𝑋\n and \n𝑑\n𝑌\n.\n A map \n𝑓\n:\n𝑋\n→\n𝑌\n is called an isometry or distance-preserving map if for any \n𝑎\n,\n𝑏\n∈\n𝑋\n,",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying Collatz conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 3664, \"steps\": 38, \"terminal\": 1}\nB: {\"n\": 3665, \"steps\": 43, \"terminal\": 1}\nC: {\"n\": 3666, \"steps\": 43, \"terminal\": 1}\nD: {\"n\": 3667, \"steps\": 43, \"terminal\": 1}\nChoice:",
+    "decision": "D",
+    "index": 3665,
+    "rechecked": [
+      {
+        "index": 3664,
+        "result": {
+          "n": 3666,
+          "steps": 43,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 3665,
+        "result": {
+          "n": 3667,
+          "steps": 43,
+          "terminal": 1
+        }
+      },
+      {
+        "index": 3666,
+        "result": {
+          "n": 3668,
+          "steps": 38,
+          "terminal": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 3660,
+  "caseIndexEndExclusive": 3666,
+  "cases": [
+    {
+      "n": 3662,
+      "steps": 69,
+      "terminal": 1
+    },
+    {
+      "n": 3663,
+      "steps": 69,
+      "terminal": 1
+    },
+    {
+      "n": 3664,
+      "steps": 38,
+      "terminal": 1
+    },
+    {
+      "n": 3665,
+      "steps": 43,
+      "terminal": 1
+    },
+    {
+      "n": 3666,
+      "steps": 43,
+      "terminal": 1
+    },
+    {
+      "n": 3667,
+      "steps": 43,
+      "terminal": 1
+    }
+  ],
+  "cpuWallSeconds": 9.360047988593578e-05,
+  "createdAt": "2026-12-02T15:24:32+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-01/runs",
+  "references": [
+    {
+      "title": "Empirical data",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture#Empirical_data",
+      "excerpt": "For instance, starting with n = 12 and applying the function f without \"shortcut\", one gets the sequence 12, 6, 3, 10, 5, 16, 8, 4, 2, 1 ."
+    },
+    {
+      "title": "Definition",
+      "url": "https://en.wikipedia.org/wiki/Isometry#Definition",
+      "excerpt": "Let \n𝑋\n and \n𝑌\n be metric spaces with metrics (e.g., distances) \n𝑑\n𝑋\n and \n𝑑\n𝑌\n.\n A map \n𝑓\n:\n𝑋\n→\n𝑌\n is called an isometry or distance-preserving map if for any \n𝑎\n,\n𝑏\n∈\n𝑋\n,"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Isometry",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
