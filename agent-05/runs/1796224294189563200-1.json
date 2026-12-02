@@ -1,0 +1,201 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:11:34.189572+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:11:35.938511+00:00",
+      "kind": "open",
+      "text": "asymptotically",
+      "url": "https://en.wikipedia.org/wiki/Asymptotically"
+    },
+    {
+      "at": "2026-12-02T15:11:37.600062+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:11:51.633852+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 3120 through 3143.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:11:55.570190+00:00",
+      "kind": "check",
+      "text": "Repeated case 3143 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Andrica's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Check consecutive prime gaps using exact integer arithmetic.",
+      "The model selected case 3143 for closer inspection. Its recorded output was {\"n\": 3145, \"prime\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-05",
+  "model": {
+    "problem": "Andrica's conjecture",
+    "repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+    "revision": "1f03464768bfcc0319fc50da8ff5fb20b6417ba2",
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "model": "SmolLM2-1.7B-Instruct"
+  },
+  "problem": "Andrica's conjecture",
+  "task": "Check consecutive prime gaps using exact integer arithmetic.",
+  "prompt": "You are the Mathumo research planner studying Andrica's conjecture. Task: Check consecutive prime gaps using exact integer arithmetic. Previous batch summary: Computed case indices 3096 through 3119. {'p': 3119, 'q': 3121, 'gap_test': True}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Imran Ghory has used data on the largest prime gaps to confirm the conjecture for \n𝑛\n up to 1.3002×1016.[2] Using a more recent table of maximal gaps, the confirmation value can be extended exhaustively to 2×1019 > 264. The idea that a curve may come arbitrarily close to a line without actually becoming the same may seem to counter everyday experience. The representations of a line and a curve as marks on a piece of paper or as pixels on a computer screen have a positive width. So if they were to be extended far enough they would seem to merge, at least as far as",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Andrica's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 3142, \"prime\": false}\nB: {\"n\": 3143, \"prime\": false}\nC: {\"n\": 3144, \"prime\": false}\nD: {\"n\": 3145, \"prime\": false}\nChoice:",
+    "decision": "D",
+    "index": 3143,
+    "rechecked": [
+      {
+        "index": 3142,
+        "result": {
+          "n": 3144,
+          "prime": false
+        }
+      },
+      {
+        "index": 3143,
+        "result": {
+          "n": 3145,
+          "prime": false
+        }
+      },
+      {
+        "index": 3144,
+        "result": {
+          "n": 3146,
+          "prime": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 3120,
+  "caseIndexEndExclusive": 3144,
+  "cases": [
+    {
+      "n": 3122,
+      "prime": false
+    },
+    {
+      "n": 3123,
+      "prime": false
+    },
+    {
+      "n": 3124,
+      "prime": false
+    },
+    {
+      "n": 3125,
+      "prime": false
+    },
+    {
+      "n": 3126,
+      "prime": false
+    },
+    {
+      "n": 3127,
+      "prime": false
+    },
+    {
+      "n": 3128,
+      "prime": false
+    },
+    {
+      "n": 3129,
+      "prime": false
+    },
+    {
+      "n": 3130,
+      "prime": false
+    },
+    {
+      "n": 3131,
+      "prime": false
+    },
+    {
+      "n": 3132,
+      "prime": false
+    },
+    {
+      "n": 3133,
+      "prime": false
+    },
+    {
+      "n": 3134,
+      "prime": false
+    },
+    {
+      "n": 3135,
+      "prime": false
+    },
+    {
+      "n": 3136,
+      "prime": false
+    },
+    {
+      "p": 3137,
+      "q": 3163,
+      "gap_test": true
+    },
+    {
+      "n": 3138,
+      "prime": false
+    },
+    {
+      "n": 3139,
+      "prime": false
+    },
+    {
+      "n": 3140,
+      "prime": false
+    },
+    {
+      "n": 3141,
+      "prime": false
+    },
+    {
+      "n": 3142,
+      "prime": false
+    },
+    {
+      "n": 3143,
+      "prime": false
+    },
+    {
+      "n": 3144,
+      "prime": false
+    },
+    {
+      "n": 3145,
+      "prime": false
+    }
+  ],
+  "cpuWallSeconds": 0.00010140007361769676,
+  "createdAt": "2026-12-02T15:11:55+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-05/runs",
+  "references": [
+    {
+      "title": "Empirical evidence",
+      "url": "https://en.wikipedia.org/wiki/Andrica%27s_conjecture#Empirical_evidence",
+      "excerpt": "Imran Ghory has used data on the largest prime gaps to confirm the conjecture for \n𝑛\n up to 1.3002×1016.[2] Using a more recent table of maximal gaps, the confirmation value can be extended exhaustively to 2×1019 > 264."
+    },
+    {
+      "title": "Introduction",
+      "url": "https://en.wikipedia.org/wiki/Asymptotically#Introduction",
+      "excerpt": "The idea that a curve may come arbitrarily close to a line without actually becoming the same may seem to counter everyday experience. The representations of a line and a curve as marks on a piece of paper or as pixels on a computer screen have a positive width. So if they were to be extended far enough they would seem to merge, at least as far as the eye could discern. But these are physical approximations of the co"
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Asymptotically",
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
