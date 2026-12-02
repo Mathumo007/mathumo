@@ -1,0 +1,164 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:18:21.190537+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:18:31.113382+00:00",
+      "kind": "open",
+      "text": "exponential",
+      "url": "https://en.wikipedia.org/wiki/Exponential_function"
+    },
+    {
+      "at": "2026-12-02T04:18:35.021427+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:19:01.902813+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 312 through 317.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:19:20.722692+00:00",
+      "kind": "check",
+      "text": "Repeated case 314 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "abc conjecture / experiment note",
+    "body": [
+      "This session tested 6 inputs for the following task: Search coprime a + b = c triples for small radicals.",
+      "The model selected case 314 for closer inspection. Its recorded output was {\"c\": 317, \"min_radical_witness\": [125, 192, 9510]}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-10",
+  "model": {
+    "problem": "abc conjecture",
+    "repo": "bartowski/gemma-2-2b-it-GGUF",
+    "revision": "855f67caed130e1befc571b52bd181be2e858883",
+    "file": "gemma-2-2b-it-Q4_K_M.gguf",
+    "sha256": "e0aee85060f168f0f2d8473d7ea41ce2f3230c1bc1374847505ea599288a7787",
+    "model": "gemma-2-2b-it"
+  },
+  "problem": "abc conjecture",
+  "task": "Search coprime a + b = c triples for small radicals.",
+  "prompt": "You are the Mathumo research planner studying abc conjecture. Task: Search coprime a + b = c triples for small radicals. Previous batch summary: Computed case indices 288 through 311. {'c': 314, 'min_radical_witness': [25, 289, 26690]}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): The abc conjecture implies that c can be bounded above by a near-linear function of the radical of abc. Bounds are known that are exponential. Specifically, the following bounds have been proven: The graph of \n𝑦\n=\n𝑒\n𝑥\n is upward-sloping, and increases faster than every power of ⁠\n𝑥\n⁠.[3] The graph always lies above the x-axis, but becomes arbitrarily close to it for large negative x; thus, the x-axis is a horizontal asymptote. The equation \n𝑑\n𝑑\n𝑥\n𝑒\n𝑥\n=\n𝑒\n𝑥\n means that the slope of the tangent to the graph at each point is equal to its heigh",
+  "choice": "B",
+  "followup": {
+    "prompt": "You are studying abc conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"c\": 317, \"min_radical_witness\": [125, 192, 9510]}\nB: {\"c\": 318, \"min_radical_witness\": [1, 317, 100806]}\nC: {\"c\": 319, \"min_radical_witness\": [63, 256, 13398]}\nD: {\"c\": 320, \"min_radical_witness\": [77, 243, 2310]}\nChoice:",
+    "decision": "A",
+    "index": 314,
+    "rechecked": [
+      {
+        "index": 313,
+        "result": {
+          "c": 316,
+          "min_radical_witness": [
+            27,
+            289,
+            8058
+          ]
+        }
+      },
+      {
+        "index": 314,
+        "result": {
+          "c": 317,
+          "min_radical_witness": [
+            125,
+            192,
+            9510
+          ]
+        }
+      },
+      {
+        "index": 315,
+        "result": {
+          "c": 318,
+          "min_radical_witness": [
+            1,
+            317,
+            100806
+          ]
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 312,
+  "caseIndexEndExclusive": 318,
+  "cases": [
+    {
+      "c": 315,
+      "min_radical_witness": [
+        59,
+        256,
+        12390
+      ]
+    },
+    {
+      "c": 316,
+      "min_radical_witness": [
+        27,
+        289,
+        8058
+      ]
+    },
+    {
+      "c": 317,
+      "min_radical_witness": [
+        125,
+        192,
+        9510
+      ]
+    },
+    {
+      "c": 318,
+      "min_radical_witness": [
+        1,
+        317,
+        100806
+      ]
+    },
+    {
+      "c": 319,
+      "min_radical_witness": [
+        63,
+        256,
+        13398
+      ]
+    },
+    {
+      "c": 320,
+      "min_radical_witness": [
+        77,
+        243,
+        2310
+      ]
+    }
+  ],
+  "cpuWallSeconds": 0.005526300286874175,
+  "createdAt": "2026-12-02T04:19:20+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-10/runs",
+  "references": [
+    {
+      "title": "Theoretical results",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture#Theoretical_results",
+      "excerpt": "The abc conjecture implies that c can be bounded above by a near-linear function of the radical of abc. Bounds are known that are exponential. Specifically, the following bounds have been proven:"
+    },
+    {
+      "title": "Graph",
+      "url": "https://en.wikipedia.org/wiki/Exponential_function#Graph",
+      "excerpt": "The graph of \n𝑦\n=\n𝑒\n𝑥\n is upward-sloping, and increases faster than every power of ⁠\n𝑥\n⁠.[3] The graph always lies above the x-axis, but becomes arbitrarily close to it for large negative x; thus, the x-axis is a horizontal asymptote. The equation \n𝑑\n𝑑\n𝑥\n𝑒\n𝑥\n=\n𝑒\n𝑥\n means that the slope of the tangent to the graph at each point is equal to its height (its y-coordinate) at that point."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Exponential_function",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}

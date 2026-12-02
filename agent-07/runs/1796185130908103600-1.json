@@ -1,0 +1,200 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:18:50.908113+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T04:18:53.480241+00:00",
+      "kind": "open",
+      "text": "sequences",
+      "url": "https://en.wikipedia.org/wiki/Integer_sequence"
+    },
+    {
+      "at": "2026-12-02T04:18:55.280965+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:19:02.439148+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 2080 through 2103.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:19:15.476813+00:00",
+      "kind": "check",
+      "text": "Repeated case 2103 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Gilbreath's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Compute leading entries of successive prime-difference rows.",
+      "The model selected case 2103 for closer inspection. Its recorded output was {\"depth\": 2105, \"first_difference\": 1}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-07",
+  "model": {
+    "problem": "Gilbreath's conjecture",
+    "repo": "bartowski/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+    "revision": "69a2c192eed24297fb09a34d8ba948b8624cc3e2",
+    "file": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M.gguf",
+    "sha256": "0128e77564e43d40682f82d7ebe8a9abdf0c24c8f55fa85629f8cc156b1b6560",
+    "model": "Qwen2.5-Coder-0.5B-Instruct"
+  },
+  "problem": "Gilbreath's conjecture",
+  "task": "Compute leading entries of successive prime-difference rows.",
+  "prompt": "You are the Mathumo research planner studying Gilbreath's conjecture. Task: Compute leading entries of successive prime-difference rows. Previous batch summary: Computed case indices 2056 through 2079. {'depth': 2081, 'first_difference': 1}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): Computing the absolute value of the difference between term \n𝑛\n and term \n𝑛\n+\n1\n in this sequence yields the sequence An integer sequence is computable if there exists an algorithm that, given \n𝑛\n, calculates \n𝑎\n𝑛\n, for all \n𝑛\n>\n0\n. The set of computable integer sequences is countable. The set of all integer sequences is uncountable (with cardinality equal to that of the continuum), and so not all integer sequences are computable.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Gilbreath's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"depth\": 2102, \"first_difference\": 1}\nB: {\"depth\": 2103, \"first_difference\": 1}\nC: {\"depth\": 2104, \"first_difference\": 1}\nD: {\"depth\": 2105, \"first_difference\": 1}\nChoice:",
+    "decision": "D",
+    "index": 2103,
+    "rechecked": [
+      {
+        "index": 2102,
+        "result": {
+          "depth": 2104,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 2103,
+        "result": {
+          "depth": 2105,
+          "first_difference": 1
+        }
+      },
+      {
+        "index": 2104,
+        "result": {
+          "depth": 2106,
+          "first_difference": 1
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 2080,
+  "caseIndexEndExclusive": 2104,
+  "cases": [
+    {
+      "depth": 2082,
+      "first_difference": 1
+    },
+    {
+      "depth": 2083,
+      "first_difference": 1
+    },
+    {
+      "depth": 2084,
+      "first_difference": 1
+    },
+    {
+      "depth": 2085,
+      "first_difference": 1
+    },
+    {
+      "depth": 2086,
+      "first_difference": 1
+    },
+    {
+      "depth": 2087,
+      "first_difference": 1
+    },
+    {
+      "depth": 2088,
+      "first_difference": 1
+    },
+    {
+      "depth": 2089,
+      "first_difference": 1
+    },
+    {
+      "depth": 2090,
+      "first_difference": 1
+    },
+    {
+      "depth": 2091,
+      "first_difference": 1
+    },
+    {
+      "depth": 2092,
+      "first_difference": 1
+    },
+    {
+      "depth": 2093,
+      "first_difference": 1
+    },
+    {
+      "depth": 2094,
+      "first_difference": 1
+    },
+    {
+      "depth": 2095,
+      "first_difference": 1
+    },
+    {
+      "depth": 2096,
+      "first_difference": 1
+    },
+    {
+      "depth": 2097,
+      "first_difference": 1
+    },
+    {
+      "depth": 2098,
+      "first_difference": 1
+    },
+    {
+      "depth": 2099,
+      "first_difference": 1
+    },
+    {
+      "depth": 2100,
+      "first_difference": 1
+    },
+    {
+      "depth": 2101,
+      "first_difference": 1
+    },
+    {
+      "depth": 2102,
+      "first_difference": 1
+    },
+    {
+      "depth": 2103,
+      "first_difference": 1
+    },
+    {
+      "depth": 2104,
+      "first_difference": 1
+    },
+    {
+      "depth": 2105,
+      "first_difference": 1
+    }
+  ],
+  "cpuWallSeconds": 8.567892099963501,
+  "createdAt": "2026-12-02T04:19:15+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-07/runs",
+  "references": [
+    {
+      "title": "Motivating arithmetic",
+      "url": "https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture#Motivating_arithmetic",
+      "excerpt": "Computing the absolute value of the difference between term \n𝑛\n and term \n𝑛\n+\n1\n in this sequence yields the sequence"
+    },
+    {
+      "title": "Computable and definable sequences",
+      "url": "https://en.wikipedia.org/wiki/Integer_sequence#Computable_and_definable_sequences",
+      "excerpt": "An integer sequence is computable if there exists an algorithm that, given \n𝑛\n, calculates \n𝑎\n𝑛\n, for all \n𝑛\n>\n0\n. The set of computable integer sequences is countable. The set of all integer sequences is uncountable (with cardinality equal to that of the continuum), and so not all integer sequences are computable."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Integer_sequence",
+  "sourceCommit": "7ee24dabd22920f6d11fe6ee3faea78547cbd3c4"
+}

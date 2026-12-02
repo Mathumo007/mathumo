@@ -1,0 +1,227 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T04:18:17.428333+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Perfect_number"
+    },
+    {
+      "at": "2026-12-02T04:18:26.292884+00:00",
+      "kind": "open",
+      "text": "practical number",
+      "url": "https://en.wikipedia.org/wiki/Practical_number"
+    },
+    {
+      "at": "2026-12-02T04:18:36.672785+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:19:28.295546+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 1080 through 1103.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T04:19:44.851369+00:00",
+      "kind": "check",
+      "text": "Repeated case 1103 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Odd perfect numbers / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Factor odd candidates and compare divisor sums with twice the candidate.",
+      "The model selected case 1103 for closer inspection. Its recorded output was {\"n\": 2209, \"divisor_sum\": 2257, \"perfect\": false}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-08",
+  "model": {
+    "problem": "Odd perfect numbers",
+    "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+    "revision": "5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+    "file": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+    "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff",
+    "model": "Llama-3.2-3B-Instruct"
+  },
+  "problem": "Odd perfect numbers",
+  "task": "Factor odd candidates and compare divisor sums with twice the candidate.",
+  "prompt": "You are the Mathumo research planner studying Odd perfect numbers. Task: Factor odd candidates and compare divisor sums with twice the candidate. Previous batch summary: Computed case indices 1056 through 1079. {'n': 2161, 'divisor_sum': 2162, 'perfect': False}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B. Reference excerpt (source material only): The sum of proper divisors gives various other kinds of numbers. Numbers where the sum is less than the number itself are called deficient, and where it is greater than the number, abundant. These terms, together with perfect itself, come from Greek numerology. A pair of numbers which are the sum of each other's proper divisors are called amicable, If \n𝑛\n is practical, then any rational number of the form \n𝑚\n/\n𝑛\n with \n𝑚\n<\n𝑛\n may be represented as a sum \n∑\n𝑑\n𝑖\n/\n𝑛\n where each \n𝑑\n𝑖\n is a distinct divisor of \n𝑛\n. Each term in this sum simplifies to a unit fraction, so such a sum provides a representation of \n𝑚\n/\n𝑛\n as an Egyptian fraction. For instance,\n13\n20\n=\n10\n20\n+\n2\n20\n+\n1\n20\n=\n1\n2\n+\n1\n10",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Odd perfect numbers. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 2203, \"divisor_sum\": 2204, \"perfect\": false}\nB: {\"n\": 2205, \"divisor_sum\": 4446, \"perfect\": false}\nC: {\"n\": 2207, \"divisor_sum\": 2208, \"perfect\": false}\nD: {\"n\": 2209, \"divisor_sum\": 2257, \"perfect\": false}\nChoice:",
+    "decision": "D",
+    "index": 1103,
+    "rechecked": [
+      {
+        "index": 1102,
+        "result": {
+          "n": 2207,
+          "divisor_sum": 2208,
+          "perfect": false
+        }
+      },
+      {
+        "index": 1103,
+        "result": {
+          "n": 2209,
+          "divisor_sum": 2257,
+          "perfect": false
+        }
+      },
+      {
+        "index": 1104,
+        "result": {
+          "n": 2211,
+          "divisor_sum": 3264,
+          "perfect": false
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 1080,
+  "caseIndexEndExclusive": 1104,
+  "cases": [
+    {
+      "n": 2163,
+      "divisor_sum": 3328,
+      "perfect": false
+    },
+    {
+      "n": 2165,
+      "divisor_sum": 2604,
+      "perfect": false
+    },
+    {
+      "n": 2167,
+      "divisor_sum": 2376,
+      "perfect": false
+    },
+    {
+      "n": 2169,
+      "divisor_sum": 3146,
+      "perfect": false
+    },
+    {
+      "n": 2171,
+      "divisor_sum": 2352,
+      "perfect": false
+    },
+    {
+      "n": 2173,
+      "divisor_sum": 2268,
+      "perfect": false
+    },
+    {
+      "n": 2175,
+      "divisor_sum": 3720,
+      "perfect": false
+    },
+    {
+      "n": 2177,
+      "divisor_sum": 2496,
+      "perfect": false
+    },
+    {
+      "n": 2179,
+      "divisor_sum": 2180,
+      "perfect": false
+    },
+    {
+      "n": 2181,
+      "divisor_sum": 2912,
+      "perfect": false
+    },
+    {
+      "n": 2183,
+      "divisor_sum": 2280,
+      "perfect": false
+    },
+    {
+      "n": 2185,
+      "divisor_sum": 2880,
+      "perfect": false
+    },
+    {
+      "n": 2187,
+      "divisor_sum": 3280,
+      "perfect": false
+    },
+    {
+      "n": 2189,
+      "divisor_sum": 2400,
+      "perfect": false
+    },
+    {
+      "n": 2191,
+      "divisor_sum": 2512,
+      "perfect": false
+    },
+    {
+      "n": 2193,
+      "divisor_sum": 3168,
+      "perfect": false
+    },
+    {
+      "n": 2195,
+      "divisor_sum": 2640,
+      "perfect": false
+    },
+    {
+      "n": 2197,
+      "divisor_sum": 2380,
+      "perfect": false
+    },
+    {
+      "n": 2199,
+      "divisor_sum": 2936,
+      "perfect": false
+    },
+    {
+      "n": 2201,
+      "divisor_sum": 2304,
+      "perfect": false
+    },
+    {
+      "n": 2203,
+      "divisor_sum": 2204,
+      "perfect": false
+    },
+    {
+      "n": 2205,
+      "divisor_sum": 4446,
+      "perfect": false
+    },
+    {
+      "n": 2207,
+      "divisor_sum": 2208,
+      "perfect": false
+    },
+    {
+      "n": 2209,
+      "divisor_sum": 2257,
+      "perfect": false
+    }
+  ],
+  "cpuWallSeconds": 0.00038480013608932495,
+  "createdAt": "2026-12-02T04:19:44+00:00",
+  "runUrl": "https://github.com/dellmodrun/mathumo/tree/research-data/agent-08/runs",
+  "references": [
+    {
+      "title": "Minor results",
+      "url": "https://en.wikipedia.org/wiki/Perfect_number#Minor_results",
+      "excerpt": "The sum of proper divisors gives various other kinds of numbers. Numbers where the sum is less than the number itself are called deficient, and where it is greater than the number, abundant. These terms, together with perfect itself, come from Greek numerology. A pair of numbers which are the sum of each other's proper divisors are called amicable, and larger cycles of numbers are called sociable. A positive integer "
+    },
+    {
+      "title": "Practical numbers and Egyptian fractions",
+      "url": "https://en.wikipedia.org/wiki/Practical_number#Practical_numbers_and_Egyptian_fractions",
+      "excerpt": "If \n𝑛\n is practical, then any rational number of the form \n𝑚\n/\n𝑛\n with \n𝑚\n<\n𝑛\n may be represented as a sum \n∑\n𝑑\n𝑖\n/\n𝑛\n where each \n𝑑\n𝑖\n is a distinct divisor of \n𝑛\n. Each term in this sum simplifies to a unit fraction, so such a sum provides a representation of \n𝑚\n/\n𝑛\n as an Egyptian fraction. For instance,\n13\n20\n=\n10\n20\n+\n2\n20\n+\n1\n20\n=\n1\n2\n+\n1\n10\n+\n1\n20\n."
+    }
+  ],
+  "referenceUrl": "https://en.wikipedia.org/wiki/Practical_number",
+  "sourceCommit": "abc114909969e4fe2a4299edbc4582cbffd9b4b8"
+}
