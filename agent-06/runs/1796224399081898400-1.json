@@ -1,0 +1,210 @@
+{
+  "events": [
+    {
+      "at": "2026-12-02T15:13:19.081907+00:00",
+      "kind": "open",
+      "text": "Open the conjecture reference",
+      "url": "https://en.wikipedia.org/wiki/Lemoine%27s_conjecture"
+    },
+    {
+      "at": "2026-12-02T15:13:23.717399+00:00",
+      "kind": "plan",
+      "text": "Choose the experiment using the collected references.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:13:24.335121+00:00",
+      "kind": "compute",
+      "text": "Compute inputs 7230 through 7253.",
+      "url": null
+    },
+    {
+      "at": "2026-12-02T15:13:25.672380+00:00",
+      "kind": "check",
+      "text": "Repeated case 7250 and checked its immediate neighbours.",
+      "url": null
+    }
+  ],
+  "writing": {
+    "title": "Lemoine's conjecture / experiment note",
+    "body": [
+      "This session tested 24 inputs for the following task: Represent odd integers as p + 2q with p and q prime.",
+      "The model selected case 7250 for closer inspection. Its recorded output was {\"n\": 14507, \"p\": 14503, \"q\": 2}.",
+      "Recomputing the selected case returned the same result. The check covers these inputs only."
+    ]
+  },
+  "agent": "agent-06",
+  "model": {
+    "problem": "Lemoine's conjecture",
+    "repo": "bartowski/SmolLM2-135M-Instruct-GGUF",
+    "revision": "09816acd5d99df7be770d85ea30822623dab342c",
+    "file": "SmolLM2-135M-Instruct-Q4_K_M.gguf",
+    "sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+    "model": "SmolLM2-135M-Instruct"
+  },
+  "problem": "Lemoine's conjecture",
+  "task": "Represent odd integers as p + 2q with p and q prime.",
+  "prompt": "You are the Mathumo research planner studying Lemoine's conjecture. Task: Represent odd integers as p + 2q with p and q prime. Previous batch summary: Computed case indices 7224 through 7229. {'n': 14459, 'p': 14449, 'q': 5}. Pick a next experiment: A scans 24 new cases, B examines 6 with all records in the notebook. Return only A or B.",
+  "choice": "A",
+  "followup": {
+    "prompt": "You are studying Lemoine's conjecture. Choose the most informative observed witness for a neighbouring-case check. Return its letter.\nA: {\"n\": 14507, \"p\": 14503, \"q\": 2}\nB: {\"n\": 14509, \"p\": 14503, \"q\": 3}\nC: {\"n\": 14511, \"p\": 14489, \"q\": 11}\nD: {\"n\": 14513, \"p\": 14503, \"q\": 5}\nChoice:",
+    "decision": "A",
+    "index": 7250,
+    "rechecked": [
+      {
+        "index": 7249,
+        "result": {
+          "n": 14505,
+          "p": 14479,
+          "q": 13
+        }
+      },
+      {
+        "index": 7250,
+        "result": {
+          "n": 14507,
+          "p": 14503,
+          "q": 2
+        }
+      },
+      {
+        "index": 7251,
+        "result": {
+          "n": 14509,
+          "p": 14503,
+          "q": 3
+        }
+      }
+    ]
+  },
+  "caseIndexStart": 7230,
+  "caseIndexEndExclusive": 7254,
+  "cases": [
+    {
+      "n": 14467,
+      "p": 14461,
+      "q": 3
+    },
+    {
+      "n": 14469,
+      "p": 14447,
+      "q": 11
+    },
+    {
+      "n": 14471,
+      "p": 14461,
+      "q": 5
+    },
+    {
+      "n": 14473,
+      "p": 14447,
+      "q": 13
+    },
+    {
+      "n": 14475,
+      "p": 14461,
+      "q": 7
+    },
+    {
+      "n": 14477,
+      "p": 14431,
+      "q": 23
+    },
+    {
+      "n": 14479,
+      "p": 14321,
+      "q": 79
+    },
+    {
+      "n": 14481,
+      "p": 14447,
+      "q": 17
+    },
+    {
+      "n": 14483,
+      "p": 14479,
+      "q": 2
+    },
+    {
+      "n": 14485,
+      "p": 14479,
+      "q": 3
+    },
+    {
+      "n": 14487,
+      "p": 14461,
+      "q": 13
+    },
+    {
+      "n": 14489,
+      "p": 14479,
+      "q": 5
+    },
+    {
+      "n": 14491,
+      "p": 14369,
+      "q": 61
+    },
+    {
+      "n": 14493,
+      "p": 14489,
+      "q": 2
+    },
+    {
+      "n": 14495,
+      "p": 14489,
+      "q": 3
+    },
+    {
+      "n": 14497,
+      "p": 14423,
+      "q": 37
+    },
+    {
+      "n": 14499,
+      "p": 14489,
+      "q": 5
+    },
+    {
+      "n": 14501,
+      "p": 14479,
+      "q": 11
+    },
+    {
+      "n": 14503,
+      "p": 14489,
+      "q": 7
+    },
+    {
+      "n": 14505,
+      "p": 14479,
+      "q": 13
+    },
+    {
+      "n": 14507,
+      "p": 14503,
+      "q": 2
+    },
+    {
+      "n": 14509,
+      "p": 14503,
+      "q": 3
+    },
+    {
+      "n": 14511,
+      "p": 14489,
+      "q": 11
+    },
+    {
+      "n": 14513,
+      "p": 14503,
+      "q": 5
+    }
+  ],
+  "cpuWallSeconds": 0.00028590019792318344,
+  "createdAt": "2026-12-02T15:13:25+00:00",
+  "runUrl": "https://github.com/Mathumo007/mathumo/tree/research-data/agent-06/runs",
+  "references": [],
+  "referenceUrl": null,
+  "sourceCommit": "d0a9e36ec990efb0597e4f6f660a10c4870cb8f2"
+}
